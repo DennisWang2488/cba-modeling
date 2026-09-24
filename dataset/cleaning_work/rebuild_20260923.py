@@ -18,7 +18,7 @@ SOURCES = dict(pima_blue='pima', middlesex='middlesex_cba', frye='frye', defores
                hermantown='hermantown', stlouis='stlouis_combined', stlouis_ord='stlouis_final', loudoun_crossmill='loudoun_crossmill',
                festus='festus_combined', piqua='piqua', beaverdam='beaverdam', dekalb_vector='dekalb_vector', port_washington='port_washington')
 work = BASE / 'cleaning_work'; dest = BASE / 'extract_v1.1'
-BEFORE = work / 'clauses_v1.1_before_20260923.csv'
+BEFORE = work / 'snapshots' / 'clauses_v1.1_before_20260923.csv'
 AGENT = '20260923_rebuild'
 
 # 1. link corrections found in the in_lieu audit, each checked against the quote by the orchestrator

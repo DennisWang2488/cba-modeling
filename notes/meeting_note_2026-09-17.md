@@ -89,7 +89,7 @@ Visible actions are controlled by a standard alone. Hidden actions need standard
 
 ## References
 
-- Lancaster, PA. *Community Benefits Agreement Draft* (Nov 2025). `sources/Lancaster-CBA-Draft.pdf`.
+- Lancaster, PA. *Community Benefits Agreement Draft* (Nov 2025). `sources/lancaster.pdf`.
 - Bipartisan Policy Center. *Key Considerations for Data Center Development*. https://bipartisanpolicy.org/report/key-considerations-for-data-center-development/
 - AAAS EPI Center. Data Centers resources. https://www.aaas.org/programs/epi-center/datacenters
 - Fallah, A., Jordan, M. *Contract Design With Safety Inspections*. EC 2024. arXiv 2311.02537.
