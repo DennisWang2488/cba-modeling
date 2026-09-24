@@ -1,4 +1,4 @@
-"""Build attachments/spot_check_control_30.xlsx: a human check of 30 control_locus labels.
+"""Build dataset/review/spot_check_control_30.xlsx: a human check of 30 control_locus labels.
 
 Stratified by control_locus (city 6, developer 6, fixed_external 6, negotiated 12) and, within each value, by the
 rule branch that fired and by document (at most one row per document per value where possible). Rows already fixed
@@ -13,14 +13,14 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.worksheet.datavalidation import DataValidation
 
 BASE = Path(__file__).resolve().parents[1]
-OUT = BASE.parent / 'attachments' / 'spot_check_control_30.xlsx'
+OUT = BASE / 'review' / 'spot_check_control_30.xlsx'
 QUOTA = {'city': 6, 'developer': 6, 'fixed_external': 6, 'negotiated': 12}
 VERDICTS = ['agree', 'should_be_city', 'should_be_developer', 'should_be_negotiated', 'should_be_fixed_external']
 rng = random.Random(20260924)
 
 rows = [json.loads(l) for f in sorted((BASE / 'extract_v1.1').glob('*.mapped.jsonl'))
         for l in f.read_text(encoding='utf-8').splitlines() if l.strip()]
-seen = set(pd.read_excel(BASE.parent / 'attachments' / 'spot_check_30.xlsx', sheet_name=0).stmt_id)
+seen = set(pd.read_excel(BASE / 'review' / 'spot_check_30.xlsx', sheet_name=0).stmt_id)
 pool = [r for r in rows if not r['control_locus_rule'].startswith('override') and r['stmt_id'] not in seen]
 
 

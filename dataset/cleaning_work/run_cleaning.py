@@ -1,4 +1,12 @@
-"""Reproducible clean copy, patch application, validation, mapping and merge."""
+"""Reproducible clean copy, patch application, validation, mapping and merge.
+
+HISTORICAL: this rebuilds the 22 Sept v1.1 state from dataset/extract/ and OVERWRITES extract_v1.1/, clauses_v1.1.csv and
+changelog_v1.1.csv, discarding the 23-24 Sept changes. To reproduce the current data, run it and then
+rebuild_20260923.py and rebuild_20260924.py in that order. Pass --yes to confirm.
+"""
+import sys as _sys
+if __name__ == "__main__" and "--yes" not in _sys.argv:
+    raise SystemExit("run_cleaning.py overwrites current data; see docstring and pass --yes")
 import contextlib,csv,hashlib,io,json,shutil,sys,subprocess
 from pathlib import Path
 from collections import Counter

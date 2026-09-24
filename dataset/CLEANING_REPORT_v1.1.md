@@ -98,3 +98,11 @@ Rebuilt with `cleaning_work/rebuild_20260923.py` (validate -> map_pass -> merge 
 - **F9** (embedding clusters) still covers the 2,197 rows coded before Port Washington; its 253 rows are not clustered.
 
 Needs a human: frederick-041 (coded transfer, arguably in lieu), stlouis-011 and stlouis-131 (renewable certificates coded as a standard alternative), warrenton-008 (jobs shortfall triggers extra PILOTs under bond documents not in the corpus), and the Lancaster LPE per-building reading.
+
+## Addendum, 24 September 2026 (registry)
+
+Applied by `cleaning_work/registry_fix_20260924.py` (idempotent; prints every change). No clause row changed.
+
+- New registry row `stlouis_ord`: the 26 statements with this project_id come from a 2017 St. Louis TIF ordinance and redevelopment agreement (Board Bill 286 CS), source file `sources/pdftext/stlouis_final.txt`. It is outside the 2024 to 2026 window and is kept in the corpus by decision of 24 September. `stlouis_final` (the 2026 TerraWatt plan, news only) is now `clause_coded = no`. The registry has 40 rows.
+- New column `fas_indexed`: relation of each row to the 10 agreements compared in FAS, "Before Breaking Ground" (September 2026). We hold 8 of the 10; Marysville is missing; El Paso's agreement (registry row `elpaso_wurldwide_380`, executed December 2023) is public but outside the window and not fetched; for Cedar Rapids QTS only the approval resolution is coded. Which Marysville document FAS used is unclear.
+- Descriptive text corrected in `analysis_v1.1.md` / `f_analysis.py`: Cedar Rapids (Google) added to the local governments that allocate community money.

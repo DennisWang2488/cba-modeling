@@ -5,3 +5,8 @@ __pycache__/
 *.pyc
 # Office lock files
 ~$*
+# LaTeX build byproducts
+model/*.aux
+model/*.log
+model/*.out
+model/build.log

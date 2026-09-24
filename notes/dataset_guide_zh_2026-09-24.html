@@ -1,0 +1,448 @@
+<title>数据中心协议数据集讲义</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,650&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;600&display=swap">
+<style>
+:root{
+  --ground:#f4f5f2; --paper:#fcfcfa; --ink:#1c2320; --ink-2:#4e5a55; --muted:#7b8782; --rule:#dde1dc;
+  --pen:#2d4f9e; --pen-soft:#e7ecf8; --mark:#f2e3a0; --mark-ink:#3b3417; --warn:#9a4a1c; --warn-soft:#f7e9df; --ok:#2f6b4a; --ok-soft:#e3f0e8;
+  --serif:"Literata","Noto Serif SC","Songti SC","SimSun",Georgia,"Times New Roman",serif; --sans:"Public Sans","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#131715; --paper:#1a1f1d; --ink:#e3e8e5; --ink-2:#aeb9b4; --muted:#85918c; --rule:#2e3633;
+    --pen:#9fb4ee; --pen-soft:#1f2a42; --mark:#5a4f1e; --mark-ink:#f5ecc4; --warn:#e8a47c; --warn-soft:#3a2518; --ok:#8fd0aa; --ok-soft:#1b3326;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#131715; --paper:#1a1f1d; --ink:#e3e8e5; --ink-2:#aeb9b4; --muted:#85918c; --rule:#2e3633;
+  --pen:#9fb4ee; --pen-soft:#1f2a42; --mark:#5a4f1e; --mark-ink:#f5ecc4; --warn:#e8a47c; --warn-soft:#3a2518; --ok:#8fd0aa; --ok-soft:#1b3326;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;padding-inline:16px;padding-block:0 72px}
+.shell{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:210px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.shell{grid-template-columns:1fr;gap:0}.toc{position:static!important;border-bottom:1px solid var(--rule);padding-block:12px}}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);align-self:start;padding-top:40px;font-size:14px}
+.toc p{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc a{color:var(--ink-2);text-decoration:none}
+.toc a:hover,.toc a:focus-visible{color:var(--pen);text-decoration:underline}
+.toc .part{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:8px}
+main{max-width:700px;padding-top:40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pen);margin:0 0 12px}
+h1{font-family:var(--serif);font-weight:650;font-size:clamp(28px,4vw,36px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.5;color:var(--ink-2);margin:0 0 14px}
+section{padding-top:44px;scroll-margin-top:16px}
+h2{font-family:var(--serif);font-weight:650;font-size:25px;line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h2 .n{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--pen);display:block;margin-bottom:4px;letter-spacing:.04em}
+p,li{max-width:40em}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:5px}
+code,.id{font-family:var(--mono);font-size:.86em;background:var(--pen-soft);color:var(--pen);padding:1px 5px;border-radius:3px;white-space:nowrap}
+.q{background:linear-gradient(transparent 12%,var(--mark) 12%,var(--mark) 88%,transparent 88%);color:var(--mark-ink);font-family:var(--serif);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tw{overflow-x:auto;margin:10px 0 16px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--ground)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.lit{margin:12px 0 16px;padding:10px 14px;border:1px solid var(--rule);background:var(--paper);border-radius:6px;font-size:14px;color:var(--ink-2)}
+.lit b{color:var(--ink)}
+.lit .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--pen);margin-right:6px}
+.verdict{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 16px}
+@media (max-width:560px){.verdict{grid-template-columns:1fr}}
+.verdict>div{padding:10px 14px;border-radius:6px;font-size:14.5px}
+.verdict .good{background:var(--ok-soft)} .verdict .bad{background:var(--warn-soft)}
+.verdict b{display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.verdict .good b{color:var(--ok)} .verdict .bad b{color:var(--warn)}
+.verdict ul{margin:0;padding-left:18px}
+.key{font-family:var(--serif);font-size:17.5px;line-height:1.45;margin:14px 0 16px;padding-left:14px;border-left:3px solid var(--pen)}
+.flag{padding:10px 14px;margin:12px 0 16px;background:var(--warn-soft);border-radius:6px;font-size:14.5px}
+.flag b{color:var(--warn)}
+.math{font-family:var(--serif);font-size:17px;text-align:center;margin:12px 0 14px;overflow-x:auto;white-space:nowrap}
+.math i{font-style:italic}
+details{margin:12px 0 4px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:15px}
+summary:focus-visible{outline:2px solid var(--pen);outline-offset:2px}
+details .body{padding:0 14px 10px;border-top:1px dashed var(--rule);padding-top:10px;font-size:15px}
+.refs{font-size:13.5px;color:var(--ink-2)}
+.refs li{margin-bottom:6px}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+h3{font-size:15px;font-weight:600;margin:22px 0 6px}
+.muted{color:var(--muted)}
+td a{color:var(--pen)}
+.toc p,.eyebrow,h3,.lit .tag{letter-spacing:.04em}
+</style>
+
+<div class="shell">
+<nav class="toc" aria-label="目录">
+  <p>目录</p>
+  <ol>
+    <li class="part">数据</li>
+    <li><a href="#l1">1 · 数据从哪来</a></li>
+    <li><a href="#l2">2 · 从段落到数据行</a></li>
+    <li><a href="#l3">3 · 五类条款</a></li>
+    <li><a href="#l4">4 · 能信到什么程度</a></li>
+    <li class="part">从数据到模型</li>
+    <li><a href="#l5">5 · 数据告诉我们什么</a></li>
+    <li><a href="#l6">6 · 城市的选择</a></li>
+    <li><a href="#l7">7 · 模型</a></li>
+    <li><a href="#sources">附录 · 数据来源</a></li>
+    <li><a href="#refs">参考文献</a></li>
+  </ol>
+</nav>
+
+<main>
+<header>
+  <p class="eyebrow">学习讲义 · 2026 年 9 月 24 日更新 · codebook v1.3 · 经两轮独立核查</p>
+  <h1>读懂数据中心协议数据集</h1>
+  <p class="lede">这个数据集是建模用的工具，不是最终的贡献。本讲义说明它是怎么做出来的、能信到什么程度，以及它怎样进入模型。</p>
+  <p>共七课。协议原文保留英文，并<span class="q">用底色标出</span>。每篇文献第一次出现时，附一张一句话的“文献卡”。每个数字都对照过数据文件；只能近似的数字会给出范围。</p>
+</header>
+
+<section id="l1">
+  <h2><span class="n">第 1 课</span>数据从哪来</h2>
+  <p><b>研究对象。</b>2024 年 1 月到 2026 年 9 月，美国地方政府与数据中心开发商之间、含有社区条款的协议。</p>
+  <p><b>怎么找的。</b>先做一轮 pilot，再系统扫一遍新闻、市议会会议材料、公开记录和外部追踪网站。2026 年 9 月 22 日封库。每份文件的链接见<a href="#sources">附录</a>。</p>
+  <div class="tw"><table>
+    <thead><tr><th>数量</th><th>是什么</th></tr></thead>
+    <tbody>
+      <tr><td class="num">39</td><td>搜索时登记的文件。登记表现在有 41 行：9 月 24 日补登了两份时间窗外的文件，一份是已编码的 St. Louis 2017 年条例，另一份是 El Paso 2023 年的协议（见下文）。</td></tr>
+      <tr><td class="num">21</td><td>有可用的全文，其中 4 份是扫描件，靠 OCR 转成文字。另有 2 份扫描件没有做 OCR，1 份是规划报告而非协议，1 份下载被拒。</td></tr>
+      <tr><td class="num">20</td><td>逐句编码了。这 20 份是：上面 21 份去掉 2 份指南或模板，剩下 19 份；再加上 St. Louis 2017 年的一份 TIF 条例（9 月 24 日才在登记表里单列）。这份只编了其中的劳动力、非歧视和债券披露条款，而且<b>不在时间窗内</b>。</td></tr>
+    </tbody>
+  </table></div>
+
+  <p><b>这 20 份是什么。</b></p>
+  <ul>
+    <li>标题直接叫 CBA 的只有 3 份：Lancaster、Liberty、Middlesex。</li>
+    <li>另有 Pima 的一份 community-benefit MOA，和 St. Louis 的一份“未来 CBA 条款概要”。</li>
+    <li>其余是 development agreement、基础设施与出资协议（Festus）、并入城市与开发协议（DeKalb）、批准决议（Cedar Rapids QTS）、TIF 协议和条例、rezoning proffers、Chapter 100 计划、一份被否决的提案（Frederick）和一份撤回的草案（DeForest）。</li>
+  </ul>
+  <p><b>而且上面这 5 份，没有一份能确认是签署版：</b></p>
+  <ul>
+    <li>Lancaster 是草案；</li>
+    <li>Liberty 的日期栏和签字栏是空的；</li>
+    <li>Middlesex 是未签字的副本；</li>
+    <li>Pima 县政府的签字栏是空的；</li>
+    <li>St. Louis 那份只是条款概要。</li>
+  </ul>
+
+  <p><b>和外部索引对照。</b></p>
+  <ul>
+    <li><b>FAS 的定义：</b>FAS 在 <i>Before Breaking Ground</i>（2026 年 9 月）里比较了 10 份协议。它<em>按内容</em>而不是按标题认定 CBA，并明说其中只有 Lancaster 一份是“explicitly named” CBA。</li>
+    <li><b>FAS 的 10 份也不全是已签协议：</b>St. Louis 用的是条款概要加许可条件；Warrenton 用的是成本收益分析，因为 FAS 当时还没拿到协议全文。</li>
+    <li><b>我们覆盖了其中 8 份：</b>Pima、DeKalb、St. Louis、Festus、Lancaster、Warrenton、Frederick、Cedar Rapids QTS。</li>
+    <li><b>另外 2 份：</b>Marysville 没有找到原文。El Paso 的协议（Meta 旗下 Wurldwide 的 Chapter 380 协议）是公开的，但签于 2023 年 12 月，在时间窗之外，9 月 17 日筛选时就已按规则排除；现在登记在册，没有下载，也没有编码。</li>
+    <li><b>Cedar Rapids QTS 只编码了批准决议：</b>FAS 用的是完整的重述协议，这份在我们这里是没做 OCR 的扫描件。</li>
+    <li><b>Frederick 的状态有冲突：</b>FAS 说它已执行，我们的登记表记为县政府在 9 月 14 日否决。</li>
+  </ul>
+  <div class="flag"><b>更正。</b>之前的研究日志和给导师的邮件写的是 “20 coded documents, 9 of them signed CBAs”。这句话有两处错误：应该是 <b>8 份</b>，而不是 9 份；而且它们<b>不全是已签署的</b>。9 月 24 日已更正研究日志、状态页和最新一版邮件草稿；如果旧版邮件已经发出，另有一份更正邮件草稿可用。</div>
+
+  <p><b>样本不是随机的。</b>私下签署的协议找不到；能公开拿到的，可能恰好是争议较大的。</p>
+  <div class="lit"><span class="tag">文献</span><b>Heckman (1979)</b>，关于 sample selection bias 的经典论文：在非随机样本上算出的比例可能往任何方向偏。论文给出了一种校正方法，但前提是有能解释“为什么这份文件会进入样本”的变量。我们没有这样的变量，所以只能限制自己能下的结论类型。</div>
+  <p><b>为什么仍然可以用。</b>我们用这些数据，是为了弄清<em>城市手里有哪些条款可以用、通常定在什么水平</em>。这是在画一张“菜单”，不是在统计“每道菜被点了几次”。一份草案或被否决的提案，照样能说明这种条款写得出来。</p>
+  <p class="key">结论分两种。<b>存在型</b>（existence claim）：“有协议做了 X”，只需要一份文件就能证明，样本有偏也不影响。<b>比例型</b>（proportion claim）：“X% 的条款如何”，会受样本偏差影响，只能信它的方向，而且比例要足够悬殊才行。“某种条款很少见”“没有任何协议做 X”，也属于比例型。</p>
+  <details><summary>自测</summary><div class="body">“有协议让开发商决定社区的钱怎么分”是存在型，Pima County 一份就能证明。“大多数数字是双方谈出来的”是比例型：85% 足够悬殊，方向可信，但不能当作精确数字。另外，这 85% 里有一部分是控制规则的默认值：一行里没有别的信号时，就归为 negotiated。</div></details>
+</section>
+
+<section id="l2">
+  <h2><span class="n">第 2 课</span>从段落到数据行</h2>
+  <p><b>一行只放一项义务</b>，即一个义务人加一个动作。一句话里有两项义务，就拆成两行，因为模型要分别调节每一个旋钮。</p>
+  <div class="lit"><span class="tag">文献</span><b>Crawford and Ostrom (1995)</b>，Institutional Grammar：任何规则都可以拆成五部分：谁（Attribute）、必须还是可以（Deontic）、做什么（aIm）、什么条件下（Condition）、否则怎样（Or else）。<b>Basurto et al. (2010)</b> 和 <b>Siddiki et al. (2011)</b> 是较早把这套语法逐句用在真实法规上的研究。我们的字段就照它设计，另外加了一个字段：怎么核验。</div>
+  <p>例子：Pima County §4(a)</p>
+  <div class="tw"><table>
+    <thead><tr><th>行</th><th>原文</th><th>它规定了什么</th></tr></thead>
+    <tbody>
+      <tr><td><span class="id">015</span></td><td><span class="q">a total of $15 million community donation over the life of the Project</span></td><td>给多少</td></tr>
+      <tr><td><span class="id">016</span></td><td><span class="q">payments for a phase … after it obtains certificates of occupancy</span></td><td>什么时候给（挂在 015 下）</td></tr>
+      <tr><td><span class="id">017</span></td><td><span class="q">Payment will not be made for portions of the Property that are not developed</span></td><td>什么时候给（挂在 015 下）</td></tr>
+      <tr><td><span class="id">019</span></td><td><span class="q">any decisions on distributions shall be at Beale's sole discretion</span></td><td>钱怎么花由谁决定</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>四条硬规则：</b></p>
+  <ol>
+    <li>原文必须照抄，由程序核对。比对时忽略大小写、标点和空白，所以核对的是“这些词按这个顺序出现在原文里”。</li>
+    <li>每一段都要有交代：要么编成行，要么记下跳过的理由。</li>
+    <li>没写的数额记为 <code>absent</code>，绝不填 0。</li>
+    <li>义务强度照字面记录，不做法律解读。</li>
+  </ol>
+  <p><b>谁来编码。</b>一个按 codebook 工作的语言模型。8 份长文件由两个模型实例各编一半再拼起来，这不是双重编码。</p>
+  <div class="verdict">
+    <div class="good"><b>强项</b><ul><li>每一行都能追溯到原文。</li><li>用的是已发表的编码方法。</li></ul></div>
+    <div class="bad"><b>弱项</b><ul><li>程序只核对原文，不核对解读。</li><li>照字面编码可能误导：019 字面是 “shall”，实际是在授予权力。</li><li>拆多细是一种判断，所以行数不等于频率。</li></ul></div>
+  </div>
+</section>
+
+<section id="l3">
+  <h2><span class="n">第 3 课</span>五类条款</h2>
+  <p>分类按条款在模型里<em>起什么作用</em>，不按主题。每一类对应模型里的一个对象：</p>
+  <div class="tw"><table>
+    <thead><tr><th>类别</th><th>含义</th><th>模型对象</th><th class="num">行数</th></tr></thead>
+    <tbody>
+      <tr><td>standard</td><td>开发商必须做到什么</td><td>缓解水平 <i>m</i></td><td class="num">444</td></tr>
+      <tr><td>payment</td><td>开发商付的钱</td><td>transfer；未达标时的价格</td><td class="num">473</td></tr>
+      <tr><td>verification</td><td>怎么知道有没有做到</td><td>违约被发现的概率</td><td class="num">316</td></tr>
+      <tr><td>consequence</td><td>违约之后怎样</td><td>保证金、罚金</td><td class="num">344</td></tr>
+      <tr><td>governance_scope</td><td>谁决定、覆盖谁、期限</td><td>每个变量由谁控制</td><td class="num">873</td></tr>
+    </tbody>
+  </table></div>
+  <div class="lit"><span class="tag">文献</span><b>Weitzman (1974)</b>：监管者可以定数量，也可以定价格，在不确定下两者效果不同，对应我们的 standard。<b>Roberts and Spence (1976)</b>：数量许可加上超额罚金（再加上对少排的补贴）的组合，可以优于只用其中一种，对应我们的 in_lieu。<b>Becker (1968)</b>：期望惩罚 = 被抓的概率 × 罚金，对应 verification 和 consequence。<b>Ostrom (2005)</b>：规则的分类体系，包括谁处在什么位置、谁在适用范围内，对应 governance_scope。</div>
+  <p class="key">verification 和 consequence 必须分开，因为它们是 Becker 的两个独立旋钮。合在一起，就看不出大多数义务根本没写怎么核验。</p>
+
+  <p><b>分类怎么做。</b></p>
+  <ul>
+    <li>编码者给每一行打一个功能角色（R1–R9），再由固定的程序规则映射到五类。</li>
+    <li>条件类的行（R7），继承它所修饰那项义务的类别。有 4 行例外（<span class="id">frye-012</span> 至 <span class="id">-014</span>、<span class="id">middlesex-019</span>），另有 13 行由复核改判，所以和它们所挂的那一行类别不同。</li>
+    <li>规则集中在一处，所以规则错了，改一处、重跑一遍即可。9 月 23 日就这样做过：先修改了通用规则（替代路径只有涉及钱才算付款），再逐行复核被标为 in_lieu 的 52 行，改掉了 49 行；9 月 24 日又人工把 frederick-041 改回 in_lieu，净结果是 48 行。</li>
+    <li>逐行复核的结果存在 <code>label_overrides_v1.csv</code>，共 54 行，其中 49 行由语言模型逐行复核（协调的模型又抽查了其中 5 行），5 行是人工决定。规则写在 codebook v1.3 里。</li>
+  </ul>
+
+  <p><b>三点警惕。</b></p>
+  <ol>
+    <li><b>类别来自理论。</b>聚类检验（sentence embedding + k-means）按话题给原文分组。按 R1–R9 角色看，20 组里有 18 组没有哪个角色占到六成；按五类看是 13 组。这个检验只覆盖 Port Washington 加入之前的 19 份文件。结果符合预期，因为话题本来就不等于功能；但它证明不了编码是对的，能证明的只有第二个编码者。</li>
+    <li><b>governance_scope 有兜底的成分。</b>873 行里有 155 行是没挂到任何义务上的条件；另有 65 行条件挂在别的行上，其中 55 行挂在治理类义务上。此外，义务人是城市、又涉及审批、基础设施或规则冻结的，约 120 到 160 行，具体多少取决于关键词范围：它们更像城市在交易里付出的东西。模型需要给城市这一方的对价留个位置。</li>
+    <li><b>规则会误判。</b>程序认的是词，不是意思，一错就是处处都错。例子：<span class="id">cedar_google-021</span> 因为出现了 <span class="q">in its sole and absolute discretion</span>，被标成了开发商说了算；实际上这句话说的是怎么维修，维修义务本身是双方谈定的。现已人工改正。</li>
+  </ol>
+  <div class="lit"><span class="tag">文献</span><b>Reimers and Gurevych (2019)</b>，Sentence-BERT：把句子变成向量，意思越接近，向量越接近。<b>MacQueen (1967)</b>：k-means，把点按距离分到 k 个中心周围。</div>
+</section>
+
+<section id="l4">
+  <h2><span class="n">第 4 课</span>能信到什么程度</h2>
+  <div class="tw"><table>
+    <thead><tr><th>层次</th><th>检查</th><th>状态</th></tr></thead>
+    <tbody>
+      <tr><td>原文是真的</td><td>程序在源文本里找到了全部 2,450 条</td><td>强（扫描件只和 OCR 文本比对）</td></tr>
+      <tr><td>没有漏</td><td>每一段要么编码，要么记下跳过的理由</td><td>较强。程序筛出 822 句疑似漏编句，其中 496 句来自只部分编码的 St. Louis 条例；尚未逐条排查</td></tr>
+      <tr><td>格式一致</td><td>清洗；每处改动都有记录，没改过一个字的原文，可以重现</td><td>强</td></tr>
+      <tr><td>解读正确</td><td>人工抽检；第二个编码者</td><td><b>最弱：只有一个编码者（语言模型）</b></td></tr>
+    </tbody>
+  </table></div>
+  <p><b>截至 9 月 24 日的人工决定：</b></p>
+  <div class="tw"><table>
+    <thead><tr><th>行</th><th>问题</th><th>决定</th></tr></thead>
+    <tbody>
+      <tr><td><span class="id">stlouis-011</span>、<span class="id">-131</span></td><td>购买本地可再生能源证书（REC）算付款吗？</td><td>不算，这是达到 standard 的另一条路。codebook 新规则：REC 一律不算 payment。</td></tr>
+      <tr><td><span class="id">frederick-041</span></td><td>向县政府付 $10M 现金，代替建 $10M 的休闲设施</td><td>算 in_lieu，链接到建设承诺 <span class="id">frederick-040</span></td></tr>
+      <tr><td><span class="id">warrenton-008</span></td><td>没达到就业目标，按 bond 文件要多缴 PILOT</td><td>标签不变；注明依赖我们没有的文件</td></tr>
+      <tr><td><span class="id">cedar_google-021</span>、<span class="id">piqua-062</span></td><td>已知的规则误判</td><td>前者改为 negotiated；后者（电力供应商条款）移出“钱由谁来分”这个变量</td></tr>
+      <tr><td>Lancaster LPE 价格</td><td>按栋算还是按园区算？</td><td>仍未定</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>抽检。</b></p>
+  <ul>
+    <li><b>control_locus 抽检（进行中）：</b>30 行，按标签分层，四类标签中非 negotiated 的三类各 6 行（<code>spot_check_control_30.xlsx</code>）。</li>
+    <li><b>角色与字段抽检（未做）：</b>最早那份 30 行的抽检还没做。</li>
+  </ul>
+  <div class="lit"><span class="tag">文献</span><b>Hanley and Lippman-Hand (1983)</b>，“三的法则”（rule of three）：检查 <i>n</i> 行、0 行出错时，真实错误率的 95% 置信上限约为 3/<i>n</i>。<b>Cohen (1960)</b> 的 kappa 和 <b>Krippendorff (2004)</b> 的 alpha：衡量编码者之间一致程度的标准指标。</div>
+  <p><b>这对抽检意味着什么。</b></p>
+  <ul>
+    <li><b>30 行全对：</b>只能说错误率的上限约为 10%，不能说错误率大概低于 10%。</li>
+    <li><b>每类 6 行全对：</b>上限约 40%。所以这次 control_locus 抽检只能发现错得很离谱的规则（比如 6 行里错 2 行以上），<b>证明不了</b>某一类的准确率达到了 80%。</li>
+    <li><b>要让数据集能单独成立：</b>需要第二个编码者独立编约 150 行，并报告一致性指标。</li>
+    <li><b>就我们的目的而言：</b>只是建模的话，可追溯的原文加上关键标签的人工阅读就够用；但对外不能宣称“编码准确率为某个数”。</li>
+  </ul>
+</section>
+
+<section id="l5">
+  <h2><span class="n">第 5 课</span>数据告诉我们什么</h2>
+  <p>按第 1 课的标准分类：</p>
+  <div class="tw"><table>
+    <thead><tr><th>发现</th><th>类型</th><th>证据</th></tr></thead>
+    <tbody>
+      <tr><td>有付款跟着工程节点走（某期完工、拿到入住证、融资或开工）</td><td>存在型</td><td>Pima（按期）；Lancaster 草案（LPE 每栋在融资时和投运时，各向两个基金付 $2.5M）；Cedar Rapids QTS（每完成一期，每年 $300k）。但在 119 笔写明金额的付款里，明确挂在工程节点上的只有 11 笔；57 笔的触发条件归为“其他”，50 笔没写触发条件。</td></tr>
+      <tr><td>钱由谁来分，各协议不同</td><td>存在型</td><td>地方政府决定：Festus、Middlesex、Frederick、Cedar Rapids Google；开发商决定：Pima</td></tr>
+      <tr><td>有“付钱代替履行”的条款</td><td>存在型</td><td>4 条：Lancaster 的 80% 和 60% 两档清洁能源选项（代替 standard）；Frederick 的两条（付费代替自己修基础设施和休闲设施，代替的是实物承诺，不是缓解标准）。“这类条款少见”属于比例型判断。</td></tr>
+      <tr><td>执行力度差别很大</td><td>存在型</td><td>Pima 排除了间接、惩罚性等损害赔偿和强制履行，第 3 节（可再生能源）完全不能要求金钱赔偿；但它没有排除直接损害赔偿，还规定诉讼中胜诉的一方可以向败诉方追讨律师费。Middlesex 有 10 天整改期和律师费转嫁。Lancaster 草案有一张 $10M 信用证担保清洁能源义务；另有一张 $20M 信用证（或经城市认可的公司担保），担保第 8 条下向两个基金的出资。</td></tr>
+      <tr><td>很少写明怎么核验</td><td>比例型</td><td>全部 2,450 行中，2,239 行没写核验方式（91%）；只看 standard 和 payment 两类，是 917 行中的 869 行（95%）</td></tr>
+      <tr><td>大多数数字是双方谈出来的</td><td>比例型</td><td>2,450 行中 2,087 行（85%），其中一部分来自规则的默认值</td></tr>
+      <tr><td>由实测损害触发的付款极少</td><td>比例型，有反例</td><td>119 笔写明金额的付款里一笔都没有。反例在 DeForest 撤回的草案里：井水被污染，要修复或接通市政供水；受噪音、振动等影响的住户，可以要求开发商按不低于评估价 110% 的价格收购（<span class="id">deforest-032</span> 至 <span class="id">-035</span>），但没有写金额。</td></tr>
+    </tbody>
+  </table></div>
+  <p class="key">对模型的含义：</p>
+  <ul>
+    <li><b>付款触发：</b>按阶段触发是数据里最明确、也可以建模的一种结构，所以第 2 版先建它；但不能说“付款通常按阶段触发”。</li>
+    <li><b>核验：</b>核验是缺口最大的那个旋钮。</li>
+    <li><b>谁提、谁接受：</b>城市提方案，开发商接受。</li>
+    <li><b>钱由谁来分：</b>要从每份协议里读出来，不能事先假设。</li>
+  </ul>
+</section>
+
+<section id="l6">
+  <h2><span class="n">第 6 课</span>城市的选择</h2>
+  <p>从数据行里，我们列出了 <b>24 个候选决策变量</b>（<code>decision_variables_v1.csv</code>）。每个变量由一条关键词规则挑出对应的行，并记录：出现在哪些文件、典型取值、明确链接到的 verification 行和 consequence 行、由谁控制。</p>
+  <p><b>由谁控制</b>（control_locus），对每一行只问一个问题：<em>下一份合同里，谁能改这个数？</em>答案有四种：</p>
+  <ul>
+    <li><b>negotiated</b>：要双方都同意才能改；</li>
+    <li><b>city</b>：城市自己的法规，或协议留给城市决定；</li>
+    <li><b>developer</b>：协议留给开发商决定；</li>
+    <li><b>fixed_external</b>：由州法、监管机构或公用事业定死。</li>
+  </ul>
+  <div class="tw"><table>
+    <thead><tr><th>变量</th><th>谁控制</th><th>在小模型里</th></tr></thead>
+    <tbody>
+      <tr><td>六类 standard：用水、噪音、冷却、清洁能源、发电机、缓冲区（DV01–06）</td><td>negotiated</td><td>合成一个缓解水平 <i>m</i></td></tr>
+      <tr><td>社区付款：一次性或每年（DV09–10）</td><td>negotiated</td><td>transfer 总额</td></tr>
+      <tr><td>钱由谁来分（DV13）</td><td>视协议而定：city 或 developer</td><td>谁来选 <i>t<sub>g</sub></i></td></tr>
+      <tr><td>付款触发条件；保证金（DV16、DV19）</td><td>negotiated</td><td>第 2 版加入</td></tr>
+      <tr><td>城市给的税收减免、TIF、返还（DV14）</td><td>negotiated</td><td>以后加入（会改变 <i>K</i>）</td></tr>
+      <tr><td>PILOT、各类费用、成本分担（DV15）</td><td>negotiated</td><td>以后加入</td></tr>
+      <tr><td>报告、检查（DV17–18）；整改期、罚金、终止权（DV20–22）</td><td>negotiated</td><td>以后加入</td></tr>
+      <tr><td>in_lieu 价格（DV12）、就业（DV07）、项目规模与按规模计费（DV08、DV11）、期限（DV23）、转让（DV24）</td><td>negotiated</td><td>以后加入</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>注意。</b></p>
+  <ul>
+    <li>关键词规则会多选，也会漏选，所以这份变量表是一张地图，不是测量结果。</li>
+    <li>城市的审批和基础设施承诺，目前还没有对应的变量，需要补上。</li>
+  </ul>
+</section>
+
+<section id="l7">
+  <h2><span class="n">第 7 课</span>模型</h2>
+  <p><b>设定。</b>城市选一个缓解水平 <i>m</i>，再给每个居民群体 <i>g</i>（人数 <i>n<sub>g</sub></i>）定一个人均转移 <i>t<sub>g</sub></i>。群体 <i>g</i> 中每个居民的效用是</p>
+  <p class="math"><i>U<sub>g</sub></i> = −<i>d<sub>g</sub></i> + <i>a<sub>g</sub></i><i>m</i> + <i>t<sub>g</sub></i></p>
+  <p>开发商接受任何总成本不超过 <i>K</i> 的方案。城市最大化全体居民的总效用：</p>
+  <p class="math">max Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>U<sub>g</sub></i> &nbsp; s.t. &nbsp; <i>C</i>(<i>m</i>) + Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>t<sub>g</sub></i> ≤ <i>K</i>, &nbsp; <i>t<sub>g</sub></i> ≥ 0</p>
+  <p><b>为什么是这个形状。</b>各类 standard 合成 <i>m</i>，社区付款变成 <i>t</i>；条款是谈出来的，所以城市能要多少，受开发商肯接受多少的约束，也就是 <i>K</i>。</p>
+  <div class="lit"><span class="tag">文献</span><b>Samuelson (1954)</b>：对于人人共享的公共品，最优供给量应使边际成本等于所有人边际收益<em>之和</em>。</div>
+  <p><b>结果 1（Samuelson rule）。</b>缓解做到 <i>C′</i>(<i>m</i>*) = Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>a<sub>g</sub></i> 为止；如果这个水平的成本超过 <i>K</i>，就把预算全部用于缓解。</p>
+  <p><b>结果 2（transfer neutrality）。</b>剩下的预算怎么分给各个群体都可以，总福利和 <i>m</i>* 都不变。</p>
+  <p><b>这对吗？</b>结果 2 依赖两个假设：每个居民对一美元的估值相同；城市对所有人一视同仁。它还假设由城市决定钱怎么分，而 Pima County 的协议恰恰相反。这些就是模型接下来要放开的地方。</p>
+  <p><b>怎么扩展</b>（按顺序）：</p>
+  <ol>
+    <li><b>阶段与保证金（第 2 版，结构已写出）。</b>
+      <ul>
+        <li>签约时，城市定三样东西：<i>m</i>；每完成一期就释放的付款 <i>y<sub>1</sub></i>, …, <i>y<sub>P</sub></i>；开发商预先交的保证金 <i>e</i>。</li>
+        <li>实际能建成几期，记为 <i>N</i>，是随机的。知道 <i>N</i> 之后，释放已经挣到的付款；没付的部分由保证金兜底。</li>
+        <li>预期结果（<b>尚未证明</b>）：最优保证金是 <i>N</i> 分布的一个 <b>newsvendor fractile</b>；在简单的按阶段付款规则里，最优方案对完成的阶段数是 <b>affine</b> 的（线性加一个常数）。</li>
+        <li>之后再做 robust 版本：城市只知道 <i>N</i> 的范围，不知道它的分布。</li>
+      </ul></li>
+    <li><b>城市这一方的对价。</b>审批、基础设施、税收减免会提高 <i>K</i>，但城市要为此付出代价。</li>
+    <li><b>核验与罚金。</b>也就是 Becker 的两个旋钮。</li>
+    <li><b>公平放在最后。</b>给不同群体不同的权重。</li>
+  </ol>
+  <div class="lit"><span class="tag">文献</span><b>Dantzig (1955)</b>：two-stage stochastic programming，先做决定，等不确定性揭晓后再调整。<b>Arrow, Harris and Marschak (1951)</b>：newsvendor 规则，最优备货量使“不缺货的概率”等于临界比 <i>c<sub>u</sub></i>/(<i>c<sub>u</sub></i>+<i>c<sub>o</sub></i>)，其中 <i>c<sub>u</sub></i> 是少备一单位的损失，<i>c<sub>o</sub></i> 是多备一单位的损失。<b>Ben-Tal, El Ghaoui and Nemirovski (2009)</b>：robust optimization，在已知范围内按最坏情况做决定。</div>
+  <details><summary>自测：为什么引入公平后，结果 2 就不成立了？</summary><div class="body">权重不同时，同样一美元给不同群体，带来的福利不同，所以剩余预算怎么分会影响总福利；剩余预算的价值变了，<i>m</i> 和转移之间的取舍也会跟着变。至于变化的方向，取决于权重怎么设，还没有推导。</div></details>
+  <p>包含全部假设、证明和第 2 版结构的完整笔记在 <code>model/stylized_model_v1.md</code>。</p>
+</section>
+
+<section id="sources">
+  <h2><span class="n">附录</span>数据来源</h2>
+  <p>登记表 <code>projects_registry_v1.csv</code> 全部 41 行的出处。</p>
+  <ul>
+    <li><b>链接：</b>是 2026 年 9 月收集时的地址，之后可能失效，本次没有逐个重新打开检查。</li>
+    <li><b>本地副本：</b>编码用的是 <code>sources/pdftext/</code> 里的文本副本，每份已编码文件都有；其中 13 份还存有 PDF。</li>
+    <li><b>“状态”列：</b>指我们手上这份副本的状态，不是协议后来是否签署。</li>
+    <li><b>“FAS”列</b>标出 FAS 报告比较过的 10 份：
+      <ul>
+        <li>✓：同一份文件。Cedar Rapids QTS 两行都打勾，因为 FAS 用的是完整重述协议，而我们只编码了批准决议。</li>
+        <li>≈：同一个项目、不同的文件。El Paso 的 CBA 还在谈判中；FAS 用的是同一项目 2023 年签署的 Chapter 380 协议，这份单独列在下表里，因为在时间窗外，所以没有编码。</li>
+        <li>?：待核实。FAS 对 Marysville 那份的描述（约 $1B 投资、另有 Donation Agreement）更像 Anadonna 项目，但登记表的备注把 AWS 记为“我们缺的那份 FAS 协议”。两份我们都没有，所以不影响“10 份中有 8 份”。</li>
+      </ul></li>
+  </ul>
+  <h3>已编码的 20 份（共 2,450 行）</h3>
+  <div class="tw"><table>
+    <thead><tr><th>文件</th><th>地点</th><th>日期</th><th>类型</th><th>我们手上的副本</th><th class="num">行数</th><th>FAS</th><th>链接</th></tr></thead>
+    <tbody>
+<tr><td>Mount Sunflower (Beale) DA</td><td>De Soto, KS</td><td>2025-09-23</td><td>Development agreement (IRB/PILOT)</td><td>已批准（有删节）</td><td class="num">254</td><td></td><td><a href="https://www.desotoks.us/DocumentCenter/View/3805/Final-Development-Agreement-De-Soto---Mount-Sunflower" target="_blank" rel="noopener">desotoks.us</a></td></tr>
+<tr><td>Vantage Port Washington</td><td>Port Washington, WI</td><td>2025</td><td>Development agreement</td><td>公开版本，签署未核实</td><td class="num">253</td><td></td><td><a href="https://www.portwashingtonwi.gov/home/showpublisheddocument/6088/638913789113430000" target="_blank" rel="noopener">portwashingtonwi.gov</a></td></tr>
+<tr><td>Google / Heaviside Cedar Rapids</td><td>Cedar Rapids, IA</td><td>2024-02-27</td><td>Development agreement</td><td>公开版本，签署未核实</td><td class="num">209</td><td></td><td><a href="https://www.economicdevelopmentcr.com/wp-content/uploads/2026/07/Google-Project-Development-Agreement.pdf" target="_blank" rel="noopener">economicdevelopmentcr.com</a></td></tr>
+<tr><td>J5 / Shaytura Piqua</td><td>Piqua, OH</td><td>2026-01-23</td><td>Development agreement</td><td>扫描件</td><td class="num">208</td><td></td><td><a href="https://piquaoh.org/DocumentCenter/View/3713/Development-Agreement-PDF" target="_blank" rel="noopener">piquaoh.org</a></td></tr>
+<tr><td>Hermantown Data Center</td><td>Hermantown, MN</td><td>2026-04</td><td>Development agreement</td><td>公开草案</td><td class="num">201</td><td></td><td><a href="https://hermantownmn.com/wp-content/uploads/2026/04/Development-AgreementData-Center.pdf" target="_blank" rel="noopener">hermantownmn.com</a></td></tr>
+<tr><td>Frederick Digital Campus</td><td>Frederick County, MD</td><td>2026-09</td><td>DRRA proposal</td><td>提案，县政府 2026-09-14 否决（FAS 称已执行）；编码用的是 FAS 镜像的文本</td><td class="num">186</td><td>✓</td><td><a href="https://publicinput.com/Customer/File/Full/9677a14c-975e-49cf-8540-5881218995cc" target="_blank" rel="noopener">publicinput.com</a></td></tr>
+<tr><td>Meta Beaver Dam (Degas LLC) TIF DA</td><td>Beaver Dam, WI</td><td>2024-12-09</td><td>Development/TIF agreement</td><td>已签署</td><td class="num">183</td><td></td><td><a href="https://www.wpr.org/wp-content/uploads/2025/04/Beaver-Dam-TIF-agreement.pdf" target="_blank" rel="noopener">wpr.org</a></td></tr>
+<tr><td>Project Vector annexation &amp; DA</td><td>DeKalb, IL</td><td>2025</td><td>Annexation &amp; development agreement</td><td>已通过</td><td class="num">147</td><td>✓</td><td><a href="https://fas.org/wp-content/uploads/2026/08/Dekalb-IL-Project-Vector-Annexation-and-Dev-Agreement.pdf" target="_blank" rel="noopener">fas.org</a></td></tr>
+<tr><td>Lancaster AI Hub</td><td>Lancaster, PA</td><td>2025-11</td><td>CBA</td><td>公开草案</td><td class="num">144</td><td>✓</td><td><a href="https://www.cityoflancasterpa.gov/wp-content/uploads/2025/11/Lancaster-CBA-Draft.pdf" target="_blank" rel="noopener">cityoflancasterpa.gov</a></td></tr>
+<tr><td>Cross Mill Center proffers</td><td>Loudoun County, VA</td><td>2025-07-15</td><td>Rezoning proffers</td><td>已批准</td><td class="num">141</td><td></td><td><a href="https://loudoun.granicus.com/MetaViewer.php?view_id=89&amp;clip_id=7984&amp;meta_id=266768" target="_blank" rel="noopener">loudoun.granicus.com</a></td></tr>
+<tr><td>CRG Festus infrastructure &amp; funding agreement</td><td>Festus, MO</td><td>2026-03-30</td><td>Infrastructure development &amp; funding agreement</td><td>已批准</td><td class="num">140</td><td>✓</td><td><a href="https://festusmo.gov/DocumentCenter/View/2397" target="_blank" rel="noopener">festusmo.gov</a></td></tr>
+<tr><td>QTS Project Greater Madison pre-annexation draft</td><td>DeForest, WI</td><td>2026-01-09</td><td>Pre-annexation agreement (draft)</td><td>草案，已撤回</td><td class="num">122</td><td></td><td><a href="https://hdp-us-prod-app-deforest-engage-files.s3.us-west-2.amazonaws.com/5717/6798/3333/DeForest_Pre-Annexation_Agreement_Draft.pdf" target="_blank" rel="noopener">hdp-us-prod-app-deforest-engage-files.s3.us-west-2.amazonaws.com</a></td></tr>
+<tr><td>St. Louis Armory</td><td>St. Louis, MO</td><td>2026-04-21</td><td>Future CBA term sheet</td><td>条款概要 + 许可条件，未签署</td><td class="num">56</td><td>✓</td><td><a href="https://www.stlouis-mo.gov/government/departments/mayor/documents/upload/CBA-provisions.pdf" target="_blank" rel="noopener">stlouis-mo.gov</a></td></tr>
+<tr><td>Frye Road (CBRE IM) DA</td><td>Chandler, AZ</td><td>2024-07</td><td>Development agreement</td><td>已批准</td><td class="num">43</td><td></td><td><a href="https://public.destinyhosted.com/chanddocs/2024/CC/20240715_1417/6280_CBREIM_Frye_Data_Center_Development_Agreement_-_FINAL.pdf" target="_blank" rel="noopener">public.destinyhosted.com</a></td></tr>
+<tr><td>Project Blue (Beale / Humphrey&#x27;s Peak) MOA</td><td>Pima County, AZ</td><td>2025-12</td><td>Community-benefit MOA</td><td>开发商已签，县政府签字栏空白</td><td class="num">40</td><td>✓</td><td><a href="https://pima.legistar.com/View.ashx?M=F&amp;ID=15028222&amp;GUID=0971B1C5-6857-4D43-B80D-3EDE758CEFB1" target="_blank" rel="noopener">pima.legistar.com</a></td></tr>
+<tr><td>Metrobloks Liberty</td><td>Liberty, MO</td><td>2026</td><td>CBA</td><td>日期栏、签字栏空白</td><td class="num">32</td><td></td><td><a href="https://libertymo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4937)" target="_blank" rel="noopener">libertymo.api.civicclerk.com</a></td></tr>
+<tr><td>PAX-1 / Carlisle Development Partners CBA</td><td>Middlesex Twp, PA</td><td>2026-08/09</td><td>CBA + MDA + side letter</td><td>已批准，未签字副本</td><td class="num">27</td><td></td><td><a href="https://middlesextwp.com/wp-content/uploads/2026/08/Community-Benefits-Agreement-8-18-26-Clean1849213.414.pdf" target="_blank" rel="noopener">middlesextwp.com</a></td></tr>
+<tr><td>St. Louis TIF ordinance and redevelopment agreement (Board Bill 286 CS, Green Street Development Group)</td><td>St. Louis, MO</td><td>2017-01-20</td><td>TIF ordinance + redevelopment agreement</td><td>2017 年 TIF 条例（Board Bill 286 CS），只编了劳动力、非歧视和债券披露条款；不在时间窗内</td><td class="num">26</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Crusoe Ch.100 plan</td><td>Warrenton, MO</td><td>2026-04</td><td>Ch.100 plan + cost/benefit</td><td>已批准的计划 + 成本收益分析</td><td class="num">24</td><td>✓</td><td><a href="https://www.warrenton-mo.org/wp-content/uploads/2026/03/Plan-Cost-Benefit-Analysis-Crusoe-Data-Center.pdf" target="_blank" rel="noopener">warrenton-mo.org</a></td></tr>
+<tr><td>QTS Cedar Rapids</td><td>Cedar Rapids, IA</td><td>2025-12-02</td><td>Restatement approval resolution</td><td>批准重述协议的决议（非协议全文）</td><td class="num">14</td><td>✓</td><td><a href="https://www.economicdevelopmentcr.com/wp-content/uploads/2026/07/QTS-Amended-and-Restated-Development-Agreement-Approval.pdf" target="_blank" rel="noopener">economicdevelopmentcr.com</a></td></tr>
+    </tbody>
+  </table></div>
+  <h3>其余 21 份（登记了但没有编码）</h3>
+  <p>没有编码的原因：</p>
+  <ul>
+    <li>指南或模板，不是协议（G 层）；</li>
+    <li>只有税收条款（C 层，但 Piqua 虽属 C 层，仍然编码了）；</li>
+    <li>只有新闻报道、没有原文（A?、B?）；</li>
+    <li>仍在谈判中（pipeline）；</li>
+    <li>扫描件没有做 OCR（Cedar Rapids QTS 完整重述协议、Fort Meade）；</li>
+    <li>不是协议（Provo 是规划报告）；</li>
+    <li>下载被拒（Massachusetts）；</li>
+    <li>在时间窗外（El Paso 2023 年协议）。</li>
+  </ul>
+  <p>St. Louis 的最终社区利益方案（TerraWatt，2026-09-15）只有新闻报道，没有找到原文。</p>
+  <div class="tw"><table>
+    <thead><tr><th>文件</th><th>地点</th><th>层级</th><th>类型</th><th>FAS</th><th>链接</th></tr></thead>
+    <tbody>
+<tr><td>NAACP Data Center CBA Template</td><td>全国模板</td><td>G</td><td>Template</td><td></td><td><a href="https://climate.law.columbia.edu/sites/climate.law.columbia.edu/files/content/NAACP%20CBA%20Data%20Center%20Template%202026.pdf" target="_blank" rel="noopener">climate.law.columbia.edu</a></td></tr>
+<tr><td>New Jersey LFN 2026-13</td><td>New Jersey</td><td>G</td><td>Official guidance</td><td></td><td><a href="https://nj.gov/dca/dlgs/lfns/2026/2026-13.pdf" target="_blank" rel="noopener">nj.gov</a></td></tr>
+<tr><td>QTS Cedar Rapids A&amp;R DA (full text)</td><td>Cedar Rapids, IA</td><td>A</td><td>Amended &amp; restated development agreement</td><td>✓</td><td><a href="https://fas.org/wp-content/uploads/2026/08/Cedar-Rapids_-_AMENDED-DEVELOPMENT-AGREEMENT_-CP-Contr-Agree-Misc-TIF-0003-2024-1409-12-25-12-2-2025-DEV-AGR-AMENDED-QTS-CEDAR-RAPIDS-I-76TH-AVE-SW.pdf" target="_blank" rel="noopener">fas.org</a></td></tr>
+<tr><td>Project Stonebridge DA</td><td>Fort Meade, FL</td><td>A?</td><td>Development agreement</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Air/Sky/Peanut fixed tax-rate &amp; water agreements</td><td>Chesterfield County, VA</td><td>C</td><td>Fixed tax-rate agreements</td><td></td><td><a href="https://www.chesterfield.gov/DocumentCenter/View/48235" target="_blank" rel="noopener">chesterfield.gov</a></td></tr>
+<tr><td>SSDC1 (MSB Global) Ch.380</td><td>Sulphur Springs, TX</td><td>C</td><td>Ch.380 incentive</td><td></td><td><a href="https://assets.comptroller.texas.gov/dat/ch380/0011738/0011738-Sulphur%20Springs.pdf" target="_blank" rel="noopener">assets.comptroller.texas.gov</a></td></tr>
+<tr><td>Goldin DeKalb Ord. 2024-034</td><td>DeKalb, IL</td><td>C</td><td>DA amendment</td><td></td><td><a href="https://www.cityofdekalb.com/DocumentCenter/View/18260" target="_blank" rel="noopener">cityofdekalb.com</a></td></tr>
+<tr><td>Stratos AI Campus MDA</td><td>Box Elder County, UT</td><td>C</td><td>MIDA master development agreement</td><td></td><td><a href="https://www.midaut.org/s/MDA-Stratos-Development-Agreement-23April2026.pdf" target="_blank" rel="noopener">midaut.org</a></td></tr>
+<tr><td>AC Trumbull host municipality fee agreement</td><td>Trumbull, CT</td><td>C</td><td>Host fee agreement</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Armory / TerraWatt final community benefit plan</td><td>St. Louis, MO</td><td>A?</td><td>Community benefit plan</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Google / Kinetic MOU</td><td>Columbia County, GA</td><td>A?</td><td>MOU (bond-for-title)</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>AWS Marysville CRA</td><td>Marysville, OH</td><td>A?</td><td>CRA agreement</td><td>?</td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Anadonna Marysville South CRA/PILOT</td><td>Marysville, OH</td><td>B?</td><td>CRA + donation/PILOT</td><td>?</td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Meta Northeast El Paso CBA</td><td>El Paso, TX</td><td>pipeline</td><td>CBA (in negotiation)</td><td>≈</td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>OpenAI Project Camellia $80M compact</td><td>Effingham County, GA</td><td>pipeline</td><td>Pledge / forthcoming compact</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Fluidstack $20M</td><td>Cameron County, TX</td><td>pipeline</td><td>Donation / CBA in negotiation</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>B+F Timpanogos Tech Center DA</td><td>Provo, UT</td><td>B?</td><td>Development agreement</td><td></td><td><a href="https://www.utah.gov/pmn/files/1393003.pdf" target="_blank" rel="noopener">utah.gov</a></td></tr>
+<tr><td>Memphis community benefit ordinance</td><td>Memphis, TN</td><td>G</td><td>Ordinance (policy layer)</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>MA EO 658 + OEJE CBA guidelines</td><td>Massachusetts, MA</td><td>G</td><td>State guidance</td><td></td><td><a href="https://www.mass.gov/doc/standards-and-guidelines-for-cbps-and-cbas-march-1-2026/download" target="_blank" rel="noopener">mass.gov</a></td></tr>
+<tr><td>IL DCEO CBA directive</td><td>Illinois, IL</td><td>G</td><td>State guidance</td><td></td><td><span class="muted">无公开链接</span></td></tr>
+<tr><td>Wurldwide LLC (Meta) &quot;Project Seafox&quot; Chapter 380 Economic Development Program Agreement</td><td>El Paso, TX</td><td>out-of-window</td><td>Ch.380 economic development program agreement (+ Ch.312 tax abatement, Stan Roberts Ave development agreement)</td><td>✓</td><td><a href="https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-380-Agreement-Seafox.pdf" target="_blank" rel="noopener">elpasotexas.gov</a></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="refs">
+  <h2>参考文献</h2>
+  <ol class="refs">
+    <li>Arrow, K. J., Harris, T., &amp; Marschak, J. (1951). Optimal inventory policy. <i>Econometrica</i>, 19(3), 250–272.</li>
+    <li>Basurto, X., Kingsley, G., McQueen, K., Smith, M., &amp; Weible, C. M. (2010). A systematic approach to institutional analysis: Applying Crawford and Ostrom's grammar. <i>Political Research Quarterly</i>, 63(3), 523–537.</li>
+    <li>Becker, G. S. (1968). Crime and punishment: An economic approach. <i>Journal of Political Economy</i>, 76(2), 169–217.</li>
+    <li>Ben-Tal, A., El Ghaoui, L., &amp; Nemirovski, A. (2009). <i>Robust Optimization</i>. Princeton University Press.</li>
+    <li>Cohen, J. (1960). A coefficient of agreement for nominal scales. <i>Educational and Psychological Measurement</i>, 20(1), 37–46.</li>
+    <li>Crawford, S. E. S., &amp; Ostrom, E. (1995). A grammar of institutions. <i>American Political Science Review</i>, 89(3), 582–600.</li>
+    <li>Dantzig, G. B. (1955). Linear programming under uncertainty. <i>Management Science</i>, 1(3–4), 197–206.</li>
+    <li>Federation of American Scientists (2026, September). <i>Before Breaking Ground: A Local Government Guide to Better Data Center Policy and Community Benefits</i>.</li>
+    <li>Hanley, J. A., &amp; Lippman-Hand, A. (1983). If nothing goes wrong, is everything all right? Interpreting zero numerators. <i>JAMA</i>, 249(13), 1743–1745.</li>
+    <li>Heckman, J. J. (1979). Sample selection bias as a specification error. <i>Econometrica</i>, 47(1), 153–161.</li>
+    <li>Krippendorff, K. (2004). <i>Content Analysis: An Introduction to Its Methodology</i> (2nd ed.). Sage.</li>
+    <li>MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. <i>Proc. Fifth Berkeley Symposium</i>, 1, 281–297.</li>
+    <li>Ostrom, E. (2005). <i>Understanding Institutional Diversity</i>. Princeton University Press.</li>
+    <li>Reimers, N., &amp; Gurevych, I. (2019). Sentence-BERT: Sentence embeddings using Siamese BERT-networks. <i>EMNLP-IJCNLP 2019</i>, 3982–3992.</li>
+    <li>Roberts, M. J., &amp; Spence, M. (1976). Effluent charges and licenses under uncertainty. <i>Journal of Public Economics</i>, 5(3–4), 193–208.</li>
+    <li>Samuelson, P. A. (1954). The pure theory of public expenditure. <i>Review of Economics and Statistics</i>, 36(4), 387–389.</li>
+    <li>Siddiki, S., Weible, C. M., Basurto, X., &amp; Calanni, J. (2011). Dissecting policy designs: An application of the institutional grammar tool. <i>Policy Studies Journal</i>, 39(1), 79–103.</li>
+    <li>Weitzman, M. L. (1974). Prices vs. quantities. <i>Review of Economic Studies</i>, 41(4), 477–491.</li>
+  </ol>
+</section>
+
+<footer>
+  <p>数字来源：</p>
+  <ul>
+    <li>行数、类别和 control_locus 来自 <code>clauses_v1.1.csv</code>（codebook v1.3，9 月 24 日人工决定之后）；</li>
+    <li>“119 笔写明金额的付款”来自 <code>money_terms.csv</code>；</li>
+    <li>聚类检验只覆盖 19 份文件；</li>
+    <li>FAS 名单来自 FAS 报告原文。</li>
+  </ul>
+  <p>所有计数都是观察，不是总体估计。</p>
+</footer>
+</main>
+</div>

@@ -1,0 +1,180 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\title{A stylized model of a city's data-center agreement\\ \large Version 1 (static) and the structure of Version 2 (two-stage stochastic)}
+\author{}
+\date{24 September 2026}
+
+\begin{document}
+\maketitle
+
+\section{Version 1: the static model}
+
+\subsection{Setup}
+
+A data center will be built at a given site with a given size. The city negotiates one agreement with the developer.
+
+\paragraph{Residents.} Groups $g=1,\dots,G$, group $g$ has $n_g>0$ residents.
+
+\paragraph{Mitigation.} The city chooses one mitigation level $m\ge 0$ (one index for quieter equipment, closed-loop cooling, cleaner power, buffers). Mitigation is non-rival: every group enjoys the same $m$. It costs the developer $C(m)$.
+
+\paragraph{Transfers.} The city chooses a cash transfer $t_g\ge 0$ per resident of group $g$, paid by the developer.
+
+\paragraph{Payoffs.} A resident of group $g$ receives
+\begin{equation}
+U_g(m,t_g) \;=\; -\,d_g \;+\; a_g\,m \;+\; t_g ,
+\end{equation}
+where $d_g\ge 0$ is the harm per resident with no mitigation and $a_g\ge 0$ is the reduction in harm per unit of mitigation.
+
+\paragraph{Developer.} The developer signs any agreement whose total cost is at most $K$:
+\begin{equation}
+C(m) + \sum_{g} n_g t_g \;\le\; K . \label{eq:budget}
+\end{equation}
+
+\paragraph{City's problem.}
+\begin{equation}
+\max_{m\ge 0,\; t\ge 0}\;\; W(m,t) = \sum_{g} n_g\, U_g(m,t_g)
+\quad\text{s.t.}\quad C(m)+\sum_g n_g t_g \le K. \tag{P}
+\end{equation}
+Write $A=\sum_g n_g a_g$ for the total marginal benefit of mitigation.
+
+\subsection{Assumptions}
+\begin{enumerate}
+\item[A1] (fixed project) Location, size and timing are given.
+\item[A2] (one index) All standards collapse into one non-rival level $m$.
+\item[A3] (quasi-linear payoffs) $U_g$ is linear in $m$ and in cash; $d_g,a_g$ known.
+\item[A4] (reduced-form participation) The developer accepts any package costing at most $K\ge 0$; the developer's surplus is not in the objective.
+\item[A5] (equal weights) The city maximizes the unweighted sum.
+\item[A6] (city allocates) The city chooses $m$ and every $t_g$.
+\item[A7] (full compliance) Whatever is agreed is delivered.
+\item[A8] (static, certain) One period, no uncertainty.
+\item[A9] (cost) $C\in C^1$, strictly convex, $C(0)=0$, $C'(m)>0$ for $m>0$, and $C'(0)<A<\lim_{m\to\infty}C'(m)$.
+\item[A10] (no charges on residents) $t_g\ge 0$.
+\end{enumerate}
+A9 gives a unique $m^\circ>0$ with $C'(m^\circ)=A$. Let $\bar m = C^{-1}(K)$.
+
+\subsection{Results}
+
+\begin{lemma}[the budget binds]
+At any solution of (P), $C(m)+\sum_g n_g t_g = K$.
+\end{lemma}
+\begin{proof}
+With slack $s>0$, raising one $t_g$ by $s/n_g$ is feasible and raises $W$ by $s$.
+\end{proof}
+
+Substituting $\sum_g n_g t_g = K-C(m)$,
+\begin{equation}
+W(m) \;=\; A\,m \;-\; \sum_g n_g d_g \;+\; K \;-\; C(m), \qquad 0\le m\le \bar m. \label{eq:W}
+\end{equation}
+
+\begin{proposition}[Samuelson rule]
+Under A1--A10,
+\[
+m^* = \min\{m^\circ,\ \bar m\}, \qquad C'(m^\circ)=\sum_g n_g a_g .
+\]
+\end{proposition}
+\begin{proof}
+From \eqref{eq:W}, $W'(m)=A-C'(m)$ and $W''(m)=-C''(m)<0$, so $W$ is strictly concave on $[0,\bar m]$ with $W'(0)>0$ and $W'(m^\circ)=0$. If $m^\circ\le\bar m$ the interior point is the unique maximizer; otherwise $W'>0$ on $[0,\bar m]$ and the maximum is at $\bar m$ with all $t_g=0$.
+\end{proof}
+
+\begin{proposition}[transfer neutrality]
+Under A1--A10:
+\begin{enumerate}
+\item $m^*$ does not depend on how $R^*=K-C(m^*)$ is split; every $t\ge 0$ with $\sum_g n_g t_g=R^*$ is optimal and gives the same $W^*$.
+\item $m^*$ does not depend on $(d_g)$, and on $(a_g)$ only through $A$.
+\item If $m^\circ\le\bar m$, then $m^*$ does not depend on $K$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(1) $W$ depends on $t$ only through $\sum_g n_g t_g$, fixed by the lemma. (2) In \eqref{eq:W}, $d_g$ enters as a constant and $a_g$ only through $A$. (3) When the bound is slack, $C'(m^\circ)=A$ does not contain $K$.
+\end{proof}
+
+\begin{remark}
+Part 1 rests on A3 (a dollar is a dollar to every resident) and A5 (every resident's dollar counts the same). Relaxing either is where fairness enters; this note does not.
+\end{remark}
+
+\paragraph{Example.} $G=2$, $n_1=n_2=1$, $(d_1,a_1)=(8,1)$, $(d_2,a_2)=(0,3)$, $C(m)=m^2$, $K=8$. Then $A=4$, $m^\circ=2$, $C(m^\circ)=4\le 8$, so $m^*=2$ and $R^*=4$. $W^*=(-8+2)+(0+6)+4=4$.
+
+\section{Version 2: two-stage stochastic structure}
+
+Version 2 replaces A8. The data motivate it: payments are released as construction phases complete, most agreements hold a letter of credit, bond or escrow as security, and no payment is triggered by measured harm.
+
+\subsection{Timing}
+\begin{itemize}
+\item \textbf{Stage 0 (signing).} The city chooses the mitigation level $m$, a payment schedule $y=(y_1,\dots,y_P)$ with $y_k\ge 0$ released when phase $k$ is completed, and a security deposit $e\ge 0$ posted by the developer.
+\item \textbf{Uncertainty.} The number of completed phases $N\in\{0,1,\dots,P\}$ is a random variable with known distribution $F$ (probability mass $\pi_k=\Pr(N=k)$).
+\item \textbf{Stage 1 (after observing $N$).} Payments $y_1,\dots,y_N$ are released. Obligations attached to uncompleted phases are recovered from the deposit up to $e$.
+\end{itemize}
+
+\subsection{Payoffs}
+
+Let $b_k\ge 0$ be the resident harm (per unit of mitigation absent) generated by phase $k$ being built; with $N$ phases built and mitigation $m$, aggregate resident harm is $\sum_{k\le N} b_k\,(D - A m)$ where $D=\sum_g n_g d_g$. Cash received by residents is
+\[
+Y(N,y,e) \;=\; \sum_{k\le N} y_k \;+\; \min\Big\{e,\ \sum_{k>N} y_k\Big\}.
+\]
+The second term is the recovery from the deposit when the developer stops early; it is capped by $e$.
+
+The developer's cost of the package is
+\[
+\Phi(m,y,e) \;=\; C(m) \;+\; \mathbb{E}\!\left[\sum_{k\le N} y_k\right] \;+\; \mathbb{E}\!\left[\min\Big\{e,\sum_{k>N}y_k\Big\}\right] \;+\; r\,e ,
+\]
+where $r\ge 0$ is the per-dollar cost of tying up capital in the deposit.
+
+\subsection{City's problem}
+\begin{equation}
+\max_{m\ge 0,\; y\ge 0,\; e\ge 0}\;\;
+\mathbb{E}\!\left[-\sum_{k\le N} b_k\,(D-Am) + Y(N,y,e)\right]
+\quad\text{s.t.}\quad \Phi(m,y,e)\le K. \tag{P2}
+\end{equation}
+
+\subsection{Expected results (to be proved)}
+\begin{enumerate}
+\item \textbf{Mitigation.} $m^*$ satisfies a Samuelson rule in expectation, $C'(m^*)=A\,\mathbb{E}\big[\sum_{k\le N}b_k\big]$, corner cases aside.
+\item \textbf{Deposit as a newsvendor quantity.} Fix $y$ and let $S(N)=\sum_{k>N}y_k$ be the shortfall. The marginal value of one more dollar of deposit is $\Pr(S(N)>e)$ to residents and costs $r$ plus the shadow price of $K$ to the developer. So
+\[
+e^* \;\;\text{solves}\;\; \Pr\big(S(N)>e\big) \;=\; \frac{r\,\lambda}{1+\lambda} ,
+\]
+with $\lambda$ the multiplier on \eqref{eq:budget}: a fractile of the shortfall distribution.
+\item \textbf{Simple schedules.} Among schedules affine in completed phases, $y_k=\alpha+\beta k$, the optimum is characterized by two numbers; the loss relative to the unrestricted optimum is to be bounded.
+\end{enumerate}
+
+\subsection{Robust variant (planned)}
+Replace $F$ by an uncertainty set $\mathcal{N}=\{\underline N,\dots,\overline N\}$ and maximize the worst case over $N\in\mathcal N$. For budgeted uncertainty sets with non-negative recourse, affine policies are optimal (El Housni and Goyal, 2021), which is the candidate explanation for why real agreements use per-phase rules.
+
+\section{Map from the clause data}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Variable (from \texttt{decision\_variables\_v1.csv}) & Clause class & Symbol \\
+\midrule
+DV01--DV06 water, noise, cooling, clean energy, generators, buffers & standard & $m$ \\
+DV09, DV10 community fund, annual community payment & payment & $\sum_g n_g t_g$; $y_k$ in V2 \\
+DV13 who allocates the community money & governance & who picks $t_g$ (A6) \\
+DV16 payment trigger (construction, occupancy, phase) & payment & $N$, $y_k$ in V2 \\
+DV19 letter of credit, bond, escrow & consequence & $e$ in V2 \\
+DV12 in-lieu price on shortfall (4 cases) & payment & not yet ($p$) \\
+DV14 tax abatement, TIF & payment & not yet (would move $K$) \\
+DV17, DV18 reporting, inspection & verification & not yet (A7) \\
+DV20--DV22 cure, penalty, termination & consequence & not yet (A7) \\
+DV07, DV08, DV11, DV15, DV23, DV24 & various & not yet \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{References}
+\begin{itemize}
+\item Samuelson, P.\ A.\ (1954). The pure theory of public expenditure. \emph{Review of Economics and Statistics} 36(4), 387--389.
+\item Roberts, M.\ J.\ and Spence, M.\ (1976). Effluent charges and licenses under uncertainty. \emph{Journal of Public Economics} 5, 193--208.
+\item El Housni, O.\ and Goyal, V.\ (2021). On the optimality of affine policies for budgeted uncertainty sets. \emph{Mathematics of Operations Research} 46(2), 674--711.
+\end{itemize}
+
+\end{document}

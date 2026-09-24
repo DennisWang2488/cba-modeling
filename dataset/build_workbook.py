@@ -5,9 +5,9 @@ from pathlib import Path
 
 base = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
-parser.add_argument('--clauses', type=Path, default=base/'clauses_v1.csv')
-parser.add_argument('--codebook', type=Path, default=base/'codebook_v1.1.json')
-parser.add_argument('--output', type=Path, default=base.parent/'attachments'/'CBA_clause_data_2026-09-23.xlsx')
+parser.add_argument('--clauses', type=Path, default=base/'clauses_v1.1.csv')
+parser.add_argument('--codebook', type=Path, default=base/'codebook_v1.3.json')
+parser.add_argument('--output', type=Path, default=base/'CBA_clause_data.xlsx')
 parser.add_argument('--cleaning-summary', type=Path)
 args=parser.parse_args()
 out=args.output
@@ -58,7 +58,7 @@ readme = pd.DataFrame({"": [
     "CBA clause dataset, 23 September 2026. Work in progress; single-coder (LLM) coding with programmatic quote verification, no human double-coding yet. Do not read counts as clause frequencies.",
     "",
     "Sheets:",
-    "Registry: 39 registered documents (US, 2024-01 to 2026-09). tier A = primary agreement with substantive community terms; B = development agreement with partial terms; C = fiscal-only; G = guidance; ? = news only; pipeline = in negotiation.",
+    "Registry: 39 documents found by the search (US, 2024-01 to 2026-09), plus one row for a 2017 St. Louis TIF ordinance coded since the pilot and flagged as outside the window; column fas_indexed maps rows to the 10 agreements compared by FAS (Sept 2026). tier A = primary agreement with substantive community terms; B = development agreement with partial terms; C = fiscal-only; G = guidance; ? = news only; pipeline = in negotiation.",
     "Clauses: 2,197 atomic statements from 19 documents (18 agreements plus the community-benefit sections of the St. Louis TIF ordinance; 4 of them from OCR text), codebook v1.1. Every statement_text is a verbatim quote verified against the source by program.",
     "Summary: statements per document by top-level class.",
     "Classes: the five top-level classes, their definitions, literature sources and model objects.",

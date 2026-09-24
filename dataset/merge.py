@@ -5,9 +5,9 @@ from collections import Counter, defaultdict
 
 base = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
-parser.add_argument('--extract-dir', type=Path, default=base / 'extract')
-parser.add_argument('--output', type=Path, default=base / 'clauses_v1.csv')
-parser.add_argument('--codebook-version', default='v1.1')
+parser.add_argument('--extract-dir', type=Path, default=base / 'extract_v1.1')
+parser.add_argument('--output', type=Path, default=base / 'clauses_v1.1.csv')
+parser.add_argument('--codebook-version', default='v1.3')
 args = parser.parse_args()
 files = sorted(args.extract_dir.glob('*.jsonl.mapped.jsonl'))
 rows = []
