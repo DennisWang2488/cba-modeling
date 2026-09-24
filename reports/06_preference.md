@@ -1,0 +1,7 @@
+# Preference elicitation brief (subagent)
+- "aligned" 3 notions: welfare-aligned (distortion; Boutilier 2015, Anshelevich 2018), representation-aligned (core/EJR/priceability; Fain-Goel-Munagala 2016, Aziz-Lee-Talmon 2018, Peters-Skowron EC2020, MES NeurIPS 2021; no welfarist rule satisfies core), perceived-fair (Rosenfeld-Talmon 2021; Fairstein 2022 tradeoff; Baychkov-Brill-Peters AAAI2026 MES utilitarian guarantee).
+- PB elicitation: Benade et al MS 2021 (4 ballot formats, threshold approval best, value-for-money ranking); Goel et al TEAC 2019 knapsack voting; Lu-Boutilier 2011 minimax regret active elicitation; Mandal et al NeurIPS2019 communication-distortion frontier; Faliszewski 2024 cost inflation by proposers -> developer sets costs.
+- AI alignment link: RLHF = BT reward learning + optimize; Conitzer et al ICML2024; Ge et al NeurIPS2024 axioms; Golz-Haghtalab-Yang 2025 distortion of alignment; Dai-Fleisig 2024. CBA = "pluralistic alignment with hard budget".
+- Econ: contingent valuation / DCE (Johnston 2017 JAERE), hypothetical bias 2-3x (Loomis 2011); Dawid-Skene.
+- High vs low cost: knapsack u/c ranking -> choose low-cost, caveats: cost-blind elicitation confound/anchoring, non-additivity (threshold goods), proportionality (minority strongly wants H). Preference-matching vs welfare-maximizing diverge when reports noisy/strategic.
+- RQs: A active proportional elicitation with bounded distortion; B learn-then-optimize (DCE -> robust params to welfare model); C axiomatic reward learning with costs.

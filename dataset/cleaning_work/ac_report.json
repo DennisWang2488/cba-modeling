@@ -1,0 +1,32 @@
+{
+  "rows": 2197,
+  "stated_quantities": 422,
+  "parsed_stated": 383,
+  "parse_rate_stated": 0.9076,
+  "stated_USD": 152,
+  "parsed_stated_USD": 130,
+  "parse_rate_stated_USD": 0.8553,
+  "proposals_by_field": {
+    "time.frequency": 11,
+    "quantity.unit": 25,
+    "quantity.denominator": 20,
+    "quantity.status": 2,
+    "quantity.value": 2
+  },
+  "proposed_rows": 47,
+  "unresolved_stated_USD_denominator": 7,
+  "unresolved_frequency_evidence": 1,
+  "stated_USD_with_value2": 39,
+  "reviewed_monetary_secondaries": 15,
+  "money_terms_note": "Primary table remains one row per stated USD clause. Secondary table includes other amounts that may be alternatives, components, rates, thresholds, or illustrations; never add them indiscriminately.",
+  "unresolved_ids": [
+    "cedar_google-093",
+    "festus-116",
+    "hermantown-220",
+    "hermantown-221",
+    "hermantown-222",
+    "middlesex-016",
+    "stlouis-004",
+    "stlouis-006"
+  ]
+}

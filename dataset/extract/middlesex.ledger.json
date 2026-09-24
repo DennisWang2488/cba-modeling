@@ -1,0 +1,37 @@
+{
+  "sections": [
+    {"locator": "Recital A", "title": "Property / PAX-1 definition", "rows": ["middlesex-001"]},
+    {"locator": "Paragraph 1", "title": "Incorporation of Background", "rows": ["middlesex-002"]},
+    {"locator": "Paragraph 2", "title": "Community Benefits Payment", "rows": ["middlesex-003", "middlesex-008", "middlesex-015"]},
+    {"locator": "Paragraph 2(A)", "title": "Land Preservation purpose", "rows": ["middlesex-004"]},
+    {"locator": "Paragraph 2(B)", "title": "Public Safety purpose", "rows": ["middlesex-005"]},
+    {"locator": "Paragraph 2(C)", "title": "Parks and Recreation purpose", "rows": ["middlesex-006"]},
+    {"locator": "Paragraph 2(D)", "title": "Taxpayer Relief purpose", "rows": ["middlesex-007"]},
+    {"locator": "Paragraph 2(a)", "title": "Trigger: Commencement of Construction, Campus 1", "rows": ["middlesex-009"]},
+    {"locator": "Paragraph 2(b)", "title": "Trigger: Commencement of Construction, Campus 2", "rows": ["middlesex-010"]},
+    {"locator": "Paragraph 2(c)", "title": "Trigger: Commencement of Construction, Campus 3", "rows": ["middlesex-011"]},
+    {"locator": "Paragraph 2(d)", "title": "Trigger: Occupancy of Building 1, Campus 1", "rows": ["middlesex-012"]},
+    {"locator": "Paragraph 2(e)", "title": "Trigger: Occupancy of Building 1, Campus 2", "rows": ["middlesex-013"]},
+    {"locator": "Paragraph 2(f)", "title": "Trigger: Occupancy of Building 1, Campus 3", "rows": ["middlesex-014"]},
+    {"locator": "Paragraph 3", "title": "PILOT backstop and credit against cap", "rows": ["middlesex-016", "middlesex-017"]},
+    {"locator": "Paragraph 4", "title": "Legal Challenges definition and escrow", "rows": ["middlesex-018", "middlesex-019", "middlesex-020"]},
+    {"locator": "Paragraph 5", "title": "Default, cure, court remedy, fee shifting", "rows": ["middlesex-021", "middlesex-022"]},
+    {"locator": "Paragraph 6", "title": "Board acceptance", "rows": ["middlesex-023"]},
+    {"locator": "Paragraph 7", "title": "Governing law", "rows": ["middlesex-024"]},
+    {"locator": "Paragraph 9", "title": "Successors and assigns bound", "rows": ["middlesex-025"]},
+    {"locator": "Paragraph 10", "title": "Amendment", "rows": ["middlesex-026"]},
+    {"locator": "Paragraph 11", "title": "Covenant running with the land", "rows": ["middlesex-027"]}
+  ],
+  "skipped": [
+    {"locator": "Preamble", "reason": "boilerplate"},
+    {"locator": "Recital B", "reason": "recital"},
+    {"locator": "Recital C", "reason": "recital"},
+    {"locator": "Recital D", "reason": "recital"},
+    {"locator": "Recital E", "reason": "recital"},
+    {"locator": "Recital F", "reason": "recital"},
+    {"locator": "Recital G", "reason": "recital"},
+    {"locator": "Recital H", "reason": "recital"},
+    {"locator": "Paragraph 8", "reason": "boilerplate"},
+    {"locator": "Signature Block", "reason": "boilerplate"}
+  ]
+}

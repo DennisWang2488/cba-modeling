@@ -1,0 +1,41 @@
+{
+  "sections": [
+    {"locator": "3", "title": "Annual Community Investments", "rows": ["liberty-001","liberty-002","liberty-003","liberty-004","liberty-005","liberty-006","liberty-007","liberty-008","liberty-009","liberty-010","liberty-011","liberty-012","liberty-013","liberty-014"]},
+    {"locator": "3 (table)", "title": "Annual Community Investment schedule table", "rows": ["liberty-006","liberty-007","liberty-008","liberty-009","liberty-010","liberty-011"]},
+    {"locator": "3 (footnote)", "title": "Tenant pro rata share footnote", "rows": ["liberty-012"]},
+    {"locator": "4(a)", "title": "Role and Responsibility of the City", "rows": ["liberty-015","liberty-016"]},
+    {"locator": "4(b)", "title": "Public Reporting", "rows": ["liberty-017"]},
+    {"locator": "4(c)", "title": "Cost of Compliance", "rows": ["liberty-018"]},
+    {"locator": "4(d)", "title": "Noncompliance", "rows": ["liberty-019","liberty-020","liberty-021"]},
+    {"locator": "5", "title": "Breach of Agreement", "rows": ["liberty-022","liberty-023","liberty-024","liberty-025","liberty-026"]},
+    {"locator": "6", "title": "Termination of Agreement", "rows": ["liberty-027"]},
+    {"locator": "7", "title": "Run with the Land", "rows": ["liberty-028","liberty-029","liberty-030"]},
+    {"locator": "8(d)", "title": "Written Amendment Required", "rows": ["liberty-031"]},
+    {"locator": "8(i)", "title": "No Assignment", "rows": ["liberty-032"]}
+  ],
+  "skipped": [
+    {"locator": "preamble", "reason": "boilerplate"},
+    {"locator": "Recitals A-D", "reason": "recital"},
+    {"locator": "1", "reason": "definition_without_threshold"},
+    {"locator": "1(a)", "reason": "definition_without_threshold"},
+    {"locator": "1(b)", "reason": "definition_without_threshold"},
+    {"locator": "1(c)", "reason": "definition_without_threshold"},
+    {"locator": "1(d)", "reason": "definition_without_threshold"},
+    {"locator": "1(e)", "reason": "definition_without_threshold"},
+    {"locator": "1(f)", "reason": "definition_without_threshold"},
+    {"locator": "1(g)", "reason": "definition_without_threshold"},
+    {"locator": "2", "reason": "recital"},
+    {"locator": "8(a)", "reason": "boilerplate"},
+    {"locator": "8(b)", "reason": "boilerplate"},
+    {"locator": "8(c)", "reason": "boilerplate"},
+    {"locator": "8(e)", "reason": "boilerplate"},
+    {"locator": "8(f)", "reason": "boilerplate"},
+    {"locator": "8(g)", "reason": "boilerplate"},
+    {"locator": "8(h)", "reason": "duplicate_of:liberty-028"},
+    {"locator": "8(j)", "reason": "boilerplate"},
+    {"locator": "8(k)", "reason": "boilerplate"},
+    {"locator": "8(l)", "reason": "boilerplate"},
+    {"locator": "signature pages", "reason": "boilerplate"},
+    {"locator": "Exhibit A", "reason": "other: legal property description, no obligations"}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "rows": 2197,
+  "documents": 19,
+  "deleted_rows": 0,
+  "statement_text_edits": 0,
+  "field_changes": {
+    "time.frequency": 11,
+    "quantity.unit": 25,
+    "quantity.denominator": 20,
+    "quantity.status": 2,
+    "quantity.value": 2,
+    "obligor_canon": 2197,
+    "obligor_label": 2197,
+    "obligor_type": 18,
+    "uncertainty_flag": 16,
+    "page": 1,
+    "cross_reference_stmt_id": 339,
+    "q_value_num": 2197,
+    "codebook_version": 2197
+  },
+  "changes_by_agent": {
+    "AC": 60,
+    "B": 4413,
+    "D": 347,
+    "orchestrator": 8,
+    "C-derived": 2197,
+    "pipeline": 2197
+  },
+  "changed_source_rows": 73
+}

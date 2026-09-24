@@ -1,0 +1,153 @@
+project_id,stmt_id,top_level,payment_subclass,obligor_canon,beneficiary,q_value_num,q_value_raw,q_value2,q_value2_meaning,q_value2_is_usd,q_value2_num,q_denominator,q_cap,t_start_event,t_frequency,activation_condition,verification,remedy
+beaverdam,beaverdam-001,payment,transfer,city,unstated,10000000.0,10000000,,,0,,total,10000000,,,none stated,none_stated,none stated
+beaverdam,beaverdam-007,payment,transfer,developer,City,10000000.0,10000000,,,0,,total,10000000,,,none stated,none_stated,none stated
+beaverdam,beaverdam-010,payment,transfer,developer,City,,contract amount + 20% contingency,,,0,,per_phase,,receipt of contract/subcontract list from City,,upon receipt of executed contract and subcontract list,none_stated,none stated
+beaverdam,beaverdam-012,payment,transfer,developer,unstated,10000000.0,10000000,,,0,,total,10000000,,,none stated,none_stated,none stated
+beaverdam,beaverdam-020,payment,transfer,city,unstated,10000000.0,10000000,,,0,,total,10000000,,,none stated,none_stated,none stated
+beaverdam,beaverdam-025,payment,transfer,city,Company,50000000.0,50000000,,,0,,total,,,,commencement of construction on First Phase and Company request,none_stated,none stated
+beaverdam,beaverdam-026,payment,transfer,city,Company,50000000.0,50000000,,,0,,total,,,,commencement of construction on Second Phase and Company request,none_stated,none stated
+beaverdam,beaverdam-045,governance_scope,,none,unstated,5711394.0,5711394,,,0,,per_year,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-051,governance_scope,,none,unstated,5521410.0,5521410,,,0,,per_year,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-215,payment,transfer,city,Developer,50000000.0,50000000,,,0,,total,50000000,,,none stated,none_stated,none stated
+beaverdam,beaverdam-222,payment,transfer,developer,City,,"$5 per $1,000 of total building cost + $45 base fee + $75 occupancy fee",,,0,,per_building,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-223,payment,transfer,developer,City,,"$0.03/sq ft + $45 base fee + service fee ($40 single phase/$75 three phase, +$10 per 100 amp over 200 amps)",,,0,,per_building,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-224,payment,transfer,developer,City,,$0.03/sq ft + $45 base fee (plumbing); $1 per sprinkler head + $45 base fee (sprinkler),,,0,,per_building,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-225,payment,transfer,developer,City,,$30 base fee + $30/item (+$0.50/ft over 50 ft) for water/sewer/storm; $30 base fee + $15/fixture for hydrant/manhole/catch basin,,,0,,per_event,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-226,payment,transfer,developer,City,,"$0.03/sq ft + $45 base fee (HVAC); $5 per $1,000 of project cost + $30 base fee (razing); $250 per building (fire review)",,,0,,per_building,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-227,payment,transfer,developer,City,,"$907.05 to $45,352.50 depending on meter size (5/8in to 6in)",,,0,,per_building,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-228,payment,transfer,developer,City,,$100 + $15/lot (CSM review); $300 + actual third-party costs (erosion control); $200/opening (street opening); $120/connection (driveway); actual third-party costs (utility observation),,,0,,per_event,,,,none stated,none_stated,none stated
+beaverdam,beaverdam-235,payment,transfer,developer,City,,amount of property taxes that would have been received if fully taxable minus amount of property taxes actually received,,,0,,per_year,,,,"Property is exempt from property taxation, in full or in part, in a Valuation Year",none_stated,none stated
+cedar_google,cedar_google-001,governance_scope,,developer,unstated,576000000.0,576000000,,,0,,total,,,,before Company shall receive the Economic Development Exemption,none_stated,none stated
+cedar_google,cedar_google-084,payment,transfer,both,unstated,20.0,20,,,0,,per_building,20,,,none stated,none_stated,none stated
+cedar_google,cedar_google-086,payment,transfer,developer,City,400000.0,400000,15,"years maximum payment duration per Data Center, whichever occurs first with the aggregate cap",0,,per_building,,completion of each Data Center building (occupancy permit),annual,none stated,none_stated,none stated
+cedar_google,cedar_google-088,payment,transfer,developer,City,6000000.0,6000000,,,0,,per_building,6000000,,,none stated,none_stated,none stated
+cedar_google,cedar_google-089,payment,transfer,developer,City,36000000.0,36000000,,,0,,total,36000000,,,none stated,none_stated,none stated
+cedar_google,cedar_google-093,payment,transfer,city,Company,1.3,1.30,2.5,annual escalation percentage of the per-unit credit,0,,other,57 percent of the applicable per unit sewer discharge rate,,,each month a Data Center satisfies the conditions in 6.8(a)-(d) prior to the Termination Date,none_stated,none stated
+cedar_google,cedar_google-119,payment,transfer,developer,City,,(total infrastructure expansion cost) x (capacity required by additional Data Center / capacity generated by the expansion),,,0,,per_building,,,,none stated,none_stated,none stated
+cedar_google,cedar_google-230,standard,,developer,unstated,576000000.0,576000000,,,0,,total,,,,none stated,none_stated,none stated
+cedar_qts,cedar_qts-002,standard,,developer,City,250000000.0,250000000,300000,minimum square footage per Data Center,0,,per_phase,,,,none stated,none_stated,none stated
+cedar_qts,cedar_qts-003,payment,transfer,developer,City / community,300000.0,300000,20,number of annual payments per Project Phase,0,,per_phase,18000000,completion of each Project Phase,annual,Project Phase completed,none_stated,none stated
+cedar_qts,cedar_qts-005,payment,transfer,city,Developer,1000000000.0,1000000000,,,0,,total,1000000000,,,none stated,none_stated,none stated
+deforest,deforest-041,standard,,developer,Village,1200000000.0,1200000000,,,0,,total,,"January 1, 2031",,none stated,third_party,none stated
+deforest,deforest-043,payment,transfer,developer,Village,1064163.0,1064163,,,0,,total,,,one_time,none stated,none_stated,none stated
+deforest,deforest-044,payment,transfer,developer,Yahara River Watershed / Village,100000.0,100000,,,0,,per_year,,,annual,none stated,none_stated,none stated
+deforest,deforest-045,payment,transfer,developer,Village,1500000.0,1500000,,,0,,total,,,one_time,none stated,none_stated,none stated
+deforest,deforest-051,payment,transfer,developer,Village Affordable Housing program,200000.0,200000,,,0,,per_year,,commencement of construction of the Development,annual,none stated,none_stated,none stated
+deforest,deforest-081,governance_scope,,developer,community,50000000.0,50000000,,,0,,total,,,,none stated,self_report,none stated
+deforest,deforest-088,payment,in_lieu,developer,Village,500000000.0,500000000,,,0,,total,,,,Developer has assets of $500 million or more,third_party,none stated
+desoto,desoto-005,standard,,developer,unstated,700000000.0,700000000,7,years from Effective Date to complete investment,0,,total,,Effective Date,one_time,none stated,none_stated,none stated
+desoto,desoto-010,payment,transfer,city,Developer,50000000000.0,50000000000,,,0,,total,50000000000,,,none stated,none_stated,none stated
+desoto,desoto-097,payment,transfer,developer,EDC,10000.0,10000,,,0,,per_year,,,annual,none stated,none_stated,none stated
+desoto,desoto-121,payment,transfer,city,Developer,1000000.0,1000000,,,0,,total,1000000,,,none stated,none_stated,none stated
+desoto,desoto-123,payment,transfer,city,unstated,300000.0,300000,,,0,,total,300000,,,none stated,none_stated,none stated
+desoto,desoto-201,payment,transfer,developer,unstated,300000000.0,300000000,700000000,tangible personal property budget,1,700000000.0,total,,,,none stated,none_stated,none stated
+desoto,desoto-205,consequence,,developer,City,2000000.0,2000000,,,0,,total,,,,none stated,none_stated,none stated
+desoto,desoto-206,consequence,,developer,City,1000000.0,1000000,,,0,,total,,,,none stated,none_stated,none stated
+desoto,desoto-207,consequence,,developer,City,5000000.0,5000000,,,0,,total,,,,none stated,none_stated,none stated
+desoto,desoto-214,payment,transfer,developer,City,0.405,0.4050,0.4915,final-year (2039) per-square-foot PILOT rate,1,0.4915,per_sqft,,year following bond closing for a portion of the Project,annual,IRB financed building subject to PILOT schedule,city_inspection,none stated
+desoto,desoto-220,standard,,city,Developer,0.0,0,,,0,,total,,,,none stated,none_stated,none stated
+desoto,desoto-252,payment,transfer,city,Developer,0.0,0,,,0,,total,,,,future infrastructure improvements become necessary not part of initial improvements,none_stated,none stated
+desoto,desoto-253,governance_scope,,developer,City,0.0,0,,,0,,total,,,,construction of infrastructure improvements requires easements,none_stated,none stated
+desoto,desoto-257,verification,,city,Developer,35000.0,35000,,,0,,per_phase,35000,completion of each phase of Water or Wastewater Infrastructure,,completion of each phase of Developer-funded infrastructure,third_party,none stated
+festus,festus-018,payment,transfer,developer,City,,all costs,,,0,,total,,,,none stated,none_stated,none stated
+festus,festus-019,payment,transfer,developer,City or a mutually agreeable designee,3000000.0,3000000,,,0,,per_year,,Abatement Year 1,annual,Abatement Year 1 through Abatement Year 5,none_stated,none stated
+festus,festus-028,payment,transfer,developer,City,5000000.0,5000000,,,0,,total,5000000,,,none stated,none_stated,none stated
+festus,festus-036,payment,transfer,developer,City,100000.0,100000,,,0,,total,,execution and delivery of this Agreement by all parties,one_time,concurrently with execution and delivery of this Agreement by all parties,none_stated,none stated
+festus,festus-037,payment,transfer,developer,City,500000.0,500000,,,0,,total,500000,,,none stated,none_stated,none stated
+festus,festus-106,payment,transfer,city,unstated,100000.0,100000,,,0,,total,,,,none stated,none_stated,none stated
+festus,festus-107,payment,transfer,developer,unstated,500000.0,500000,,,0,,total,500000,,,none stated,none_stated,none stated
+frederick,frederick-032,payment,transfer,developer,County,30000000.0,30000000,,,0,,total,30000000,,,none stated,none_stated,none stated
+frederick,frederick-033,payment,transfer,developer,County,5000000.0,5000000,25000000,balance due within 60 days of final plan approval,1,25000000.0,total,,Effective Date / final approval of construction plans,,final governmental approval of construction plans for the balance payment,none_stated,none stated
+frederick,frederick-035,payment,transfer,developer,unstated,30000000.0,30000000,,,0,,total,30000000,,,none stated,none_stated,none stated
+frederick,frederick-040,payment,transfer,developer,Carroll Manor Youth Recreation Council,10000000.0,10000000,,,0,,total,10000000,Effective Date,,none stated,none_stated,none stated
+frederick,frederick-041,payment,in_lieu,developer,County,10000000.0,10000000,,,0,,total,10000000,,,Carroll Manor Youth Recreation Council refuses the RC MOU or the parties cannot agree on its terms,none_stated,none stated
+frederick,frederick-042,payment,transfer,developer,County,5000000.0,5000000,,,0,,total,5000000,Effective Date,,none stated,none_stated,none stated
+frederick,frederick-043,payment,transfer,developer,County,14500000.0,14500000,,,0,,total,14500000,,,none stated,none_stated,none stated
+frederick,frederick-044,payment,transfer,developer,County,2000000.0,2000000,12500000,balance due within 60 days of final construction plan approval,1,12500000.0,total,,Effective Date / final approval of construction plans,,final governmental approval of construction plans for the balance payment,none_stated,none stated
+frederick,frederick-045,payment,transfer,developer,Carroll Manor Fire Department,1000000.0,1000000,,,0,,total,1000000,Effective Date,,none stated,none_stated,none stated
+frederick,frederick-047,payment,transfer,developer,County,10500000.0,10500000,1312,acres of agricultural land to be preserved by easement,0,,total,10500000,Effective Date,,none stated,none_stated,none stated
+frederick,frederick-048,standard,,developer,County,10000000.0,10000000,,,0,,total,,,,none stated,none_stated,none stated
+frederick,frederick-059,standard,,developer,unstated,2000000.0,2000000,,,0,,total,2000000,,,a public infrastructure improvement required under a Development Approval or this Agreement requires third-party right-of-way,none_stated,none stated
+frederick,frederick-066,payment,in_lieu,developer,County,,estimated cost,,,0,,total,2000000,,,"County decides not to acquire the right of way or easements, or the two-year period has elapsed",none_stated,none stated
+frederick,frederick-090,governance_scope,,developer,Frederick County Parks Department,2000000.0,2000000,28000000,illustrative actual construction cost in the example,1,28000000.0,total,,,,"illustrative: actual cost equals $28,000,000",none_stated,none stated
+frederick,frederick-237,consequence,,city,Owner,,"monetary value of all Community Benefits delivered prior to the date of default, plus reasonable out-of-pocket third-party expenses",,,0,,total,,none stated,,Owner terminates this Agreement by notifying County,none_stated,reimbursement and termination
+frederick,frederick-238,consequence,,developer,Owner,,"value of all Community Benefits delivered through date of breach (adjusted for inflation), plus non-monetary benefits value and reduction in market value of the Property",,,0,,total,,none stated,,none stated,none_stated,"damages, attorneys' fees and costs"
+frederick,frederick-249,payment,transfer,both,both parties,,equal split,,,0,,per_event,,none stated,,none stated,none_stated,none stated
+hermantown,hermantown-053,payment,transfer,developer,City,,actual costs associated with acquiring such easements and rights-of-way,,,0,,total,,,,none stated,none_stated,none stated
+hermantown,hermantown-072,verification,,developer,City,10000.0,10000,,,0,,per_event,10000,,,none stated,third_party,none stated
+hermantown,hermantown-201,payment,transfer,developer,City,350.0,350,60,days for City review/approval,0,,per_event,,Preliminary Plat application,per_event,Preliminary Plat application submitted,none_stated,none stated
+hermantown,hermantown-202,payment,transfer,developer,City,300.0,300,60,days for City review/approval,0,,per_event,,Final Plat application,per_event,Final Plat application submitted,none_stated,none stated
+hermantown,hermantown-203,payment,transfer,developer,City,400.0,400,60,days for City review/approval,0,,per_event,,Zoning Map Amendment application,per_event,Zoning Map Amendment application submitted,none_stated,none stated
+hermantown,hermantown-204,payment,transfer,developer,City,700.0,700,60,days for City review/approval; plus Professional Fees,0,,per_event,,permit application,per_event,Commercial Industrial Development Permit application submitted,none_stated,none stated
+hermantown,hermantown-205,payment,transfer,developer,City,450.0,450,60,days for City review/approval,0,,per_event,,SUP application,per_event,Special Use Permit application submitted,none_stated,none stated
+hermantown,hermantown-206,payment,transfer,developer,City,150.0,150,500,refundable deposit,1,500.0,per_event,,Land Alteration Permit application,per_event,Land Alteration Permit application submitted,none_stated,none stated
+hermantown,hermantown-207,payment,transfer,developer,City,,"7135 for first $1,000,000 + $3 per additional $1,000 or fraction thereof",30,days for City review/approval,0,,per_event,,Building Permit application,per_event,Building Permit application submitted,none_stated,none stated
+hermantown,hermantown-209,payment,transfer,developer,City,275.0,275,30,days for City review/approval,0,,per_event,,permit application,per_event,Erosion & Sediment Control Permit application submitted,none_stated,none stated
+hermantown,hermantown-210,payment,transfer,developer,City,150.0,150,30,days for City review/approval,0,,per_event,,permit application,per_event,Right-of-Way Temporary Access Permit application submitted,none_stated,none stated
+hermantown,hermantown-211,payment,transfer,developer,City,252120.0,252120,1100,USD per acre,1,1100.0,total,,platting,one_time,at the time of platting,none_stated,none stated
+hermantown,hermantown-213,payment,transfer,developer,City,750.0,750,,,0,,per_phase,,,per_event,none stated,none_stated,none stated
+hermantown,hermantown-214,payment,transfer,developer,City,,0.15 per sq ft x mitigation ratio,,,0,,per_sqft,,,,none stated,none_stated,none stated
+hermantown,hermantown-215,payment,transfer,developer,City,,2200 + 85 permit + 50 per toilet,50,USD per toilet (stool fee),1,50.0,per_phase,,,per_event,none stated,none_stated,none stated
+hermantown,hermantown-216,payment,transfer,developer,City,1400.0,1400,,,0,,per_phase,,,per_event,none stated,none_stated,none stated
+hermantown,hermantown-217,payment,transfer,developer,City,450.0,450,,,0,,per_phase,,,per_event,none stated,none_stated,none stated
+hermantown,hermantown-218,payment,transfer,developer,City,700.0,700,,plus Professional Fees,0,,per_event,,,per_event,site has a development agreement,none_stated,none stated
+hermantown,hermantown-219,payment,transfer,developer,City,200.0,200,,,0,,per_event,,,one_time,none stated,none_stated,none stated
+hermantown,hermantown-220,payment,transfer,developer,City,,10.20 / 10.72 / 11.78 tiered by usage band,20000/50000,gallon tier breakpoints,0,,other,,,annual,none stated,self_report,none stated
+hermantown,hermantown-221,payment,transfer,developer,City,11.09,11.09,3.54,monthly service charge,1,3.54,other,,,monthly,none stated,none_stated,none stated
+hermantown,hermantown-222,payment,transfer,developer,City,8.57,8.57,,,0,,other,,,annual,none stated,none_stated,none stated
+lancaster,lancaster-030,consequence,,developer,City,10000000.0,10000000,,,0,,total,,Construction Financing Date / DC Building Construction Commencement Date for first DC Building,one_time,on or before Construction Financing Date (or DC Building Construction Commencement Date) for the first DC Building,none_stated,none stated
+lancaster,lancaster-031,consequence,,city,unstated,2500000.0,2500000,,,0,,per_building,,,,a DC Building commences operations in compliance with Section 3.3.2,none_stated,none stated
+lancaster,lancaster-032,governance_scope,,developer,unstated,2500000.0,2500000,5000000,amount for LPW instead of LPE,1,5000000.0,per_building,,,,none stated,none_stated,none stated
+lancaster,lancaster-033,governance_scope,,developer,unstated,5000000.0,5000000,10000000,amount for LPW instead of LPE,1,10000000.0,per_building,,,,none stated,none_stated,none stated
+lancaster,lancaster-034,consequence,,both,unstated,5000000.0,5000000,,,0,,total,5000000,,,"until all three DC Buildings are in compliance with Section 3.3.2, 3.3.3 or 3.3.4",none_stated,none stated
+lancaster,lancaster-068,standard,,developer,City and first responders,0.0,0,,,0,,per_event,,,,none stated,none_stated,none stated
+lancaster,lancaster-070,payment,transfer,developer,City,25000.0,25000,,,0,,per_event,,receipt of invoice from the City,per_event,"City emergency response costs at a Campus exceed $25,000",none_stated,none stated
+lancaster,lancaster-086,payment,transfer,developer,Lancaster County Community Foundation,2500000.0,2500000,,,0,,per_building,,Construction Financing Date / DC Building Construction Commencement Date for LPE Unit 1 DC Building,one_time,on or before the Construction Financing Date (or DC Building Construction Commencement Date) for the DC Building on LPE Unit 1,none_stated,none stated
+lancaster,lancaster-087,payment,transfer,developer,Lancaster County Community Foundation,2500000.0,2500000,,,0,,per_building,,commencement of data center operations at DC Building on LPE Unit 1,one_time,commencement of data center operations at the DC Building on LPE Unit 1,none_stated,none stated
+lancaster,lancaster-088,payment,transfer,developer,Lancaster County Community Foundation,2500000.0,2500000,,,0,,per_building,,Construction Financing Date / DC Building Construction Commencement Date for LPE Unit 2 DC Building,one_time,on or before the Construction Financing Date (or DC Building Construction Commencement Date) for the DC Building on LPE Unit 2,none_stated,none stated
+lancaster,lancaster-089,payment,transfer,developer,Lancaster County Community Foundation,2500000.0,2500000,,,0,,per_building,,commencement of data center operations at DC Building on LPE Unit 2,one_time,commencement of data center operations at the DC Building on LPE Unit 2,none_stated,none stated
+lancaster,lancaster-092,payment,transfer,developer,Lancaster County Community Foundation,250000.0,250000,,,0,,total,,the Effective Date,one_time,none stated,none_stated,none stated
+lancaster,lancaster-095,payment,transfer,developer,City (Sustainable Development and Clean Energy Fund),2500000.0,2500000,,,0,,per_building,,Construction Financing Date / DC Building Construction Commencement Date for LPE Unit 1 DC Building,one_time,on or before the Construction Financing Date (or DC Building Construction Commencement Date) for the DC Building on LPE Unit 1,none_stated,none stated
+lancaster,lancaster-096,payment,transfer,developer,City (Sustainable Development and Clean Energy Fund),2500000.0,2500000,,,0,,per_building,,commencement of data center operations at DC Building on LPE Unit 1,one_time,commencement of data center operations at the DC Building on LPE Unit 1,none_stated,none stated
+lancaster,lancaster-097,payment,transfer,developer,City (Sustainable Development and Clean Energy Fund),2500000.0,2500000,,,0,,per_building,,Construction Financing Date / DC Building Construction Commencement Date for LPE Unit 2 DC Building,one_time,on or before the Construction Financing Date (or DC Building Construction Commencement Date) for the DC Building on LPE Unit 2,none_stated,none stated
+lancaster,lancaster-098,payment,transfer,developer,City (Sustainable Development and Clean Energy Fund),2500000.0,2500000,,,0,,per_building,,commencement of data center operations at DC Building on LPE Unit 2,one_time,commencement of data center operations at the DC Building on LPE Unit 2,none_stated,none stated
+lancaster,lancaster-102,consequence,,developer,City,20000000.0,20000000,100000000,minimum net worth required for an alternative corporate guarantee,1,100000000.0,total,,Construction Financing Date for the first DC Building,one_time,on or before the Construction Financing Date for the first DC Building,none_stated,none stated
+liberty,liberty-006,payment,transfer,developer,the Institute,1000000.0,1000000,,,0,,per_year,,Year 1 of the Term,annual,none stated,none_stated,none stated
+liberty,liberty-007,payment,transfer,tenant,the Institute,2000000.0,2000000,,,0,,per_year,,Year 1 of Tenant's participation,annual,none stated,none_stated,none stated
+liberty,liberty-008,payment,transfer,developer,the Institute,500000.0,500000,,,0,,per_year,,Years 2 through 10 of the Term,annual,none stated,none_stated,none stated
+liberty,liberty-009,payment,transfer,tenant,the Institute,1000000.0,1000000,,,0,,per_year,,Years 2 through 10 of Tenant's participation,annual,none stated,none_stated,none stated
+liberty,liberty-010,payment,transfer,developer,the Institute,250000.0,250000,,,0,,per_year,,Years 11 through 25 of the Term,annual,none stated,none_stated,none stated
+liberty,liberty-011,payment,transfer,tenant,the Institute,500000.0,500000,,,0,,per_year,,Years 11 through 25 of Tenant's participation,annual,none stated,none_stated,none stated
+loudoun_crossmill,loudoun_crossmill-109,payment,transfer,developer,County,10000.0,10000,,,0,,total,10000,,,none stated,none_stated,none stated
+loudoun_crossmill,loudoun_crossmill-131,payment,transfer,developer,volunteer fire and rescue companies,0.28,0.28,,,0,,per_sqft,,,,none stated,none_stated,none stated
+middlesex,middlesex-003,payment,transfer,developer,residents and businesses of the Township,14000000.0,14000000,,,0,,total,14000000,,one_time,none stated,none_stated,none stated
+middlesex,middlesex-008,payment,transfer,developer,Township,2333334.0,2333334,30,days after the triggering event within which the Incremental Payment must be made,0,,per_event,,commencement of construction or occupancy of a specified Campus/Building,per_event,"occurrence of any of six triggering events (a-f), see middlesex-009 through middlesex-014",none_stated,see middlesex-021 and middlesex-022 (default/cure/fee-shifting remedy)
+middlesex,middlesex-016,payment,transfer,developer,Township,,difference between real estate tax due on the Current Assessed Value at the original millage rate and at the reduced millage rate,,,0,,other,,Township reduces millage rate using the Community Benefits Payment,,Township uses the Community Benefits Payment to reduce its real estate tax millage rate below the rate existing as of the Agreement date,none_stated,none stated
+middlesex,middlesex-017,payment,transfer,city,CDP,14000000.0,14000000,,,0,,total,14000000,,,PILOT payments are made under Paragraph 3,none_stated,none stated
+pima_blue,pima_blue-015,payment,transfer,developer,residents of the County,15000000.0,15000000,,,0,,total,15000000,each phase of the Project,per_event,"phase-by-phase, commensurate with each phase of the Project",none_stated,"see 6(c): meet-and-confer, corrective action plan, non-binding mediation; no damages"
+pima_blue,pima_blue-020,payment,transfer,developer,students and trade schools,5000000.0,5000000,,,0,,total,,,,none stated,none_stated,none stated
+pima_blue,pima_blue-023,payment,transfer,developer,residents of the County,10000000.0,10000000,,,0,,total,,,,during subsequent phases of the Project,none_stated,none stated
+piqua,piqua-012,payment,transfer,developer,City,735000.0,735000,,,0,,per_building,,PILOT Building Trigger first satisfied,annual,tax years 1 through 5 after the PILOT Building Trigger is first satisfied for a Building,none_stated,none stated
+piqua,piqua-013,payment,transfer,developer,City,735000.0,735000,1470000,alternative greater-of amount,1,1470000.0,per_building,,,,mid-term tax years after PILOT Building Trigger first satisfied (exact year range OCR-illegible),none_stated,none stated
+piqua,piqua-014,payment,transfer,developer,City,735000.0,735000,,,0,,per_building,,PILOT Building Trigger first satisfied,annual,tax years 21 or later after the PILOT Building Trigger is first satisfied for a Building,none_stated,none stated
+piqua,piqua-025,payment,transfer,developer,City,1.8,1.80,,,0,,per_sqft,,,,"Building satisfying PILOT Building Trigger exceeds 350,000 square feet",none_stated,none stated
+piqua,piqua-036,payment,transfer,developer,City,200000.0,200000,,,0,,total,,Effective Date,,none stated,none_stated,none stated
+piqua,piqua-082,standard,,developer,City,0.0,0,,,0,,total,,,,none stated,none_stated,none stated
+piqua,piqua-084,consequence,,developer,City,675728.0,675728.00,,,0,,total,,Escrow Account established,,establishment of the Escrow Account,none_stated,none stated
+piqua,piqua-091,consequence,,city,Company,100000.0,100000,10,percent of original contract amount alternative threshold,0,,total,,,,"change order increases contract amount by more than the lesser of $100,000 or 10% of the original amount",none_stated,none stated
+piqua,piqua-114,consequence,,city,Company,0.0,0,,,0,,total,,,,Company directs Extraordinary Measures,none_stated,none stated
+piqua,piqua-133,consequence,,developer,City,2000000.0,2000000,,,0,,total,2000000,,,Company exercises its Section 8.2 termination right,none_stated,none stated
+piqua,piqua-135,standard,,city,Company,2000000.0,2000000,,,0,,total,2000000,,,none stated,none_stated,none stated
+stlouis,stlouis-004,consequence,,developer,City,15000.0,15000,100000,"USD shortfall increment below projected annual tax revenue triggering each $15,000 penalty",1,100000.0,other,,,annual,annual tax revenue projections not met by 2029,none_stated,none stated
+stlouis,stlouis-006,consequence,,developer,City,2000.0,2000,,,0,,other,,,annual,Job minimum for the year not met,none_stated,none stated
+stlouis,stlouis-008,payment,transfer,developer,City,30.0,30,15750000,estimated total contribution,1,15750000.0,per_sqft,,,,none stated,none_stated,none stated
+warrenton,warrenton-007,standard,,developer,unstated,100000.0,100000,,,0,,per_year,,,annual,to meet the Jobs Requirement,none_stated,see warrenton-008
+warrenton,warrenton-013,payment,transfer,developer,the City,2000000.0,2000000,30,days after Bond issuance to pay,0,,total,,issuance of the Bonds,one_time,issuance of the Bonds,none_stated,none stated
+warrenton,warrenton-014,payment,transfer,developer,the City,2000000.0,2000000,,,0,,total,,issuance of the Bonds / conveyance of first Project equipment,one_time,earlier of one-year anniversary of Bond issuance or December 31 of the year first equipment is conveyed to City,none_stated,none stated
+warrenton,warrenton-015,payment,transfer,developer,Warren County Emergency Services Board,5000000.0,5000000,12,months after Approval to pay,0,,total,,the Approval (State approval for Data Center Sales Tax Exemption Program),one_time,Company receives State approval for participation in the Data Center Sales Tax Exemption Program (the Approval),none_stated,none stated
+warrenton,warrenton-016,payment,transfer,developer,Warren County Emergency Services Board,5000000.0,5000000,24,months after Approval to pay,0,,total,,the Approval,one_time,24 months after the Approval,none_stated,none stated
+warrenton,warrenton-017,payment,transfer,developer,Warren County Emergency Services Board,20000000.0,20000000,13,years over which annual installments are paid,0,,total,,after the 24-month post-Approval payment,annual,following the 24-months-after-Approval payment,none_stated,none stated
+warrenton,warrenton-018,payment,transfer,developer,Warren County Sheriff’s Department,3000000.0,3000000,15,number of years of annual payments,0,,per_year,,the Approval,annual,12 months after the Approval,none_stated,none stated
+warrenton,warrenton-019,payment,transfer,developer,the Fire District,250000.0,250000,30,days after Bond issuance to pay,0,,total,,issuance of the Bonds,one_time,issuance of the Bonds,none_stated,none stated
+warrenton,warrenton-020,payment,transfer,developer,the School District,100000.0,100000,30,days after Bond issuance to pay,0,,total,,issuance of the Bonds,one_time,issuance of the Bonds,none_stated,none stated
+warrenton,warrenton-023,payment,transfer,developer,the City,,"principal of and interest on the Bonds, plus certain PILOTs",,,0,,total,,,,none stated,none_stated,none stated

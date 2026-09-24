@@ -1,0 +1,86 @@
+{
+  "version": "v1 (2026-09-18 pilot)",
+  "unit_of_analysis": "One atomic institutional statement: exactly one Aim (action or outcome) by one obligor. A sentence with two obligations becomes two rows. A nested 'or else' (remedy) becomes its own row of role R6 linked via parent_stmt_id. Recitals, definitions and boilerplate (notices, governing law, counterparts, severability) are coded ONLY if they change an obligation; otherwise skip.",
+  "hard_rules": [
+    "statement_text MUST be a verbatim contiguous quote from the source text (whitespace may differ). It will be checked by program; a non-matching quote invalidates the row.",
+    "Nothing not written is zero. If an amount, date, or condition is not stated, use status 'absent'. Never infer costs, probabilities, or intent.",
+    "Distinguish deontic strength exactly as written: shall/must/will/commits -> 'shall'; 'shall not' -> 'shall_not'; 'reasonable efforts', 'commercially reasonable', 'good faith', 'endeavor' -> 'reasonable_efforts'; 'may', 'at its discretion' -> 'may'.",
+    "Record payer and beneficiary separately from obligor when they differ (e.g., tenant pays, township receives).",
+    "Every quantity carries unit AND denominator (per project / per phase / per building / per year / per sq ft / per MW / total).",
+    "If a statement cross-references another section, put the reference in cross_reference and still code what is visible.",
+    "Keep alternative compliance paths as separate rows with role R7 and alternative_of = the base row's stmt_id."
+  ],
+  "fields": {
+    "stmt_id": "string: <project_id>-<running number, 3 digits>",
+    "project_id": "string, given",
+    "parent_stmt_id": "stmt_id of the obligation this remedy/exception/alternative attaches to, else null",
+    "alternative_of": "stmt_id when this row is an alternative compliance path, else null",
+    "page": "integer from the =====PAGE N===== markers",
+    "locator": "section / article / paragraph label as printed, e.g. '4(a)', 'Article 8', 'Recital C'",
+    "statement_text": "verbatim quote, 1-4 sentences, contiguous",
+    "ig_type": "regulative | constitutive",
+    "obligor": "party bound (Attribute)",
+    "deontic": "shall | shall_not | reasonable_efforts | may | none",
+    "aim": "short paraphrase of the action/outcome, English, <= 15 words",
+    "object_direct": "what the action acts on (fund, water, building, report...)",
+    "beneficiary": "who receives the benefit; 'unstated' if none",
+    "payer": "who pays, if money; else null",
+    "activation_condition": "when/if the obligation applies (trigger event); 'none stated' if unconditional",
+    "execution_constraint": "how/limits on performance (procedure, cap, manner); null if none",
+    "exception": "carve-outs that switch the obligation off; null if none",
+    "quantity": {"status": "stated | absent | ambiguous | cross_ref", "value": "number or string as printed", "unit": "USD | gallons/day | dB | percent | jobs | acres | ...", "denominator": "total | per_year | per_phase | per_building | per_sqft | per_MW | per_event | other", "cap": "any stated maximum, else null"},
+    "time": {"start_event": "event that starts the clock, e.g. 'certificate of occupancy for phase'", "deadline": "as printed or null", "duration": "as printed or null", "frequency": "annual | one_time | per_event | null"},
+    "verification": "self_report | third_party | city_inspection | none_stated",
+    "enforcer": "who can enforce; null if unstated",
+    "remedy": "what happens on breach as stated in THIS statement or the linked R6 row; 'none stated' if silent",
+    "role_L1": "R1_physical_mitigation | R2_performance_limit | R3_community_investment | R4_fiscal_cost_sharing | R5_information_verification | R6_security_remedy | R7_contingent_adaptation | R8_governance | R9_definitions_scope",
+    "adaptation_subtype": "only for R7: alternative_path | suspension | substitution | force_majeure | shortage_priority | escrow_or_holdback | other; else null",
+    "control_locus": "city | developer | fixed_legal | joint  (who decides the level/content of this term going forward)",
+    "model_role": "potential_design_variable | fixed_legal_constraint | fixed_case_parameter | information_structure | state_transition | contingent_rule | out_of_scope",
+    "cross_reference": "sections referenced, else null",
+    "uncertainty_flag": "free text on ambiguity, or null"
+  },
+  "role_definitions": {
+    "R1_physical_mitigation": "a technology, design or action input the developer must adopt (closed-loop cooling, noise wall, buffer)",
+    "R2_performance_limit": "a measured outcome threshold (gallons/day cap, dB limit, % renewable, min assessed value)",
+    "R3_community_investment": "money, in-kind goods, hiring/training or services flowing to residents, community funds or the municipality for community purposes",
+    "R4_fiscal_cost_sharing": "taxes, PILOT, abatements, fee schedules, infrastructure reimbursement, revenue sharing between governments",
+    "R5_information_verification": "reporting, metering, audits, inspections, third-party verification, disclosure",
+    "R6_security_remedy": "letters of credit, bonds, escrow, cure periods, liquidated damages, termination, fee shifting, limitations on remedies",
+    "R7_contingent_adaptation": "rules that change obligations on a trigger: alternative compliance paths, suspension, substitution, force majeure, shortage priority, litigation holdback",
+    "R8_governance": "committees, consultation, discretion over allocation, amendment/assignment/successor rules, term/perpetuity",
+    "R9_definitions_scope": "constitutive statements defining terms, parties, property, phases"
+  },
+  "examples": [
+    {
+      "stmt_id": "pima_blue-001", "project_id": "pima_blue", "parent_stmt_id": null, "alternative_of": null, "page": 4, "locator": "4(a)",
+      "statement_text": "Beale commits to providing a total of $15 million community donation over the life of the Project, with payments occurring commensurate with each phase of the Project.",
+      "ig_type": "regulative", "obligor": "Beale", "deontic": "shall", "aim": "provide community donations totaling $15M over project life", "object_direct": "community donation", "beneficiary": "residents of the County", "payer": "Beale",
+      "activation_condition": "phase-by-phase, commensurate with each phase", "execution_constraint": null, "exception": null,
+      "quantity": {"status": "stated", "value": "15000000", "unit": "USD", "denominator": "total", "cap": "15000000"},
+      "time": {"start_event": "each phase of the Project", "deadline": null, "duration": "life of the Project", "frequency": "per_event"},
+      "verification": "none_stated", "enforcer": null, "remedy": "see 6(c): meet-and-confer, corrective action plan, non-binding mediation; no damages",
+      "role_L1": "R3_community_investment", "adaptation_subtype": null, "control_locus": "developer", "model_role": "fixed_case_parameter", "cross_reference": "6(c)", "uncertainty_flag": null
+    },
+    {
+      "stmt_id": "pima_blue-002", "project_id": "pima_blue", "parent_stmt_id": "pima_blue-001", "alternative_of": null, "page": 4, "locator": "4(a)",
+      "statement_text": "Beale will make payments for a phase of the Project after it obtains certificates of occupancy for such phase.",
+      "ig_type": "regulative", "obligor": "Beale", "deontic": "shall", "aim": "pay phase donation after certificate of occupancy", "object_direct": "phase payment", "beneficiary": "residents of the County", "payer": "Beale",
+      "activation_condition": "certificates of occupancy obtained for the phase", "execution_constraint": null, "exception": null,
+      "quantity": {"status": "cross_ref", "value": null, "unit": "USD", "denominator": "per_phase", "cap": null},
+      "time": {"start_event": "certificate of occupancy for phase", "deadline": null, "duration": null, "frequency": "per_event"},
+      "verification": "none_stated", "enforcer": null, "remedy": "none stated",
+      "role_L1": "R7_contingent_adaptation", "adaptation_subtype": "other", "control_locus": "joint", "model_role": "contingent_rule", "cross_reference": "4(a)", "uncertainty_flag": "phase amounts given elsewhere in 4(b)-(c)"
+    },
+    {
+      "stmt_id": "pima_blue-003", "project_id": "pima_blue", "parent_stmt_id": "pima_blue-001", "alternative_of": null, "page": 4, "locator": "4(a)",
+      "statement_text": "Beale will consult with the County with respect to the contributions contemplated below, but any decisions on distributions shall be at Beale's sole discretion.",
+      "ig_type": "regulative", "obligor": "Beale", "deontic": "may", "aim": "decide distribution of donations at sole discretion after consulting County", "object_direct": "distribution decisions", "beneficiary": "unstated", "payer": null,
+      "activation_condition": "none stated", "execution_constraint": "must consult with the County", "exception": null,
+      "quantity": {"status": "absent", "value": null, "unit": null, "denominator": null, "cap": null},
+      "time": {"start_event": null, "deadline": null, "duration": null, "frequency": null},
+      "verification": "none_stated", "enforcer": null, "remedy": "none stated",
+      "role_L1": "R8_governance", "adaptation_subtype": null, "control_locus": "developer", "model_role": "fixed_legal_constraint", "cross_reference": null, "uncertainty_flag": "allocation y_g is NOT a city decision in this case"
+    }
+  ]
+}

@@ -1,0 +1,762 @@
+﻿project_id,stmt_id,locator,subject,all_subjects,q_status,q_value,q_value_num,q_unit,q_denominator,has_linked_in_lieu,linked_in_lieu_ids,has_linked_priced_in_lieu,linked_priced_in_lieu_ids,has_linked_verification,linked_verification_ids,statement_text
+beaverdam,beaverdam-005,2(b),other,other,absent,,,,,False,,False,,False,,The City shall use best efforts to undertake and complete the Public Improvements in accordance with the Construction Schedule set forth in the attached Exhibit F
+beaverdam,beaverdam-059,4(d),land or buffer,land or buffer,absent,,,,,False,,False,,False,,"the Company shall not be required to comply with any new, more restrictive setbacks, create any legal non-conformities nior incur additional, material costs or expenses (by for example, and not by means of limitation, having to construct new fire walls or new, independent access drives)"
+beaverdam,beaverdam-075,7(g),other,other,absent,,,,,False,,False,,False,,"The City shall assign a building inspector dedicated to the prompt review of any and all plans and the prompt perforinance of any and all inspections required for the design, construction, development and occupancy of the Project or the Public Improvements"
+beaverdam,beaverdam-078,7(i),water,water; land or buffer,stated,30,30.0,feet,other,False,,False,,False,,"The Company, as grantor, agrees to grant the City, as grantee, a non-exclusive easement for installation of undergrouind water and wastewater infrastructure and access of no more than 30 feet in width in the southeastern portion of the Property, but outside of Phase One and Phase Two, including their security fences in the area"
+beaverdam,beaverdam-105,12(a)-ii,other,other,absent,,,,,False,,False,,False,,"The Company shall have the right, to the extent permitted by law, to protest, oppose and vote against any and all Taxes"
+beaverdam,beaverdam-106,12(b),other,other,absent,,,,,False,,False,,False,,"City shall not during the Term (as defined below) impose any new Taxes that are applicable solely to the Project, the Property or the data center industry or with the express or inferred intent to specifically or inequitably target the Project, the Property or the data center industry"
+beaverdam,beaverdam-231,J-4(4),other,other,absent,,,,,False,,False,,False,,"The Property shall be subject to property taxation until the end of the term of TID #10, and until such date shall not be exempt from property taxation, in full or in part, except as required by law."
+beaverdam,beaverdam-232,J-4(4),other,other,absent,,,,,False,,False,,False,,"Upon taking ownership of the Property, developer shall take all reasonable actions to assure that the Property shall not be exempt from property taxation, in full or in part, except as required by law until the property tax exemption of the Property, in full or in part, challenge the status of the Property that would entitle the Property to exemption, in full or part."
+beaverdam,beaverdam-240,J-6,other,other,cross_ref,,,USD,per_year,False,,False,,True,beaverdam-238,In no event shall the Payment for Municipal Service cause the sum of the property taxes paid for the Property plus any Payment for Municipal Service to be greater than they would have been if the Property were not exempt in whole or in part.
+cedar_google,cedar_google-005,3.1,investment,investment,cross_ref,,,USD,total,False,,False,,False,,"The Project will consist of a t least one (1) Data Center and other ancillary supportive buildings on the Development Property as described in the HQJ Contract . The Project shall require a Minimum Investment and be in substantial conformance with the HQJ Contract and this Agreement, including the description in Exhibit 3.1."
+cedar_google,cedar_google-010,3.2(b),other,other,absent,,,,,False,,False,,False,,"The Plans must: (i) conform to the terms and conditions of this Agreement; and (ii) conform to the HQJ Contract; and (iii) conform to all applicable federal, State and local laws, ordinances, rules and regulations and City permit requirements."
+cedar_google,cedar_google-011,3.3(a),other,other,stated,3,3.0,years,other,False,,False,,False,,"the Company shall cause the construction of the Project, as described in Exhibit 3.1, to be commenced no later than three (3) years from the Effective Date (“Commencement Date”) and be completed no later than the completion date set forth in the HQJ Contract , as may be amended from time to time."
+cedar_google,cedar_google-012,3.3(a),other,other,absent,,,,,False,,False,,False,,the Company in its sole discretion may elect not to commence construction of the Project in which event the Company shall not be entitled to receive any of the financial incentives set forth herein and this Agreement shall automatically terminate as of the Commencement Date with neither party having any liability to the other hereunder except for the obligations of confidentiality set forth in Section 11.17 and indemnification set forth in Article VIII.
+cedar_google,cedar_google-014,3.3(c),other,other,absent,,,,,False,,False,,False,,All work with respect to the Project shall be in conformity with the Plans approved by the City or any amendments thereto as may be approved by the City.
+cedar_google,cedar_google-021,5.1(a),other,other,absent,,,,,False,,False,,False,,"The Company will maintain, preserve and keep the Project (whether owned in fee or a leasehold interest) in good repair and working order, ordinary wear and tear excepted, and from time to time will make all necessary repairs, replacements, renewals and additions in its sole and absolute discretion."
+cedar_google,cedar_google-023,5.1(c),other,other,absent,,,,,False,,False,,False,,"In the construction, use, and occupancy of the Project, the Company will comply with all laws, rules and regulations relating to its business."
+cedar_google,cedar_google-024,5.1(d),jobs,jobs,absent,,,,,False,,False,,False,,"the Company shall not discriminate against any employee or applicant for employment because of race, creed, color, sex, national origin, age, sexual orientation, gender identity or disability."
+cedar_google,cedar_google-025,5.1(d),jobs,jobs,absent,,,,,False,,False,,False,,"The Company shall ensure that applicants for employment are considered, and that employees are treated during employment, without regard to their race, creed, color, sex, national origin, age or disability."
+cedar_google,cedar_google-028,5.1(f),jobs,jobs,absent,,,,,False,,False,,False,,the Company shall only utilize workers on the Project that have unemployment insurance coverage provided by the contractor or subcontractor by which the worker is employed.
+cedar_google,cedar_google-030,5.1(g),jobs,jobs,absent,,,,,False,,False,,False,,the Company shall only utilize workers on the Project that have workers' compensation coverage provided by the contractor or subcontractor by which the worker is employed.
+cedar_google,cedar_google-033,5.1(i),other,other,absent,,,,,False,,False,,False,,"By signing this Agreement, the Company hereby agrees to comply with all the terms and provision of this Agreement pertaining to the obligations with respect to the construction of the Project."
+cedar_google,cedar_google-034,5.1(i),other,other,absent,,,,,False,,False,,False,,"the Company agrees that: (a) construction of the Project shall commence and be completed within the time limits set forth herein; (b) the Project shall be constructed and completed in accordance with any approved site plans or Construction Plans ; (c) the Project shall be constructed and completed free and clear of any mechanic’s liens, materialman’s liens, and equitable liens; (d) the Project shall be constructed in accordance with all applicable City, State, and federal laws and regulations pertaining to workplace safety and applicable labor standards; and (e) all costs of constructing the Project shall be paid when due."
+cedar_google,cedar_google-035,5.1(i),other,other,absent,,,,,False,,False,,False,,"Notwithstanding anything to the contrary above, however, the Company in its sole discretion may elect not to commence construc tion of the Project in which event the Company shall not be entitled to receive any of the financial incentives set forth herein and this Agreement shall automatically terminate as of the earlier of the date the City receives written notice from the Company of its election not to commence construction of the Project or the Commencement Date described in Section 3.3(a) ."
+cedar_google,cedar_google-036,5.1(i),other,other,absent,,,,,False,,False,,False,,"In the event of such termination, neither Party shall have any liability to the other hereunder except for the obligations of confidentiality set forth in Section 11.17 and indemnification set forth in Article VIII which shall survive termination."
+cedar_google,cedar_google-039,5.2(b),jobs,jobs,cross_ref,,,jobs,total,False,,False,,False,,"The Company through its Affiliate agrees that it will employ no less than the number of Full Time Equivalent Employees required under the HQJ Contract on or before the date required under the HQJ Contract for the Project (the “Employment Date”), which Full Time Equivalent Employees must meet the Qualifying Wage Threshold and be employed at the Project until the “Employment Termination Date”."
+cedar_google,cedar_google-040,5.2(c),other,other,absent,,,,,False,,False,,False,,Failure by the Company to comply fully with the provisions of this Section 5.2 shall be governed exclusively by Sections 6.3 and 6.6 hereof and shall not constitute an Event of Default under Section 10.1.
+cedar_google,cedar_google-058,6.2(a),investment,investment,absent,,,,,False,,False,,False,,The Project ’s eligibility for the Economic Development Exemption as provided for in the Article V I is conditioned on the satisfaction of the following (the “Conditions Precedent to Exemption”): (a) Timely completion of the first Data Center in the Project and satisfaction of the Minimum Investment.
+cedar_google,cedar_google-059,6.2(b),other,other,absent,,,,,False,,False,,False,,"The structures in the Project must (i) include at least one (1) Data Center; (ii) meet the definition of Improvements in accordance with the terms of this Agreement and applicable State Code, (i ii) be constructed and operating consistent with the terms, conditions and limitations as set forth in this Agreement, and (iv) be assessed for tax purposes as commercial or industrial property."
+cedar_google,cedar_google-060,6.2(c),other,other,absent,,,,,False,,False,,False,,"The Company must be in material compliance with the terms of this Agreement, including the obligations set forth in Article V, with respect to the Project."
+cedar_google,cedar_google-061,6.2(d),other,other,absent,,,,,False,,False,,False,,The Economic Development Exemption must be and remain available pursuant to State law.
+cedar_google,cedar_google-062,6.2(e),other,other,absent,,,,,False,,False,,False,,"The Project must: (i) qualify for and be awarded incentives from the State under the HQJP; (ii) be subject to and in compliance with the HQJ Contract for the Project, as may be amended from time to time ; and (iii) be eligible for the designated level of exemption as provided for in the HQJP. If the HQJP is discontinued or altered in a way that the Economic Development Exemption is not available to the Company, then the Company does not need to meet this obligation."
+cedar_google,cedar_google-094,6.8(a),cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"the Company shall construct separate discharge piping for sanitary waste water and cooling discharge (“ Gray Wastewater Discharge”), which Gray Wastewater Discharge shall be routed to an offsite location, which location and route shall be agreed to by the City and Company"
+cedar_google,cedar_google-095,6.8(a),cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"if the Company does not construct separate discharge piping for sanitary waste water and cooling water discharge, the only remedy available to the City is that the Company shall not be eligible for the Gray Water Discharge Credit for that Data Center."
+cedar_google,cedar_google-099,6.8(c),water,water,cross_ref,,,gallons/day,per_event,False,,False,,False,,"The Data Center shall produce at least the quantity of Gray Wastewater Discharge each month as set forth in Exhibit 6.8, which Exhibit 6.8 is subject to revision from time to time by mutual consent of the Parties"
+cedar_google,cedar_google-100,6.8(c),water,water,absent,,,,,False,,False,,False,,if such production level is not reached the only remedy available to the City is that the Company shall not be eligible for the Gray Wastewater Discharge Credit for the Data Center that month.
+cedar_google,cedar_google-101,6.8(d),water,water; energy,stated,greater than 0.1 MGD and less than 1.5 MGD,,gallons/day,other,False,,False,,False,,"The constituency for the Gray Wastewater Discharge, including but not limited to flow, total suspended solids, total kjeldahl nitrogen (TKN), and carbonaceous biochemical oxygen demand (CBOD), shall be below constituency limits for “Group II” users as defined Chapter 13.08(d) of the City Code, a nd shall have flow at greater than 0.1 MGD and less than 1.5 MGD, with 40 mg/l or less of TSS, 5 mg/l or less of TKN, and 5 mg/l or less of CBOD."
+cedar_google,cedar_google-103,6.8(d),water,water,absent,,,,,False,,False,,False,,"the constituency of the Gray Wastewater Discharge under this paragraph applies only if the Company elects to receive the Gray Water Discharge Credit. If the Company does not elect to receive the Gray Wastewater Discharge Credit, the constituency of the Gray Wastewater Discharge under this paragraph, with the exception of the flow standards, will not apply."
+cedar_google,cedar_google-120,7.6(a),other,other,absent,,,,,False,,False,,False,,"The Company shall provide all necessary permanent and/or construction easements and/or dedicate any right-of-way necessary for the City, at no cost to the City, at mutually agreed upon locations, for any public improvements deemed by the City to be reasonably necessary to serve the Development Property, including but not limited to road improvements along the Development Property."
+cedar_google,cedar_google-121,7.6(b),water,water,absent,,,,,False,,False,,False,,"The Company shall also provide permanent and construction easements, at mutually agreed upon locations, at no cost to the City, for an extension of water and wastewater service to land west of the Development Property within the Big Cedar Industrial Park a s generally depicted in Exhibit 7.6."
+cedar_google,cedar_google-163,3.7,other,other,absent,,,,,False,,False,,False,,"The Company agrees that it will cause the construction of any Improvements in a manner consistent with all City, State, and federal laws, ordinances, rules and regulations, including, but not limited to, all State and federal workplace safety and labor laws."
+cedar_google,cedar_google-230,Exhibit 3.1,investment,investment,stated,576000000,576000000.0,USD,total,False,,False,,False,,"The  Project requires a total investment of not less than $ 576,000,000 including acquisition of real property, construction of buildings and other structures, equipment, and related site improvements ."
+cedar_google,cedar_google-231,Exhibit 3.1,other,other,absent,,,,,False,,False,,False,,"All improvements shall be in accordance with City standards, the site plan, and Plans."
+cedar_qts,cedar_qts-002,WHEREAS (Minimum Improvements),investment,investment,stated,250000000,250000000.0,USD,per_phase,False,,False,,False,,"Each Project Phase involves the construction of one Data Center, each at least 300,000 square feet in size, which Project Phase shall require a Minimum Investment of $250,000,000."
+deforest,deforest-011,2(B),other,other,stated,40,40.0,acres,total,False,,False,,False,,"Developer intends to designate a portion of the Property to conservation and recreations/park purposes and to preserve and restore within such portion no fewer than 40 acres of wetland in accordance with, and subject to the final engineering of, a plan prepared by a wetland ecologist or similar professional and approved by the Village."
+deforest,deforest-020,5(A),water,water,absent,,,,,False,,False,,False,,"A commitment that the Developer will construct and install all public infrastructure improvements determined by the Village to be necessary to serve the Development and its construction, including, but not limited to all water and sewer system improvements and roadway improvements, all of which shall be constructed or installed by the Developer at the Developer’s sole expense. The terms governing such construction shall be consistent with the Village’s customary infrastructure development agreement, the Village’s Design and Construction Guidelines for Public Works Construction and Village Ordinances."
+deforest,deforest-023,5(D),energy,energy,stated,45,45.0,percent,other,False,,False,,False,,"The Developer shall commit to obtain at least 45 % of its electric energy needs from solar, wind or other renewable energy generation sources for such time as the Development, or any part thereof, is in operation as a data center campus."
+deforest,deforest-025,5(D),energy,energy,absent,,,,,False,,False,,False,,"Developer also shall consider on-site solar power generating facilities to supply a portion of its energy usage which, if provided, shall be included within the above percentage."
+deforest,deforest-040,5(K),other,other,absent,,,,,False,,False,,False,,Developer shall provide a temporary station with break room and restroom amenities.
+deforest,deforest-041,5(L),other,other,stated,1200000000,1200000000.0,USD,total,False,,False,,False,,"The Developer shall provide a guarantee of a minimum taxable assessed value of land and improvements on the Property of not less than $1.2 billion (the “GMV”) as of January 1, 2031, which shall be maintained for fifteen (15) years."
+deforest,deforest-052,5(S),other,other,absent,,,,,False,,False,,False,,"Upon completion of construction of each phase of the Development, the Developer, at its cost, shall repair all damage to any Village, Town or County roads, if, in the Village’s reasonable determination, such damage was caused by Developer’s construction activities relating to the Development."
+deforest,deforest-053,5(S),other,other,absent,,,,,False,,False,,False,,"In addition, Developer shall, during Development construction, promptly repair any damage caused by Developer’s construction activities which renders Village, Town or County roads hazardous or impassable by the traveling public."
+deforest,deforest-054,5(S),other,other,absent,,,,,False,,False,,False,,"Phase-level repairs shall be made within 1 year from the Village’s determination of damage, or as otherwise agreed by Village."
+deforest,deforest-056,5(T)(1),energy,energy,absent,,,,,False,,False,,False,,A prohibition on commencement of operations in any building until adequate electric service is available from the public electric utility.
+deforest,deforest-057,5(T)(2),energy,energy,absent,,,,,False,,False,,True,deforest-060,A prohibition against operating fossil-fueled backup power equipment except as necessary to address power fluctuations or outages and for necessary testing and maintenance.
+deforest,deforest-058,5(T)(2),other,other,absent,,,,,False,,False,,False,,Operations for testing and non- emergency maintenance shall occur only as reasonabl y necessary and between the hours of 9:00 a.m. and 4:30 p.m.
+deforest,deforest-059,5(T)(3),cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"A requirement that liquid-based cooling systems be “closed-loop” systems that do not rely on evaporation, and which will be charged, operated and maintained without the use of water from the DeForest Water Utility, except for initial charging of the system if approved by the Water Utility."
+deforest,deforest-061,5(T)(3),cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"Water used in cooling systems shall be properly treated and disposed of in accordance with all federal, state and local regulations and any additional volumetric or other restriction as may be recommended by MMSD to protect its conveyance and wastewater treatment systems."
+deforest,deforest-062,5(T)(3),water,water,absent,,,,,False,,False,,True,deforest-065,"Water from the public utility shall be used only for domestic water use, such as sinks, bathroom facilities, drinking fountains and for standard operations except to the extent otherwise approved by an agreement with the Village or its water utility."
+deforest,deforest-066,5(T)(4),water,water,absent,,,,,False,,False,,False,,A prohibition against the installation of new private wells on the Property or on adjacent properties to serve the Development.
+deforest,deforest-068,5(T)(4),water,water,absent,,,,,False,,False,,False,,Properties currently served by private wells shall be connected to the Village water system once municipal water is available to the Property.
+deforest,deforest-069,5(T)(4),water,water,absent,,,,,False,,False,,False,,Private wells shall be discontinued and properly abandoned according to state regulations.
+deforest,deforest-070,5(T)(5),noise,noise,cross_ref,,,,,False,,False,,False,,"All operations shall comply with all Village Ordinances, including noise level restrictions, “dark sky” lighting design requirements and other performance standards."
+deforest,deforest-071,5(T)(6),other,other,absent,,,,,False,,False,,False,,Fuel storage systems shall be protected by a spill containment system as least as effective as the requirements of Wis. Admin. Code §ATCP 93.41 and shall meet all other requirements of §ATCP 93.320.
+deforest,deforest-073,5(T)(7),other,other,absent,,,,,False,,False,,False,,"The Developer shall not commence earth-moving in the Development, until it receives approval of an erosion control plan and an erosion control permit."
+deforest,deforest-074,5(T)(7),water,water,absent,,,,,False,,False,,False,,No building permits or the construction of utilities or impervious surfaces shall commence until Developer has obtained approval of a stormwater management plan and has entered into a stormwater management maintenance agreement with the Village.
+deforest,deforest-075,5(T)(7),water,water,absent,,,,,False,,False,,False,,The stormwater management system shall be designed to provide a net positive infiltration of stormwater and groundwater recharge.
+deforest,deforest-076,5(T)(7),water,water; land or buffer,absent,,,,,False,,False,,False,,The Developer shall implement a gray water system to collect and utilize domestic wastewater for landscape irrigation
+deforest,deforest-077,5(T)(7),other,other,absent,,,,,False,,False,,False,,its facility operators shall receive training from the Salt Wise coalition and implement a program to minimize salt usage for snow and ice control in the Development.
+deforest,deforest-078,5(T)(7),water,water,absent,,,,,False,,False,,False,,"The Developer shall use and, restore as necessary, natural systems, vegetation and corridors for stormwater management and to facilitate wildlife movement as part of its site plan approvals."
+deforest,deforest-079,5(T)(8),noise,noise,absent,,,,,False,,False,,False,,"The Developer shall retain an Institute of Noise Control Board Certified Noise Control Engineer to prepare a sound monitoring protocol to determine the pre -existing background sound level, conduct modeling of sound levels at the location of all residences within 1/4 mile of the Development, and recommend sound mitigation measures to reduce noise at the Property lines to the maximum extent practicable, all of which shall be approved by the Village’s consultant."
+deforest,deforest-086,5(V),other,other,absent,,,,,False,,False,,False,,"“Reclamation” may include the sale or leasing of the Property for uses permitted under the Village Zoning Code, redevelopment of any building site for a permitted use, reusing any building for data center operation or demolition of buildings and complete removal of foundation, unless such removal is waived by the Village Board."
+deforest,deforest-120,6(M),other,other,absent,,,,,False,,False,,False,,"In case of conflict between any referenced standard or 
+code on the one hand, and any provision of this Agreement on the other hand, the 
+more stringent requirement shall govern."
+dekalb_vector,dekalb_vector-025,5.4,land or buffer,land or buffer,stated,100,100.0,feet,other,False,,False,,False,,"City staff shall not support or initiate any zoning application to convert 9 Ordinance2025-050 any property adjacent to the Property to residential purposes, unless such zoning application includes at least a one hundred foot (1oo') setback from any property line adjacent to the Property."
+dekalb_vector,dekalb_vector-031,5.5(b),cooling technology,cooling technology; energy,absent,,,,,False,,False,,False,,"the Company is exploring (but shall not be obligated to pursue) options to use alternative energy sources, including gas turbines, solar panels, geothermal cooling, and wind energy, to operate the Project or a portion thereof."
+dekalb_vector,dekalb_vector-032,5.5(d),water,water; land or buffer,absent,,,,,False,,False,,False,,"the City agrees to require that ComEd develop said parcel in a manner that is consistent with the look and quality of the Project, including, without limitation, requiring suitable fencing, landscaping, detention, paved roadway(s) and paved service entrance(s) on the site, with the end of promoting and not diminishing the future value of the Property and the Project, as well as surrounding developments."
+dekalb_vector,dekalb_vector-042,5.11,other,other,stated,15,15.0,acres,other,False,,False,,False,,"in an area marked “Detention"" and consisting of approximately 15 acres, bordering Gurler Road to the north and the Union Pacific right of way to the west, no permanent building structures will be permitted."
+dekalb_vector,dekalb_vector-043,5.11,other,other,absent,,,,,False,,False,,False,,The entire area will be used for detention and conservation purposes. The provisions of this paragraph shall not be amended on any present or future plans.
+dekalb_vector,dekalb_vector-049,6.2,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"The required landscaping, flatwork and paving shall be installed at such time as weather permits."
+dekalb_vector,dekalb_vector-098,5.5(b),energy,energy,absent,,,,,False,,False,,False,,The City represents to the Company that after the adoption of the Project Approval Ordinances such alternative energy sources will be allowed on the Property under Applicable Law.
+dekalb_vector,dekalb_vector-314,Exhibit C Standard 3,other,other,stated,300' (Data Center); 150' (Accessory); 100' (Guard house/security),,feet,per_building,False,,False,,False,,"Rt.23-Data Centerbuildings 300
+Rt. 23 - Accessory buildings 150'
+Rt. 23 - Guard house/security building 100'"
+dekalb_vector,dekalb_vector-315,Exhibit C Standard 3,other,other,stated,"100' (Data Center, Accessory, Guard house/security)",,feet,per_building,False,,False,,False,,"Keslinger/Crego-Data Center building 100
+Keslinger/Crego -Accessory buildings 100'
+Keslinger/Crego-Guard house/security building 100"
+dekalb_vector,dekalb_vector-316,Exhibit C Standard 4,other,other,stated,100' (Data Center); 100' (Accessory buildings),,feet,per_building,False,,False,,False,,"Rt.23-Data Center 100
+Rt. 23-Accessorybuildings 100"
+dekalb_vector,dekalb_vector-317,Exhibit C Standard 4,other,other,stated,50' (Data Center); 50' (Accessory buildings),,feet,per_building,False,,False,,False,,"Keslinger/Crego -- Data Center building 50
+Keslinger/Crego - Accessory buildings 50'"
+dekalb_vector,dekalb_vector-318,Exhibit C Standard 5,other,other,stated,none,,percent,total,False,,False,,False,,"MaximumSite Coverage(area covered bybuildings,paving):
+None."
+dekalb_vector,dekalb_vector-319,Exhibit C Standard 6,other,other,stated,75,75.0,feet,per_building,False,,False,,False,,"MaximumBuildingHeight:
+75'"
+dekalb_vector,dekalb_vector-321,Exhibit C Standard 7,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Considering the secured nature of the campus,the Owner and the Cityhave agreed to
+the screening characteristics of the plant material."
+dekalb_vector,dekalb_vector-322,Exhibit C Standard 7,other,other,absent,,,,,False,,False,,False,,In no case will this reduce the amount of planting materialsorgroundcoverageareas.
+dekalb_vector,dekalb_vector-326,Exhibit C Standard 10,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"The Owner and the City acknowledge and agree thatvisual screening of exterior equipment
+shall be an important consideration to ensure high quality and attractive structures."
+dekalb_vector,dekalb_vector-327,Exhibit C Standard 10,other,other,absent,,,,,False,,False,,False,,"To preserve the
+aestheticsandidentityoftheProject,itisagreedbytheOwnerandtheCitythatbesteffortswill
+beutilized toobstruct theviewsfromadjacentPublicStreet Right-of-Ways andexistingresidential
+properties from a ground elevation benchmark."
+dekalb_vector,dekalb_vector-328,Exhibit C Standard 10,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"This may
+be accomplished with Landscaped Berms, Prefabricated Screen and/or Acoustical Walls, Solid
+Security Fencing Products, Parapet Walls extended above the Roof Lines and/or Rooftop
+EquipmentScreensas approved by the
+CityManager."
+dekalb_vector,dekalb_vector-329,Exhibit C Standard 10,other,other,absent,,,,,False,,False,,False,,"These areaswill notbe restricted in height to helpensurecompatibilitywith the
+adjacentbuildingstructuresandtomaintainappropriatemassingfortheneighboring areas."
+dekalb_vector,dekalb_vector-330,Exhibit C Standard 10,other,other,absent,,,,,False,,False,,False,,"The Owner and the City acknowledge and agree this type of visual obstruction is not required on
+adjacent Industrial Zoned Properties' Elevations or between existing campus structures."
+dekalb_vector,dekalb_vector-331,Exhibit C Standard 11,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Fencing shall be approved by the City Manager.
+dekalb_vector,dekalb_vector-332,Exhibit C Standard 11,land or buffer,land or buffer,stated,8,8.0,feet,other,False,,False,,False,,ThemaximumFencing heighttobeallowedwillbeupto8-foot-tall
+dekalb_vector,dekalb_vector-333,Exhibit C Standard 11,other,other,absent,,,,,False,,False,,False,,"andshall not allowBarbed
+Wire or Razor Wire as part of the system."
+dekalb_vector,dekalb_vector-334,Exhibit C Standard 11,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Fencing shall be an attractive Black Steel type picket
+style fencing for all areas that are in view from a Public Street Right-of-Way."
+dekalb_vector,dekalb_vector-335,Exhibit C Standard 11,energy,energy; land or buffer,absent,,,,,False,,False,,False,,"The remaining
+fencing may be other forms of fencing such as Chain Link with a black painted or black vinyl
+finish.Thisincludesbuildingareasandelectrical substations."
+dekalb_vector,dekalb_vector-337,Exhibit C Standard 12,other,other,absent,,,,,False,,False,,False,,TheBuildingIdentificationSignage shall be freestanding
+dekalb_vector,dekalb_vector-339,Exhibit C Standard 13,other,other,stated,15,15.0,acres,other,False,,False,,False,,"""Detention"" and consisting of approximately 15 acres, bordering Gurler Road to the north and the
+Union Pacific right of way to the west, no permanent building structures will be permitted."
+desoto,desoto-005,2.1(a),water,water; investment,stated,700000000,700000000.0,USD,total,False,,False,,True,desoto-006; desoto-212,"The Project shall be designed, developed and constructed as a data center, consisting of one or more buildings and shall include a capital investment by Developer (and its various tenants and assignees) at full build-out, as approximately set forth on Exhibit C, including the total investment by Developer, Affiliates, tenants, and other owners or similar entities with the Project including but not limited to acquisition costs, reasonable and customary soft costs (brokerage fees, engineering and design fees, etc.), personal property, building costs, equipment, information technology costs, infrastructure (including the Water Project, the Sewer Project and similar infrastructure), and fixtures of not less than $700,000,000 over a period of seven years from the Effective Date (the “Minimum Investment”)."
+desoto,desoto-008,2.2,investment,investment,cross_ref,,,USD,total,False,,False,,False,,"Notwithstanding this flexibility, Developer is obligated to meet the Minimum Investment requirement described herein."
+desoto,desoto-024,4.1,water,water,stated,50000,50000.0,gallons/day,per_event,False,,False,,False,,"Notwithstanding the foregoing, Developer may elect, without objection from the City, to receive domestic water service of up to 50,000 gallons per day through RWD #7's existing distribution system without requiring the Water Project infrastructure improvements described herein."
+desoto,desoto-026,4.2,water,water,absent,,,,,False,,False,,False,,Developer may elect to receive domestic wastewater service corresponding to its domestic water usage through the City's existing collection system without requiring the Sewer Project infrastructure improvements described herein.
+desoto,desoto-053,5.9,land or buffer,land or buffer,stated,100,100.0,feet,other,False,,False,,False,,"With respect to any property contiguous or adjacent to the Property, including without limitation property that is separated from the Property by a public right of way, City staff will recommend that the Planning Commission and/or City Governing Body require a 100’ setback between the Project Site and any newly planned residential development."
+desoto,desoto-058,6.4,other,other,absent,,,,,False,,False,,False,,"Developer shall cause the Project, and all parts thereof, the Project Site and all other of its property used or useful in the conduct of its business and operations on the Project Site, to be maintained, preserved and kept in good repair and working order and in a safe condition, consistent at all times with other comparably-situated similar data center space in the greater metropolitan Kansas City area, and will make all repairs, renewals, replacements and improvements necessary for the safe, efficient, and advantageous conduct of its business and operations on the Project Site."
+desoto,desoto-093,6.16,other,other,absent,,,,,False,,False,,False,,Developer hereby agrees that Developer shall assume responsibility for the costs of any remediation of any environmental conditions upon the Project Site.
+desoto,desoto-094,6.16,other,other,absent,,,,,False,,False,,False,,"Further, Developer shall not store, locate, generate, produce, process, treat, transport, incorporate, discharge, emit, release, deposit or dispose of any Hazardous Substance in, upon, under, over or from the Project Site in violation of any Environmental Regulation; shall not permit any Hazardous Substance to be stored, located, generated, produced, processed, treated, transported, incorporated, discharged, emitted, released, deposited, disposed of or to escape therein, thereupon, thereunder, thereover or therefrom in violation of any Environmental Regulations; shall cause all Hazardous Substances to be properly removed therefrom and properly disposed of in accordance with all applicable Environmental Regulations; shall not install or permit to be installed any underground storage tank therein or thereunder in violation of any Environmental Regulation; and shall comply with all other Environmental Regulations which are applicable to the Project Site."
+desoto,desoto-142,3.1,investment,investment,absent,,,,,False,,False,,False,,"Provided the Minimum Investment test is met, Developer shall 4 not be deemed to be in default of this Agreement if the actual costs and investments in particular elements of the Project are less or more than those sums reflected on the attached Total Project Budget."
+desoto,desoto-209,Exhibit E,other,other,absent,,,,,False,,False,,False,,"Adult entertainment 
+Adult bookstore 
+Arcade* 
+Body Piercing, other than ears 
+Car repair* 
+Car wash* 
+Cellular or other telecommunications towers or facilities which are not stealth or fully integrated or otherwise in compliance with the Code of the City of De Soto, Kansas (“Code”) 
+Day Care* 
+Mobile Home Park 
+Mobile Home Sales 
+Pawn shop 
+Pay-day loan services 
+Permanent rooftop signage** 
+Satellite dishes that are not stealth or fully integrated or otherwise in compliance with the Code. 
+Seasonal Businesses that are not customary or incidental to operation of the Project 
+Tattoo parlor"
+desoto,desoto-218,Exhibit H.A,water,water,cross_ref,,,,,False,,False,,False,,The City shall be responsible for ensuring that water lines are extended to the Property at the Interconnection Points identified on Exhibit B by the dates set forth on the schedule below on Appendix 1 (the “Milestone Completion Dates”).
+desoto,desoto-219,Exhibit H.A,water,water,absent,,,,,False,,False,,False,,"Flint Commerce Center, LLC will, at its own cost, extend the water and sewer lines to the Interconnection Point identified on Exhibit B pursuant to the Original Development Agreement."
+desoto,desoto-220,Exhibit H.A,water,water,stated,0,0.0,USD,total,False,,False,,False,,"The City shall provide the Developer or its assignee, at no cost, the licenses and all temporary easements or other permitting required to extend the sewer line along the path identified on Exhibit B."
+desoto,desoto-228,Exhibit H.D(1),water,water,absent,,,,,False,,False,,False,,"The City will not object if the Developer elects to install, construct and maintain infrastructure and equipment related to establishment of redundant and/or backup water supply and sewer resources, subject to the Developer’s compliance with the Applicable Rules and any other applicable state and federal laws and regulations."
+desoto,desoto-229,Exhibit H.D(2),water,water,absent,,,,,False,,False,,False,,"The Developer may, and the City will not object to the same, establish redundant and/or back up sewer resources and install, construct and maintain infrastructure and equipment related to such establishment of redundant and/or backup sewer resources; provided, that the use of any such redundant and/or backup sewer resources shall be subject to the Developer’s compliance with the Applicable Rules and in accordance with applicable state and federal laws and regulations."
+desoto,desoto-234,Exhibit H.E(2),water,water,absent,,,,,False,,False,,False,,"the City will, at its sole cost and expense (other than the charges for actual City Utility Services used by the Project) and once the Project commences use of City Utility Services, keep and maintain the portions of the Water System and Sewer System that serve the Project and related supporting infrastructure in good working condition and repair."
+desoto,desoto-236,Exhibit H.E(2),water,water,absent,,,,,False,,False,,False,,"The City shall, at all times, have access to all parts and materials required to repair the portions of the Water System and Sewer System that service the Project and related supporting infrastructure."
+desoto,desoto-242,Exhibit H.F(2),water,water,absent,,,,,False,,False,,False,,"The City shall operate the Water System and the Sewer System in compliance with all applicable local, state and federal laws, rules, regulations, policies, directives, orders and permits."
+desoto,desoto-264,Appendix 2,water,water,absent,,,,,False,,False,,False,,The City can and will provide typical domestic wastewater service without the additional infrastructure improvements described below.
+desoto,desoto-265,Appendix 5.A,other,other,cross_ref,,,,,False,,False,,False,,"The City shall construct or cause to be constructed those improvements more particularly illustrated, detailed or specified on Exhibit H-1 attached hereto (collectively referred to herein as, the “Infrastructure Improvements”)."
+desoto,desoto-266,Appendix 5.A,other,other,cross_ref,,,,,False,,False,,False,,"The Infrastructure Improvements shall be at the timing set forth in, and as described in, Exhibit H-1."
+desoto,desoto-268,Appendix 5.C,jobs,jobs,cross_ref,,,,,False,,False,,False,,"The City shall work in good faith to cause its employees, contractors, subcontractors and agents retained or employed in connection with constructing the Infrastructure Improvements (collectively, “City Representatives”) to construct the Infrastructure Improvements (i) in accordance with the agreed upon plans and specifications as referenced on Exhibit H-1; (ii) on the schedule set forth on Exhibit H-1; (iii) in such a manner as to maintain harmonious labor relations and as not to interfere with or delay the work on the Project to be performed by the Developer’s contractors; and (iv) in such a manner that the Developer shall have reasonable vehicular and pedestrian access to the Property in order to construct the Project via public rights of way or any easements recorded."
+desoto,desoto-269,Appendix 5.C,other,other,absent,,,,,False,,False,,False,,"The City shall, and shall cause the City Representatives to, act in a commercially reasonable manner and endeavor in good faith to ensure the timely progression of construction of the Infrastructure Improvements."
+festus,festus-014,p6 §I.A.4,other,other,absent,,,,,False,,False,,False,,"Developer shall comply with all current local, state, andfederal environmental standards applicable to theProject."
+festus,festus-016,p6 §I.A.6,noise,noise,absent,,,,,False,,False,,False,,Developer shall comply with all applicable noise and light ordinances of the City. including Sections 405.560 and 405.185 of the Festus City Code.
+festus,festus-017,p6 §I.A.6,other,other,absent,,,,,False,,False,,False,,"Developer shall adhere toTier 4 generator standards of the Environmental Protection Agency, with a priority for natural gas or low-suifur diesel."
+festus,festus-033,p8 §I.D.1,other,other,absent,,,,,False,,False,,False,,"Developer shall not develop on the ridge located in the northeast corner of the Project Site, as depicted on Exhibit B attached hereto (the ""Ridge Area""). No primary structures or other vertical improvements shall be constructed within the Ridge Area, and no mass grading, land clearing, or earthwork operations shall be conducted within the Ridge Area;"
+festus,festus-034,p8 §I.D.1,water,water; land or buffer,absent,,,,,False,,False,,False,,"provided, however, that the foregoing shall not prohibit: (i) minor grading or clearing reasonably necessary for geotechnical investigation, environmental testing, or soil borings; (i) installation of temporary access paths or survey monuments; (i) utility locates or subsurface exploration; (iv) stormwater or drainage manageiment improvements located at the perimeter of the Ridge Area; (v) erosion control measures; (vi) emergency vehicle access; (vii) underground utility corridors crossing the Ridge Area to serve the remainder of the Project Site; and (viii) perimeter fencing; provided further that any such permitted work shall not permanently alter the topography or vegetative character of the Ridge Area in any material respect."
+festus,festus-035,p8 §I.D.2,other,other,absent,,,,,False,,False,,False,,"The final site plan submitted for City review and approval will reflect the avoidance of the Ridge Area consistent with Exhibit B, subject to the limited activities expressly permitted in Section I.D.1."
+festus,festus-042,p9 §I.F.1(ii),water,water,absent,,,,,False,,False,,False,,Developer and Company shall not construct or use wells for private use to serve the Project.
+festus,festus-043,p9 §I.F.1(ii),water,water,absent,,,,,False,,False,,False,,"Notwithstanding the foregoing, the Developer may construct public wells to serve the Project."
+festus,festus-044,p9 §I.F.1(ii),water,water,absent,,,,,False,,False,,False,,All water infrastructure constructed by or on behalf of Developer shall meet the City's existing standards for flow and pressure. Developer shall comply with all applicable sewer discharge requirements.
+festus,festus-052,p10 §I.F.6,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"Developer shall utilize advanced cooling technologies for the Project and shall work in good faith with the City to make the Project, including but not limited to water supply protection, acceptable to both parties."
+festus,festus-053,p10 §I.F.6,water,water,absent,,,,,False,,False,,False,,"Developer shall design, construct, and operate the Project so as to limit any unreasonabie impact on the City's water supply, as determined by the City's engineering consuitant."
+frederick,frederick-012,3.2.B.2,other,other,stated,15000000,15000000.0,square feet,total,False,,False,,False,,"Owner agrees to reduce the overall allowed 10 density of CDI Uses on the Frederick Digital Campus to no more than 15,000,000 square feet (a reduction of 3.3 million square feet)"
+frederick,frederick-013,3.2.B.2,water,water,stated,0.3,0.3,gallons/day,other,False,,False,,False,,to reduce the maximum allocation of potable water to the Property pursuant to the APFO LOU (as the same may be amended) from 1.5 million gallons/day to .3 million gallons/day upon completion of the Reclaimed Water System described in Section 6 of this Agreement
+frederick,frederick-014,3.2.B.3,other,other,stated,75,75.0,feet,other,False,,False,,False,,The maximum height for structures shall be 75 feet.
+frederick,frederick-015,3.2.B.3,other,other,stated,2000000,2000000.0,square feet,other,False,,False,,False,,"No single building constructed on the Property shall exceed two million (2,000,000) square feet."
+frederick,frederick-017,3.2.B.4,noise,noise,stated,55,55.0,dB,other,False,,False,,False,,"Once a CDI Facility has received a Certificate of Occupancy, the maximum noise emitted at any boundary line of the specific property on which the CDI Facility is located shall not exceed 55dba at any time, except as provided in § 1-19-8.402(F)(1)(e) and Section 1-19-8.403(E)(3)(e) of the Zoning Ordinance"
+frederick,frederick-021,3.2.B.7,other,other,stated,433,433.0,acres,total,False,,False,,False,,"Owner agrees that it shall subject the portion of the Property set forth on Exhibit C-5 (portions of which may include Community Benefit Areas, as described herein) to perpetual conservation easements, preserving such acres as a permanent wildlife corridor and nature reserve."
+frederick,frederick-022,3.2.B.7,other,other,absent,,,,,False,,False,,False,,"Owner agrees to record such conservation easement(s) concurrent with its development of the Property, but in any event prior to the expiration of this Agreement."
+frederick,frederick-025,4.1,other,other,cross_ref,,,USD,total,False,,False,,False,,"In satisfaction of APFO requirements, the Owner is required to either construct or fund the construction of certain road improvements or contribute to an escrow fund for road improvements all as is comprehensively set forth in the approved APFO LOU"
+frederick,frederick-026,4.2,water,water,absent,,,,,False,,False,,False,,Public Sewer shall be extended to the Property as provided for in the APFO LOU (as the same may be amended).
+frederick,frederick-028,4.3,water,water,absent,,,,,False,,False,,False,,Public water shall be extended to the Property in accordance with the APFO LOU (as the same may be amended) and Section 6.3 of this Agreement.
+frederick,frederick-037,4.5.B,other,other,absent,,,,,False,,False,,False,,Owner will submit plans for the Adamstown Regional Park within nine (9) months of the Effective Date (or as provided for in the Park MOU) and commence construction of the improvements within ninety (90) days of improvement plan approval.
+frederick,frederick-048,4.5.H,land or buffer,land or buffer,stated,10000000,10000000.0,USD,total,False,,False,,False,,"Owner shall construct and install the perimeter berming and hiker/biker trails described and conceptually shown on Exhibits C-6 and C-7 to this Agreement at a cost to Owner of approximately Ten Million Dollars ($10,000,000)."
+frederick,frederick-049,4.5.H,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Owner shall submit improvement plans for the perimeter landscape and berming within ninety (90) days of the Effective Date and commence construction within ninety (90) days of improvement plan approval.
+frederick,frederick-050,4.5.H,other,other,absent,,,,,False,,False,,False,,"the hiker-biker trail along New Design Road, south of Manor Woods Road, shall be constructed concurrently with the associated lot development in this section of the Property, but in no case less than two (2) years from the Effective Date (subject to any delays by the County in approving the plans)"
+frederick,frederick-051,4.5.H,other,other,absent,,,,,False,,False,,False,,"the hiker-biker trail along New Design Road, north of Manor Woods Road, shall be constructed concurrently with the planned force main improvement construction in this section of the Property"
+frederick,frederick-054,4.6.B,water,water,stated,433,433.0,acres,total,False,,False,,False,,"Owner agrees that the Development Approvals for the Property shall establish a permanent nature reserve and animal habitat along the Tuscarora Stream Valley, as well as the Horsehead Run Community Benefit Area identified on Exhibit C-5, by subjecting approximately 433 acres of the Property to conservation easement(s), as conceptually shown on Exhibit C-5."
+frederick,frederick-059,5.1,other,other,stated,2000000,2000000.0,USD,total,False,,False,,False,,"Owner shall exercise good faith efforts to secure such right-of-way without the assistance of the County, in an amount not to exceed Two Million Dollars ($2,000,000)."
+frederick,frederick-060,5.1.D,other,other,absent,,,,,False,,False,,False,,"an impasse shall be reached when the Owner demonstrates to the County that the right of way or easements cannot be obtained despite the Owner's commercially reasonable good faith efforts to do so, such declaration of impasse to be agreed to and approved by the County, such agreement and approval not to be unreasonably withheld."
+frederick,frederick-074,6.3.A,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"the parties have agreed to cooperate on the design and construction of a public wastewater effluent supply system for use as cooling water to support Phase II and any and all future Phases of the Frederick Digital Campus (the ""Reclaimed Water System"")."
+frederick,frederick-079,6.3.A.1,water,water,absent,,,,,False,,False,,False,,"The Reclaimed Water System will be constructed by the County, as a developer-funded capital improvement project."
+frederick,frederick-080,6.3.A.1,cooling technology,cooling technology; water; jobs,absent,,,,,False,,False,,False,,"The County shall deploy all reasonable commercial efforts to design, permit, and construct the Reclaimed Water System, such that it is fully operational and capable of providing cooling water service to the Property, no later than the date on which Owner completes construction of the replacement Quantum Frederick Sewage Pump Station (QFSPS), as described in Section II.D.1 of the APFO LOU (as the same may be amended)."
+frederick,frederick-086,3.2.B.1,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Setbacks, building size and other development standards for the entire Frederick Digital Campus shall be as approved by the Planning Commission in accordance with the Development Approvals and the Zoning Ordinance, including §1-19-8.402 and 8.403, attached hereto and made a part hereof as Exhibit I"
+frederick,frederick-087,3.2.B.2,cooling technology,cooling technology; water,stated,5.3,5.3,gallons/day,other,False,,False,,False,,The Reclaimed Water System will be constructed to provide service of up to 5.3 million gallons per day for cooling use on the Property.
+frederick,frederick-100,5.1,other,other,absent,,,,,False,,False,,False,,Owner's good faith efforts to acquire such right of way shall be indicated by Owner's:
+frederick,frederick-201,6.3.A.3,water,water,absent,,,,,False,,False,,False,,"The County shall prepare a preliminary design and construction 
+schedule for the Reclaimed Water  System identifying each major milestone in the design, 
+permitting, and construction of the Reclaimed Water  System, together with the estimated 
+reimbursable cost associated with each such milestone for inclusion in the Reclaimed Water MOU."
+frederick,frederick-206,6.3.B.1,cooling technology,cooling technology; water,stated,1.2,1.2,gallons/day,other,False,,False,,False,,"As consideration for the County’s design and 
+construction of the Reclaimed Water System and in reliance on the County’s obligation to make 
+that system operational under Section 6.3.A, Owner shall relinquish to the County 1.2 million 
+gallons per day of that maximum day cooling demand, supplied by the potable water system, upon 
+the Reclaimed Water System becoming fully operational and capable of providing cooling water 
+service to the Property with a total capacity of 5.0 MGD of reclaimed water for cooling purposes 
+and 0.3 MGD of potable water for domestic demand."
+frederick,frederick-207,6.3.B.2,cooling technology,cooling technology; water,cross_ref,,,gallons/day,other,False,,False,,False,,"The parties agree that this relinquishment is a material part of the 
+consideration for the Reclaimed Water System, that it is earned by and conditioned on the 
+County’s performance of its Reclaimed Water System obligations, and that the relinquished 
+allocation reverts to Owner if the County’s failure to make the Reclaimed W ater System 
+operational prevents the Property from receiving cooling water service , or prevents the Property"
+frederick,frederick-208,6.3.B.2,cooling technology,cooling technology; water,cross_ref,,,gallons/day,other,False,,False,,False,,from receiving full agreed upon cooling water capacity  set forth in the APFO LOU .
+frederick,frederick-213,6.4,water,water,stated,15000000,15000000.0,acres,total,False,,False,,False,,"County a cknowledges that Owner is the 
+developer of the Frederick Digital Campus and agrees that the maximum development density of 
+the Frederick Digital Campus, of 15,000,000 square feet of CDI Uses, as well as all allocations of 
+water, sewer and roadway trips described in the APFO LOU (as the same may be amended) are 
+allocated to and usable by and only by Owner."
+frye,frye-002,2.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"The Data Center Expansion may not incorporate or use any Water-
+Based Cooling Systems and no Water-Based Cooling Systems may be added to the operation 
+of the Existing Data Center."
+frye,frye-003,2.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"each existing Water-Based Cooling Systems within the 
+Existing Data Center may only be replaced with Mechanical Cooling Systems that do not rely 
+on evaporative cooling."
+frye,frye-004,2.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,True,frye-007,"all Water-Based Cooling Systems 
+operating at the Existing Data Center must be removed or replaced with Mechanical Cooling 
+Systems before the City will issue a certificate of occupancy for the Data Center Expansion."
+frye,frye-005,2.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"The City will not issue a 
+temporary certificate of occupancy for the Data Center Expansion if the Water-Based Cooling 
+Systems have not been fully removed, regardless of circumstances that may arise that are outside 
+the control of Developer."
+frye,frye-006,2.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,"Upon issuance of 
+the certificate of occupancy for the Data Center Expansion and d uring the remaining Term of 
+this Agreement, Developer may not use any Water-Based Cooling Systems within the Property."
+hermantown,hermantown-009,2.4(b),other,other,absent,,,,,False,,False,,False,,"The Company will comply with the requirements of the Wetlands Conservation Act Chapter 8420 of the Minnesota Administrative Rules, and Chapter 21 of the City's zoning code."
+hermantown,hermantown-011,2.4(b),other,other,absent,,,,,False,,False,,False,,The Company will install permanent wetland markers delineating the wetlands on all lots within the plat.
+hermantown,hermantown-012,2.4(b),water,water,absent,,,,,False,,False,,False,,Neither the Company nor its successors or assigns shall modify or disturb the wetland areas or stormwater management facilities within the Plat without the prior written approval of the City.
+hermantown,hermantown-013,2.4(b),other,other,absent,,,,,False,,False,,False,,Wetlands must be associated with developed parcels and cannot be located on outlots.
+hermantown,hermantown-014,2.4(b),other,other,absent,,,,,False,,False,,False,,The owner of each lot within the Plat shall be responsible for the preservation and maintenance of the wetland areas located on such owner's lot.
+hermantown,hermantown-026,3.2,water,water,stated,50000,50000.0,gallons/day,other,False,,False,,False,,"The Company's water and wastewater utility needs are accurately set forth in Exhibit I, including up to 50,000 gallons per day of potable water, up to 3,000 gallons per minute for fire flow demands, and sewer service for the same for the Project."
+hermantown,hermantown-027,3.2,water,water,absent,,,,,False,,False,,False,,"Subject to the Company building and turning over the necessary Public Improvements to the City, the City will exercise all commercially reasonable efforts to provide the Project's domestic water and wastewater needs as set forth in Exhibit I - Project Utility Requirements and Infrastructure."
+hermantown,hermantown-029,3.3(a),other,other,stated,48,48.0,hours,per_event,False,,False,,False,,"Access shall be between 9 a.m. and 5 p.m., and with at least forty-eight (48) hours' advance written notice to Company, except in an emergency."
+hermantown,hermantown-030,3.3(a),other,other,absent,,,,,False,,False,,False,,"Access will be subject to compliance with Company's sign-in, security, and applicable access control and safety rules and without unreasonably interfering with the activities of Company."
+hermantown,hermantown-031,3.3(a),other,other,absent,,,,,False,,False,,False,,Any representative of the City will check-in with the Company on-site at the security gate and will be accompanied by Company security escorts at all times.
+hermantown,hermantown-032,3.3(a),other,other,absent,,,,,False,,False,,False,,"All such representatives of the City will carry proper identification, will ensure their own safety, will assume the risk of injury, and will not interfere with Project construction or operations."
+hermantown,hermantown-033,3.3(b),energy,energy; land or buffer,absent,,,,,False,,False,,False,,"City will undertake all reasonably practicable efforts to grant to Company or other entities supporting the Project any reasonably necessary temporary construction easements or permanent easements for gas, electrical, landscaping, or other applicable utilities or services to support the Project."
+hermantown,hermantown-036,3.5,other,other,absent,,,,,False,,False,,False,,City will provide public safety services to the Project on par with other similarly-situated properties within the City.
+hermantown,hermantown-037,3.6,water,water,absent,,,,,False,,False,,True,hermantown-238,The Project will comply with the City's stormwater requirements.
+hermantown,hermantown-038,3.6,water,water,absent,,,,,False,,False,,False,,The Company will retain ownership for the Project stormwater system and will be responsible for the ongoing repair and maintenance.
+hermantown,hermantown-039,3.6,water,water,absent,,,,,False,,False,,False,,Stormwater systems must be associated with developed parcels and cannot be located on outlots.
+hermantown,hermantown-040,4.1,water,water,absent,,,,,False,,False,,False,,"The Parties agree to the construction and expansion of the City's water system and sanitary sewer system to meet the needs of the Project, as detailed in Exhibit I - Project Utility Requirements and Infrastructure and of the St. Louis County and the Minnesota Department of Transportation roadways as detailed Exhibit G - Road Improvements."
+hermantown,hermantown-048,4.3,other,other,absent,,,,,False,,False,,False,,"The City will use all reasonable efforts to assist with the development of the Project Utility Requirements and Infrastructure and reasonably cooperate to assist with the development of the Road Improvements for the Project in a manner that (1) meets the agreed upon Project timelines, and (2) meets the Parties' design, specification and performance criteria."
+hermantown,hermantown-049,4.4,other,other,absent,,,,,False,,False,,False,,"Any Public Improvements constructed by the Company will be built in accordance with the approved Infrastructure Plans and Specifications, and all other applicable codes, regulations, laws, and statutes."
+hermantown,hermantown-060,4.9,other,other,absent,,,,,False,,False,,False,,"The Company will construct the Public Improvements in a good and workmanlike manner, consistent with drawings, schedule, plans and cost estimates as reviewed in advance by the City, and each such system must have adequate pressure, capacity and quality necessary to meet the agreed upon specifications."
+hermantown,hermantown-070,4.13,other,other,absent,,,,,False,,False,,False,,All construction work shall be completed strictly in accordance with the approved Infrastructure Plans and Specifications.
+hermantown,hermantown-079,4.17,water,water,absent,,,,,False,,False,,False,,"The Company may seek the implementation of alternative water sources (such as raw water, gray water, etc.) and alternative wastewater services (such as direct discharge) for the Project, provided that any such alternative surface water sources or alternative wastewater services must comply with all Applicable Rules."
+hermantown,hermantown-080,4.17,water,water,absent,,,,,False,,False,,False,,Any alternative water sources will be isolated from the City's water system.
+hermantown,hermantown-115,9.2,other,other,absent,,,,,False,,False,,False,,"The Company will construct the Public Improvements in accordance with the terms of this Agreement, and all Applicable Rules."
+hermantown,hermantown-154,3.1,water,water,absent,,,,,False,,False,,False,,"The Parties intend that the Company will build certain public infrastructure, and the City will accept said public infrastructure to provide the water and sewer utility services for the Project as outlined in Exhibit I"
+hermantown,hermantown-231,Exhibit H (Final Completion) 3.5,other,other,absent,,,,,False,,False,,False,,All wetland work has been completed in accordance with any permits or approvals for such work.
+hermantown,hermantown-233,Exhibit H (Final Completion) 3.7,water,water,absent,,,,,False,,False,,False,,The Company has installed a locating wire or equally effective means of marking the location of each non-conductive water service lines or sewer service lines.
+lancaster,lancaster-001,3.1.1,noise,noise,stated,ambient noise level measured at pre-construction of the Project,,dB (LEQ),per_event,False,,False,,True,lancaster-011; lancaster-017,Each Campus will not transmit any noise that enters any adjacent Residential or PO zoning district or residence existing on the Effective Date hereof exceeding the ambient noise levels at those receiving properties measured at pre-construction of the Project.
+lancaster,lancaster-003,3.1.1,noise,noise,absent,,,,,False,,False,,False,,Each Owners shall design and construct the Campuses to minimize the noise impact on the users of the receiving properties and neighboring residential properties and parks.
+lancaster,lancaster-004,3.1.1,cooling technology,cooling technology; noise,absent,,,,,False,,False,,False,,"In doing so, the Owners shall initially utilize low noise, magnetic levitation-based chiller systems specifically designed for use in urban areas and shall enclose its emergency generators in sound attenuating enclosures."
+lancaster,lancaster-005,3.1.1,other,other,absent,,,,,False,,False,,False,,Testing and routine maintenance of emergency generators shall only occur during daytime hours and not on Sundays or federal holidays.
+lancaster,lancaster-007,3.1.1,noise,noise,absent,,,,,False,,False,,False,,"Provided the post-construction are dominated by background sound sources (for example local traffic) at these locations, supplementary representative locations may be used to determine project-generated noise levels at the respective property lines and/or locations."
+lancaster,lancaster-013,3.1.1,noise,noise,absent,,,,,False,,False,,False,,"If significant insect or high frequency noise is measured during the ambient measurements, the A-weighted noise compensated (LANS) noise metric will be used in place of the LEQ for establishing the existing ambient."
+lancaster,lancaster-019,3.2,energy,energy,absent,,,,,False,,False,,False,,The Lancaster AI Hub shall comply with all federal and state laws with respect to air emissions.
+lancaster,lancaster-021,3.2,energy,energy,absent,,,,,False,,False,,False,,"Further, all backup generators used shall contain and/or utilize selective catalytic reduction systems or other systems approved by the City and the state to capture appropriate air emissions."
+lancaster,lancaster-022,3.2,other,other,absent,,,,,False,,False,,False,,"Such systems will be equipped with pre-heat systems, ensuring that they are fully functional during routine testing and maintenance of the emergency generators."
+lancaster,lancaster-024,3.3.1,energy,energy,stated,100,100.0,percent,per_building,True,lancaster-026; lancaster-028,True,lancaster-026; lancaster-028,True,lancaster-025; lancaster-084; lancaster-085,Electricity used for all DC Buildings of the Lancaster AI Hub shall be entirely Derived from Clean Energy Sources.
+lancaster,lancaster-035,3.3.6,other,other,absent,,,,,False,,False,,False,,"In the event that a DC Building’s Owner fails to comply either Sections 3.3.2, 3.3.3 or 3.3.4 above, such DC Building Owner shall comply with Section 3.3.1 throughout the Term or be subject to the provisions set forth in Article 9 -- Enforcement of this Agreement."
+lancaster,lancaster-036,3.3.6,energy,energy,stated,1,1.0,years,per_building,False,,False,,False,,"Notwithstanding anything to the contrary contained in this Agreement, following receipt of a temporary certificate of occupancy from the City for a DC Building, but prior to the receipt of a permanent certificate of occupancy from the City the commencement of data center operations at that DC Building, the Owner shall either (i) comply with either Section 3.3.2, 3.3.3 or 3.3.4 above, or (ii) produce evidence in the form of an affidavit and/or a certification from the data center tenant(s) that a contract (or contracts) exist(s) for the provision of electricity in compliance with Section 3.3.1 above for at least the initial year of operation of the DC Building."
+lancaster,lancaster-037,3.4,water,water,stated,20000,20000.0,gallons/day,per_building,False,,False,,False,,"The Owners covenant and agree that their use of municipal water shall not exceed twenty thousand (20,000) gallons per day at either of the Campuses."
+lancaster,lancaster-038,3.5,water,water,cross_ref,,,,per_building,False,,False,,False,,The Owners shall design and construct the Campuses to limit wastewater to the capacity permitted under the capacity determination letter for each Property issued by the relevant sewer authority.
+lancaster,lancaster-039,4.1.1,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Landscaping and trees shall be provided on each Campus by the Owners to enhance and be consistent with the Campuses and their natural and built surroundings and shall further serve to provide buffering and screening as set forth further in this Agreement.
+lancaster,lancaster-040,4.1.2,land or buffer,land or buffer,stated,100,100.0,feet,other,False,,False,,False,,"For each Campus, the Owners shall provide to City a holistic landscape plan (the “Landscape Plan”) prepared by a professional landscape architect, satisfactory to the City, for the entire Campus along with the landscaping, tree planting and other natural buffers that will be utilized to create a minimum one hundred (100) foot wide buffer yard along the entire length of any abutting public street frontage and along any property lines which abuts property used for residential or community park purposes or is zoned residential or for park purposes (as of the Effective Date) and to cover a minimum fifty (50) foot wide buffer yard along any property line adjacent to any other use."
+lancaster,lancaster-041,4.1.2,other,other,absent,,,,,False,,False,,False,,The plan required by this Section 4.1 must account for any essential public utilities.
+lancaster,lancaster-042,4.1.3,land or buffer,land or buffer,absent,,,,,False,,False,,False,,No utilities other than essential utilities should cross the buffer and if they do cross any buffers they shall be by a minimum traversal distance and then only if every precaution is used to replace any lost visual screen with a screened wall or comparable feature.
+lancaster,lancaster-043,4.1.3,land or buffer,land or buffer,absent,,,,,False,,False,,False,,The landscaping and buffer area shall be composed of a combination of landscaping and screen techniques using vegetation where possible.
+lancaster,lancaster-044,4.1.4,land or buffer,land or buffer,stated,3:1,,ratio,other,False,,False,,False,,"If earthen berms are utilized and are planted onto exterior slopes, they shall be of a grade no steeper than 3:1."
+lancaster,lancaster-045,4.1.4,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"The landscape plan by this Section 4.1 shall ensure adequate irrigation and soil for the health of the trees, shrubs and other groundcovers and shall include a maintenance plan adequate to maintain the health and appearance of all landscaping elements."
+lancaster,lancaster-046,4.2.1,cooling technology,cooling technology; energy; noise; land or buffer,absent,,,,,False,,False,,False,,"Buffering and screening shall be provided to reduce the noise output of any facilities and equipment necessary for cooling, ventilating or operating the facilities, including, but not limited to power generators, accessory electrical substations, or other power supply equipment."
+lancaster,lancaster-047,4.2.2,other,other,absent,,,,,False,,False,,False,,Any ground-mounted facilities and equipment shall be fully enclosed if technically and reasonably feasible.
+lancaster,lancaster-048,4.2.3,noise,noise; land or buffer,absent,,,,,False,,False,,False,,"If a full enclosure is deemed technically or reasonably infeasible by the City, the equipment must be screened by a visually solid barrier such as a wall, fence, building and/or natural materials that absorb noise and protect neighboring properties from noise pollution."
+lancaster,lancaster-049,4.2.3,other,other,absent,,,,,False,,False,,False,,"Equipment on the rooftop of facilities shall be screened by a parapet wall, equipment penthouse or visually solid screen on all four sides."
+lancaster,lancaster-050,4.2.4,other,other,stated,height of the equipment,,feet,other,False,,False,,False,,Rooftop equipment that is visible above the parapet wall shall be set back from the exterior or parapet wall a distance of no less than the height of such equipment.
+lancaster,lancaster-051,4.3.1,other,other,absent,,,,,False,,False,,False,,"The Owners shall design, construct and operate the Lancaster AI Hub with lighting designed in accordance with the five core principles of the International Sky Association; namely: (i) all light should have a clear purpose with consideration for how the use of light will impact the area, including wildlife and their habitats; (ii) light should be directed so it falls only where it is needed using shielding and careful aiming to target the direction of the light beam so that it points downward and does not spill beyond where it is needed; (iii) light should be no brighter than necessary using the lowest light level required and being mindful of surface conditions, as some surfaces may reflect more light into the night sky than intended; (iv) use light only when it is needed with controls such as timers or motion detectors to ensure that light is available when it is needed, dimmed when possible, and turned off when not needed; and (v) use warmer-color lights where possible limiting the amount of shorter wavelength (blue-violet) light to the least amount needed."
+lancaster,lancaster-056,4.5.1,cooling technology,cooling technology; noise,absent,,,,,False,,False,,False,,"The Owners shall utilize low noise or magnetic levitation/based chiller systems specially designed for use in urban areas for building, heating and cooling."
+lancaster,lancaster-057,4.5.1,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,Those chillers will be part of a closed-loop cooling system which will be used to the maximum extent possible and operated with minimal use of municipal water and no added chemicals.
+lancaster,lancaster-058,4.5.2,noise,noise,absent,,,,,False,,False,,False,,"Emergency generators will be enclosed in sound attenuating enclosures and will only run at short intervals for monthly testing and maintenance, with testing to occur during daylight hours only."
+lancaster,lancaster-059,4.6.1,water,water; land or buffer,absent,,,,,False,,False,,False,,The Owners will reasonably maximize rainwater and gray water capture for use in its landscape irrigation.
+lancaster,lancaster-060,4.6.2,water,water; land or buffer,absent,,,,,False,,False,,False,,"The Owners shall also integrate native plants, as shown in its Landscape Plan, into its stormwater management and streetscape improvements and will assure that adequate storm drainage is provided to prevent runoff from the properties to surrounding streets."
+lancaster,lancaster-061,4.6.3,land or buffer,land or buffer; jobs,absent,,,,,False,,False,,False,,"Following construction, the Owners and their employees and contractors shall restore all areas, pavements, curbs, driveways, sidewalks, draining and erosion control structures and measures, vegetation, landscaping and other disturbed features."
+lancaster,lancaster-062,4.6.4,other,other,absent,,,,,False,,False,,False,,"Where feasible, the Owners will design, construct and operate the Lancaster AI Hub in such a manner as to maximize climate resiliency and healthy building features."
+lancaster,lancaster-063,4.7,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Fences shall be constructed of good quality and visually appealing materials such as ornamental steel (for publicly facing areas) or other durable security grade materials, including non-climbable security fences."
+lancaster,lancaster-064,4.7,other,other,absent,,,,,False,,False,,False,,"Except as required by Law, features such as barbed wire and razor wire will not be utilized and are prohibited."
+lancaster,lancaster-065,4.7,land or buffer,land or buffer,absent,,,,,False,,False,,False,,All fencing shall be in compliance with Law.
+lancaster,lancaster-068,5.1.2,other,other,stated,0,0.0,USD,per_event,False,,False,,False,,"The Owners will provide training on an ongoing basis to all identified applicable first responders on facility-specific emergency response protocols, needs and processes, with such training provided at no cost to the City or those first responders."
+lancaster,lancaster-074,5.3,other,other,absent,,,,,False,,False,,False,,"In the event that a DC Building is decommissioned, all tenant installed data center equipment shall be promptly removed from the Property (unless otherwise repurposed in the Project) and such DC Building shall be put out of service in full compliance with Law."
+loudoun_crossmill,loudoun_crossmill-010,II.A.i,other,other,stated,556746,556746.0,sqft,total,False,,False,,False,,"Development of the Property shall be limited to the following conditions: 
+ 
+i. Data Center Uses up to 556,746 square feet of gross floor area, as identified on Sheets 03 and 03A of the CDP; or"
+loudoun_crossmill,loudoun_crossmill-011,II.A.ii,other,other,stated,416000,416000.0,sqft,total,False,,False,,False,,"Warehousing/Distribution Facility Uses up to 416,000 square feet of gross floor area, as identified on Sheets 04, 04A, and 04B of the CDP; or"
+loudoun_crossmill,loudoun_crossmill-012,II.A.iii,other,other,stated,218000,218000.0,sqft,total,False,,False,,False,,"Flex Industrial Uses up to 218,000 square feet of gross floor area, as identified on Sheets 05 and 05A of the CDP."
+loudoun_crossmill,loudoun_crossmill-015,II.C,other,other,cross_ref,,,trips,total,False,,False,,False,,"The trips generated by the uses identified in Proffer II.A. shall be limited to the total number of trips generated by an evaluation based on the following ITE Codes from the ITE Trip Generation Manual, 11th Edition: Data Center Uses per ITE Code 160 ; Warehousing/Distribution Fa cility Uses per ITE Codes 150, 154, or 155, as applicable; and Flex Industrial Uses per ITE Code 130."
+loudoun_crossmill,loudoun_crossmill-017,III.A.a.i,other,other,stated,2,2.0,count,per_building,False,,False,,False,,"Unless otherwise specified in this Proffer III.A, each Principal Building Façade shall incorporate the following design elements: 
+ 
+i. A minimum of two distinct exterior surface material patterns, which may be accomplished through us ing changes in text ures and/or indentations or etching of the pre-cast concrete panels or other materials listed in Proffer III.A.c."
+loudoun_crossmill,loudoun_crossmill-018,III.A.a.ii,other,other,stated,4,4.0,feet,per_building,False,,False,,False,,"A minimum of one step -back or recessed plane of at least four feet  in depth.  If a recessed plane is implemented, it shall  extend from the ground level to the top of the building. The step-back or recessed plane shall extend horizontally across the Principal Building Façade at a minimum of 25% of the Principal Building Façade."
+loudoun_crossmill,loudoun_crossmill-019,III.A.a.iii,other,other,stated,2,2.0,feet,per_building,False,,False,,False,,"A variation of a minimum of two feet  in the par apet or wall height of the building. The varied parapet or wall height shall extend horizontally =====PAGE 10===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 4 of 21 
+ 
+ 
+across the Principal Building Façade a minimum of 25% of the Principal Building Façade."
+loudoun_crossmill,loudoun_crossmill-020,III.A.a.iv,other,other,absent,,,,,False,,False,,False,,"A Principal Building Facade on each building developed on the Property shall be consistent with each other in terms of design, materials, details, and treatment when a building has more than one Principal Building Façade."
+loudoun_crossmill,loudoun_crossmill-021,III.A.b,other,other,absent,,,,,False,,False,,False,,"The primary entrance of each building shall be located on a Principal Building Façade and  shall be highlighted with an entry feature such as an awning, roof feature, trellis, or other decorative elements to differentiate the primary entrance from the other portions of the design. Such  primary building entrance shall also include the following features:"
+loudoun_crossmill,loudoun_crossmill-022,III.A.b.i,other,other,stated,2,2.0,count,per_building,False,,False,,False,,"i. Contrast with the surrounding building plane  by providing a minimum of two of the following features: tinted glass, painted doors or recessed features that shall create a shaded effect."
+loudoun_crossmill,loudoun_crossmill-023,III.A.b.ii,other,other,absent,,,,,False,,False,,False,,"A frame feature around the doorways using different materials, or material textures from those utilized on the Principal Building Façade."
+loudoun_crossmill,loudoun_crossmill-024,III.A.c,other,other,stated,2,2.0,count,per_building,False,,False,,False,,"Exterior materials and colors shall be of a high quality and show a minimum of two color compositions and/or tones. Building materials for each building on the Property shall be compatible with each other. Exterior building materials shall be factory finished, stained, painted, integrally colored, or otherwise suitably treated."
+loudoun_crossmill,loudoun_crossmill-025,III.A.c,other,other,absent,,,,,False,,False,,False,,Exterior build ing materials shall not include highly reflective materials (such as bright aluminum or bright reflective metal) or glossy materials.
+loudoun_crossmill,loudoun_crossmill-027,III.A.d.i,other,other,stated,30,30.0,percent,per_building,False,,False,,False,,"Each Principal Building Façade shall include fenestration as follows: 
+ 
+i. Fenestration must comprise at least 30% of the total surface coverage area of the Principal Building Façade and located in separate, individual placement or clustered bays. Each placement or bay may count toward no more than 7.5% of the total surface coverage area."
+loudoun_crossmill,loudoun_crossmill-028,III.A.d.ii,other,other,absent,,,,,False,,False,,False,,The placement pattern of individual or clustered bays of fenestration must be distributed horizontally and vertically across the Principal Building Façade.
+loudoun_crossmill,loudoun_crossmill-031,III.B.a,other,other,stated,210,210.0,feet,other,False,,False,,False,,"To avoid large , blank, unarticulated walls, any Principal Building Facade shall feature architectural treatments. The horizontal plane of any Principal Building Façade shall include one or more of the following elements: building step backs, projections, or recesses to create shadow lines and variations in the façade at least every 210 linear feet."
+loudoun_crossmill,loudoun_crossmill-032,III.B.b,other,other,stated,15,15.0,feet,other,False,,False,,False,,"For each building, the Principal Building Façade shall be designed to appear as the façade of a multi-story office building. Each Principal Building Façade will incorporate fenestration to create the appearance of one building story for every 15 feet in building height (excluding parapet walls). When a building has more than one Principal Building Façade, each Principal Building Facade shall be consistent in terms of design, materials, details, and treatment."
+loudoun_crossmill,loudoun_crossmill-033,III.B.c,other,other,absent,,,,,False,,False,,False,,"Primary building entrances shall be easily recognizable and appropriately scaled when viewed from off -site. The entran ces shall either project or recess from the building plane, and/or be differentiated from the remainder of the primary façade by a change in building material, fenestration arrangement, curtain walls, or other architectural treatment."
+loudoun_crossmill,loudoun_crossmill-034,III.B.c,other,other,absent,,,,,False,,False,,False,,Entrance(s) located on a Principal Building Façade must not directly abut paved p arking areas.
+loudoun_crossmill,loudoun_crossmill-035,III.B.c,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Hardscaping or landscaping treatments shall be utilized to separate parking areas leading to the primary entrance of a building.
+loudoun_crossmill,loudoun_crossmill-036,III.C.a,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"all mechanical equipment, with the exception of data center generators which are referenced separately in Proffer III.C.b., shall be screened on all four sides by an opaque fence, screen wall or panel, parapet wall, or other screening compatible with those materials used in the exterior construction of the building . The effectiveness of this screening shall be evaluated when viewing the Property from the existing grade of adjacent public roads and the existing grade of adjacent properties."
+loudoun_crossmill,loudoun_crossmill-037,III.C.a,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"The use of chain link fencing for the purpose of mechanical equipment screening shall be prohibited.  Screening of ground level and roof top mechanical equipment shall be shown on each site plan, bonded for installation prior to the approval of said site plan, and installed prior to the issuance of the certificate of occupancy for the building."
+loudoun_crossmill,loudoun_crossmill-038,III.C.b,energy,energy,absent,,,,,False,,False,,True,loudoun_crossmill-041,"In accordance with the Environmental Protection Agency (“EPA”) standards, all data center generators shall be Tier 4 generators, or Tier 2 generators with selective catalytic reduction systems, or generators with equivalent or lower emission rates"
+loudoun_crossmill,loudoun_crossmill-039,III.C.b,other,other,absent,,,,,False,,False,,False,,"located at the ground level, or possibly stacked on top of each other, but shall be prohibited from being located on the roof of the building."
+loudoun_crossmill,loudoun_crossmill-040,III.C.b,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"All data center generators shall be screened by an opaque screening treatment that shall be installed with materials consistent with the =====PAGE 13===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 7 of 21 
+ 
+ 
+building design standards in Proffer III.A. above."
+loudoun_crossmill,loudoun_crossmill-042,III.C.c,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Screening for data center generators shall be shown on each  data center site plan, bonded for installation prior to the approval of said data center site plan, and installed prior to the issuance of the certificate of occupancy for the data center building."
+loudoun_crossmill,loudoun_crossmill-043,III.C.d,other,other,absent,,,,,False,,False,,False,,"ground level and roof top mechanical equipment  and generators  located in a manner that has no adverse impact on adjacent roads and adjacent properties, as determined by the Zoning Administrator prior to installation of the mechanical equipment, shall not be required to be screened."
+loudoun_crossmill,loudoun_crossmill-044,III.D,land or buffer,land or buffer,stated,20,20.0,feet,total,False,,False,,False,,"In lieu of the required 15 -foot-wide Type 2 Road Corridor Buffer along Sycolin Road, the Owner shall install a 20-foot-wide Type 3 Road Corridor Buffer (the “Enhanced Sycolin Road Buffer”) along the Sycolin Road frontage of the Property as shown on Sheets 03, 04, 04A, and 05 of the CDP as “ 20’ TYPE 3 ROAD CORRIDOR BUFFER”. The Enhanced Sycolin Road Buffer shall be shown on the first site plan for the Property, bonded for installation prior to the approval of said site plan, and installed prior to the issuance of the first certificate of occupancy for the Property."
+loudoun_crossmill,loudoun_crossmill-045,III.E,water,water; noise,stated,55,55.0,dB,per_event,False,,False,,True,loudoun_crossmill-047; loudoun_crossmill-048,"The maximum allowable sound emitted from a data center and its associated mechanical equipment on the Property, as measured at the lot line of any contiguous lot that permits a single-family dwelling as a principal use, shall be 55 dB(A)."
+loudoun_crossmill,loudoun_crossmill-051,III.E.c.i,noise,noise,absent,,,,,False,,False,,True,loudoun_crossmill-049,"The applicable mitigation measures shall be designed in compliance w ith all mitigation measures identified by the Pre -Construction Noise Study, shown on the first site plan for the Property, bonded prior to approval of said site plan, and installed prior to the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-054,III.E.c.ii,other,other,stated,60,60.0,days,per_event,False,,False,,True,loudoun_crossmill-052,"Said mitigation measures shall be installed within 60 days thereafter and the Owner shall inform the Zoning Administrator in writing that said mitigation measures have =====PAGE 15===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 9 of 21 
+ 
+ 
+been installed."
+loudoun_crossmill,loudoun_crossmill-062,IV.C,other,other,absent,,,,,False,,False,,False,,"Ultimate access to the Property shall be as depicted on Sheets 03, 04, 04A, and 05 of the CDP as “SITE ACCESS”. In addition to the Sycolin Road Entrance Improvements described in Proffer IV.B., the Owner shall, at no public cost,  and only once the ultimate access referenced above is available, close the Property’s  existing entrances on to Sycolin Road, including removal of curb cuts and driveway stubs, and reconstruct the roadway, as necessary, in accordance with  appropriate VDOT standard s. Such improvements located within the right -of-way shall be made subject to VDOT approval and to VDOT  standards. The removal of the driveway stubs and associated improvements shall be shown on the same site plan or CPAP as the Sycolin Road Improvements described in Proffer IV.B, bonded prior to approval of said site plan or CPAP, and completed prior to issuance of the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-067,V.A.a,cooling technology,cooling technology; water,absent,,,,,False,,False,,True,loudoun_crossmill-066,"Low Water Usage or Liquid Cooling Systems, defined as use of an air-cooled/adiabatic chiller plant and/or liquid to chip (or liquid to liquid) closed loop cooling system to reduce cooling water usage."
+loudoun_crossmill,loudoun_crossmill-068,V.A.b,water,water,stated,0.5,0.5,gpm,other,False,,False,,True,loudoun_crossmill-066,"Low Flow Plumbing Fixtures, defined as use of low -flow or ultra-low-flow plumbing fixtures, limited to no more than 0.5 gallons per minute (“gpm”) for faucets, 1.28 gallons per flush (“gpf”) for water closets, 0.5 gpf for urinals for all restrooms."
+loudoun_crossmill,loudoun_crossmill-069,V.A.c,other,other,absent,,,,,False,,False,,True,loudoun_crossmill-066,LED light fixtures including advanced zoned lighting controls with occupancy sensors.
+loudoun_crossmill,loudoun_crossmill-070,V.A.d,other,other,absent,,,,,False,,False,,True,loudoun_crossmill-066,"Building Management System, consisting of a computer system that monitors and controls the building's physical environment, including temperature, humidity levels, and air quality sensors."
+loudoun_crossmill,loudoun_crossmill-071,V.A.e,energy,energy,stated,2,2.0,count,per_building,False,,False,,True,loudoun_crossmill-066,"A minimum of two  strategies developed for Leadership in Energy and Environmental Design (LEED) by the US Green Building Council, or equivalent environmental strateg ies, proposed by the Owner and deemed acceptable by the Zoning Administrator."
+loudoun_crossmill,loudoun_crossmill-072,V.A.f,energy,energy,stated,300,300.0,MW,per_MW,False,,False,,True,loudoun_crossmill-073,"Power usage on the Property shall be restricted to no more than 300 megawatts (“Full Power”) during times of peak grid usage, as determined by the local distribution company or transmission provider, whichever is applicable, for a period of five years beginning on the date of the approval of this ZMAP-2023-0002."
+loudoun_crossmill,loudoun_crossmill-075,V.B,water,water,stated,4,4.0,count,total,False,,False,,False,,The Owner shall provide a minimum of four Low-Impact Development ( “LID”) Best Management Practices (BMP) to treat stormwater as specified in the BMP Clearinghouse t o treat stormwater from the Property.
+loudoun_crossmill,loudoun_crossmill-076,V.B,other,other,stated,2,2.0,count,total,False,,False,,False,,"A minimum of two volume reducing BMP devices, such as rain gardens, will be utilized, and the Owner shall not use more than two of the same LID/BMP devices."
+loudoun_crossmill,loudoun_crossmill-077,V.B,water,water,stated,80,80.0,percent,total,False,,False,,False,,"said LID mea sures, together with other qualifying stormwater management facilities on the Property that fully comply with the VA Stormwater Management regulations, shall meet the following criteria: A) achieves a minimum of eighty  percent (80%) of the total phosphoru s nutrient reductions on -site before pursuing the use of offsite compliance options;"
+loudoun_crossmill,loudoun_crossmill-078,V.B,water,water; energy,stated,0.8,0.8,factor,other,False,,False,,False,,"B) achieves reasonable stormwater quantity measured as the maximum peak flow rate from the post-development one-year 24-hour storm calculated in accordance with the Energy Balance Methodology per the latest VA Stormwater Management regulations, adjusted with an Improvement Factor of 0.8. The location of the LID practices shall be shown on the first site plan or CPAP; bonded with said site plan or CPAP; and installed prior to the issuance of the first certificate of occupancy for the Property."
+loudoun_crossmill,loudoun_crossmill-080,V.C,water,water,absent,,,,,False,,False,,False,,"All man -made stormwater outfalls constructed during development of the Property shall be designed using principles of Regenerative Stormwater Conveyance (P-CNV-04) as described in the Virginia  Stormwater Management Handbook, Natural Channel Design, or a combination of these and other strategies as approved by DBD.  The location of the stormwater outfalls shall be shown on the first site plan or CPAP, whichever is first, for the Property."
+loudoun_crossmill,loudoun_crossmill-081,V.C,water,water,absent,,,,,False,,False,,False,,Under no circumstances shall any use on the Property discharge stormwater directly into the Sycolin Creek without passing through an upstream facility such as naturalized channels or such other facilities as approved by DBD.
+loudoun_crossmill,loudoun_crossmill-082,V.D,land or buffer,land or buffer,stated,100,100.0,percent,total,False,,False,,False,,"the Owner shall use one hundred  percent (100%) Virginia native species, with emphasis on Northern Virginia native species and pollinator plants, including, but not limited to, oaks,  dogwoods, redbud s, American hollies, Red maple, and American sycamore, or other drought tolerant, regionally appropriate trees in =====PAGE 19===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 13 of 21 
+ 
+ 
+accordance with the Loudoun County Facility Standards Manual (“ FSM”) throughout the Property , for all landscaping throughout the Property ."
+loudoun_crossmill,loudoun_crossmill-083,V.D,other,other,absent,,,,,False,,False,,False,,"The Owner reserves the right, in consultation with and approval by the County Urban Forester, to modify as part of site plan or CPAP approval, the exact species to be used in order to meet FSM requirements, or if some plant materials are not available, or not available in the quantities required for the project, or have been deemed by the County Urban Forester to no longer be appropriate."
+loudoun_crossmill,loudoun_crossmill-084,V.D,land or buffer,land or buffer,stated,4,4.0,count,other,False,,False,,False,,"Pollinator plants shall consist of any combination of shrubs, perennials, and/or ornamental grasses  that will provide necta r and/or pollen during all four flowering periods (spring, early summer, late summer, and fall ). Local Virginia ecotypes shall be selected where feasible. The native species to be included in the landscaping  shall be shown on first site plan or CPAP on the Property, bonded prior to approval of said site plan  or CPAP, and installed prior to the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-085,V.E,water,water,absent,,,,,False,,False,,False,,"the Owner shall preserve healthy trees provided, however, that trees may be removed to the extent necessary for the construction of trails, passive recreational amenities, and stormwater management facilities that are required pursuant to the Proffers and/ or shown on the approved site plans or CPAPs as lying within such TCA and for the construction of utilities necessary for the development of the Property."
+loudoun_crossmill,loudoun_crossmill-086,V.E,other,other,stated,80,80.0,percent,total,False,,False,,False,,"a minimum of eighty percent of the canopy within the cumulativ e TCA depicted on the CDP shall be preserved, exclusive of stands of Virginia Pine over 25 years in age."
+loudoun_crossmill,loudoun_crossmill-087,V.E,other,other,absent,,,,,False,,False,,False,,"In the event that the eighty percent canopy threshold cannot be achieved within the designated TCA, such lost canopy shall be recaptured elsewhere on -site in locations to be designated at the discretion of the Owner in consultation with the County Urban Forester."
+loudoun_crossmill,loudoun_crossmill-089,V.E,land or buffer,land or buffer,stated,2,2.0,trees,other,False,,False,,False,,"then, prior to bond release on any section of the Property containing or immediately adjacent to such TCA, the Owner shall remove such tree and replace each such tree with two 1 -inch caliper native, non -invasive deciduous trees. The species of such replacement trees shall be determined by the Owner’s certified arborist or landscape architect in consultation with the County Urban Forester or Zoning Administrator. The placement of the replacement trees shall be proximate to the area of each such damaged tree so removed, or in another area as requested by the County."
+loudoun_crossmill,loudoun_crossmill-091,V.E,other,other,absent,,,,,False,,False,,False,,"Such deed shall include a provision that prohibits removal of trees within such Tree Conservation Easement as shown on the record plan, site plan, or CPAP  after construction has been completed by the Owner without specific permission of the County except as necessary to accommodate Forest Management Techniques, performed by or recommended by a professional forester or certified arborist, to protect or enhance the viability of the canopy. Such Management Techniques may include, without limitation, such actions as pruning and the removal of vines, invasive species, trees uprooted or damaged by extreme weather conditions, and trees or limbs that are diseased, insect-infested, dead, or are considered a hazard to life or property.  The record plat, site plan, or CPAP  for each portion of the Property  containing a TCA shall contain a note stating that the removal of trees within a Tree Conservation Easement is prohibited except in accordance with the Deed of Easement for the TCA."
+loudoun_crossmill,loudoun_crossmill-092,V.E,other,other,stated,3,3.0,count,per_year,False,,False,,True,loudoun_crossmill-093; loudoun_crossmill-094,"The Owner shall perform invasive species control within the TCA  with a minimum of three treatments (one per year for three consecutive years), with the first treatment occurring prior to the issuance of the first certificate of occupancy for the Property. These treatments shall first focus on invasive vines, such as Japanese honeysuckle, then other invasive species using mechanical, chemical or a combination of techniques within the context of an Integrated Pest Management Strategy ensuring labels are followed when and if herbicides are applied."
+loudoun_crossmill,loudoun_crossmill-096,V.F,other,other,stated,1.5,1.5,multiplier,other,False,,False,,True,loudoun_crossmill-095,"the Critical Root Zone (“CRZ”) for these specimen trees shall be increased to one and half times the total diameter of the trees at breast height. A t ree preservation plan shall be provided to the County for review and approval prior to the approval of the first site plan or CPAP, whichever is first for the Property."
+loudoun_crossmill,loudoun_crossmill-097,V.F,land or buffer,land or buffer; jobs,absent,,,,,False,,False,,True,loudoun_crossmill-095,"Such tree preservation plan shall identify the tree protection measures that shall be employed to protect the Specimen Trees during construction activities, which measures shall include, without limitation, providing for (i) placing of fencing outside the CRZ of such Specimen Trees if near the limits of disturbance (“LOD”), (ii) avoiding con struction activities within such CRZ to the greatest extent possible, and (iii) requiring that construction plans for all permitted =====PAGE 21===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 15 of 21 
+ 
+ 
+improvements on the Property shall clearly define the limits of the CRZ and that the limits of the CRZ shall be clearly marked in the field."
+loudoun_crossmill,loudoun_crossmill-099,V.F,other,other,absent,,,,,False,,False,,True,loudoun_crossmill-095,any utility line that must be located within the CRZ of the Specimen Trees shall be installed using a boring technique supervised by a Certified Arborist.
+loudoun_crossmill,loudoun_crossmill-100,V.F,other,other,stated,4,4.0,trees,other,False,,False,,True,loudoun_crossmill-095,"In the event any one of the Specimen Trees are damaged during construction and in the opinion of a Certified Arborist and/or the County Urban Forester cannot be saved, the Owner shall replace the damaged Specimen Tree with four one-inch caliper native non -invasive deciduous trees. The placement of the replacement trees shall be proximate to the area of the damaged Specimen Tree so removed, or in another area as requested by the County Urban Forester or Zoning Administrator."
+loudoun_crossmill,loudoun_crossmill-101,V.G,water,water,absent,,,,,False,,False,,False,,"Any existing wells and septic systems located on the Property shall be abandoned prior to the approval of the first site plan or CPAP, whichever is first,  on the Property in accordance with Loudoun County Health Department standards and requirements then in effect."
+loudoun_crossmill,loudoun_crossmill-102,V.H,water,water; land or buffer,absent,,,,,False,,False,,False,,"only “Permitted Uses in the RSCR” such a s, but not limited to, trails (including infrastructure  associated with trails), utilities, stormwater management facilities, and as further identified in the Loudoun County 2019 General Plan, Chapter 3, RSCR Policy 2, Strategy 2.2.  shall be permitted (the “Permitted Uses”).  To the extent the elevations and/or boundaries of the floodplain on the Property, as identified on the current Floodplain Map of Loudoun County, are altered, relocated and/or updated as a result of a floodplain study or alteration approved in accordance with the Zoning Ordinance and Chapters 5 and 8 of the FSM, the RSCR Management Buffer shall apply to the relocated floodplain boundary."
+loudoun_crossmill,loudoun_crossmill-104,V.H,other,other,absent,,,,,False,,False,,False,,"The approved reforestation plan shall be implemented  in accordance with the reforestation standards of the FSM, including the maintenance and restocking provisions, prior to the issuance of the first certificate of occupancy for any area of the Property subject to an approved site plan or CPAP that shows encroachment into the RSCR."
+loudoun_crossmill,loudoun_crossmill-110,V.J,other,other,absent,,,,,False,,False,,False,,"Such interpretive markers shall be visible to the public and shall include, but not be limited to, the historic attributes of the Property and/or surrounding area, Architectural Resources 053 -5217 and 053 -6298, and the historic Lower Sycolin community. The  Owner shall  make the contribution to the County prior to the issuance of the first zoning permit on the Property."
+loudoun_crossmill,loudoun_crossmill-114,V.K,other,other,stated,0.25,0.25,miles,per_event,False,,False,,True,loudoun_crossmill-111; loudoun_crossmill-115,Any wood turtles encountered and found in jeopardy during the development or construction of the project shall be relocated within the same stream no further than a 1/4 mile up or downstream from the project site.
+loudoun_crossmill,loudoun_crossmill-116,V.L,other,other,stated,5,5.0,poles,per_building,False,,False,,False,,"The Owner shall install a solar tree and at least five solar/wind light pole(s) (the “Solar Facilities”) per building on the Property. The exact number and location of the Solar Facilities shall be shown on =====PAGE 23===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 17 of 21 
+ 
+ 
+the first site plan for the Property, bonded with said site plan, and installed prior to the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-118,V.M,other,other,absent,,,,,False,,False,,True,loudoun_crossmill-117; loudoun_crossmill-120,"The approved reforestation plan shall be implemented in accordance with the reforestation standards of the FSM, including the maintenance and restocking provisions, concurrently with the development of e ach of the said site plans or CPAP prior to issuance of the first certificate of occupancy for the Property."
+loudoun_crossmill,loudoun_crossmill-119,V.M,other,other,stated,1,1.0,years,per_event,False,,False,,False,,"In the event that the targeted stocking is not achieved, the Owner shall, in consultation with the County Urban Forester or Zoning Administrator, p rovide a one-time supplemental planting within one (1) year to achieve the full, initial stocking."
+loudoun_crossmill,loudoun_crossmill-125,V.O,other,other,stated,2,2.0,count,per_building,False,,False,,False,,"The Owner shall provide on t he Property, in locations chosen by the Owner, a minimum of two Level 3 EV charging =====PAGE 24===== 
+LEGI-2023-0064, ZMAP-2023-0002 
+Cross Mill Center 
+Proffer Statement 
+Page 18 of 21 
+ 
+ 
+stations per building. Such charging stations shall be fully wired and functional.  A fee associated with providing the EV charging service may be applicable. The EV charging stations shall be shown on, and bonded prior to approval of,  the first site plan for the Property. The two charging stations for each building shall be installed and available for use prior to the issuance of the certificate of occupancy  for the applicable building on the Property."
+loudoun_crossmill,loudoun_crossmill-126,V.O,other,other,absent,,,,,False,,False,,False,,A fee associated with providing the EV charging service may be applicable.
+loudoun_crossmill,loudoun_crossmill-127,VI.A,other,other,stated,1,1.0,racks,per_building,False,,False,,False,,"The Owner shall provide a minimum of one inverted U-style bicycle racks per building on the Property, which shall each accommodate a maximum of two bicycles. Each bicycle rack shall be located within fifty (50) feet of a building’s primary entrance. The bicycle rack s shall be shown on each site plan associated with a building on the Proper ty, bonded with said site plan, and installed and available for use prior to the issuance of the  first certificate of occupancy  for the associated building."
+loudoun_crossmill,loudoun_crossmill-128,VI.B,jobs,jobs,stated,5,5.0,feet,other,False,,False,,False,,The Owner shall construct a network of pedestrian asphalt trails and concrete sidewalks throughout the Property that shall provide internal pathways along building frontages and to parking areas and  amenities located within the Property for the use of cu stomers and employees (the “Internal Pathways”). Internal Pathways shall be a minimum of five  (5) feet in width  and constructed in accordance with the FSM.
+loudoun_crossmill,loudoun_crossmill-129,VI.B,other,other,absent,,,,,False,,False,,False,,"In the event that the  development of the Property does not include secured access to the Property, these Internal Pathways shall be located to connect to the Sycolin Road shared-use path depicted on Sheets 03, 04, 04A, and 05 of the CDP as “10’ SHARED USE PATH” and referenced in Proffer IV.D. The Internal Pathway s shall be bonded prior to the approval of the first site plan or CPAP for the Property, whichever is first; bonded prior to approval of said site plan or CPAP; and completed prior to the issuance of the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-130,VI.C,jobs,jobs,stated,600,600.0,sqft,total,False,,False,,False,,"The Owner shall provide an area measuring a minimum of 600 square feet in size as an outdoor gathering space for the use of customers and employees on the Property  in the general location depicted on Sheet s 03, 04, 04A, and 05 of the CDP as “OUTDOOR GATHERING SPACE” (the “Gathering Space”). A minimum of four benches and two picnic tables shall be provided in said Gathering Space. The Gathering Space shall be accessed by at least one of the Internal Pathways on the Property  as identified in Proffer VI.B. . The Gathering Space, including the benches and picnic tables, shall be shown on the first site plan, bonded prior to approval of said site plan, and installed prior to the issuance of the first certificate of occupancy on the Property."
+loudoun_crossmill,loudoun_crossmill-139,Condition 1,other,other,stated,0.60,0.6,ratio,total,False,,False,,False,,"Section 4 -506(A), PD -IP Planned Development – Industrial Park, Building Requirements, Lot Coverage. 
+Increase the Lot Coverage from 0.45 maximum in the PD-IP zoning district to 0.60 maximum for the development of permitted uses."
+pima_blue,pima_blue-003,1,cooling technology,cooling technology,absent,,,,,False,,False,,False,,The Project will utilize air cooling technology incorporating a closed-loop system.
+pima_blue,pima_blue-004,1,water,water; jobs,absent,,,,,False,,False,,False,,"Water usage at the Project site for domestic applications, including, but not limited to, employee kitchens and restrooms and fire suppression systems, will be obtained from a source approved by the Arizona Department of Water Resources."
+pima_blue,pima_blue-005,1,water,water,absent,,,,,False,,False,,False,,"The Project will meet the County's Preliminary Integrated Water Management Plan (PIWMP) requirements, as shown on the plans submitted for approval by the County."
+pima_blue,pima_blue-008,3(a),energy,energy,stated,100,100.0,percent,other,False,,False,,True,pima_blue-009; pima_blue-009,"Beale will use commercially reasonable efforts to match one hundred percent (100%) of its energy consumption with renewable energy (the ""Renewable Energy Commitment"") in accordance with Arizona law and the terms hereunder."
+piqua,piqua-039,5.1,other,other,absent,,,,,False,,False,,False,,"The Company may remodel, renovate, rehabilitate, rebuild, or replace the Project or
+any portion thereof (including without limitation, replenish any equipment used in operating the
+Project) throughout the Term subject to the Applicable Rules and, if applicable, any Project
+Approvals."
+piqua,piqua-045,5.2,land or buffer,land or buffer,stated,100,100.0,feet,other,False,,False,,False,,"With respect to any property
+contiguous to the Property, City staff shall not support or initiate any zoning application to
+convert such contiguous property to residential purposes, unless such zoning application includes
+at least a one-hundred foot (1oo') setback from any property line adjacent to the Property."
+piqua,piqua-064,5.10,energy,energy,absent,,,,,False,,False,,False,,"the Parties will work together in good faith to make
+arrangements for the Company to receive temporary electric power for the construction of the
+Project from the City's electric utility Piqua Power System."
+piqua,piqua-065,5.11,other,other,absent,,,,,False,,False,,False,,"The City acknowledges that the Company
+may explore (but shall not be obligated to pursue) options to use roof solar panels to operate the
+Project or a portion thereof."
+piqua,piqua-066,6.1,water,water,cross_ref,,,,other,False,,False,,False,,"the City agrees to
+(i) provide water and sewer services to the Project, (i) make any improvements to the City's
+water system and sewer system in order to provide such services to the Project, and (ii) connect
+the Project to the City's water system and sewer system, all as more particularly described under
+the terms of the Water and Wastewater Agreement."
+piqua,piqua-069,6.2,other,other,cross_ref,,,,other,False,,False,,True,piqua-074; piqua-076; piqua-079,"Upon receiving from the Company a Notice
+to Proceed with Road Reconstruction (defined below) and contingent upon the Company's
+deposit of funds in the Escrow Account (defined below) in accordance with this Section, the City
+shall construct or cause to be constructed in connection with the Project, those road
+improvements more particularly illustrated, detailed or specified on Exhibit C attached hereto
+(collectively referred to herein as, the “Road Reconstruction Imiprovements"")."
+piqua,piqua-070,6.2,other,other,cross_ref,,,,other,False,,False,,False,,"The City shall construct, or cause to be
+constructed, the Road Reconstruction Improvements according to the (i) the schedule and
+specifications set forth in Exhibit C (the “Construction Schedule"") and (i) the Roadwork Plans
+(defined below)."
+piqua,piqua-073,6.2(b),other,other,cross_ref,,,USD,other,False,,False,,False,,"the Company shall nevertheless pay an amount equal to what the cost of
+installing a southbound left turn lane and a westbound right turn lane (the “Turn Lanes"") would
+have been (the “Turn Lane Costs"")."
+piqua,piqua-077,6.2(b),other,other,absent,,,,,False,,False,,False,,"TheplansfortheRoadReconstruction
+Improvements (the “Roadwork Plans"") have been, or will be, prepared by the City in
+consultation with the Company to perform the work identified on Exhibit C."
+piqua,piqua-078,6.2(b),other,other,absent,,,,,False,,False,,False,,"The Road
+Reconstruction Improvements shall be designed to provide for the efficient movement of
+automobile and truck traffic traveling to and from the Project."
+piqua,piqua-080,6.2(c),other,other,absent,,,,,False,,False,,False,,"All such third-party contractors shall be the lowest and best bidder in accordance with
+the bidding requirements applicable to the City and shall be licensed and bonded in accordance
+with applicable law or regulation."
+piqua,piqua-081,6.2(c),other,other,absent,,,,,False,,False,,False,,"the City will acquire such rights of way or property, whether by easement or in fee,"
+piqua,piqua-082,6.2(c),other,other,stated,0,0.0,USD,total,False,,False,,False,,"The Company agrees to grant to the City, at no cost
+to the City, a right of way to assist in the Road Reconstruction Improvements as described and
+identified in Exhibit C."
+piqua,piqua-086,6.2(d),other,other,absent,,,,,False,,False,,False,,"Upon receiving the Notice to Proceed with Road Reconstruction, the City shall begin the bidding"
+piqua,piqua-088,6.2(d),investment,investment,absent,,,,,False,,False,,False,,"Unless otherwise agreed to by the Parties in
+writing, the Company shall not be responsible for (i) any costs for Out-of-Scope Work or other
+work that is not set forth on Exhibit C, (ii) any costs in excess of the awarded contract price in
+the applicable Construction Document(s) unless such costs are attributed to change orders that
+have been approved by the Company or are otherwise permitted under this Section or (ii) any
+Deign Costs in excess of the Initial Deposit (collectively, the “Road Reconstruction Cost Limit"")."
+piqua,piqua-106,6.2(e),jobs,jobs,absent,,,,,False,,False,,False,,"The City shall cause its employees, contractors,
+subcontractors and agents retained or employed in connection with constructing the Road
+Reconstruction Improvements (i) in accordance with the Roadwork Plans and specifications
+agreed to by the Parties, (i) on the Construction Schedule or as the Parties may otherwise agree
+to in writing, (ii) in such a manner as to maintain harmonious labor relations and as not to
+interfere with or delay the work on the Project to be performed by the Company or the
+Company's contractors, (iv) in such a manner that the Company and the Company's contractors
+15
+=====PAGE 16=====
+. egal Approveo
+shall have reasonable vehicular and pedestrian access to the Property in order to construct the
+Project via public rights of way or any easements recorded with the Miami County, Ohio
+Recorder at all times, (v) in accordance with this Agreement, and (vi) in accordance with all
+applicable laws."
+piqua,piqua-107,6.2(e),other,other,absent,,,,,False,,False,,False,,"The City shall, and shall cause the City Representatives to, act in a
+commercially reasonable manner and endeavor in good faith to ensure the timely progression of
+construction of theRoadReconstructionImprovements."
+piqua,piqua-110,6.2(h),other,other,absent,,,,,False,,False,,False,,"The City shall obtain, or cause to be
+obtained, all necessary right of way, easement and crossing rights needed from any third parties
+to complete the Road Construction Improvements according to the Roadwork Plans set forth in
+Exhibit C."
+piqua,piqua-117,6.4,other,other,absent,,,,,False,,False,,False,,"The City shall cooperate with
+the Company in good faith to cause the commencement, progress and completion of the Road
+Reconstruction Improvements by the dates set forth in the Construction Schedule."
+piqua,piqua-119,6.4,other,other,absent,,,,,False,,False,,False,,"The City hereby agrees that it shall cooperate with the
+Company in good faith to cause the commencement, progress and completion of the Road
+Reconstruction Improvements to occur on a timely basis."
+piqua,piqua-135,8.2,other,other,stated,2000000,2000000.0,USD,total,False,,False,,False,,"Notwithstanding any other provision of this Agreement, the City shall not be entitled
+to reimbursement from the Company for Costs under this Section for any amount in excess of the
+Termination Cost Cap."
+piqua,piqua-175,Exhibit C,other,other,absent,,,,,False,,False,,False,,"The Company and City shall cooperate and act
+C-2
+=====PAGE 35=====
+.egal Approvec
+in good faith to schedule any Road Reconstruction Improvements to mitigate any possible
+damage to such improvements from construction traffic to the furthest extent possible and avoid
+any interference with the Project."
+piqua,piqua-176,Exhibit C,other,other,absent,,,,,False,,False,,False,,"the commencement or
+completion of any Road Reconstruction Improvements (if required) shall not be a condition of
+the issuance of any building permit or certificate of occupancy for any building, Phase or portion
+of theProject."
+piqua,piqua-190,6.2(b),other,other,absent,,,,,False,,False,,False,,"The Roadwork Plans have been or
+will be prepared (l) in accordance with generally accepted engineering and traffic planning
+standards, and applicable City standards and practices, and (2) using an appropriate traffic model
+12
+=====PAGE 13=====
+egal Approvec
+to measure traffic traveling to and from the Project."
+piqua,piqua-191,6.2(c),other,other,absent,,,,,False,,False,,False,,"To the extent that the City does not own or control by contract
+all necessary rights of way and other property as may be necessary or appropriate for the City to
+complete the construction of the Road Reconstruction Improvements in accordance with this
+Agreement, the City will acquire such rights of way or property, whether by easement or in fee,"
+piqua,piqua-194,6.2(d),investment,investment,absent,,,,,False,,False,,True,piqua-096,"The Construction Costs eligible for approval pursuant to a Disbursement Request shall
+exclude any costs in excess of the contract prices set forth in the applicable Construction
+Document, except insofar as a particular Construction Document may be amended by any
+change order that has been approved by the Company or is otherwise permitted under the terms
+of this Section."
+piqua,piqua-198,8.2,jobs,jobs,absent,,,,,False,,False,,False,,"City acknowledges that the Costs eligible for reimbursement under this Section shall include
+only third-party costs, and shall not include any costs associated with the time expended by City
+employees."
+port_washington,port_washington-006,Definitions(O),other,other,stated,120000000,120000000.0,USD,total,False,,False,,False,,"""Project Base Value"" means the equalized value of the Property as of January 1, 2026 and 
+is estimated to be one hundred and twenty million dollars ($120,000,000)."
+port_washington,port_washington-007,Definitions(R),water,water,absent,,,,,False,,False,,False,,"The Public Improvements shall, no 
+later than December 31, 2027 subject to Force Majeure, include the extension of public 
+sewer and water services into the area of the Town of Port Washington known as 
+Knellsville on an extraterritorial basis as specified in the Supplemental Agreement to the 
+Settlement Agreement Between the City of Port Washington and the Town of Port 
+Washington, Ozaukee County, Wisconsin, to Provide for Orderly Development, Boundary 
+Agreements and Shared Services, Dated November 23, 2004 and attached hereto as 
+EXHIBIT F (the ""Town Agreement"")."
+port_washington,port_washington-008,II.A,other,other,absent,,,,,False,,False,,False,,"Developer shall develop and construct the Project in accordance with all applicable 
+City zoning and building codes, ordinances, and regulations."
+port_washington,port_washington-009,II.A,other,other,stated,8000000000,8000000000.0,USD,total,False,,False,,False,,"Developer represents to 
+the City that at the current time, the Project is anticipated to contain multiple Buildings 
+in Phases over multiple years and that total Development Costs expended on the Project 
+shall be not less than eight billion dollars."
+port_washington,port_washington-012,II.C.1,other,other,absent,,,,,False,,False,,False,,"Subject to the terms of this Agreement, the Developer shall begin construction 
+of the Project (i.e., obtain a building permit and commence construction for at 
+least one Building in the Project) by the Commencement Date."
+port_washington,port_washington-013,II.C.1,other,other,absent,,,,,False,,False,,False,,"The Developer 
+shall diligently pursue and Substantially Complete construction of the South 
+Phase of the Project in accordance with the Plans and Specifications."
+port_washington,port_washington-025,II.C.2(c),other,other,stated,0,0.0,USD,total,False,,False,,False,,"At no cost to the City, and at the City's written request, 
+the Developer shall dedicate Public Improvements within the Property, 
+if any, to the City per City procedures."
+port_washington,port_washington-026,II.C.2(c),other,other,absent,,,,,False,,False,,False,,"The Developer shall convey the 
+Public Improvements to the City or other appropriate public entity 
+following the City's approval of the completed Public Improvements."
+port_washington,port_washington-030,II.C.2(e),other,other,absent,,,,,False,,False,,False,,"Upon completion of development on each of the South 
+Phase and the North Phase, the Developer, at its cost, shall repair 
+damage to any City, Town or Ozaukee County roads, if, in the City's 
+reasonable discretion, such damage was caused by Developer's 
+construction activities relating to the Project."
+port_washington,port_washington-031,II.C.2(e),other,other,absent,,,,,False,,False,,False,,"In 
+addition, Developer 
+shall, during Project construction, repair any damage caused by 
+Developer's construction activities which renders City, Town or 
+Ozaukee County roads impassable by the traveling public."
+port_washington,port_washington-036,II.G,other,other,absent,,,,,False,,False,,False,,"Developer shall grant the City any easements on the Property necessary to install Public 
+Improvements necessary for the Project."
+port_washington,port_washington-037,II.H,other,other,absent,,,,,False,,False,,False,,"The Developer shall not use the land or real estate 
+improvements on the Property in a fashion that would render the same exempt from ad 
+valorem property taxes without the prior written consent of the City."
+port_washington,port_washington-038,II.I,other,other,cross_ref,,,USD,other,False,,False,,False,,"In the event of any casualty, loss, or damage to those real estate 
+improvements on the Property subject to ad valorem property taxes, the Developer shall 
+repair and replace the affected real estate on the Property to at least the condition and 
+quality that such improvements were in, and with an equalized value at least equal to 
+the equalized value, immediately before the casualty, loss, or damage."
+port_washington,port_washington-039,II.I,other,other,stated,180,180.0,days,per_event,False,,False,,False,,"The Developer 
+shall not take over 180 calendar days to commence restoration of the affected real estate 
+improvements and shall thereafter diligently pursue such restoration to completion."
+port_washington,port_washington-053,III.D,other,other,absent,,,,,False,,False,,False,,"The City shall cooperate with Developer in granting or obtaining any necessary 
+easements or licenses within public rights of way or the acquisition of necessary land 
+for the purpose of constructing and installing the Public Improvements or as the Parties 
+mutually determine is necessary to facilitate the construction of the Project."
+port_washington,port_washington-054,III.D,water,water,absent,,,,,False,,False,,False,,"The City 
+also shall cooperate with Developer to design, construct, install and operate all Public 
+Improvements, including but not limited to upgrades ofr oads and traffic improvements, 
+municipal sanitary sewer improvements sufficient in quality and quantity to service the 
+Project and municipal water improvements sufficient in quality and quantity to service 
+the Project."
+port_washington,port_washington-055,III.E,other,other,absent,,,,,False,,False,,False,,"Without limiting the foregoing, the City specifically agrees to design, bid and construct 
+those Public Improvements generally depicted on EXHIBIT E."
+port_washington,port_washington-056,III.E,water,water,cross_ref,,,other,other,False,,False,,False,,"Such Public 
+Improvements shall provide sufficient roadways, City sanitary sewer, wastewater and 
+City water services at points designated by Developer on the edges of the Property to 
+provide access, sewer and water of sufficient quality and quantity to serve the Project 
+as of the dates identified on EXHIBIT E."
+port_washington,port_washington-057,III.E,water,water,absent,,,,,False,,False,,False,,"The City also agrees to provide City water 
+service to the South Phase as requested by Developer to facilitate Developer's 
+construction activities not later than January 1, 2026."
+port_washington,port_washington-058,III.E,other,other,absent,,,,,False,,False,,False,,"The 
+City shall cause such Public Improvements to be constructed in a good and workmanlike 
+manner in substantial accordance with the plans approved by Developer and its 
+consulting engineers."
+port_washington,port_washington-060,III.E,other,other,absent,,,,,False,,False,,False,,"The City agrees it shall promptly 
+commence and diligently pursue the construction of such Public Improvements, so that 
+all of the Public Improvements needed for the Project are reasonably coordinated with 
+Developer's construction and operations, phase by phase."
+port_washington,port_washington-108,"Exhibit F, Section 3",water,water,stated,0,0.0,USD,total,False,,False,,False,,"As part of and simultaneous with the public infrastructure work 
+2 
+
+necessary to support the development of the PROJECT SITE, but in no event later than 
+December 31, 2027, subject to paragraph 12, below,, the CITY agrees to extend public 
+sewer and water services to those areas of the TOWN located within KNELLS VILLE, on 
+an extraterritorial basis (without the requirement of annexation to the City), provided that 
+such City obligation, as described herein, shall be perpetual and further provided that the 
+terms and conditions for such extension as contemplated in Section VII of the 
+SETTLEMENT AGREEMENT shall be at no cost to the TOWN or, except as otherwise 
+stated herein or mutually agreed in the future, the owners of any real property in 
+KNELLS VILLE."
+port_washington,port_washington-109,"Exhibit F, Section 3",water,water,cross_ref,,,USD,per_event,False,,False,,False,,"Such sewer and water services provided to users within the TOWN shall 
+be at the same rates and upon the same terms and conditions as such services provided to 
+CITY users, including but not limited to the payment by individual owners of property 
+within KNELLSVILLE of connection fees to the City for each industrial, commercial 
+and/or residential connection unit, based on the fee schedule established by the CITY, but 
+not to exceed the actual costs borne by the utilities to facilitate such connections."
+port_washington,port_washington-111,"Exhibit F, Section 3",other,other,absent,,,,,False,,False,,False,,"Such utility 
+extensions shall be installed into the public right-of-way in a design agreed upon by the 
+PARTIES to allow for all KNELLSVILLE properties to connect to such public services 
+via lateral upon request to the respective municipal utilities (and such request shall not be 
+denied or unreasonably delayed)."
+port_washington,port_washington-112,"Exhibit F, Section 3",other,other,absent,,,,,False,,False,,False,,"City shall be required, at City expense, to restore any public road right-of-way, or 
+other public areas, to substantially the condition that the areas were in prior to installation 
+of such services."
+port_washington,port_washington-117,"Exhibit F, Section 4(d)",other,other,absent,,,,,False,,False,,False,,"For at least 5 years after annexation to the CITY, those portions of the 
+PROJECT SITE developed for the PROJECT and additional lands necessary 
+to extend and/or provide necessary infrastructure to the PROJECT SITE shall 
+be zoned and used for data center and related uses."
+port_washington,port_washington-123,"Exhibit F, Section 3",other,other,cross_ref,,,USD,per_event,False,,False,,False,,"Once connected, KNELLSVILLE property owners 
+shall be subject to the same service charges and rates applied to customers within the 
+CITY."
+port_washington,port_washington-320,VII.A,water,water,absent,,,,,False,,False,,False,,The City agrees to extend sewer services to those areas located within Knellsville on an extraterritorial basis.
+port_washington,port_washington-324,VII.B,water,water,absent,,,,,False,,False,,False,,The City agrees to extend water service to those areas located within Knellsville on an extraterritorial basis.
+port_washington,port_washington-329,IX.A,other,other,absent,,,,,False,,False,,False,,A road plan for arterial and collector streets for the entire area that will be adequate to accommodate expected access points and traffic volumes.
+port_washington,port_washington-330,IX.B,water,water,absent,,,,,False,,False,,False,,A utility plan for sanitary and water systems that will accommodate the range and extent of anticipated development
+port_washington,port_washington-331,IX.C,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Standards for both architectural design and landscape design that will create a high quality development pattern for all building types.
+port_washington,port_washington-345,A,water,water,absent,,,,,False,,False,,False,,"The City will plan, design, construct, own and operate a wastewater sewerage system and water distribution system within the Town and connecting to the City of Port Washington sewerage system, for the purpose of collecting and transporting to the City, the wastewater of users located within said Town."
+port_washington,port_washington-350,C(1),other,other,absent,,,,,False,,False,,False,,"The City shall obtain written permission from the Town prior to beginning construction within the Town. The City shall restore to its original condition or the condition agreed to in any easement, the surface of any ground or street within the Town disturbed as a result of said construction."
+port_washington,port_washington-353,C(2),water,water,absent,,,,,False,,False,,False,,"Wastewater collected from the Town service area shall be transmitted to the City's wastewater collection system at the established connection points, which shall be identified by the City Engineer. Any proposed substitute connection points must be approved by the City."
+port_washington,port_washington-354,C(3),water,water,absent,,,,,False,,False,,False,,"Water service to the Town service area shall be connected to the City's water system at the established connection points, which shall be identified by the City Engineer. Any proposed substitute connection points must be approved by the City."
+port_washington,port_washington-355,C(3),water,water,absent,,,,,False,,False,,False,,"At the time that water and sewer service is required at the property located in the southwestern-most property located in the Town service area, a water main of appropriate size shall be directionally drilled underneath IH-43 for the purpose of establishing a second connection point to the Thomas Dr. tower."
+port_washington,port_washington-357,C(4),water,water,absent,,,,,False,,False,,False,,"Upon completion of the construction of the Town's sewerage and water systems and acceptance by the Town and the City, the City shall take over the responsibility for the operation and mairitenance of the Town's systems."
+port_washington,port_washington-359,E,water,water,absent,,,,,False,,False,,False,,"the wastewater generated by the Town is of normal domestic strength as defined in Chapter 13 of the· City's Municipal Code. Flows with strength characteristics higher than the stated limits shall be pretreated or corrected at the source prior to entry into any interceptor sewer ,or collector sewer connected to the City's sewerage system."
+port_washington,port_washington-398,A.1,other,other,stated,40000,40000.0,sqft,per_building,False,,False,,False,,"Buildings shall not exceed 40,000 square feet of gross floor area; except that following a public hearing the Plan Commission may approve larger buildings based on their location within the Business Park and surrounding area."
+port_washington,port_washington-399,A.3,other,other,absent,,,,,False,,False,,False,,"All business, servicing, processing or storage, except for off-street parking, shall be conducted within completely enclosed buildings."
+port_washington,port_washington-400,A.4,other,other,absent,,,,,False,,False,,False,,All utilities shall be underground.
+port_washington,port_washington-401,A.6,noise,noise,absent,,,,,False,,False,,False,,"No external nuisance which is offensive by reason of odors, lighting, smoke, fumes, dust, vibrations, noise, pollution or which is hazardous by reason of excessive danger of fire or explosion shall be permitted."
+port_washington,port_washington-402,A.7,land or buffer,land or buffer,absent,,,,,False,,False,,False,,"Project elements, such as architecture, landscaping, lighting, signage, access, circulation, parking and utilities shall be designed and constructed in a coordinated manner."
+port_washington,port_washington-404,B.1,noise,noise,stated,traffic-noise equivalent,,dB,other,False,,False,,False,,No continuous or intermittent noise from operations greater than the volume and range of noise emanating from vehicular traffic or its equivalent in noise shall be detectable at the boundary line of any residential district.
+port_washington,port_washington-405,B.2,other,other,absent,,,,,False,,False,,False,,"No toxic matter, noxious matter, smoke or gas, and no odorous or particulate matter detectable beyond the lot lines shall be emitted."
+port_washington,port_washington-406,B.3,other,other,absent,,,,,False,,False,,False,,No vibrations shall be detectable beyond the lot lines.
+port_washington,port_washington-407,B.4,other,other,absent,,,,,False,,False,,False,,No glare or heat shall be detectable beyond the lot lines.
+port_washington,port_washington-408,B.5,other,other,absent,,,,,False,,False,,False,,No merchandise shall be handled for sale or service rendered on the premises except that which is incidental or accessory to the principal permissible use of the premises.
+port_washington,port_washington-410,H,other,other,stated,40000,40000.0,sqft,other,False,,False,,False,,"TI1e minimum lot size in the BP Business Park District is 40,000 square feet."
+port_washington,port_washington-411,I,other,other,stated,40,40.0,percent,other,False,,False,,False,,The floor to lot area ratio of the building(s) shall not exceed forty percent ( 40%) of the lot area.
+port_washington,port_washington-412,J,other,other,stated,35,35.0,feet,other,False,,False,,False,,The maximum height of principal structures shall not exceed thirty-five feet (35ft) unless otherwise allowed as part of a planned development agreement and overlay zoning pursuant to Section 20.21.000 of the City of Port Washington Zoning Code. The maximum height of accessory structures shall not exceed thirty feet (30ft).
+port_washington,port_washington-413,K,other,other,stated,40,40.0,feet,other,False,,False,,False,,All structures within the BP Business Park District shall be set back forty feet (40ft) from the ultimate road right-of-way.
+port_washington,port_washington-414,L,other,other,stated,25,25.0,feet,other,False,,False,,False,,"Building or structure offsets shall be a minimum of twenty-five feet (25ft) from a side or rear lot line, except where the property is adjacent to an existing or proposed residential development, in which case the minimum offset shall be one hundred feet (I OOft.)."
+port_washington,port_washington-415,M,other,other,stated,120,120.0,other,other,False,,False,,False,,Thirty feet (30ft) of all offsets immediately adjacent to residential
+port_washington,port_washington-416,M,land or buffer,land or buffer,stated,15,15.0,other,per_event,False,,False,,False,,"Decorative fencing may be incorporated into, but not replace, the landscape buffer. When decorative fencing is incorporated into the landscape buffer, the total number of required buffer area points may be reduced by 15 points for every 50 lineal feet of fencing."
+port_washington,port_washington-417,N,land or buffer,land or buffer,stated,70,70.0,percent,per_building,False,,False,,False,,"A maximum of7 0% of each lot shall contain buildings, structures and pavement. A minimum of 30% of each lot shall be open space."
+port_washington,port_washington-418,O,other,other,stated,150,150.0,feet,other,False,,False,,False,,The minimum lot width shall be 150 feet.
+port_washington,port_washington-419,Q,other,other,stated,20,20.0,feet,other,False,,False,,False,,"No driveway shall be located closer than twenty feet (20ft) from a side or rear lot line unless specifically waived by the Plan Commission, except where property is adjacent to an existing or proposed residential property no parking space or access driveway shall be closer than one hundred feet (100ft)."
+port_washington,port_washington-420,R,other,other,stated,25,25.0,feet,other,False,,False,,False,,No driveway (excluding the portion of driveway required for road access) or parking area shall be located closer than twenty-five feet (25ft) to the ultimate road right-of-way.
+port_washington,port_washington-421,S,land or buffer,land or buffer,stated,1,1.0,days,other,False,,False,,False,,"All premises shall, within one year after the date of receiving occupancy permit, be planted with sod or seeded (except for parking areas) and landscaped throughout pursuant to Section 20.31.000 and Section 34.170M of the City of Port Washington Zoning Code."
+port_washington,port_washington-422,T,other,other,absent,,,,,False,,False,,False,,Loading docks shall generally not face a dedicated or reserved public street. Loading docks on property adjacent to a residential property shall not face the residential property.
+port_washington,port_washington-423,U,other,other,absent,,,,,False,,False,,False,,"All exterior equipment shall be located, screened and painted to minimize visibility from streets and adjacent sites."
+port_washington,port_washington-424,V,other,other,absent,,,,,False,,False,,False,,Garbage and refuse containers shall be screened from view from streets and adjacent sites.
+port_washington,port_washington-425,W,other,other,absent,,,,,False,,False,,False,,"All office or industrial buildings constructed in the BP Business Park District shall be of tilt-up construction, split-face block or brick."
+port_washington,port_washington-430,M,land or buffer,land or buffer,stated,120,120.0,other,other,False,,False,,False,,zoning districts shall be landscaped in the following manner: 1.) With a minimum of 120 points for every 100 lineal feet of side or rear lot line.
+stlouis,stlouis-003,Tax Revenue & Job Requirements,other,other,absent,,,,,False,,False,,False,,"The Developer must conﬁrm tax revenue estimates and pay $15,000 in liquidated damages for every $100,000 below the projected annual tax revenues if not met by 2029."
+stlouis,stlouis-005,Tax Revenue & Job Requirements,jobs,jobs,stated,25 (yr1) / 50 (yr2) / 100 (yr3+),,jobs,per_year,False,,False,,False,,"The Developer must meet escalating, median-wage ""Job"" minimums for 20 years (starting at 25 in year 1, 50 in year 2, and 100 thereafter) and pay $2,000 in liquidated damages for each job short of the required total."
+stlouis,stlouis-010,Utilities and Environment,energy,energy,stated,50,50.0,percent,total,False,,False,,False,,"The Developer must use reasonable efforts to source at least 50% of the data center’s energy load from renewable sources (wind, solar, geothermal, etc.) within ﬁve years of commencing operations."
+stlouis,stlouis-011,Utilities and Environment,energy,energy,absent,,,,,False,,False,,False,,"If the renewable goal is not met, the Developer must endeavor to purchase localized renewable energy credits."
+stlouis,stlouis-012,Utilities and Environment,other,other,absent,,,,,False,,False,,False,,The Developer must also recycle e-waste.
+stlouis,stlouis-016,Project Construction & Design,other,other,absent,,,,,False,,False,,False,,"Establishes a performance schedule, with the data center completely operational by the end of Q4 2028."
+stlouis,stlouis-018,Project Construction & Design,other,other,absent,,,,,False,,False,,False,,The Developer must install and maintain sidewalks adjacent to Market Street and a pedestrian pathway to the Grand Metrolink station.
+stlouis,stlouis-019,Project Construction & Design,water,water,absent,,,,,False,,False,,False,,"The 500 Prospect property must conform to mutually agreeable plans for pedestrian, stormwater management, and heat island mitigation enhancements if used for parking."
+stlouis,stlouis-101,Waste Management and Recycling,other,other,absent,,,,,False,,False,,False,,Petitioner must maintain clean premises with a commercial dumpster and private trash contract.
+stlouis,stlouis-102,Waste Management and Recycling,other,other,absent,,,,,False,,False,,True,stlouis-103; stlouis-103,"All electronic waste must be disposed of using an active R2-certified (Responsible Recycling) contractor for the duration of operation, with annual proof provided to the Zoning Administrator."
+stlouis,stlouis-105,Signage,other,other,absent,,,,,False,,False,,False,,"Temporary signage is prohibited on the premises, windows, or doors."
+stlouis,stlouis-106,Safety,other,other,absent,,,,,False,,False,,False,,Install and maintain an operable 24-hour security lighting system for the perimeter and interior.
+stlouis,stlouis-107,Safety,other,other,absent,,,,,False,,False,,False,,The premises must not be issued a public nuisance notice.
+stlouis,stlouis-108,"Noise and Vibration Controls, Reporting",noise,noise,absent,,,,,False,,False,,False,,Abide by the City of St. Louis Noise Ordinance.
+stlouis,stlouis-110,Building Design & Equipment Screening,land or buffer,land or buffer,absent,,,,,False,,False,,False,,Requires architectural metal screening at the roofline.
+stlouis,stlouis-111,Building Design & Equipment Screening,noise,noise; land or buffer,absent,,,,,False,,False,,False,,"Noise-emitting equipment must be fully enclosed within acoustically treated structures, placed away from frontages, and screened by opaque fencing and landscaping."
+stlouis,stlouis-112,Building Design & Equipment Screening,other,other,absent,,,,,False,,False,,False,,"Must include a Cool Roof, Green Roof, and/or rooftop solar to reduce urban heat."
+stlouis,stlouis-113,Building Design & Equipment Screening,water,water; land or buffer,stated,30,30.0,percent,other,False,,False,,False,,A minimum of 30% of the non-building lot area must be landscaping or permeable surface for urban heat mitigation and stormwater management.
+stlouis,stlouis-114,Building Design & Equipment Screening,other,other,absent,,,,,False,,False,,False,,Outdoor lights must be shielded and directed downward.
+stlouis,stlouis-115,Building Design & Equipment Screening,other,other,absent,,,,,False,,False,,False,,"As practicable, all outdoor lighting shall meet the standards of the Dark Sky Initiative or other Bird City recommendations."
+stlouis,stlouis-116,Water Responsibility,cooling technology,cooling technology; water,absent,,,,,False,,False,,False,,Must use a closed loop system and air-cooled chillers to minimize water consumption.
+stlouis,stlouis-118,Water Responsibility,water,water,absent,,,,,False,,False,,False,,Ongoing compliance with Metropolitan St. Louis Sewer District wastewater discharge standards is required.
+stlouis,stlouis-120,Backup Generators,energy,energy,absent,,,,,False,,False,,False,,Generators shall never be used as a general operating power source.
+stlouis,stlouis-121,Backup Generators,energy,energy,absent,,,,,False,,False,,False,,Diesel generators must utilize the cleanest certified emissions tier (Tier 4 certification).
+stlouis,stlouis-122,Backup Generators,other,other,absent,,,,,False,,False,,False,,Testing is strictly limited to weekdays between 10:00 AM–12:00 PM and 2:00 PM–5:00 PM.
+stlouis,stlouis-123,Backup Generators,energy,energy,absent,,,,,False,,False,,False,,Incorporate battery storage for backup power to minimize reliance on diesel generators.
+stlouis,stlouis-124,Backup Generators,other,other,absent,,,,,False,,False,,False,,No testing of backup generators on bad air quality days.
+stlouis,stlouis-125,"Energy, Efficiency & Infrastructure Standards",energy,energy,stated,1.25,1.25,ratio,other,False,,False,,True,stlouis-126; stlouis-126,"Maintain a Power Usage Effectiveness (PUE) of 1.25 or better (1.35 if repurposing existing building), with an annual report."
+stlouis,stlouis-127,"Energy, Efficiency & Infrastructure Standards",other,other,absent,,,,,False,,False,,False,,Must pursue LEED certification or a similar green building program.
+stlouis,stlouis-130,"Energy, Efficiency & Infrastructure Standards",energy,energy,stated,50,50.0,percent,total,False,,False,,False,,Achieve at least 50% of the energy load from renewable sources within five years (or purchase localized RECs).
+stlouis,stlouis-131,"Energy, Efficiency & Infrastructure Standards",other,other,absent,,,,,False,,False,,False,,(or purchase localized RECs).
+stlouis_ord,stlouis_ord-001,3.4 (RPA 1),jobs,jobs,absent,,,,,False,,False,,False,,"To the extent that laws pertaining to prevailing wage and hour apply to any 
+portion of the Work the Developer agrees to take all actions necessary to apply for the wage and 
+hour determinations and otherwise comply with such laws."
+stlouis_ord,stlouis_ord-007,7.20 (RPA 1),other,other,absent,,,,,False,,False,,False,,"7.20. Non-Discrimination .  The Developer agrees that, during the term of this Agreement and 
+as an independent covenant running wi th the land, there shall be no discr imination upon the basis of race, 
+creed, color, national origin, sex, age, marital status  or physical handicap in the sale, lease, rental, 
+occupancy or use of any of the facilities under its c ontrol within the Redevel opment Area or any portion 
+thereof and said covenant may be enforced by the C ity or the United States of America or any of their 
+respective agencies."
+stlouis_ord,stlouis_ord-009,7.20 (RPA 1),other,other,absent,,,,,False,,False,,False,,"Except as provided in this S ection, the Developer shall have no obligation to 
+enforce the covenants made by any transferee or lessee,  tenant, occupant or user of any of the facilities 
+within the Redevelopment Area."
+stlouis_ord,stlouis_ord-010,7.21 (RPA 1),jobs,jobs,absent,,,,,False,,False,,False,,"7.21. Fair Employment .  Without limiting any of the foregoing, the Developer voluntarily 
+agrees to observe the Equal Opportunity and Nondiscrimination Guidelines set forth as Exhibit F , 
+attached hereto and incorporated herein by referenc e."
+stlouis_ord,stlouis_ord-016,Exhibit F,other,other,absent,,,,,False,,False,,False,,"In any contract for Work in connection with the Rede velopment Project related to any of the Property in 
+the Redevelopment Area, the Developer (which term shall include the Developer, any transferees, lessees, 
+designees, successors and assigns thereof, including without limitation any entity related to the Developer 
+by one of the relationships described in Section 26 7(b) of the United States Internal Revenue Code of 
+1986, as amended), its contractors and subcontractors sha ll comply with all federal, state and local laws, 
+ordinances or regulations governing equa l opportunity and nondiscrimination (the “Laws”)."
+stlouis_ord,stlouis_ord-017,Exhibit F,other,other,absent,,,,,False,,False,,False,,"Moreover, 
+the Developer shall contractually require its contractors and subcontractors to comply with the Laws."
+stlouis_ord,stlouis_ord-018,Exhibit F,other,other,absent,,,,,False,,False,,False,,"The Developer and its contractors or subcontractors sha ll not contract with any party known to have been 
+found in violation of the Laws."
+stlouis_ord,stlouis_ord-019,Exhibit F,other,other,absent,,,,,False,,False,,False,,"The Developer agrees for itself and its contractors a nd subcontractors that there shall be covenants to 
+ensure that there shall be no discrimination on th e part of the Developer or its contractors and 
+subcontractors upon the basis of race, color, creed,  national origin, sex, marital status, age, sexual 
+orientation or physical handicap in the sale, lease, rental, use or occupancy of any of the Property or any 
+improvements constructed or to be c onstructed on the Property or any part thereof."
+stlouis_ord,stlouis_ord-024,Exhibit H,other,other,stated,25,25.0,percent,other,False,,False,,False,,Contract MBE/WBE Goal:  25% MBE and 5%WBE  Participation
+warrenton,warrenton-006,IV.G,jobs,jobs,stated,35,35.0,jobs,per_phase,False,,False,,False,,"The Company intends to create and maintain at the Project Site, within five years of each phase receiving its certification of occupancy, at least 35 new jobs for Phase 1 and 35 new jobs for Phase 2, as described in the Bond documents (the “Jobs Requirement”)."
+warrenton,warrenton-007,IV.G,jobs,jobs,stated,100000,100000.0,USD,per_year,False,,False,,False,,"To meet the Jobs Requirement, the jobs must have an average annual wage of at least $100,000."

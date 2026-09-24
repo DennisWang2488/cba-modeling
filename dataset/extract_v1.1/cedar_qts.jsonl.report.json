@@ -1,0 +1,40 @@
+{
+  "project_id": "cedar_qts",
+  "rows": 14,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.502,
+  "uncovered_obligation_sentences": 0,
+  "uncovered_examples": [],
+  "roles": {
+    "R9_definitions_scope": 1,
+    "R2_performance_limit": 1,
+    "R3_community_investment": 2,
+    "R4_fiscal_cost_sharing": 3,
+    "R7_contingent_adaptation": 2,
+    "R8_governance": 5
+  },
+  "deontic": {
+    "shall": 11,
+    "shall_not": 1,
+    "none": 2
+  },
+  "obligor_type": {
+    "developer": 3,
+    "city": 11
+  },
+  "verification": {
+    "none_stated": 13,
+    "city_inspection": 1
+  },
+  "quantity_status": {
+    "stated": 6,
+    "absent": 8
+  },
+  "ledger": {
+    "sections_listed": 23,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

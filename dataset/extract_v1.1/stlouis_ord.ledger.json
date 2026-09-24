@@ -1,0 +1,710 @@
+{
+ "sections": [
+  {
+   "locator": "3.4 (RPA 1)",
+   "title": "Developer to Construct the Work - prevailing wage compliance",
+   "rows": [
+    "stlouis_ord-001"
+   ]
+  },
+  {
+   "locator": "5.5 (RPA 1)",
+   "title": "Cooperation in the Issuance of TIF Obligations - tenant disclosure covenant",
+   "rows": [
+    "stlouis_ord-002",
+    "stlouis_ord-003",
+    "stlouis_ord-004"
+   ]
+  },
+  {
+   "locator": "7.2 (RPA 1)",
+   "title": "City's Right of Termination - MBE/WBE submission default",
+   "rows": [
+    "stlouis_ord-005",
+    "stlouis_ord-006"
+   ]
+  },
+  {
+   "locator": "7.20 (RPA 1)",
+   "title": "Non-Discrimination covenant running with the land",
+   "rows": [
+    "stlouis_ord-007",
+    "stlouis_ord-008",
+    "stlouis_ord-009"
+   ]
+  },
+  {
+   "locator": "7.21 (RPA 1)",
+   "title": "Fair Employment - Exhibit F Guidelines",
+   "rows": [
+    "stlouis_ord-010",
+    "stlouis_ord-011"
+   ]
+  },
+  {
+   "locator": "7.22(a) (RPA 1)",
+   "title": "MBE/WBE Compliance and First Source - Executive Order #28 / Ordinance 69427",
+   "rows": [
+    "stlouis_ord-012"
+   ]
+  },
+  {
+   "locator": "7.22(b)(i) (RPA 1)",
+   "title": "MBE/WBE Compliance - sub-contract upload and GPTS payment-application reporting",
+   "rows": [
+    "stlouis_ord-013"
+   ]
+  },
+  {
+   "locator": "7.22(b)(ii) (RPA 1)",
+   "title": "MBE/WBE Compliance - certified payroll / payment verification via GPTS",
+   "rows": [
+    "stlouis_ord-014"
+   ]
+  },
+  {
+   "locator": "7.22(b)(iii) (RPA 1)",
+   "title": "MBE/WBE Compliance - flow-down of reporting requirements to prime contractors",
+   "rows": [
+    "stlouis_ord-015"
+   ]
+  },
+  {
+   "locator": "Exhibit F",
+   "title": "Equal Opportunity and Nondiscrimination Guidelines",
+   "rows": [
+    "stlouis_ord-016",
+    "stlouis_ord-017",
+    "stlouis_ord-018",
+    "stlouis_ord-019",
+    "stlouis_ord-020",
+    "stlouis_ord-021",
+    "stlouis_ord-022",
+    "stlouis_ord-023"
+   ]
+  },
+  {
+   "locator": "Exhibit H",
+   "title": "MBE/WBE Utilization Statement - goal, certification, breach/termination",
+   "rows": [
+    "stlouis_ord-024",
+    "stlouis_ord-025",
+    "stlouis_ord-026"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Ordinance Recitals (WHEREAS clauses)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION ONE",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION TWO",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION THREE",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION FOUR",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION FIVE",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION SIX",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 70497, SECTION SEVEN",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Table of Contents (all 3 RPA copies)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Redevelopment Agreement Recitals A-D (RPA 1)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Article I. Definitions (RPA 1)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article II. Acceptance of Proposal (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.1 Acquisition of Property (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.2 Condemnation (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.3 Relocation (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.5 Governmental Approvals (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.6 Construction Plans; Changes (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.7 Certificate of Commencement of Construction (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.8 Certificate of Substantial Completion (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.9 Community Improvement District (CID) (RPA 1)",
+   "reason": "other:CID is a supplemental sales-tax/special-assessment financing mechanism for the Developer's own project infrastructure, not a community-benefit flow to third parties or the City's general fund"
+  },
+  {
+   "locator": "3.10 City and Developer Actions with Respect to the CID (RPA 1)",
+   "reason": "other:same as 3.9, fiscal/financing machinery for the CID"
+  },
+  {
+   "locator": "Article IV. Payment of Reimbursable Redevelopment Project Costs (4.1-4.4) (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Article V. TIF Obligations, Sections 5.1-5.4 and 5.6-5.7 (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Article VI. Special Allocation Fund; Collection and Use of TIF Revenues, Sections 6.1-6.6 (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.1 Developer's Right of Termination (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.3 Successors and Assigns (7.3.1-7.3.3) (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.4 Remedies (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.5 Force Majeure (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.6 Notices (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.7 Conflict of Interest (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.8 Damage or Destruction of Redevelopment Project (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.9 Inspection (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.10 Choice of Law (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.11 Entire Agreement; Amendment (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.12 Counterparts (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.13 Severability (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.14 Representatives Not Personally Liable (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.15 Attorney's Fees (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.16 Actions Contesting the Validity and Enforceability of the Redevelopment Plan (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.17 Release and Indemnification (7.17.1-7.17.6) (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.18 Survival (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.19 Maintenance of the Property (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Article VIII. Representations of the Parties (8.1-8.2) (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit A-1 Legal Description of the Redevelopment Area (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A-2 Legal Description of RPA 1 (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit B TIF Reimbursable Redevelopment Project Costs (RPA 1)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit C Form of Certificate of Commencement of Construction (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit D Form of Certificate of Reimbursable Redevelopment Project Costs (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit E Form of Certificate of Substantial Completion (RPA 1)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit F Equal Opportunity and Nondiscrimination Guidelines (RPA 1)",
+   "reason": "other:coded once under the single ledger entry 'Exhibit F' (identical exhibit text repeats after each of the 3 Redevelopment Agreement copies; only the first instance is separately tracked as coded)"
+  },
+  {
+   "locator": "Exhibit G Form of MBE/WBE Subcontractor's List (RPA 1)",
+   "reason": "other:blank tabular form (firm name/MBE-WBE/work item/amount columns) with no independent obligor language beyond what Exhibit H and Section 7.22 already impose"
+  },
+  {
+   "locator": "Exhibit H MBE/WBE Utilization Statement (RPA 1)",
+   "reason": "other:coded once under the single ledger entry 'Exhibit H' (identical exhibit text repeats after each of the 3 Redevelopment Agreement copies; only the first instance is separately tracked as coded)"
+  },
+  {
+   "locator": "Exhibit I Form of TIF Reporting Form / Business Addition-Deletion Form (RPA 1)",
+   "reason": "other:blank quarterly tax-reporting form fields (business name, address, ID numbers, earnings/payroll tax lines); no obligor/deontic language beyond the general TIF Act reporting duty already reflected in Article VI (skipped as tif_machinery)"
+  },
+  {
+   "locator": "Redevelopment Agreement Recitals A-D (RPA 2)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Article I. Definitions (RPA 2)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article II. Acceptance of Proposal (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.1 Acquisition of Property (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.2 Condemnation (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.3 Relocation (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.4 Developer to Construct the Work, incl. prevailing wage sentence (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-001"
+  },
+  {
+   "locator": "3.5 Governmental Approvals (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.6 Construction Plans; Changes (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.7 Certificate of Commencement of Construction (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.8 Certificate of Substantial Completion (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.9 Community Improvement District (CID) (RPA 2)",
+   "reason": "other:CID is a supplemental sales-tax/special-assessment financing mechanism for the Developer's own project infrastructure, not a community-benefit flow to third parties or the City's general fund"
+  },
+  {
+   "locator": "3.10 City and Developer Actions with Respect to the CID (RPA 2)",
+   "reason": "other:same as 3.9, fiscal/financing machinery for the CID"
+  },
+  {
+   "locator": "Article IV. Payment of Reimbursable Redevelopment Project Costs (4.1-4.4) (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Article V. TIF Obligations, Sections 5.1-5.4 and 5.6-5.7 (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "5.5 Cooperation in the Issuance of TIF Obligations - tenant disclosure covenant (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-002"
+  },
+  {
+   "locator": "Article VI. Special Allocation Fund; Collection and Use of TIF Revenues, Sections 6.1-6.6 (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.1 Developer's Right of Termination (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.2 City's Right of Termination - MBE/WBE submission default (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-005"
+  },
+  {
+   "locator": "7.3 Successors and Assigns (7.3.1-7.3.3) (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.4 Remedies (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.5 Force Majeure (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.6 Notices (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.7 Conflict of Interest (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.8 Damage or Destruction of Redevelopment Project (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.9 Inspection (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.10 Choice of Law (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.11 Entire Agreement; Amendment (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.12 Counterparts (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.13 Severability (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.14 Representatives Not Personally Liable (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.15 Attorney's Fees (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.16 Actions Contesting the Validity and Enforceability of the Redevelopment Plan (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.17 Release and Indemnification (7.17.1-7.17.6) (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.18 Survival (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.19 Maintenance of the Property (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.20 Non-Discrimination covenant running with the land (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-007"
+  },
+  {
+   "locator": "7.21 Fair Employment - Exhibit F Guidelines (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-010"
+  },
+  {
+   "locator": "7.22 MBE/WBE Compliance and First Source (a),(b)(i)-(iii) (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-012"
+  },
+  {
+   "locator": "Article VIII. Representations of the Parties (8.1-8.2) (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit A-1 Legal Description of the Redevelopment Area (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A-2 Legal Description of RPA 2 (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit B TIF Reimbursable Redevelopment Project Costs (RPA 2)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit C Form of Certificate of Commencement of Construction (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit D Form of Certificate of Reimbursable Redevelopment Project Costs (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit E Form of Certificate of Substantial Completion (RPA 2)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit F Equal Opportunity and Nondiscrimination Guidelines (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-016"
+  },
+  {
+   "locator": "Exhibit G Form of MBE/WBE Subcontractor's List (RPA 2)",
+   "reason": "other:blank tabular form (firm name/MBE-WBE/work item/amount columns) with no independent obligor language beyond what Exhibit H and Section 7.22 already impose"
+  },
+  {
+   "locator": "Exhibit H MBE/WBE Utilization Statement (RPA 2)",
+   "reason": "duplicate_of:stlouis_ord-024"
+  },
+  {
+   "locator": "Exhibit I Form of TIF Reporting Form / Business Addition-Deletion Form (RPA 2)",
+   "reason": "other:blank quarterly tax-reporting form fields (business name, address, ID numbers, earnings/payroll tax lines); no obligor/deontic language beyond the general TIF Act reporting duty already reflected in Article VI (skipped as tif_machinery)"
+  },
+  {
+   "locator": "Redevelopment Agreement Recitals A-D (RPA 3)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Article I. Definitions (RPA 3)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article II. Acceptance of Proposal (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.1 Acquisition of Property (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.2 Condemnation (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.3 Relocation (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.4 Developer to Construct the Work, incl. prevailing wage sentence (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-001"
+  },
+  {
+   "locator": "3.5 Governmental Approvals (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.6 Construction Plans; Changes (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.7 Certificate of Commencement of Construction (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.8 Certificate of Substantial Completion (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "3.9 Community Improvement District (CID) (RPA 3)",
+   "reason": "other:CID is a supplemental sales-tax/special-assessment financing mechanism for the Developer's own project infrastructure, not a community-benefit flow to third parties or the City's general fund"
+  },
+  {
+   "locator": "3.10 City and Developer Actions with Respect to the CID (RPA 3)",
+   "reason": "other:same as 3.9, fiscal/financing machinery for the CID"
+  },
+  {
+   "locator": "Article IV. Payment of Reimbursable Redevelopment Project Costs (4.1-4.4) (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Article V. TIF Obligations, Sections 5.1-5.4 and 5.6-5.7 (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "5.5 Cooperation in the Issuance of TIF Obligations - tenant disclosure covenant (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-002"
+  },
+  {
+   "locator": "Article VI. Special Allocation Fund; Collection and Use of TIF Revenues, Sections 6.1-6.6 (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.1 Developer's Right of Termination (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.2 City's Right of Termination - MBE/WBE submission default (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-005"
+  },
+  {
+   "locator": "7.3 Successors and Assigns (7.3.1-7.3.3) (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.4 Remedies (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.5 Force Majeure (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.6 Notices (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.7 Conflict of Interest (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.8 Damage or Destruction of Redevelopment Project (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.9 Inspection (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.10 Choice of Law (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.11 Entire Agreement; Amendment (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.12 Counterparts (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.13 Severability (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.14 Representatives Not Personally Liable (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.15 Attorney's Fees (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.16 Actions Contesting the Validity and Enforceability of the Redevelopment Plan (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.17 Release and Indemnification (7.17.1-7.17.6) (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.18 Survival (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "7.19 Maintenance of the Property (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "7.20 Non-Discrimination covenant running with the land (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-007"
+  },
+  {
+   "locator": "7.21 Fair Employment - Exhibit F Guidelines (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-010"
+  },
+  {
+   "locator": "7.22 MBE/WBE Compliance and First Source (a),(b)(i)-(iii) (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-012"
+  },
+  {
+   "locator": "Article VIII. Representations of the Parties (8.1-8.2) (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit A-1 Legal Description of the Redevelopment Area (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A-2 Legal Description of RPA 3 (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit B TIF Reimbursable Redevelopment Project Costs (RPA 3)",
+   "reason": "tif_machinery"
+  },
+  {
+   "locator": "Exhibit C Form of Certificate of Commencement of Construction (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit D Form of Certificate of Reimbursable Redevelopment Project Costs (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit E Form of Certificate of Substantial Completion (RPA 3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit F Equal Opportunity and Nondiscrimination Guidelines (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-016"
+  },
+  {
+   "locator": "Exhibit G Form of MBE/WBE Subcontractor's List (RPA 3)",
+   "reason": "other:blank tabular form (firm name/MBE-WBE/work item/amount columns) with no independent obligor language beyond what Exhibit H and Section 7.22 already impose"
+  },
+  {
+   "locator": "Exhibit H MBE/WBE Utilization Statement (RPA 3)",
+   "reason": "duplicate_of:stlouis_ord-024"
+  },
+  {
+   "locator": "Exhibit I Form of TIF Reporting Form / Business Addition-Deletion Form (RPA 3)",
+   "reason": "other:blank quarterly tax-reporting form fields (business name, address, ID numbers, earnings/payroll tax lines); no obligor/deontic language beyond the general TIF Act reporting duty already reflected in Article VI (skipped as tif_machinery)"
+  }
+ ]
+}

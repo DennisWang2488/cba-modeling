@@ -1,0 +1,45 @@
+{
+  "project_id": "middlesex",
+  "rows": 27,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.694,
+  "uncovered_obligation_sentences": 1,
+  "uncovered_examples": [
+    "the remaining phases 1b, 1c, 2 and 3, will continue to be processed and considered by the township staff, consultants, planning commission and board."
+  ],
+  "roles": {
+    "R9_definitions_scope": 7,
+    "R3_community_investment": 1,
+    "R7_contingent_adaptation": 8,
+    "R8_governance": 6,
+    "R4_fiscal_cost_sharing": 2,
+    "R5_information_verification": 1,
+    "R6_security_remedy": 2
+  },
+  "deontic": {
+    "none": 14,
+    "shall": 11,
+    "may": 2
+  },
+  "obligor_type": {
+    "developer": 15,
+    "both": 4,
+    "city": 8
+  },
+  "verification": {
+    "none_stated": 26,
+    "self_report": 1
+  },
+  "quantity_status": {
+    "stated": 5,
+    "absent": 15,
+    "cross_ref": 7
+  },
+  "ledger": {
+    "sections_listed": 31,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

@@ -1,0 +1,605 @@
+{
+  "sections": [
+    {
+      "locator": "Preamble",
+      "title": "Preamble / general provisions",
+      "rows": [
+        "loudoun_crossmill-001",
+        "loudoun_crossmill-002",
+        "loudoun_crossmill-005",
+        "loudoun_crossmill-006",
+        "loudoun_crossmill-003",
+        "loudoun_crossmill-004",
+        "loudoun_crossmill-007"
+      ]
+    },
+    {
+      "locator": "I.A",
+      "title": "Concept Development Plan",
+      "rows": [
+        "loudoun_crossmill-008",
+        "loudoun_crossmill-009"
+      ]
+    },
+    {
+      "locator": "II.A.i",
+      "title": "Data Center Uses cap",
+      "rows": [
+        "loudoun_crossmill-010"
+      ]
+    },
+    {
+      "locator": "II.A.ii",
+      "title": "Warehousing/Distribution cap",
+      "rows": [
+        "loudoun_crossmill-011"
+      ]
+    },
+    {
+      "locator": "II.A.iii",
+      "title": "Flex Industrial cap",
+      "rows": [
+        "loudoun_crossmill-012"
+      ]
+    },
+    {
+      "locator": "II.B",
+      "title": "Three Year Exclusivity",
+      "rows": [
+        "loudoun_crossmill-013",
+        "loudoun_crossmill-014"
+      ]
+    },
+    {
+      "locator": "II.C",
+      "title": "Trip Generation",
+      "rows": [
+        "loudoun_crossmill-015"
+      ]
+    },
+    {
+      "locator": "III.A intro",
+      "title": "Data center building design scope/definition",
+      "rows": [
+        "loudoun_crossmill-016"
+      ]
+    },
+    {
+      "locator": "III.A.a.i",
+      "title": "Facade material patterns",
+      "rows": [
+        "loudoun_crossmill-017"
+      ]
+    },
+    {
+      "locator": "III.A.a.ii",
+      "title": "Facade step-back",
+      "rows": [
+        "loudoun_crossmill-018"
+      ]
+    },
+    {
+      "locator": "III.A.a.iii",
+      "title": "Facade parapet variation",
+      "rows": [
+        "loudoun_crossmill-019"
+      ]
+    },
+    {
+      "locator": "III.A.a.iv",
+      "title": "Facade consistency",
+      "rows": [
+        "loudoun_crossmill-020"
+      ]
+    },
+    {
+      "locator": "III.A.b",
+      "title": "Building entrance",
+      "rows": [
+        "loudoun_crossmill-021"
+      ]
+    },
+    {
+      "locator": "III.A.b.i",
+      "title": "Entrance contrast features",
+      "rows": [
+        "loudoun_crossmill-022"
+      ]
+    },
+    {
+      "locator": "III.A.b.ii",
+      "title": "Entrance frame feature",
+      "rows": [
+        "loudoun_crossmill-023"
+      ]
+    },
+    {
+      "locator": "III.A.c",
+      "title": "Building materials",
+      "rows": [
+        "loudoun_crossmill-024",
+        "loudoun_crossmill-025",
+        "loudoun_crossmill-026"
+      ]
+    },
+    {
+      "locator": "III.A.d.i",
+      "title": "Fenestration coverage",
+      "rows": [
+        "loudoun_crossmill-027"
+      ]
+    },
+    {
+      "locator": "III.A.d.ii",
+      "title": "Fenestration distribution",
+      "rows": [
+        "loudoun_crossmill-028"
+      ]
+    },
+    {
+      "locator": "III.A.e",
+      "title": "Facade consistency submission",
+      "rows": [
+        "loudoun_crossmill-029"
+      ]
+    },
+    {
+      "locator": "III.B intro",
+      "title": "Warehousing/flex building design scope/definition",
+      "rows": [
+        "loudoun_crossmill-030"
+      ]
+    },
+    {
+      "locator": "III.B.a",
+      "title": "Warehousing/flex architectural elements",
+      "rows": [
+        "loudoun_crossmill-031"
+      ]
+    },
+    {
+      "locator": "III.B.b",
+      "title": "Warehousing/flex facade appearance",
+      "rows": [
+        "loudoun_crossmill-032"
+      ]
+    },
+    {
+      "locator": "III.B.c",
+      "title": "Warehousing/flex entrances",
+      "rows": [
+        "loudoun_crossmill-033",
+        "loudoun_crossmill-034",
+        "loudoun_crossmill-035"
+      ]
+    },
+    {
+      "locator": "III.C.a",
+      "title": "Mechanical equipment screening",
+      "rows": [
+        "loudoun_crossmill-036",
+        "loudoun_crossmill-037"
+      ]
+    },
+    {
+      "locator": "III.C.b",
+      "title": "Generator standards",
+      "rows": [
+        "loudoun_crossmill-038",
+        "loudoun_crossmill-039",
+        "loudoun_crossmill-040",
+        "loudoun_crossmill-041"
+      ]
+    },
+    {
+      "locator": "III.C.c",
+      "title": "Generator screening bonding/timing",
+      "rows": [
+        "loudoun_crossmill-042"
+      ]
+    },
+    {
+      "locator": "III.C.d",
+      "title": "Screening exception",
+      "rows": [
+        "loudoun_crossmill-043"
+      ]
+    },
+    {
+      "locator": "III.D",
+      "title": "Enhanced Sycolin Road Buffer",
+      "rows": [
+        "loudoun_crossmill-044"
+      ]
+    },
+    {
+      "locator": "III.E",
+      "title": "Noise limit",
+      "rows": [
+        "loudoun_crossmill-045",
+        "loudoun_crossmill-046"
+      ]
+    },
+    {
+      "locator": "III.E.a",
+      "title": "Pre-Construction Noise Study",
+      "rows": [
+        "loudoun_crossmill-047"
+      ]
+    },
+    {
+      "locator": "III.E.b",
+      "title": "Post-Construction Noise Study",
+      "rows": [
+        "loudoun_crossmill-048"
+      ]
+    },
+    {
+      "locator": "III.E.c.i",
+      "title": "Pre-Construction Noise Mitigation",
+      "rows": [
+        "loudoun_crossmill-049",
+        "loudoun_crossmill-050",
+        "loudoun_crossmill-051"
+      ]
+    },
+    {
+      "locator": "III.E.c.ii",
+      "title": "Post-Construction Noise Mitigation",
+      "rows": [
+        "loudoun_crossmill-052",
+        "loudoun_crossmill-053",
+        "loudoun_crossmill-054",
+        "loudoun_crossmill-055",
+        "loudoun_crossmill-056"
+      ]
+    },
+    {
+      "locator": "III.E.c.iii",
+      "title": "Zoning Administrator noise enforcement",
+      "rows": [
+        "loudoun_crossmill-057"
+      ]
+    },
+    {
+      "locator": "IV.A",
+      "title": "Sycolin Road ROW dedication",
+      "rows": [
+        "loudoun_crossmill-058",
+        "loudoun_crossmill-059"
+      ]
+    },
+    {
+      "locator": "IV.B",
+      "title": "Sycolin Road entrance improvements",
+      "rows": [
+        "loudoun_crossmill-060",
+        "loudoun_crossmill-061"
+      ]
+    },
+    {
+      "locator": "IV.C",
+      "title": "Removal of unused driveway stubs",
+      "rows": [
+        "loudoun_crossmill-062"
+      ]
+    },
+    {
+      "locator": "IV.D",
+      "title": "Sycolin Road shared use path",
+      "rows": [
+        "loudoun_crossmill-063"
+      ]
+    },
+    {
+      "locator": "IV.E",
+      "title": "Cochran Mill Road ROW dedication",
+      "rows": [
+        "loudoun_crossmill-064",
+        "loudoun_crossmill-065"
+      ]
+    },
+    {
+      "locator": "V.A",
+      "title": "Optimized performance strategies",
+      "rows": [
+        "loudoun_crossmill-066",
+        "loudoun_crossmill-072",
+        "loudoun_crossmill-073",
+        "loudoun_crossmill-074"
+      ]
+    },
+    {
+      "locator": "V.A.a",
+      "title": "Low water usage/liquid cooling",
+      "rows": [
+        "loudoun_crossmill-067"
+      ]
+    },
+    {
+      "locator": "V.A.b",
+      "title": "Low flow plumbing fixtures",
+      "rows": [
+        "loudoun_crossmill-068"
+      ]
+    },
+    {
+      "locator": "V.A.c",
+      "title": "LED lighting",
+      "rows": [
+        "loudoun_crossmill-069"
+      ]
+    },
+    {
+      "locator": "V.A.d",
+      "title": "Building Management System",
+      "rows": [
+        "loudoun_crossmill-070"
+      ]
+    },
+    {
+      "locator": "V.A.e",
+      "title": "LEED strategies",
+      "rows": [
+        "loudoun_crossmill-071"
+      ]
+    },
+    {
+      "locator": "V.A.f",
+      "title": "Power cap and reporting",
+      "rows": []
+    },
+    {
+      "locator": "V.A.g",
+      "title": "Energy monitoring",
+      "rows": []
+    },
+    {
+      "locator": "V.B",
+      "title": "Low-Impact Development BMPs",
+      "rows": [
+        "loudoun_crossmill-075",
+        "loudoun_crossmill-076",
+        "loudoun_crossmill-077",
+        "loudoun_crossmill-078"
+      ]
+    },
+    {
+      "locator": "V.C",
+      "title": "Discharges into Sycolin Creek",
+      "rows": [
+        "loudoun_crossmill-079",
+        "loudoun_crossmill-080",
+        "loudoun_crossmill-081"
+      ]
+    },
+    {
+      "locator": "V.D",
+      "title": "Native species",
+      "rows": [
+        "loudoun_crossmill-082",
+        "loudoun_crossmill-083",
+        "loudoun_crossmill-084"
+      ]
+    },
+    {
+      "locator": "V.E",
+      "title": "Tree Conservation Area",
+      "rows": [
+        "loudoun_crossmill-085",
+        "loudoun_crossmill-086",
+        "loudoun_crossmill-087",
+        "loudoun_crossmill-088",
+        "loudoun_crossmill-089",
+        "loudoun_crossmill-090",
+        "loudoun_crossmill-091",
+        "loudoun_crossmill-092",
+        "loudoun_crossmill-093",
+        "loudoun_crossmill-094"
+      ]
+    },
+    {
+      "locator": "V.F",
+      "title": "Specimen Tree Preservation",
+      "rows": [
+        "loudoun_crossmill-095",
+        "loudoun_crossmill-096",
+        "loudoun_crossmill-097",
+        "loudoun_crossmill-098",
+        "loudoun_crossmill-099",
+        "loudoun_crossmill-100"
+      ]
+    },
+    {
+      "locator": "V.G",
+      "title": "Well and septic abandonment",
+      "rows": [
+        "loudoun_crossmill-101"
+      ]
+    },
+    {
+      "locator": "V.H",
+      "title": "RSCR",
+      "rows": [
+        "loudoun_crossmill-102",
+        "loudoun_crossmill-103",
+        "loudoun_crossmill-104"
+      ]
+    },
+    {
+      "locator": "V.I",
+      "title": "Archaeological Site 44LD2024",
+      "rows": [
+        "loudoun_crossmill-105",
+        "loudoun_crossmill-106",
+        "loudoun_crossmill-107",
+        "loudoun_crossmill-108"
+      ]
+    },
+    {
+      "locator": "V.J",
+      "title": "Historic preservation contribution",
+      "rows": [
+        "loudoun_crossmill-109",
+        "loudoun_crossmill-110"
+      ]
+    },
+    {
+      "locator": "V.K",
+      "title": "Wood turtle notification/relocation",
+      "rows": [
+        "loudoun_crossmill-111",
+        "loudoun_crossmill-112",
+        "loudoun_crossmill-113",
+        "loudoun_crossmill-114",
+        "loudoun_crossmill-115"
+      ]
+    },
+    {
+      "locator": "V.L",
+      "title": "Solar tree and light poles",
+      "rows": [
+        "loudoun_crossmill-116"
+      ]
+    },
+    {
+      "locator": "V.M",
+      "title": "Reforestation plantings",
+      "rows": [
+        "loudoun_crossmill-117",
+        "loudoun_crossmill-118",
+        "loudoun_crossmill-119",
+        "loudoun_crossmill-120",
+        "loudoun_crossmill-121"
+      ]
+    },
+    {
+      "locator": "V.N",
+      "title": "Natural gas generator analysis",
+      "rows": [
+        "loudoun_crossmill-122",
+        "loudoun_crossmill-123",
+        "loudoun_crossmill-124"
+      ]
+    },
+    {
+      "locator": "V.O",
+      "title": "EV charging stations",
+      "rows": [
+        "loudoun_crossmill-125",
+        "loudoun_crossmill-126"
+      ]
+    },
+    {
+      "locator": "VI.A",
+      "title": "Bicycle racks",
+      "rows": [
+        "loudoun_crossmill-127"
+      ]
+    },
+    {
+      "locator": "VI.B",
+      "title": "Internal pedestrian connections",
+      "rows": [
+        "loudoun_crossmill-128",
+        "loudoun_crossmill-129"
+      ]
+    },
+    {
+      "locator": "VI.C",
+      "title": "Outdoor gathering space",
+      "rows": [
+        "loudoun_crossmill-130"
+      ]
+    },
+    {
+      "locator": "VII.A",
+      "title": "Fire, rescue and emergency services contribution",
+      "rows": [
+        "loudoun_crossmill-131",
+        "loudoun_crossmill-132",
+        "loudoun_crossmill-133",
+        "loudoun_crossmill-134"
+      ]
+    },
+    {
+      "locator": "VIII.A",
+      "title": "Water and sewer",
+      "rows": [
+        "loudoun_crossmill-135",
+        "loudoun_crossmill-136"
+      ]
+    },
+    {
+      "locator": "IX.A",
+      "title": "Annual CPI adjustment",
+      "rows": [
+        "loudoun_crossmill-137"
+      ]
+    },
+    {
+      "locator": "Warranty clause",
+      "title": "Owner warranty of authority",
+      "rows": [
+        "loudoun_crossmill-138"
+      ]
+    },
+    {
+      "locator": "Condition 1",
+      "title": "Special Exception - Lot Coverage modification",
+      "rows": [
+        "loudoun_crossmill-139"
+      ]
+    },
+    {
+      "locator": "Condition 2",
+      "title": "Substantial Conformance with SPEX Plat",
+      "rows": [
+        "loudoun_crossmill-140",
+        "loudoun_crossmill-141"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "pp.1-6",
+      "reason": "other:staff_material (Loudoun County Board of Supervisors action item, staff analysis and background preceding the Proffer Statement)"
+    },
+    {
+      "locator": "Preamble recitals",
+      "reason": "recital"
+    },
+    {
+      "locator": "Preamble definitions (County)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "III.C intro",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "V.E.E-heading cross-reference note (Proffer V.D self-reference typo)",
+      "reason": "other:internal proffer cross-reference typo, no independent obligation"
+    },
+    {
+      "locator": "signature block / notary block (p.27)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Condition 1 intro",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "Attachment 4 Findings for Approval",
+      "reason": "other:staff_material"
+    },
+    {
+      "locator": "Attachment 5 Findings for Denial",
+      "reason": "other:staff_material"
+    },
+    {
+      "locator": "pp.29-43 plan sheet drawings/exhibits (SPEX Plat, landscape plan, cross sections)",
+      "reason": "other:staff_material (non-textual plan sheets, garbled OCR of drawing labels, not operative proffer text)"
+    }
+  ]
+}

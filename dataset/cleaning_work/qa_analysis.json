@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "f1_rows_reconcile": true,
+    "f1_row_shares_sum_one": true,
+    "f1_frederick_instrument": true,
+    "f2_verified_ids": true,
+    "f2_verification_by_document.csv": true,
+    "f2_verification_by_top_level.csv": true,
+    "f3_one_row_per_document": true,
+    "f3_pima_excludes_specific": true,
+    "f3_stlouis_penalties": true,
+    "f3_own_fees_not_shifting": true,
+    "f4_all_money_rows": true,
+    "f4_primary_payment_count": true,
+    "f5_all_inlieu_rows": true,
+    "f6_top_level_by_control_locus.csv": true,
+    "f6_top_level_by_obligor_canon.csv": true,
+    "f7_all_standard_rows": true,
+    "f8_all_r7_rows": true,
+    "f9_20_clusters": true,
+    "f9_assignments": true,
+    "f9_3_central_per_cluster": true
+  },
+  "passed": true,
+  "rows": 2197,
+  "csv_tables": 27
+}

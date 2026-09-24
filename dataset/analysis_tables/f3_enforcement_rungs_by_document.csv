@@ -1,0 +1,141 @@
+﻿project_id,rung,present,rows,stmt_ids
+beaverdam,none or disclaimed,True,31,beaverdam-017; beaverdam-018; beaverdam-019; beaverdam-029; beaverdam-034; beaverdam-073; beaverdam-086; beaverdam-088; beaverdam-089; beaverdam-095; beaverdam-098; beaverdam-120; beaverdam-121; beaverdam-122; beaverdam-124; beaverdam-125; beaverdam-128; beaverdam-204; beaverdam-205; beaverdam-208; beaverdam-210; beaverdam-211; beaverdam-217; beaverdam-218; beaverdam-230; beaverdam-237; beaverdam-241; beaverdam-242; beaverdam-243; beaverdam-244; beaverdam-245
+beaverdam,meet and confer or mediation only,False,0,
+beaverdam,cure period then termination,True,1,beaverdam-097
+beaverdam,liquidated damages or penalty,False,0,
+beaverdam,security instrument,False,0,
+beaverdam,specific performance or injunction,True,1,beaverdam-097
+beaverdam,fee shifting,False,0,
+cedar_google,none or disclaimed,True,28,cedar_google-019; cedar_google-020; cedar_google-066; cedar_google-122; cedar_google-129; cedar_google-130; cedar_google-131; cedar_google-132; cedar_google-136; cedar_google-146; cedar_google-147; cedar_google-148; cedar_google-149; cedar_google-150; cedar_google-151; cedar_google-152; cedar_google-153; cedar_google-154; cedar_google-155; cedar_google-156; cedar_google-158; cedar_google-160; cedar_google-202; cedar_google-203; cedar_google-214; cedar_google-215; cedar_google-218; cedar_google-219
+cedar_google,meet and confer or mediation only,False,0,
+cedar_google,cure period then termination,False,0,
+cedar_google,liquidated damages or penalty,False,0,
+cedar_google,security instrument,False,0,
+cedar_google,specific performance or injunction,False,0,
+cedar_google,fee shifting,True,1,cedar_google-204
+cedar_qts,none or disclaimed,False,0,
+cedar_qts,meet and confer or mediation only,False,0,
+cedar_qts,cure period then termination,False,0,
+cedar_qts,liquidated damages or penalty,False,0,
+cedar_qts,security instrument,False,0,
+cedar_qts,specific performance or injunction,False,0,
+cedar_qts,fee shifting,False,0,
+deforest,none or disclaimed,True,9,deforest-036; deforest-063; deforest-080; deforest-088; deforest-094; deforest-099; deforest-100; deforest-103; deforest-114
+deforest,meet and confer or mediation only,False,0,
+deforest,cure period then termination,False,0,
+deforest,liquidated damages or penalty,False,0,
+deforest,security instrument,True,1,deforest-087
+deforest,specific performance or injunction,True,2,deforest-095; deforest-096
+deforest,fee shifting,True,1,deforest-093
+dekalb_vector,none or disclaimed,True,18,dekalb_vector-048; dekalb_vector-051; dekalb_vector-054; dekalb_vector-059; dekalb_vector-060; dekalb_vector-061; dekalb_vector-062; dekalb_vector-063; dekalb_vector-064; dekalb_vector-071; dekalb_vector-072; dekalb_vector-074; dekalb_vector-083; dekalb_vector-088; dekalb_vector-089; dekalb_vector-106; dekalb_vector-107; dekalb_vector-312
+dekalb_vector,meet and confer or mediation only,False,0,
+dekalb_vector,cure period then termination,True,1,dekalb_vector-073
+dekalb_vector,liquidated damages or penalty,False,0,
+dekalb_vector,security instrument,False,0,
+dekalb_vector,specific performance or injunction,True,1,dekalb_vector-073
+dekalb_vector,fee shifting,False,0,
+desoto,none or disclaimed,True,43,desoto-045; desoto-070; desoto-073; desoto-075; desoto-076; desoto-081; desoto-082; desoto-083; desoto-084; desoto-095; desoto-102; desoto-103; desoto-104; desoto-105; desoto-106; desoto-107; desoto-108; desoto-112; desoto-113; desoto-114; desoto-115; desoto-117; desoto-118; desoto-120; desoto-126; desoto-139; desoto-147; desoto-151; desoto-154; desoto-155; desoto-202; desoto-203; desoto-204; desoto-205; desoto-206; desoto-207; desoto-208; desoto-225; desoto-237; desoto-238; desoto-273; desoto-274; desoto-282
+desoto,meet and confer or mediation only,False,0,
+desoto,cure period then termination,True,1,desoto-109
+desoto,liquidated damages or penalty,False,0,
+desoto,security instrument,False,0,
+desoto,specific performance or injunction,True,4,desoto-110; desoto-111; desoto-116; desoto-135
+desoto,fee shifting,False,0,
+festus,none or disclaimed,True,20,festus-013; festus-080; festus-081; festus-082; festus-083; festus-084; festus-086; festus-087; festus-088; festus-089; festus-092; festus-102; festus-123; festus-128; festus-129; festus-130; festus-131; festus-132; festus-133; festus-134
+festus,meet and confer or mediation only,True,3,festus-090; festus-091; festus-124
+festus,cure period then termination,False,0,
+festus,liquidated damages or penalty,False,0,
+festus,security instrument,False,0,
+festus,specific performance or injunction,False,0,
+festus,fee shifting,False,0,
+frederick,none or disclaimed,True,22,frederick-209; frederick-217; frederick-218; frederick-220; frederick-231; frederick-232; frederick-234; frederick-235; frederick-237; frederick-238; frederick-239; frederick-240; frederick-241; frederick-245; frederick-246; frederick-248; frederick-250; frederick-253; frederick-268; frederick-269; frederick-270; frederick-277
+frederick,meet and confer or mediation only,True,2,frederick-243; frederick-244
+frederick,cure period then termination,False,0,
+frederick,liquidated damages or penalty,False,0,
+frederick,security instrument,False,0,
+frederick,specific performance or injunction,True,3,frederick-233; frederick-236; frederick-247
+frederick,fee shifting,False,0,
+frye,none or disclaimed,True,10,frye-010; frye-020; frye-021; frye-022; frye-023; frye-039; frye-040; frye-041; frye-042; frye-043
+frye,meet and confer or mediation only,False,0,
+frye,cure period then termination,False,0,
+frye,liquidated damages or penalty,False,0,
+frye,security instrument,False,0,
+frye,specific performance or injunction,False,0,
+frye,fee shifting,False,0,
+hermantown,none or disclaimed,True,22,hermantown-062; hermantown-063; hermantown-077; hermantown-091; hermantown-092; hermantown-098; hermantown-099; hermantown-100; hermantown-101; hermantown-104; hermantown-105; hermantown-106; hermantown-107; hermantown-108; hermantown-119; hermantown-139; hermantown-140; hermantown-143; hermantown-144; hermantown-145; hermantown-230; hermantown-243
+hermantown,meet and confer or mediation only,False,0,
+hermantown,cure period then termination,True,1,hermantown-102
+hermantown,liquidated damages or penalty,False,0,
+hermantown,security instrument,True,3,hermantown-061; hermantown-068; hermantown-128
+hermantown,specific performance or injunction,True,1,hermantown-103
+hermantown,fee shifting,False,0,
+lancaster,none or disclaimed,True,14,lancaster-034; lancaster-201; lancaster-202; lancaster-203; lancaster-205; lancaster-206; lancaster-207; lancaster-208; lancaster-210; lancaster-212; lancaster-213; lancaster-214; lancaster-230; lancaster-235
+lancaster,meet and confer or mediation only,False,0,
+lancaster,cure period then termination,False,0,
+lancaster,liquidated damages or penalty,False,0,
+lancaster,security instrument,True,5,lancaster-015; lancaster-030; lancaster-031; lancaster-102; lancaster-204
+lancaster,specific performance or injunction,True,3,lancaster-209; lancaster-211; lancaster-238
+lancaster,fee shifting,False,0,
+liberty,none or disclaimed,True,7,liberty-019; liberty-020; liberty-021; liberty-022; liberty-023; liberty-024; liberty-026
+liberty,meet and confer or mediation only,False,0,
+liberty,cure period then termination,False,0,
+liberty,liquidated damages or penalty,False,0,
+liberty,security instrument,False,0,
+liberty,specific performance or injunction,True,1,liberty-025
+liberty,fee shifting,False,0,
+loudoun_crossmill,none or disclaimed,True,1,loudoun_crossmill-007
+loudoun_crossmill,meet and confer or mediation only,False,0,
+loudoun_crossmill,cure period then termination,False,0,
+loudoun_crossmill,liquidated damages or penalty,False,0,
+loudoun_crossmill,security instrument,True,2,loudoun_crossmill-003; loudoun_crossmill-004
+loudoun_crossmill,specific performance or injunction,False,0,
+loudoun_crossmill,fee shifting,False,0,
+middlesex,none or disclaimed,True,1,middlesex-021
+middlesex,meet and confer or mediation only,False,0,
+middlesex,cure period then termination,False,0,
+middlesex,liquidated damages or penalty,False,0,
+middlesex,security instrument,True,1,middlesex-019
+middlesex,specific performance or injunction,False,0,
+middlesex,fee shifting,True,1,middlesex-022
+pima_blue,none or disclaimed,True,7,pima_blue-029; pima_blue-032; pima_blue-033; pima_blue-035; pima_blue-036; pima_blue-037; pima_blue-040
+pima_blue,meet and confer or mediation only,True,3,pima_blue-034; pima_blue-038; pima_blue-039
+pima_blue,cure period then termination,False,0,
+pima_blue,liquidated damages or penalty,False,0,
+pima_blue,security instrument,False,0,
+pima_blue,specific performance or injunction,False,0,
+pima_blue,fee shifting,True,1,pima_blue-031
+piqua,none or disclaimed,True,23,piqua-007; piqua-034; piqua-089; piqua-091; piqua-104; piqua-112; piqua-113; piqua-114; piqua-115; piqua-116; piqua-118; piqua-123; piqua-129; piqua-132; piqua-133; piqua-139; piqua-140; piqua-141; piqua-142; piqua-143; piqua-144; piqua-163; piqua-196
+piqua,meet and confer or mediation only,False,0,
+piqua,cure period then termination,False,0,
+piqua,liquidated damages or penalty,False,0,
+piqua,security instrument,True,8,piqua-083; piqua-084; piqua-087; piqua-094; piqua-095; piqua-103; piqua-105; piqua-179
+piqua,specific performance or injunction,False,0,
+piqua,fee shifting,False,0,
+port_washington,none or disclaimed,True,23,port_washington-014; port_washington-027; port_washington-052; port_washington-063; port_washington-064; port_washington-065; port_washington-066; port_washington-067; port_washington-068; port_washington-069; port_washington-075; port_washington-076; port_washington-077; port_washington-078; port_washington-079; port_washington-080; port_washington-092; port_washington-097; port_washington-098; port_washington-099; port_washington-101; port_washington-371; port_washington-372
+port_washington,meet and confer or mediation only,True,2,port_washington-072; port_washington-073
+port_washington,cure period then termination,False,0,
+port_washington,liquidated damages or penalty,True,4,port_washington-377; port_washington-392; port_washington-393; port_washington-396
+port_washington,security instrument,False,0,
+port_washington,specific performance or injunction,True,1,port_washington-306
+port_washington,fee shifting,True,1,port_washington-071
+stlouis,none or disclaimed,False,0,
+stlouis,meet and confer or mediation only,False,0,
+stlouis,cure period then termination,False,0,
+stlouis,liquidated damages or penalty,True,2,stlouis-004; stlouis-006
+stlouis,security instrument,False,0,
+stlouis,specific performance or injunction,False,0,
+stlouis,fee shifting,False,0,
+stlouis_ord,none or disclaimed,True,3,stlouis_ord-005; stlouis_ord-006; stlouis_ord-025
+stlouis_ord,meet and confer or mediation only,False,0,
+stlouis_ord,cure period then termination,False,0,
+stlouis_ord,liquidated damages or penalty,True,1,stlouis_ord-026
+stlouis_ord,security instrument,False,0,
+stlouis_ord,specific performance or injunction,False,0,
+stlouis_ord,fee shifting,False,0,
+warrenton,none or disclaimed,True,1,warrenton-008
+warrenton,meet and confer or mediation only,False,0,
+warrenton,cure period then termination,False,0,
+warrenton,liquidated damages or penalty,False,0,
+warrenton,security instrument,False,0,
+warrenton,specific performance or injunction,False,0,
+warrenton,fee shifting,False,0,

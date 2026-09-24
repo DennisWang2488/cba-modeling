@@ -1,0 +1,60 @@
+{
+  "project_id": "cedar_google",
+  "rows": 209,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.537,
+  "uncovered_obligation_sentences": 11,
+  "uncovered_examples": [
+    "in addition to other definitions set forth in this agreement, all capitalized terms used and not otherwise defined herein shall have the following meanings: (a) affiliate means an entity that directly",
+    "(u) project means the project as described in the hqj contract, as may be amended from time to time, which project must involve the construction of at least one (1) data center along with additional r",
+    "(v) qualifying wage threshold means the threshold laborshed wage rate in cedar rapids under the hqjp and the applicable hqj contract which the full time equivalent employees shall be paid.",
+    "(x) termination date shall have the meaning ascribed to such term in section 11.10.",
+    "(f) the company has, or will have prior to construction, firm financing or capital commitment sufficient to complete the project in accordance with this agreement.",
+    "(i) the company reasonably expects that the construction of the project on the development property will result in the creation and retention of jobs, both during the construction phase and thereafter",
+    "(j) the company reasonably expects that the construction of the project will result in the total capital investment of not less than five hundred seventy six million u.s.",
+    "the tax increment financing rebate incentive shall be deemed comparable if: (a) the annual rebate is equivalent to 70% (subject to - 10 - adjustment as set forth in section 6.1(b)) of the tax incremen",
+    "(ii) the company must be in material compliance with the terms of this agreement, including the obligations set forth in article v, with respect to the project.",
+    "any titles of the several parts, articles, and sections of this agreement are inserted for convenience of reference only and shall be disregarded in construing or interpreting any of its provisions.",
+    "if any provision of this agreement or the application of such provision to any person or circumstance shall be held invalid, then the remainder of this agreement or the application of such provision t"
+  ],
+  "roles": {
+    "R9_definitions_scope": 17,
+    "R8_governance": 42,
+    "R2_performance_limit": 22,
+    "R5_information_verification": 27,
+    "R7_contingent_adaptation": 39,
+    "R6_security_remedy": 28,
+    "R1_physical_mitigation": 4,
+    "R4_fiscal_cost_sharing": 26,
+    "R3_community_investment": 4
+  },
+  "deontic": {
+    "shall": 128,
+    "reasonable_efforts": 7,
+    "may": 22,
+    "none": 22,
+    "shall_not": 30
+  },
+  "obligor_type": {
+    "developer": 91,
+    "city": 69,
+    "both": 49
+  },
+  "verification": {
+    "none_stated": 195,
+    "city_inspection": 8,
+    "self_report": 6
+  },
+  "quantity_status": {
+    "stated": 28,
+    "absent": 170,
+    "cross_ref": 11
+  },
+  "ledger": {
+    "sections_listed": 190,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

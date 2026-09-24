@@ -1,0 +1,2481 @@
+=====PAGE 1=====
+ORDINANCE2025-050 PASSED:DECEMBER8,2025
+AUTHORIZINGANANNEXATIONANDDEVELOPMENTAGREEMENTWITH
+JJK343,LLC(PROJECTVECTOR).
+Vll,Section6,ofthelllinoisConstitutionof1970;and
+WHEREAS, JJK 343, LLC, an Illinois limited liability company (the“Owner"), is the record owner
+or contract-purchaser of property that is generally located along the east and west sides of IL
+described in Exhibit A of the proposed annexation and development agreement that is attached
+and incorporated asExhibitAto thisordinance(the“Agreement);and
+WHEREAS, the Property is about 560 acres of vacant farmland that is in unincorporated DeKalb
+County and contiguous to the City's corporate limits; and
+WHEREAS, on November 11, 2025, the Owner filed a petition to annex the Property into the City
+under65ILCS5/7-1-8;and
+City's corporate limits and rezone the Property as “PD-I Planned Development lndustrial District'
+approximately 2,965,000 square feet, two (2) electrical substations, and accessory uses; and
+WHEREAS, on December 1, 2025, upon due notice as provided by law, the City's Planning and
+WHEREAS,onDecember 8,2025,upondue noticeas provided by law,theCity's corporate
+interestsfortheprotectionofpublichealth,safety,andwelfare;and
+BEIT ORDAINEDBY THECITY COUNCILOF THECITY OF DEKALB,ILLINOIS:
+SECTloN 1: The recitals to this ordinance are true, material, adopted and incorporated as Section
+1 to this ordinance.
+SECTloN 2: The City's corporate authorities, by a vote of two-thirds of those members then
+holding office, approve the Agreement. The City's corporate authorities further authorize and
+designee record this ordinance and the Agreement with the DeKalb County Clerk and Recorder;
+SECTioN3:This ordinanceshall bethe effective legislative actof a home rulemunicipalitywithout
+regardtowhethersuchordinanceshould(a)containtermscontrary to theprovisionofcurrentor
+municipalities by statelaw. It is the intent of the City's corporate authorities that if this ordinance is
+inconsistent with any non-preemptive state law, this ordinance shall supersede state law in the
+City's jurisdiction.
+=====PAGE 2=====
+Ordinance2025-050
+SECTloN 4:Due to the urgent need to immediately effect the annexation of theProperty into the
+City's corporate limits, the City's corporate authorities, by a vote of two-thirds of those members
+then holding office, find and direct that this ordinance shall take effect immediately upon its
+passageandapproval asprovidedbylaw.
+PASSED BY THE CITY COUNCIL of the City of DeKalb, llinois at a Regular meeting held on
+December 8, 2025, and approved by me as Mayor on the same day. Passed on First Reading by
+a 7-0-1 roll call vote. Aye: Zasada, Larson, Carlson, Powell, Verbic, Walker, Barnes. Nay: None.
+Absent: Smith. Second Reading waived by a 7-0-1 roll call vote. Aye: Zasada, Larson, Carlson,
+Powell,Verbic,Walker,Barnes.Nay:None.Absent:Smith.
+COHENBARNES,MayOr
+ATTEST:
+RuthA.Scott,ExecutiveAssistant
+=====PAGE 3=====
+Ordinance2025-050
+EXHIBITA
+(Project Vector Annexation Agreement)
+=====PAGE 4=====
+Ordinance 2025-050
+ANNEXATIONANDDEVELOPMENTAGREEMENT
+made and entered into as of December 8, 2025 (Effective Date") by and between the City of
+DeKalb, Illinois, a home rule municipal corporation of the State of Illinois (the “City") and JJK
+343, LLC, an Illinois limited liability company (together with its successors and assigns and its
+affiliates and their respective successors and assigns, the “Company"), and Chicago Title Land
+Trust Company, as Successor Trustee to Castle Bank N.A. as Trustee under Trust Agreement dated
+March 9, 2009 and known as Trust Number 2707 ("Owner"). The City and the Company are
+RECITALS
+A. The Company is the record title owner of the Property except for the Owner's Parcel,
+for which the Company is the contract purchaser.
+B. The Company has determined that the Property is well suited for the development
+of the Project and, accordingly, the Company has proposed: (1) the construction of: (a) the Data
+Center Buildings; and (b) the Accessory Structures; and (c) the Improvements; and (2) the possible
+construction in the future of additional buildings, structures, and improvements as part of the
+Project if they comply with certain minimum land use and zoning standards defined in the DeKalb
+Unified Development Ordinance (*"UDO") and are approved by the City Manager.
+C. The Company has filed petitions and applications with the City seeking approval
+of: (1) the annexation of the Property into the corporate boundaries ofthe City, which petition stated
+under oath that the petition was signed by Owner; (2) the rezoning of the Property from the SFR-
+1 District to the PD-1 District; (3) an industrial planned development on the Property, including
+the Final Plan, approving the Project; and (4) two (2) final plats of subdivision for the Property,
+including the Final Plat and the Final Plan (collectively, the “Applications").
+D. On December 1, 2025, the City's Planning and Zoning Commission held a duly
+noticed public hearing to consider approval of the Applications and adopted findings of fact
+recommending to the City Council approval of the Applications.
+E. The City Council has determined that developments such as the Project are in the
+public interest of the City and its citizens.
+F.  The Company anticipates that the Project will require a substantial, long-term
+commitment of capital and resources of the Company, as well as the careful integration of public
+capital facilities, construction schedules, and the phasing of the development of the Project for the
+Project to be successful, both for the Company and the City. The Company is unwilling to risk
+such capital and resources without sufficient assurances from the City that, after the adoption
+1 All initial-capitalized terms used in this Agreement shall have the meanings set forth in Article I or the other
+provisionsofthisAgreement.
+=====PAGE 5=====
+Ordinance2025-050
+of the Project Approval Ordinances, among other things: (1) the Property will be adequately
+entitled and zoned to permit the development and operation of the Project; (2) all required permits,
+approvals and entitlements for the Project will be granted; (3) all necessary public infrastructure
+will be available to facilitate and support the development and operation of the Project; (4) after
+the adoption of the Project Approval Ordinances by the City Council, the City Zoning Ordinance,
+including the development standards set forth therein, applicable to the Project will remain
+unchanged with respect to the Property and the Project unless changes are requested by the
+Company; and (5) the City is committed to facilitate and assist the Company in the development
+and operation of the Project.
+G.  The Parties desire to incorporate their understandings and the City's assurances
+with respect to the Project into this Agreement.
+NOW, THEREFORE, in consideration of the foregoing recitals and mutual covenants and
+agreements contained herein and other good and valuable consideration, the receipt and sufficiency
+of which are hereby acknowledged, the City and the Company hereby agree as follows:
+ARTICLE I
+DEFINITIONS
+temporary and permanent in nature), and improvements accessory to or necessary for the operation
+of the Data Center Buildings to be constructed on the Property in connection with the Data Center
+Buildings.
+1.2“Annexation Ordinance" means an ordinance adopted by the City Council
+approving the annexation of the Property into the corporate boundaries of the City.
+ordinances, resolutions, rules and regulations, as well as judicial decisions and orders binding on
+the Parties or the Project, including, without limitation, the Code in force and effect on the
+Effective Date.
+1.5 "City Council"' means the City Council and the legislative body of the City.
+1.6"Code" means the “"Municipal Code of the City of DeKalb, Illinois" as the same
+has been and may be amended from time to time.
+1.7 "Comprehensive Plan" means that certain "City of DeKalb 2022 Comprehensive
+Plan Update", dated August 9, 2022, or successor Comprehensive Plan.
+1.8 "Data Center Buildings" means four (4) separate buildings totaling approximately
+2,965,000 square-feet as depicted on the Final Plan that will be used as Data Centers (as defined
+in the Zoning Ordinance).
+1.9 "Developer" means JJK 343, LLC or its Affiliates.
+2
+=====PAGE 6=====
+Ordinance2025-050
+1.10  "DCEQ" means the Illinois Department of Commerce and Economic Opportunity.
+1.11“"Electricity Tax" means the tax imposed by the City pursuant to Chapter 63 of the
+Code upon the privilege of using or consuming electricity acquired in a purchase at retail and used
+or consumed within the corporate limits of the City. “Electricity Tax" does not include the amount
+that any utility is authorized to charge pursuant to Section 8-11-2 of the Illinois Municipal Code,
+65 ILCS 5/8-1l-2, to reimburse the utility for expenses incurred in keeping records, billing
+customers, preparing and filing returns, remitting the Electricity Tax, and supplying data to the
+City upon request.
+1.12 “Enterprise Zone" means the DeKalb County Enterprise Zone.
+1.13 “Enterprise Zone Amendments" means the amendments to the Enterprise Zone
+approved by all of the designating municipalities of the Enterprise Zone and the County of DeKalb,
+Illinois, and certified by DCEO, that, among other things: (a) expand the boundaries of the
+Enterprise Zone to include the Property; and (b) establish a certain 20-year ad valorem real
+the Enterprise Zone.
+1.14 “Final Engineering Plan" means a plan that the Developer may submit to the City
+in the future depicting the Improvements, including infrastructure and the Public Improvements,
+to be constructed in connection with the Project.
+1.15 “Final Plan" means the “Final Development Plan", alternately entitled
+"Development Plan Exhibit", prepared by Jacob & Hefner Associates, Inc., dated November 25,
+2025, and attached to and hereby made a part of this Agreement as Exhibit B.
+Business Center - Region II and the final plat of subdivision for Chicago West Business Center -
+Region IIl prepared by Jacob & Hefner Associates, Inc., both dated November 10, 2025, and
+attached to and hereby made a part of this Agreement as Exhibit C.
+1.17“Force Majeure Event" means a matter beyond the reasonable control of the Party
+to perform (excluding unfavorable economic conditions), including: acts of God, including
+earthquakes, fire, floods, tornados, hurricanes and extreme weather conditions; acts of terrorism;
+financial and/or banking crises that limit normal extensions of credit; civil disturbances; discovery
+of hazardous materials; and acts of the United States of America or the State.
+1.18  “Improvements" means the on-site and off-site improvements, including
+infrastructure and the Public Improvements, to be constructed in accordance with the Final
+Engineering Plan and in connection with the development of the Data Center Buildings and the
+Accessory Structures, all as provided in'Article VI of this Agreement.
+1.19“KWRD" means the Kishwaukee Water Reclamation District.
+1.20 "Mayor" means the Mayor and executive of the City.
+3
+=====PAGE 7=====
+Ordinance 2025-050
+secured financing.
+1.22 “Mortgagee" means the holder of a Mortgage.
+1.23  “"Official Records"” means the official records of the office of the DeKalb County,
+IllinoisRecorder of Deeds.
+1.24  "Owner's Parcel’ means that certain real property consisting of approximately 43.01
+acres located in unincorporated DeKalb County, Illinois and contiguous with the corporate boundaries
+of the City, as more particularly described on Exhibit A-1 attached to and herby incorporated into this
+Agreement.
+1.25 “"PD-I District" means the Planned Development - Industrial District of the City.
+1.26“Private UtilityEasements”means the easements and the easement areas located
+under segments of Illinois Route 23, Gurler Road, Keslinger Road and Crego Road requested, from
+time to time, by the Company for the purpose of surveying, constructing, reconstructing, laying,
+using, expanding, enlarging, owning, operating, maintaining, testing, inspecting, repairing,
+replacing, altering, or removing private utility improvements and necessary appurtenances thereto
+that are required for the operation of the Project in, upon, over, under, through, along, and
+across the easement areas, together with all reasonable rights of ingress and egress over, along.
+upon, and across the easement areas and any adjoining lands of the City necessary for the exercise
+of the Company's rights.
+1.27 “"Project” means a multi-year, large-scale project that may include multiple phases
+extending over a period of years with the uses of one or more Data Centers and/or other facilities
+(both temporary and permanent in nature) used to house, and in which are operated, maintained
+and replaced from time to time, computer systems and associated components, such as
+telecommunications and storage systems, cooling systems, power supplies and systems for
+equipment used for the transformation, transmission, distribution and management of electricity
+(including substations), internet-related equipment, data communications connections,
+environmental controls and security devices, structures and site features, as well as certain
+accessory uses or buildings located on the Property, including, without limitation, offices and
+research and development, and other related or associated uses, buildings or structures such as
+utility buildings, structures, improvements and appurtenances located on, adjacent or near the
+Property that are reasonably related to the Data Center(s).
+1.28 “Project Approval Ordinances" means the Annexation Ordinance and the Zoning
+Approval Ordinance.
+1.29  “Property” means that certain real property consisting of approximately 559.1 acres
+of undeveloped land located in unincorporated DeKalb County, Illinois and contiguous with the
+corporate boundaries of the City, as more particularly described on Exhibit A attached to and herby
+incorporated into this Agreement.
+1.30  “Public Improvements" means those Improvements that will be constructed by
+4
+=====PAGE 8=====
+Ordinance2025-050
+Developer and the City in accordance with the Final Engineering Plan and, upon completion,
+dedicated to, and accepted by, the City, as further described in Article VI of this Agreement.
+1.31“"SFR-1 District" means the Single-Family Residential District of the City.
+1.32  “"State” means the State of Illinois.
+1.33  “Taxes"” means any and all taxes, special taxes, assessments, levies, impositions,
+duties, deductions, withholding, charges and fees, including those imposed with respect to any
+assessment districts, infrastructure financing, community facilities districts, community taxing
+districts, maintenance districts or other similar districts.
+1.34“Waste Water Agreement" means that certain agreement to be entered into by the
+Company and the KWRD and dated as of the Effective Date, pursuant to which Waste Water
+Agreement the KWRD shall agree to provide waste water service to the Project.
+1.35  “Zoning Approval Ordinance" means an ordinance to be adopted by the City
+Council in substantially the from attached to this Agreement as Exhibit D approving: (a) an
+amendment to the official zoning map of the City to rezone the Property from the SFR-1 District
+to the PD-I District; (b) an industrial planned development for the Property, including the approval
+of: (i) the Final Plan depicting the Data Center Buildings and the Accessory Structures, and (ii) the
+zoning standards and the administrative approval process applicable to the construction of any
+additional buildings, structures, and improvements on the Property as part of the Project; and (c)
+the Final Plat and the Final Plan.
+City of DeKalb,” codified as Chapter 23 of the Code.
+ARTICLEI
+CITYPROCEDURESANDACTIONS
+The City Council, after conducting a duly-noticed public meeting on December 8, 2025,
+adoptedOrdinance eNo. 2025-050, effective immediately upon adoption, which ordinance: (i)
+confirmed the City Council's approval of this Agreement and the City Council's finding that the
+provisions of this Agreement are consistent with the Comprehensive Plan and the Applicable Law,
+and (i) authorized the execution of this Agreement. The City represents and warrants to the
+perform its obligations hereunder, (b) this Agreement is a valid and binding obligation, enforceable
+against the City in accordance with the terms hereof, and (c) the execution and delivery of this
+Agreement has been validly authorized by all necessary governmental or other action and do not
+conflict with any other agreements entered into by the City.
+S
+=====PAGE 9=====
+Ordinance2025-050
+ARTICLEIⅢ
+TAXES
+3.1 Right to Oppose. The Company shall have the right, to the extent permitted by law,
+to protest any and all Taxes.
+ 3.2New Taxes. City staff shall not during the Term (as defined below) recommend or
+support any new Taxes that are applicable solely to the Project, the Property or the Data Center
+industry or with the express or inferred intent to specifically or inequitably target the Project, the
+Property or the Data Center industry.
+3.3 Fee Waiver. The City hereby waives, or shall cause to be waived, any and all petition
+and filing fees, and impact fees related to the Property or the design, development, construction or
+occupancy of the Project. The City retains the right to impose building plan review and permit
+fees, engineering fees, and construction inspection fees for the Property's intended development.
+ARTICLEIV
+ANNEXATION
+4.1Annexation Agreement. The Parties acknowledge and agree that this Agreement is
+an annexation agreement entered into pursuant to Article 1l, Division 15.1 of the Illinois
+Municipal Code, 65 ILCS 5/11-15.1, et seq.
+4.2Petition for Annexation. The City acknowledges and agrees that on November 11,
+2025, the Company filed with the City a valid petition for annexation pursuant to Section 7-1-8 of
+the Hlinois Municipal Code, 65 ILCS 5/7-1-8.
+4.3 Agreement to Annex Property. The City Council agrees that it shall adopt the
+Annexation Ordinance by no later than the December 22, 2025, regularly-scheduled meeting of
+the City Council.
+4.4 Conditions Precedent to Effective Date of Annexation Ordinance. The Annexation
+Ordinance shall include a provision that states that the Annexation Ordinance shall not be legally
+effective until the date that all the following conditions precedent have occurred or, if certain of the
+conditions precedent have not occurred, the City has received written notice from the Company
+waiving any of the conditions precedent that have not occurred:
+(a) In accordance with Applicable Law: (i) the City has noticed and held all
+hearings and taken all other action legally required to be taken before the approval and execution
+of this Agreement, (ii) the City Council has adopted and the Mayor has approved an ordinance
+have fully executed and delivered this Agreement;
+(b) The City Council has adopted and the Mayor has approved the Annexation
+Ordinance in accordance with Applicable Law; and
+(c)
+6
+=====PAGE 10=====
+Ordinance2025-050
+hearings and taken all other action legally required to be taken before the adoption of each of the
+Project Approval Ordinances, and (ii) the City Council has adopted and the Mayor has approved
+theAnnexation Ordinance.
+4.5 Right to Disconnect. The City acknowledges and agrees that pursuant to Section
+7-3-4 of the Illinois Municipal Code, 65 ILCS 5/7-3-4, the Company shall have the right to petition
+the City for disconnection of the Property, and the City Council shall adopt and record in the
+Official Records an ordinance disconnecting the Property in accordance with Sections 7-3-4 and
+7-3-5 of the Illinois Municipal Code, 65 ILCS 5/7-3-4 and 5/7-3-5, if any of the following
+conditions subsequent to the adoption of the Annexation Ordinance do not occur:
+(a) The City Council has, no later than December 22, 2025, adopted the
+Zoning Approval Ordinance;
+(b） In accordance with Applicable Law, all actions have been taken that are legally
+required to be taken, including pursuant to Section 9-222.1 of the Illinois Public Utility Act, 220 ILCS
+5/9-222.1, and Section 8-11-2 of the Illinois Municipal Code, 65 ILCS 5/8-11-2, for the Project to
+receive an exemption from the utility taxes imposed by the State and the City, as further described in
+Section 5.5(a) of this Agreement; provided, however, that the Company shall not have a right to
+disconnect if the Project does not receive such an exemption from such utility taxes on the basis that
+the Company does not satisfy the statutory criteria for such an exemption under Section 9-222.1 of the
+llinois Public Utility Act, 220 ILCS 5/9-222.1, and Section 8-11-2 of the Illinois Municipal Code, 65
+ILCS 5/8-11-2; and
+(c) In accordance with Applicable Law: (i) the KWRD Board of Trustees has
+taken all action legally required to be taken before adopting an ordinance annexing the Property
+into the corporate boundaries of the KWRD and adopting a resolution approving the Waste Water
+Agreement, (ii) the KWRD Board of Trustees has adopted an ordinance annexing the Property into
+the corporate boundaries of the KWRD, and (i) duly authorized representatives of the KWRD
+and the Company have fully executed and delivered the Waste Water Agreement; and
+(d) In accordance with Applicable Law, all actions have been taken that are
+legally required to be taken, including pursuant to Section 605-1025 of the Illinois Department of
+Commerce and Economic Opportunity Act, 20 ILCS 605/605-1025 (titled “Data center
+investment" and from the text of the section from P.A. 101-31 and 101-604), for the Company to
+receive certificates of exemption from the Ilinois Retailers' Occupation Tax Act, the Illinois Use
+Tax Act, the Illinois Service Use Tax Act, the Illinois Service Occupation Tax Act, and all locally-
+imposed retailers' occupation taxes administered and collected by the State Department of Revenue.
+ARTICLEV
+ENTITLEMENTSANDOTHERGOVERNMENTALAPPROVALS
+5.1 Entitlements Needed to Develop. The City represents and warrants to the Company
+that the Project Approval Ordinances are the only permits, approvals, reviews, and actions (other
+than building permits for the construction of the Project required pursuant to the City's building
+7
+=====PAGE 11=====
+Ordinance2025-050
+and complete the development and operation of the Project. Nothing herein shall prohibit the
+Company from seeking other or further permits, approvals, reviews or other actions in connection
+with the Project as may be deemed necessary or desirable by the Company in its sole discretion.
+The City represents and warrants to the Company that upon the effective date of the Annexation
+Ordinance and the Project Approval Ordinances: (a) no Applicable Law would prohibit, prevent, or
+encumber the development, construction, operation, or occupancy of the Project or any portion
+thereof in compliance with the Final Plan, Final Plat, and the Project Approval Ordinances; and
+(b) the Company will have the vested right at all times to develop and operate the Project on the
+Property, including the right to maintain, remodel, renovate, rehabilitate, rebuild, replenish, or
+replace the Project or any portion thereof (including any equipment used in operating the Project)
+for any reason, including in the event of damage, destruction or obsolescence of the Project or any
+portion thereof (including any equipment used in operating the Project), subject only to the
+provisions of the City's building code, codified as Chapter 24 of the Code.
+5.2 Adoption of Project Approval Ordinances. Upon receipt of complete applications
+from the Company to (a) rezone the Property from the SFR-1 District to the PD-I District, (b)
+approve an industrial planned development for the Project on the Property, including the Final
+Plan, and (c) subdivide (consolidate) the twelve (12) existing parcels on the Property into six (6)
+lots of record, the City Council shall: (i) cause City staff to review the applications in good faith,
+diligently, expeditiously, continuously and in accordance with Applicable Law; (i) promptly after
+receipt of the applications, cause a duly-noticed public hearing or hearings to be held regarding
+the applications in accordance with Applicable Law; (iii) cause all other actions to be taken that
+are required by Applicable Law for the City Council to consider and adopt the Project Approval
+Ordinances; and (iv) adopt the Project Approval Ordinances no later than the December 22, 2025,
+regular meeting of the City Council.
+5.3  Content and Effect of Zoning Approval Ordinance. The Zoning Approval
+Ordinance shall be in substantially the form attached to this Agreement as Exhibit D, include a
+provision stating that it shall be legally effective on the same date as the Annexation Ordinance
+becomes legally effective, and shall comply with the following provisions:
+(a) Rezoning. The City acknowledges that pursuant to Section 4.05 of the
+Zoning Ordinance, the Property will be located within the SFR-1 District upon the annexation of
+the Property into the corporate boundaries of the City. The Zoning Approval Ordinance shall
+approve an amendment to the official zoning map of the City to rezone the Property from the SFR-
+1 District to the PD-I District.
+(b) Planned Development.The City acknowledges and agrees that the
+Company may desire, but shall not be obligated, to construct additional buildings, structures, and
+improvements on the Property in connection with the Project after the construction of the Data
+Center Buildings and the Accessory Structures, but the design of any additional buildings,
+structures, and improvements has not been determined and depends on factors that the Company
+cannot currently predict with certainty, such as advances in technology. The Zoning Approval
+Ordinance shall approve an industrial planned development for the Property, including the
+approval of: (a) the Final Plan depicting the Data Center Buildings and the Accessory Structures;
+8
+=====PAGE 12=====
+Ordinance2025-050
+attached as Exhibit C to the Zoning Approval Ordinance. The Zoning Approval Ordinance shall
+include provisions that authorize the City Manager to approve any additional buildings, structures,
+and improvements on the Property that satisfy the Development Standards attached to the Zoning
+Approval Ordinance and, therefore, may be developed “as of right” within the industrial planned
+development, without further public hearings or further approval by the Planning and Zoning
+Commission or City Council.
+(c) Subdivision. The Zoning Approval Ordinance shall approve the Final Plat
+and the Final Plan and shall authorize the City Manager to approve the Final Engineering Plan.
+The Zoning Approval Ordinance shall include provisions directing the Executive Assistant to
+record the Final Plat in the Official Records. The Company shall have the right, but not the
+obligation, to subdivide or re-subdivide, from time to time the Property, or any portion thereof.
+(d) Acknowledgment of Compliance. The Parties acknowledge and agree that
+the form of Zoning Approval Ordinance attached to this Agreement as Exhibit D complies with
+the minimum requirements of this Section 5.3.
+e Minor Modifications. The City authorizes the City Manager to approve
+minor modifications to the Final Plat and Final Plan when those modifications do not materially
+change the overall operational characteristics of the Project. Minor modifications may include
+adjustments to building footprints, internal drive aisles, equipment yards, parking areas, loading
+docks, open space, landscaping, fencing, security features, utility routing, stormwater facilities,
+and similar technical or engineering refinements that do not increase total floor area by more than
+ten percent (1o%) beyond what is set forth in the Final Plan, as well as a change in location of any
+access point along Illinois Route 23, Keslinger Road and/or Crego Road, or a reduction in the
+number of access locations. Any minor modification must remain consistent with Zoning Approval
+Ordinance. To request an administrative minor modification, the Company shall submit a written
+request and supporting materials to the City Manager, who shall issue a written approval, approval
+with conditions, or denial within fifteen business days. Approved minor modifications shall be
+placed in the official and shall have the same force and effect as the approved Final Plan.
+5.4 Changes in the Code and Zoning Ordinance. No addition to, or modification of, the
+Code, including the Zoning Ordinance and any other zoning, land use or building regulation,
+adopted or effective after the effective date of the Project Approval Ordinances, shall be applied
+to the Project or the Property, unless the Company elects in its sole discretion upon notice to the
+     o           
+thereof, in which case such addition or modification shall be deemed incorporated into the
+Applicable Law with respect to the Project or the Property or such portion thereof, as applicable.
+The City represents to the Company that no provision of the Code conflicts with the provisions of
+this Agreement. If applicable state or federal laws or regulations prevent or preclude compliance
+with one or more provisions of this Agreement, such provisions of this Agreement shall be
+modified or suspended as necessary to comply with such state or federal laws or regulations. The
+City shall not add or modify any Applicable Law, including any zoning, land use or building
+regulation, with the express or inferred intent to specifically or inequitably target the Project, the
+Property, or the Data Center industry or in a manner that adversely affects the Project, the Property,
+or the Data Center industry. City staff shall not support or initiate any zoning application to convert
+9
+=====PAGE 13=====
+Ordinance2025-050
+any property adjacent to the Property to residential purposes, unless such zoning application
+includes at least a one hundred foot (1oo') setback from any property line adjacent to the Property.
+5.5 Energy.
+(a) Electricity Tax. The City shall, pursuant to Section 9-222.1 of the Illinois
+Public Utility Act, 220 ILCS 5/9-222.1, and Section 8-11-2 of the Illinois Municipal Code, 65
+ILCS 5/8-11-2, promptly adopt an ordinance, authorizing the exemption from the City's Electricity
+Tax of fifty percent (50%) of electricity used or consumed by the Project. Such exemption shall be
+first applied to electricity used or consumed by the Project commencing in the first full calendar
+year that is two years after the date that the Project is fully energized and for a period of 20 calendar
+years thereafter. The Company shall, on an annual basis, no later than March 31 of each year,
+prior calendar year and proof of payment of same. The Company shall cooperate with any
+reasonable audit that the City may reasonably request, but not more often than once each calendar
+year, to verify that the amounts of Electricity Tax remitted to the City by the utility company
+comply with Applicable Law and this Section 5.5(a). Notwithstanding anything contained in this
+Agreement to the contrary, the Company may, at its sole option at any time, elect to opt out of any
+exemption ordinance or any exemptions granted by the City as contemplated under this Section
+5.5(a).
+(b) Alternative Energy. The City acknowledges that the Company is exploring
+(but shall not be obligated to pursue) options to use alternative energy sources, including gas
+turbines, solar panels, geothermal cooling, and wind energy, to operate the Project or a portion
+thereof. The City represents to the Company that after the adoption of the Project Approval
+Ordinances such alternative energy sources will be allowed on the Property under Applicable Law.
+(c) Bridging Power and Emergency Electrical Back-Up. Until ComEd provides
+a sufficient quantity of reliable electrical power to the Property to serve the critical load
+requirements of the Project, the City acknowledges that the Company intends to use Turbo Cell
+generators to power the Project. Once the necessary ComEd capacity is on-line and available to
+the Project, the Turbo Cell generators may be used as a backup system providing an uninterrupted
+power supply to the Project.
+(p) New ComEd Substation. The City acknowledges that ComEd will be
+developing and constructing a new power substation on approximately 160 acres located adjacent
+to and to the east of the Property. To the extent that the City has authority to do so under Applicable
+Law, the City agrees to require that ComEd develop said parcel in a manner that is consistent with
+the look and quality of the Project, including, without limitation, requiring suitable fencing,
+landscaping, detention, paved roadway(s) and paved service entrance(s) on the site, with the end
+of promoting and not diminishing the future value of the Property and the Project, as well as
+surrounding developments.
+(e) Future ComEd Subdivision(s). The City acknowledges that it may be
+necessary to re-subdivide the Property to accommodate future ComEd facilities that will service
+the Project. The City and the Company agree that, notwithstanding any contrary requirements of the
+City's Zoning Ordinance (UDO), including, without limitation, Articles 5.13 or 15, any such
+10
+=====PAGE 14=====
+Ordinance 2025-050
+proposed amendments to any approved final plat, including, without limitation, the Final Plat, and/or
+any approved final development plan, including, without limitation, the Final Plan shall be subject
+to the review and approval of the City Manager. Such review and approval shall not be unreasonably
+withheld and shall not require further public hearings.
+5.6 Moratoria or Interim Control Ordinances. No ordinance, resolution, policy or other
+measure enacted after the Effective Date that relates directly or indirectly to the Property, the
+Project or to fees associated with or the timing, sequencing or phasing of the development or
+construction of the Project shall apply to the Property or this Agreement, unless: (i) it is reasonably
+found by the City, based on written findings supported by the record, that the measure is both
+necessary and narrowly tailored to address a demonstrable and immediate threat to the public
+health and safety of the residents of the City, (ii) it is generally applicable on a City-wide basis
+(except to the extent necessary in the event of a natural disaster), and (ii) the measure does not
+materially alter the vested development rights granted under this Agreement and does not impose
+requirements more restrictive than those imposed on similarly situated properties within the City.
+5.7 Timeframes and Staffing for Processing and Review. The City shall expedite
+processing of all Project Approval Ordinances (including staff review and processing and actions
+connection with the Project, including but not limited to, the Final Engineering Plan and the
+building permits required for the Project. The City shall promptly review any and all plans and
+the prompt performance of any and all inspections required for the design, construction,
+development, and occupancy of the Project.
+、5.8
+Company in connection with obtaining any (a) approvals and permits from other governmental or
+quasi-governmental agencies having jurisdiction over the Property or the Project, including.
+without limitation, any approvals that the Company may need to seek from the Illinois Department
+of Transportation, and (b) similar documents and instruments from third parties, as may be
+necessary or desirable in connection with the development or operation of the Project. If City action
+is required in connection with obtaining any such approvals, permits, documents or instruments,
+of each such request; provided that such period shall be tolled for any period during which the City
+is awaiting revisions or additional information from the Company that are necessary to complete
+the City process. Specifically, the City agrees to issue all required approvals, permits, documents
+or instruments that may be required for the Company to bring utilities from any portion of the
+Property to another portion of the Property, including, without limitation, bringing utilities to and
+from Regions IHI and Region II of the Property.
+5.9 Timing and Rate of Development. The Project may include multiple phases
+extending over a period of years. The City acknowledges that, as of the Effective Date, the
+Company cannot predict if, when or at what rate the development of the Project will occur, which
+will depend upon numerous factors, including factors outside of the control of the Company, such
+as market orientation and demand, competition, availability of qualified laborers, availability of
+sufficient and reliable electrical power to the Property, and weather conditions. Subject to the Project
+Approval Ordinances, the Company may develop the Project in such order and at such rate and
+11
+=====PAGE 15=====
+Ordinance2025-050
+times as the Company deems appropriate in its sole and absolute discretion, which the City agrees
+is consistent with the intent, purpose and understanding of the Parties. Nothing in this Agreement
+shall be construed to require the Company to proceed with developing the Project or any portion
+thereof.
+5.10Additional Property. Following the Effective Date, the Company may from time to
+time acquire other parcels of real property within or contiguous with the corporate boundaries of
+Additional Property, the City agrees, upon receipt of notice thereof, to grant the approvals and take
+the actions necessary to authorize the Company to construct and operate a project similar to the
+Project on the Additional Property, including, without limitation, the execution and delivery of an
+Additional Property on substantially similar terms as this Agreement, to the extent applicable and
+requested by the Company.
+5.11  Conservation Area. On the Building 4 site depicted on the Development Plan
+Exhibit, in an area marked “Detention" and consisting of approximately 15 acres, bordering Gurler
+Road to the north and the Union Pacific right of way to the west, no permanent building structures
+will be permitted. The entire area will be used for detention and conservation purposes. The
+provisions of this paragraph shall not be amended on any present or future plans.
+ARTICLEVI
+DATA CENTER BUILDINGS, ACCESSORY STRUCTURES, AND IMPROVEMENTS
+6.1 Data Center Buildings and Accessory Structures. After the adoption by the City
+Council of the Project Approval Ordinances, the Company shall have the right, but not the
+obligation, to construct one or more of the Data Center Buildings and the Accessory Structures in
+a phased approach, all in accordance with the Project Approval Ordinances, the Final Plan, and the
+Final Plat. The City acknowledges and agrees that nothing in this Agreement shall require the
+Company to develop the Property, make any on-site or off-site improvements, or perform any work
+as a condition of any of the Project Approval Ordinances or the rights of the Company under this
+Agreement.
+6.2 Building Permits; Certificates of Occupancy. The City shall issue all permits for
+the Project required by the City's Building Code, codified as Chapter 24 of the Code, within 15
+Business Days after receipt by the City of a complete permit application from the Company. The
+City also agrees to support phased permitting for the Project. The City shall grant individual
+certificates of occupancy for any phased occupancy of a building so long as the City's applicable
+life safety codes are satisfied. Temporary occupancy certificates shall be granted when each
+building is substantially completed if weather and seasonable changes prevent the installation of
+landscaping, service walks, sidewalks, final driveway surfaces, or final lift of roadway paving
+provided that the Company complies with the bonding and other requirements for temporary
+certificates of occupancy set forth in the City's applicable codes. The required landscaping,
+flatwork and paving shall be installed at such time as weather permits.
+6.3 Water.Sewer,andRoadwayImprovements
+12
+=====PAGE 16=====
+Ordinance2025-050
+(a) Approval of Improvements. The Parties acknowledge and agree that: (1)
+the Company, Developer, and the City have been collaborating in good faith to design the
+Improvements; and (2) the final design of the Improvements, to be depicted on the Final
+Engineering Plan, will not be complete until after the adoption of the Project Approval Ordinances
+not be unreasonably withheld, conditioned, or delayed. The City Manager shall review and approve
+a Final Engineering Plan within 10 Business Days after receipt thereof from Developer.
+(b) Construction of Improvements. The Parties acknowledge and agree that:
+(1) Developer may have commenced the design ofthe Improvements before the Company acquired
+all the title to the Property; and (2) the Improvements benefit the land owned by Developer located
+adjacent to, and to the north of, the Property, as well as the Property. The City shall receive, before
+the commencement of construction of the Improvements, performance security for the completion
+of the Public Improvements in an amount and upon the terms required by, and in accordance with,
+the applicable provisions of the Code.
+6.4  Dedication of Public Improvements. After the completion of construction of the
+Improvements, the City shall receive notice requesting final inspection and approval of the
+Improvements by the City. Upon receipt of such notice, the City shall in good faith expeditiously
+inspect and approve the Improvements. Upon the approval of, and prior to acceptance by the City
+of the Public Improvements, (a) Developer and the Company shall, at no cost to the City, execute,
+or cause to be executed, all documents, including a plat of dedication, as the City may reasonably
+require to transfer ownership of the Public Improvements to, and evidence ownership of the Public
+Improvements by, the City, free and clear of all liens, claims, encumbrances, and restrictions,
+unless otherwise approved by the City in writing; and (b) the City shall receive, in accordance with
+applicable provisions of the Code, security for the maintenance of the Public Improvements for
+the period of time required by the applicable provisions of the Code. In accordance with the
+provisions of this Agreement, Developer and the Company shall, at no cost to the City, at the same
+time grant, or cause to be granted, to the City, any easements or other property rights as the City
+may reasonably require to maintain, operate, service, repair, and replace the Public Improvements
+after acceptance thereof by the City. The City Council shall accept the dedication of the Public
+Improvements and acknowledges and agrees that upon and after the dedication of the Public
+Improvements by Developer and the Company, and the acceptance of the Public Improvements by
+the City, the City shall, at no cost to Developer or the Company, maintain the Public Improvements
+at its sole cost and expense.
+6.5Dedication of Land Under Gurler Road, Keslinger Road and Crego Road. The
+Company shall cause to be dedicated to the City the land owned by the Company under the
+segments of Gurler Road, Keslinger Road and Crego Road depicted on the Final Plat; provided,
+however, that the Company shall have the right to request, from time to time, for its use the Private
+Utility Easements and the City shall grant the same. The City shall accept such dedication, subject
+to the Private Utility Easements. The City acknowledges and agrees that the Company has no
+obligation with respect to the maintenance or future improvement of any portion of the dedicated
+land, Gurler Road, Keslinger Road or Crego Road, except for the maintenance of any private utility
+improvements that the Company may construct in the future within the Private Utility Easements.
+13
+=====PAGE 17=====
+Ordinance 2025-050
+ARTICLEVII
+MORTGAGES
+7.1 Mortgages. This Agreement shall not prevent or limit the Company from
+encumbering the Property or any estate or interest therein, portion thereof, or any improvement
+thereon, in any manner whatsoever by one or more Mortgages with respect to the construction,
+development, use or operation of the Project or any portion thereof. The City acknowledges that
+Mortgagees may require certain interpretations and modifications of this Agreement. Upon the
+Company's request from time to time, the City shall meet with the Company and such Mortgagees
+to negotiate in good faith any such requests for interpretation or modification. The City shall not
+withhold its consent to any such requested interpretation or modification that is consistent with the
+intent and purposes of this Agreement.
+7.2 Mortgagee Not Obligated. A Mortgagee shall not have any obligation or duty to
+perform pursuant to the terms set forth in this Agreement.
+7.3 Mortgagee Notice and Cure Rights. If requested in writing by a Mortgagee, the City
+shall deliver to such Mortgagee any notice of default delivered to the Company hereunder. A
+Mortgagee shall have the right, but not the obligation, to cure such default within one hundred
+twenty (120) days after such Mortgagee receives such notice, during which period the City shall
+not exercise any remedies hereunder.
+7.4Disaffirmation. If this Agreement is terminated with respect to a portion of the
+Property by reason of any default by the Company or as a result of a bankruptcy proceeding of the
+Company, or if this Agreement is disaffirmed by a receiver, liquidator or trustee for the Company
+or its property, then the City, if requested by a Mortgagee, shall negotiate in good faith, with the
+most senior requesting Mortgagee, a new development agreement for the Project as to such portion
+development agreement pursuant to this Section 7.4.
+ARTICLEVIII
+TERM
+The term of this Agreement (the “Term") shall commence on the Effective Date and continue for
+a period of twenty(20)years unless terminated sooner in accordancewith theprovisions of this
+Agreement. The Company may at any time and for any reason terminate this Agreement
+automatically upon notice thereof to the City; provided, however, that the Company shall not have
+the right to disconnect the Property from the City except as provided in Section 4.5 of this
+Agreement. If any of the privileges or rights created by this Agreement would otherwise be
+unlawful or void for violation of: (i) the rule against perpetuities or some analogous statutory
+provision; (i) the rule restricting restraints on alienation; or (ii) any other statutory or common
+law rules imposing time limits, then the affected privilege or right will continue only until 21 years
+after the death of the last survivor of the now living lawful descendants of the current President of
+the United States, or for any shorter period that may be required to sustain the validity of the
+affected privilege or right.
+14
+=====PAGE 18=====
+Ordinance2025-050
+ARTICLE IX
+THIRDPARTYTRANSACTIONS
+9.1. Estoppel Certificate. At any time, and from time to time, either Party may deliver
+written notice to the other Party requesting that such other Party certify in writing that, to the
+knowledge of the certifying Party: (i) this Agreement is in full force and effect and a binding
+obligation of the Parties; (i) this Agreement has not been amended or modified, or if amended or
+modified, a description of each such amendment or modification; (iii) the requesting Party is not
+then in breach of this Agreement, or if in breach, a description of each such breach; and (iv) any
+other factual matters reasonably requested (an “Estoppel Certificate"). The City Manager or its
+authorized designee may execute, on behalf of the City, any Estoppel Certificate requested by the
+Company that is consistent with this Section 9.1. The City acknowledges that an Estoppel
+Certificate may be relied upon by transferees or successors in interest to the Company and by
+Mortgagees holding an interest in the Property.
+9.2No Third-Party Beneficiaries. The only parties to this Agreement are the City and
+the Company. There are no third-party beneficiaries under this Agreement, and except for
+assignees and successors-in-interests to either Party, this Agreement shall not be construed to
+benefit or be enforceable by any other party whatsoever.
+ARTICLE X
+DEFAULT ANDREMEDIES
+10.1 Generally. In the event of a default of this Agreement, the non-defaulting Party
+shall provide written notice of the default to the defaulting Party and shall specify a period of not
+less than fifteen (15) days during which the defaulting Party shall have the right to cure such
+default; provided, however, that such cure period may be extended if (i) the default cannot
+reasonably be cured within the cure period provided in such notice, (i) the curing Party notifies
+the non-defaulting Party of such fact by no later than the end of the cure period provided in the
+notice, (ii) the curing Party has theretofore been diligent in pursuing the cure and (iv) the curing
+Party in such extension notice covenants to (and thereafter actually does) diligently pursue the cure
+to completion. If the defaulting Party fails to cure the default, the non-defaulting Party may either
+(a) terminate this Agreement and seek damages from the defaulting Party or (b) enforce this
+Agreement by the remedy of damages or specific performance or both.
+10.2 Mutual Waiver of Consequential Damages. Except in the case of gross negligence,
+bad faith or willful misconduct, for which claims for consequential damages are expressly reserved
+by the Parties, each Party hereby waives all claims against the other Party for any consequential
+or indirect damages that may arise out of or relate to this Agreement.
+ARTICLE XI
+MISCELLANEOUS
+11.1 Force Majeure. If due to the occurrence of a Force Majeure Event a Party is unable
+to meet any obligation hereunder, then the deadline for performing such obligation shall be
+automatically extended by one (1) day for each day of such Force Majeure Event; provided that
+such Party shall diligently and in good faith act to the extent within its power to remedy the
+15
+=====PAGE 19=====
+Ordinance2025-050
+circumstances of such Force Majeure Event affecting its performance or to complete performance
+in as timely a manner as is reasonably possible. Notwithstanding the previous sentence, if either
+Party reasonably determines that a pandemic, including a COVID-19 pandemic, may cause
+performance under this Agreement by either Party to be temporarily impossible, infeasible, or an
+unreasonable risk to the public health and welfare, such Party shall immediately provide notice by
+email and in writing to the other Party. As soon as practicable after receipt of any such notice, the
+Parties shall confer and cooperate in good faith to agree upon a plan regarding how to address the
+Parties’ obligations under this Agreement in light of the pandemic.
+11.2  Recitals. The recitals of this Agreement are material terms hereof and shall be
+binding upon the Parties.
+11.3Notice. Whenever any notice is required or permitted under this Agreement, it shall
+be by email and in writing and shall be delivered personally, with acknowledgment of receipt being
+obtained by the delivering Party, or by U.s. Certified Mail, return receipt requested, or by
+overnight delivery service by a reliable company, such as Federal Express or United States Parcel
+Service. Until further notification by written notice in the manner required by this Section 11.3,
+notices to the Parties shall be delivered as follows:
+City: City of DeKalb, Illinois
+164 E. Lincoln Hwy.
+DeKalb, IL 60115
+Attention: City Manager (bill.nicklas@cityofdekalb.com)
+John F. Donahue (jdonahue@drlawpc.com)
+Matthew D. Rose (mrose@drlawpc.com)
+Company: JJK 343, LLC
+2107SwiftRoad
+OakBrook,IL60523
+Attention:Jerry Krusinski (jerryk@krusinski.com)
+With a copy to:
+Tabangay & Turner LLC
+180 West Park Avenue, Suite 210
+Elmhurst, IL 60126
+Attention:Adrian Tabangay
+(atabangay@t2lawfirm.com)
+If notice is given by U.S. Certified Mail, then the notice shall be deemed to have been given
+on the second (2nd) Business Day after the date the envelope containing the notice is deposited in
+by email, personal delivery, or overnight delivery shall be deemed given when received.
+11.4 Assignment. The Company may assign its rights and obligations under this
+Agreement to any (i) affiliate controlling, controlled by or under common control with the
+16
+=====PAGE 20=====
+Ordinance2025-050
+Company (and upon such assignment the assigning entity shall be relieved of its covenants,
+commitments and obligations hereunder) or (i) subsequent owner of all or any portion of the
+hereunder to its successor in title to said portion of the Property, then the Company shall be relieved
+Property.
+11.5 Run with the Land. This Agreement shall run with the Property and any portion
+thereof as it may be subdivided or recombined. The Company may record in the Official Records
+11.6 Entire Agreement. This Agreement, including all Exhibits attached hereto, contains
+the entire agreement between the Parties regarding the subject matter hereof, and all prior or
+contemporaneous communications or agreements between  the Parties or their respective
+representatives with respect to the subject matter herein, whether oral or written, are merged into
+this Agreement and extinguished. No agreement, representation or inducement shall be effective
+to change, modify or terminate this Agreement, in whole or in part, unless in writing and signed by
+the Party or Parties to be bound by such change, modification or termination. If any term or
+provision of this Agreement or any application thereof shall be unenforceable, the remainder of
+this Agreement and any other application of any such term or provision shall not be affected
+thereby, and each provision of this Agreement shall be valid and enforceable to the fullest extent
+permitted by law. The Parties acknowledge and agree that this Agreement represents a negotiated
+agreement, having been drafted, negotiated and agreed upon by the Parties and their respective
+legal counsel. Therefore, the Parties agree that the fact that one Party or the other Party may have
+been primarily responsible for drafting or editing this Agreement shall not, in any dispute over the
+terms ofthis Agreement, cause this Agreement to be interpreted against such Party. It is the Parties'
+collective intention to encourage, promote and aid the Project so that the opportunities and positive
+community impacts of the Project are fully realized by the City, its citizens and the Company.
+11.7Waivers. Neither Party may waive any condition or breach of any representation,
+term, covenant or condition of this Agreement, except in a writing signed by the waiving Party and
+specifically describing the condition or breach waived. The waiver by either Party of any condition
+be deemed to be a waiver of any other representation, term, condition or covenant or of any
+subsequent breach of the same or of any other representation, term, condition or covenant of this
+Agreement.
+11.8 Governing Law. This Agreement is governed by and shall be construed in
+accordancewiththelawsoftheState.
+11.9 Interpretation. The section headings of this Agreement are for convenience of
+reference only and shall not be deemed to modify, explain, restrict, alter or affect the meaning or
+interpretation of any provision hereof. Whenever the singular number is used, and when required
+by the context, the same includes the plural, and the masculine gender includes the feminine and
+neuter genders. All references herein to “Section" or "Exhibit"’ reference the applicable Section of
+this Agreement or Exhibit attached hereto; and all Exhibits attached hereto are incorporated herein
+and made a part hereof to the same extent as if they were included in the body of this Agreement.
+17
+=====PAGE 21=====
+Ordinance2025-050
+The use in this Agreement of the words “including", “such as” or words of similar import when
+used with reference to any general term, statement or matter shall not be construed to limit such
+such as “and limited to" or words of similar import are used with reference thereto. Rather, such
+terms shall be deemed to refer to all other items or matters that could reasonably fall within the
+broadest possible scope of such term, statement or matter.
+11.10 Counterparts. This Agreement may be executed in as many counterparts as may be
+deemed necessary and convenient, and by the Parties in separate counterparts, each of which, when
+so executed, shall be deemed an original, but all such counterparts shall constitute one and the
+any notice delivered hereunder shall have the same legal effect as an original signature.
+11.11 Business Days. As used herein, the term “Business Day" shall mean a day that is
+not a Saturday, Sunday or legal holiday in the State. All other references to “days" hereunder shall
+mean calendar days. If the date for the performance of any covenant or obligation under this
+Agreement shall fall on a Saturday, Sunday or legal holiday in the State, then the date for
+performance thereof shall be extended to the next Business Day.
+established or preserved by any applicable law, or by the Water and Sewer Agreement or by any
+other agreement or contract executed by the City and the Company in connection with the Project,
+or that have vested or may vest pursuant to common law or otherwise.
+11.13 Confidential Information. The Company may designate any trade secrets or
+confidential business information included in any report or other writing delivered to the City
+pursuant to or in connection with this Agreement by any method intended to clearly set apart the
+specific material that the Company claims to be either its trade secrets or confidential business
+information that, if released, would give an advantage to competitors or result in unfair competitive
+injury to the Company (such information, collectively, “Confidential Business Information"). For
+the avoidance of doubt, all building plans shall be deemed Confidential Business Information. The
+City shall redact or delete any Confidential Business Information from any records it makes
+available for inspection or of which it provides copies. Within two (2) Business Days following
+the City's receipt of any request to inspect or obtain copies of public records relating to this
+Agreement or the Project, the City shall provide written notice of the same to the Company, which
+notice shall include a copy of such request. The City shall not allow inspection or provide copies
+of any such records until the Company shall have had not less than five (5) Business Days
+(following and excluding the day on which the Company receives such notice) to determine
+whether to contest the right of any party to inspect or receive copies of such records. Any such
+action to enjoin the release of Confidential Business Information may be brought in the name of
+the Company or the City. The costs, damages, if any, and attorneys’ fees in any proceeding
+Confidential Business Information in any public records relating to this Agreement or the Project
+shall be borne by the Company. The Company shall defend and indemnify the City from and
+against all claims, causes of action, costs, damages, fines, liabilities, penalties, and attorneys’ fees
+arising out of any such proceeding to prevent or enjoin the release of Confidential Business
+18
+=====PAGE 22=====
+Ordinance2025-050
+Information.
+11.14 Attorneys' Fees. If any action is brought by either Party against the other Party,
+relating to or arising out of this Agreement or the enforcement hereof, the prevailing Party shall
+beentitled torecoverfromtheotherPartythereasonableattorneys’fees,costsandexpenses
+incurred in connection with the prosecution or defense of such action, including the costs and fees
+incurred in connection with the enforcement or collection of any judgment obtained in any such
+proceeding. The provisions of this Section 11.14 shall survive the termination of this Agreement
+and the entry of any judgment and shall not merge, or be deemed to have merged, into any
+judgment.
+11.15 Further Assurances. Upon the request of the other Party, each Party agrees to
+(i) furnish to the other Party such requested information, (ii) execute and deliver to the other Party
+such requested documents and (iii) do such other acts and things reasonably required for the
+purpose of carrying out the intent of this Agreement.
+11.16 Waiver of Jury Trial. EACH PARTY HEREBY WAIVES, TO THE FULLEST
+(II) IN ANY WAY CONNECTED WITH OR RELATED OR INCIDENTAL TO THIS
+AGREEMENT OR ANYOF THE TRANSACTIONS RELATEDHERETO.EACHPARTY
+HEREBY AGREES AND CONSENTS THAT ANY SUCH CLAIM,DEMAND,ACTION OR
+CAUSEOFACTIONSHALLBEDECIDEDBYACOURTTRIALWITHOUTAJURYAND
+ASEVIDENCEOFSUCHWAIVER.
+11.17Venue. The sole venues for any causes of action or claims under this Agreement
+shall be the Circuit Court of DeKalb County, Illinois and the United States District Court for the
+NorthernDistrict of llinois.
+11.18 No Personal Liability. The Parties acknowledge and agree that the individuals who
+are members of the group constituting the corporate authorities of the City and the members,
+capacities as members of such group and shall have no personal liability in their individual capacities.
+[Signatures appear on following page]
+19
+=====PAGE 23=====
+Ordinance 2025-050
+CITY:
+The City of DeKalb,
+a home rule municipal corporation of theState of Illinois
+By:
+Name: Cohen Barnes
+Title: mayor
+ATTEST:
+Executive Assistant
+By:
+Name: Ru+hA.Scoit
+Title:ExecufiveAssistak
+COMPANY:
+JJK 343,LLC,
+an Illinois limited liablity comparyy
+By:
+Name:
+Title: MANALER
+OWNER:
+Chicago Title Land Trust Company, as Successor Trustee to Castle Bank N.A. as Trustee under
+Trust Agreement dated March 9, 2009 and known rustNumber2707
+B
+Name. N LANDTRUST
+Title:
+SEAL
+This instrument is executed by the undersigned Land Trustee,
+notpersonallybutsolelyasTrusteeintheexerciseofthepower
+and autherity conferred upon and vested in it as such Trustea.
+indemnities,representations,covenants, undertakings and
+agreements herein made on the part of the Trustee are
+undertaken by it solely in its capacity as Trustee and not
+personally.No personal liability or personalresponsibility is
+assumedbyorshallatanytimebeassertedorenforceable
+representation,covenant,undertakingoragreementofthe
+Trusteein this instrument.
+=====PAGE 24=====
+Ordinance2025-050
+EXHIBIT A
+PROPERTY
+REGIONIl:
+TRACT 1
+(PARCEL 1): (P.1.N.11-03-200-056)
+TOWNSHIP 39 NORTH,RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN,
+DESCRIBEDASFOLLOWS:
+COMMENCINGAT THENORTHEAST CORNEROFSOUTHPOINTE GREENSP.U.D.
+QUARTER,753.02FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHE
+CHICAGOANDNORTHWESTERNTRANSPORTATIONCOMPANYRIGHTOFWAYFOR
+THEPOINTOFBEGINNING;THENCECONTINUINGSOUTHERLY,ALONGSAIDWEST
+LINE,474.16FEET;THENCEWESTERLY,ATANANGLEOF90DEGREES03MINUTES
+AT AN ANGLE OF 65 DEGREES 58 MINUTES 19 SECONDS, MEASURED
+ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+(PARCEL 2): (P.1.N.11-03-200-064)
+THEEAST HALF (E 1/2) OF THE NORTH EAST QUARTER (NE 1/4) OF SECTION THREE
+(3),EXCEPTING THE RIGHT-OF-WAY OF THE CHICAGO AND NORTHWESTERN
+RAILWAYCOMPANY;
+LESSANDEXCEPT THE FOLLOWINGDESCRIBEDPARCELS:
+EXCEPTIONPARCEL 1:(EXCEPTIONP1 OF P2)
+THATPARTOFTHENORTHEASTFRACTIONALQUARTEROFSECTION3,TOWNSHIP
+39 NORTH,RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN, DEKALB COUNTY,
+ADISTANCEOF636.90FEET;THENCEWESTERLYATANANGLEOF90DEGREES00
+MINUTESMEASUREDCOUNTERCLOCKWISEFROMTHELASTDESCRIBEDCOURSE
+=====PAGE 25=====
+Ordinance2025-050
+SECTION 3, THENCE EASTERLY ALONG THE NORTH LINE OF SAID SECTION 3, A
+EXCEPTION PARCEL2:(EXCEPTION P2 OFP2)
+TOWNSHIP39NORTH,RANGE4EASTOFTHETHIRDPRINCIPALMERIDIAN,DEKALB
+COUNTY,ILLINOIS,MOREPARTICULARLYDESCRIBEDASFOLLOWS:
+COMMENCINGATTHENORTHEASTCORNEROFSAIDSECTION3;THENCESOUTH
+O DEGREES 46 MINUTESWEST ALONG THE EAST LINE OF SAID SECTION3(THE
+BEARINGFORTHESAIDEASTLINEOFSAIDSECTION3BEINGESTABLISHEDIN
+THENCENORTH87DEGREES,25.5MINUTESWEST,FORADISTANCEOF27.65FEET
+TOAPOINT,WHICHPOINTIS4O.OFEETLEFTASMEASUREDATRIGHTANGLES
+24ANDTHETANGENTTOTHECURVEOFTHECENTERLINEOFFEDERALAID
+ROUTE24,ADISTANCEOF332.19FEETTOANANGLEPOINT;THENCENORTH88
+POINTIS6O.OFEETLEFTASMEASUREDATRIGHTANGLESFROMTHECENTERLINE
+FORFEDERALAIDROUTE24;THENCESOUTH0DEGREES51MINUTESWEST,FOR
+O
+60.OFEETLEFTASMEASUREDATRIGHTANGLESFROMTHESAIDCENTERLINEOF
+FEDERALAIDROUTE24;THENCESOUTH89DEGREES,53MINUTESEASTALONG
+OF60.OFEETTOAPOINTONTHEEASTLINEOFSAID·SECTION3;THENCENORTH
+ODEGREES,46MINUTESEASTALONGTHEEASTLINEOFSAIDSECTION3,FORA
+LOT4ANDLOT5OFCARONASUBDIVISIONINTHENORTHEASTFRACTIONAL
+QUARTER OF SECTION 3, TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE 3RD P.M.,
+DEKALBCOUNTY,ILLINOIS.
+EXCEPTION PARCEL 4:(EXCEPTION P4 OF P2)
+THATPARTOFTHEEAST1/2OFTHENORTHEASTQUARTEROFSECTION3,
+DESCRIBEDASFOLLOWS:
+=====PAGE 26=====
+Ordinance2025-050
+NORTHEASTERLY，ATANANGLEOF24DEGREESO0MINUTES,MEASURED
+CLOCKWISEFROMSAIDEASTLINE,ALONGSAIDNORTHWESTERLYLINE,555.42
+FROMTHELASTDESCRIBEDCOURSE,ALONGSAIDNORTHLINE,225.91FEETTO
+THEPOINTOFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+EXCEPTIONPARCEL5:(EXCEPTIONP5OFP2)
+NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN,DEKALB COUNTY,
+ILLINOIS,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHENORTHEASTCORNEROFSAIDSECTION3;THENCE
+FEETFORTHEPLACEOFBEGINNING;THENCEWESTERLYATANANGLEOF90
+DEGREESOOMINUTESMEASUREDCOUNTERCLOCKWISEFROMTHELAST
+PARALLELWITHTHEEASTLINEOFSAIDSECTION3,ADISTANCEOF395.68FEET;
+THENCEEASTERLYATANANGLEOF9ODEGREESOOMINUTESMEASURED
+OFSAIDSECTION3,ADISTANCEOF395.68FEETTOTHEPLACEOFBEGINNING;
+NORTHEASTFRACTIONALQUARTEROFSECTION3,TOWNSHIP39NORTH,RANGE
+EXCEPTINGTHEREFROMTHATPARTDESCRIBEDINDOCUMENT2014003837.
+EXCEPTIONPARCEL6:(EXCEPTIONP6OFP2)
+RANGE4EASTOFTHETHIRDPRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+59MINUTES52SECONDSMEASUREDCLOCKWISEFROMSAIDSOUTHLINE,258.71
+EASTERLY,ATANANGLEOF178DEGREES30MINUTES58SECONDS,MEASURED
+=====PAGE 27=====
+Ordinance2025-050
+23MINUTES53SECONDS,MEASUREDCLOCKWISEFROMTHELASTDESCRIBED
+OFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+EXCEPTIONPARCEL7:(EXCEPTIONP7 OFP2)
+RANGE4EASTOFTHETHIRDPRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHEASTCORNEROFLOTFIVEINCARONASUBDIVISION,
+SOUTHEASTERLY,ATANANGLEOF2°59'52"MEASUREDCLOCKWISEFROMSAID
+NORTHEASTQUARTEROFSAIDSECTIONTHATIS10.57FEETSOUTHERLYOFTHE
+SOUTHEASTERLY,ATANANGLEOF86°59'11",MEASUREDCOUNTERCLOCKWISE
+FROMSAIDWESTLINE,274.11FEET TOTHEPOINTOFBEGINNING,ALLINAFTON
+TOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+TRACT2
+(PARCEL 1):(PER TRUSTEE'S DEEDPER DOCUMENT NUMBER 2009-000411)
+THATPARTOFTHENORTHHALFOFTHESOUTHEASTQUARTEROFSECTION3,
+DESCRIBEDASFOLLOWS:
+THENCEWESTERLY,ALONGTHESOUTHLINEOFSAIDSOUTHEASTQUARTER,60.0
+NORTHERLY,ATANANGLEOF89DEGREES16MINUTES52SECONDS,MEASURED
+COUNTERCLOCKWISEFROMSAIDSOUTHLINE,ALONGSAIDWESTERLYRIGHTOF
+=====PAGE 28=====
+Ordinance2025-050
+CLOCKWISEFROMTHELASTDESCRIBEDCOURSE,PARALLELWITHTHESOUTH
+ANGLEOF89 DEGREES 16 MINUTES 57SECONDS,MEASURED
+LINE,168.66FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGO
+DEGREES59MINUTES56SECONDS,MEASUREDCOUNTERCLOCKWISEFROMTHE
+LASTDESCRIBEDCOURSE,ALONGSAIDSOUTHEASTERLYRIGHTOFWAYLINE,
+EASTERLY,ATANANGLEOF114DEGREES38MINUTES22SECONDS,MEASURED
+COUNTERCLOCKWISEFROMTHELASTDESCRIBEDCOURSE,ALONGSAIDNORTH
+LINE,2127.83FEETTOSAIDWESTERLYRIGHTOFWAYLINE;THENCESOUTHERLY,
+COUNTERCLOCKWISEFROMSAIDNORTHLINE,ALONGSAIDWESTERLYRIGHTOF
+WAY LINE,569.57 FEET;THENCE WESTERLY,AT RIGHT ANGLE TO THELAST
+LAST DESCRIBED COURSE,629.42 FEET TO THE POINT OF BEGINNING,ALL IN
+AFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+(PARCEL2):(PERWARRANTYDEEDPERDOCUMENTNUMBER2009-000412)
+TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN,
+DESCRIBEDASFOLLOWS:
+THENCE EASTERLY, ALONG THE NORTH LINE OF SAID NORTHEAST QUARTER,
+SOUTHERLY,ATANANGLEOF89DEGREES56MINUTES21SECONDS,MEASURED
+COUNTERCLOCKWISEFROMSAIDNORTHLINE,ALONGTHEEASTLINEOFSAID
+90DEGREES38MINUTES21SECONDS,MEASUREDCOUNTERCLOCKWISEFROM
+SAIDWESTLINE,ALONGTHESOUTHLINEOFSAIDNORTHEASTQUARTER,855.86
+FEET TOSAIDSOUTHEASTERLYRIGHTOFWAYLINE;THENCENORTHEASTERLY,
+ATANANGLEOF65DEGREES21MINUTES38SECONDS,MEASURED
+WAYLINE,2104.05FEETTOTHEPOINTOFBEGINNING,
+=====PAGE 29=====
+Ordinance2025-050
+SAIDEASTLINEBEINGTHEEASTLINEOFTHEWESTHALFOFSAIDNORTHEAST
+QUARTER,753.02FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHE
+CHICAGOANDNORTHWESTERNTRANSPORTATIONCOMPANYRIGHTOFWAYFOR
+THEPOINTOFBEGINNING;THENCECONTINUINGSOUTHERLY,ALONGSAIDWEST
+LINE,474.16FEET;THENCEWESTERLY,ATANANGLEOF90DEGREES03MINUTES
+39SECONDS,MEASUREDCOUNTERCLOCKWISEFROMSAIDWESTLINE,211.21
+ATANANGLEOF65DEGREES56MINUTES19SECONDS,MEASURED
+ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+TRACT3:
+RANGE4EASTOFTHETHIRDPRINCIPALMERIDIANDESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHWESTCORNEROFTHESOUTHEASTQUARTER;
+THENCEEASTERLYALONGTHESOUTHLINETHEREOF,16.5FEETTOTHEEAST
+LINEOFTHEWEST16.5FEETOFSAIDSOUTHEASTQUARTERFORAPOINTOF
+NORTHERLYATANANGLEOF90DEGREES43MINUTES08SECONDS,MEASURED
+DEGREES16MINUTES52SECONDS,MEASUREDCLOCKWISEFROMTHELAST
+SECONDS,MEASUREDCLOCKWISEFROMSAIDPARALLELLINE,ALONGSAIDEAST
+COUNTY,ILLINOIS.
+EXCEPTINGTHEREFROMTHEFOLLOWINGDESCRIBEDPROPERTY:
+RANGE4EASTOFTHETHIRDPRINCIPALMERIDIANDESCRIBEDASFOLLOWS:
+BEGINNINGATAPOINTONTHEEASTLINEOFTHEWEST16.5FEETOFSAID
+NORTHERLY1450.9FEETTOAPOINTTHATIS14.9FEETEASTERLYOFTHEPOINT
+OFBEGINNING;THENCEWESTERLY14.9FEETTOTHEPOINTOFBEGINNINGIN
+AFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+PERILLINOISMUNICIPALCODE 65ILCS 5/7-1-1.(THE NEW BOUNDARY OF THE
+=====PAGE 30=====
+Ordinance2025-050
+ANNEXATIONSHALLEXTENDTOTHEFARSIDEOFANYADJACENTHIGHWAYAND
+SHALLINCLUDEALLOFEVERYHIGHWAYWITHINTHEAREAANNEXED).ADJACENT
+ROADSARESHOWNASANNEXED,BECAUSEBYOPERATIONOFLAW,ADJACENT
+1-1.
+REGION III:
+PARCEL 1:
+THAT PART OF THE SOUTH 55 RODS (907.5 FEET) OF THE NORTHWEST
+FRACTIONALQUARTERANDTHENORTH1/2OFTHESOUTHWEST1/4OFSECTION
+2,TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN,
+DESCRIBEDASFOLLOWS:
+SECTION:THENCESOUTH89DEGREES51MINUTES46SECONDSEAST60.0FEET
+DEGREES51MINUTES46SECONDSEAST,PARALLELWITHTHESOUTHLINEOF
+THENORTHWEST1/4OFSAIDSECTION2605.68FEETTOTHEEASTLINEOFTHE
+NORTHWEST 1/4;THENCE SOUTH00DEGREES 43 MINUTES32 SECONDS WEST,
+CORNEROFSAIDNORTHWEST1/4:THENCESOUTH00DEGREES43MINUTES32
+997.29FEETTOTHENORTHEASTCORNEROFTHESOUTH20ACRESOFTHE
+SAID EASTERLY RIGHT OF WAY LINE, 994.04 FEET TO THE POINT OF BEGINNING,
+ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+PARCEL2:
+THESOUTH100ACRESOF THESOUTHWEST1/4OFSECTION2,TOWNSHIP39
+SOUTHWEST1/4OFSECTION2AFORESAID,MOREPARTICULARLYDESCRIBEDAS
+ESTABLISHEDINRELATIONTOTHEASSUMEDBEARINGASSIGNEDTOTHECENTER
+=====PAGE 31=====
+Ordinance2025-050
+POINTOFBEGINNINGOFTHEPROPERTYHEREINDESCRIBED;THENCE
+CONTINUINGNORTH00DEGREES48MINUTESEASTFORADISTANCEOF821.2
+FEETTOAPOINTONTHENORTHLINEOFTHE SOUTH1OOACRESOFTHE
+SOUTHWEST1/4OFSAIDSECTION2;THENCESOUTH89DEGREES22MINUTES
+ASMEASUREDATRIGHTANGLESFROMTHECENTERLINEFORFEDERALAID
+ROUTE24;THENCESOUTH00DEGREES48MINUTESWEST(PARALLELTOTHE
+FROMTHECENTERLINEOFFEDERALAIDROUTE24;THENCENORTH89DEGREES
+SECTION2ANDTHEPOINTOFBEGINNING,INDEKALBCOUNTY,ILLINOIS.
+PARCEL3:
+THATPART OFTHE SOUTH55 RODS(907.5FEET)OFTHE NORTHWEST
+THETHIRDPRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGAT THE SOUTHWESTCORNEROFSAIDNORTHWESTQUARTER;
+EASTERLYRIGHTOFWAYLINEOFFEDERALAIDROUTE24;THENCENORTH00
+51MINUTES46SECONDSEAST,PARALLELWITHTHESOUTHLINEOFSAID
+NORTHWEST QUARTER;THENCE NORTH 00DEGREES43 MINUTES32SECONDS
+EAST,ALONGTHEEASTLINEOFSAIDNORTHWESTQUARTER718.7OFEETTOTHE
+THENCENORTH89DEGREES51MINUTES46SECONDSWEST,ALONGTHENORTH
+SOUTH0ODEGREES37MINUTES38SECONDSWEST,ALONGSAIDEASTERLY
+RIGHTOFWAYLINE520.45FEETTOAPOINT;THENCESOUTH00DEGREES34
+FEET TO THE POINT OF BEGINNING, ALL IN AFTON TOWNSHIP, DEKALB COUNTY,
+ILLINOIS.
+PARCEL4:
+THESOUTH833.0FEET(MEASUREDALONGTHEWESTLINE)EXCEPTTHEWEST
+PRINCIPALMERIDIAN,INDEKALBCOUNTY,ILLINOIS.
+=====PAGE 32=====
+Ordinance2025-050
+OF SECTION 2, TOWNSHIP 39 NORTH, RANGE 4, EAST OF THE THIRD PRINCIPAL
+MERIDIANBOUNDEDANDDESCRIBEDASFOLLOWS:COMMENCINGATTHE
+SOUTHWESTCORNER OF THE SOUTHWESTQUARTER OF SAIDSECTION 2;
+THENCESOUTH89DEGREES54MINUTES08SECONDSEASTALONGTHESOUTH
+LINEOFTHESOUTHWESTQUARTEROFSAIDSECTION2,ADISTANCEOF1700.48
+DEGREES28MINUTES14SECONDSEAST,ADISTANCEOF261.00FEET;THENCE
+LINEOFSAIDSOUTHWESTQUARTER,ADISTANCEOF175.00FEET;THENCESOUTH
+00DEGREES28MINUTES14SECONDSWEST,ADISTANCEOF261.00FEETTOTHE
+POINTOFBEGINNING.
+PARCEL5:
+INTHECOUNTYOFDEKALBANDSTATEOFILLINOIS.
+PARCEL6:
+RANGE4EASTOFTHETHIRDPRINCIPALMERIDIAN,INAFTONTOWNSHIP,DEKALB
+COUNTY,ILLINOIS.
+PARCEL 7:
+RANGE4EAST,OFTHETHIRDPRINCIPALMERIDIANDESCRIBEDASFOLLOWS:
+SECTION;THENCE NORTH 00 DEGREES 32 MINUTES 51 SECONDS EAST(BASIS OF
+BEARINGS-ILLINOIS STATE PLANE COORDINATES -EAST ZONE (NAD(83))) ALONG
+MINUTES55SECONDSWESTALONGTHENORTHLINEOFTHESOUTH100ACRES
+00DEGREES28MINUTES18SECONDSEASTALONGSAIDEASTERNRIGHTOFWAY
+DEGREES58MINUTES25SECONDSEASTALONGTHENORTHLINEOFTHESOUTH
+20ACRESOFTHENORTHHALFOFSAIDSOUTHWESTQUARTERSECTION2604.05
+=====PAGE 33=====
+Ordinance2025-050
+SQUAREFEET,OR 0.866ACRES,MORE OR LESS,ALLIN DEKALB COUNTY,ILLINOIS.
+SHALLINCLUDEALLOFEVERYHIGHWAYWITHINTHEAREAANNEXED).ADJACENT
+ROADSARESHOWNASANNEXED,BECAUSEBYOPERATIONOFLAW,ADJACENT
+1-1.
+=====PAGE 34=====
+Ordinance2025-050
+EXHIBITA-1
+OWNER'SPARCEL
+THAT PART OF THE SOUTH 55 RODS (907.5 FEET) OF THE NORTHWEST
+THETHIRDPRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+THENCESOUTH89DEGREES51MINUTES46SECONDSEAST60.0FEETTOTHE
+DEGREES34MINUTES59SECONDSEAST,ALONGTHESAIDEASTERLYRIGHTOF
+THENCENORTH89DEGREES51MINUTES46SECONDSWEST,ALONGTHENORTH
+LINEOFTHESOUTH55RODSOFSAIDNORTHWESTQUARTER2607.01FEETTOTHE
+0ODEGREES37MINUTES38SECONDSWEST,ALONGSAIDEASTERLYRIGHTOF
+SECONDSWESTALONGSAIDEASTERLYRIGHTOFWAYLINE,198.24FEETTOTHE
+POINTOFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+=====PAGE 35=====
+Ordinance 2025-050
+EXHIBIT B
+FINAL PLAN
+=====PAGE 36=====
+Ordinance 2025-050
+LEGEND SITE DATA TABLE
+EXHIBIT B PROPOSED RIGHT=OF=WAY TO BE DEDICATED LOT AREAS
+PROPOSED COMED KARE EASEMENT (08) 03N00 0L 033AN00 38 01 IN33SY3 03S008d LOT 4 LOT 2 LOT 3 LOT  ±142.1 ±30.0 ±9.0 ±10.6 AC AC AC AC 150' GRAPHC SCALE 1°= 300' 300' REVSEO PER CUENT
+LOT 5 ±144.7 AC
+PROPOSED VECTOR PROPERTIES EASEMENT (T.8.0.) LOT 6 ±214.5 AC
+SUSTOTAL ±550.8 AC
+RO.0, DEDCA PROPosb5 PROPOSED COMED DISTRIBUMON EASEMENT (T.8.0.) RIGHT-OF-WAY TO BE DEDICATED
+PROPOSED VTILUTY EASEKENT R.0.W. ±8.3 AC
+PROPOSED SANITARY EASEMENT SUBTOTA. ±8.3 AC CENTER
+TOTAL ±559.1 AC
+BUSINESS LLC. ILLINOIS
+DEVELOPMENT PLAN 343,
+JJK DEKALB,
+H
+405 (79.) LOUPvE  CASCE POSLD PROPERTY META CHICAGOWEST
+EAERGDICY PROPERTY META
+400,000 S PROPOSED BUILDING4 RTYUS 17.1 EOUPVEVT ±515,000 5f PROPOSED BUILDING2
+CDR20,2022
+LOT 6
+co/vEN OMDS (PP)) SUBSTANON JACOB&HEFNER
+MCEMOPOED0 AUTY ESE LOT 2 190,0005 PROPOSED BUILDING1
+SURSTATON
+OETDNMOH 0 0 3 a 3 KESLINGER COMED
+PROPOSED S(] (±160 AC) SUBSTATION
+alis BUILDING3 LOT 5
+SOUATDMETUAN LOT 1
+POSTO40 DETEAMION DETENMION UTURYASMCY PRCPOS0
+id DI DETDMON 11 DITRANCL PSAR RO.. DEDCAION PROPCD3U
+1427.5
+PPSD0 ufu/fY CASCHE ROPOSD3 ASDIO POPCE NOEASCETWOHSPEONE PRPOLD30 HAY CASEMERT PROPOSEDX = D460z 300
+EXHIBIT A
+=====PAGE 37=====
+Ordinance2025-050
+EXHIBIT B
+ChicagoWest
+DeKallb'sPremierBusinessPark
+EquipmentAreaScreenWall/AcousticPanels±22
+Rooftop Equipment Screen/AcousticPanels± 41
+不 AdministrativeParapet±25
+个32
+25
+个22
+AdministrativeOfficeEntrance
+Preliminary Design Elevations and Renderings
+www.chicagowestbusinesscenter.com
+=====PAGE 38=====
+Ordinance2025-050
+ChicagoWest
+DeKalb'sPremierBusinessPark
+www.chicagowestbusinesscenter.com
+=====PAGE 39=====
+Ordinance 2025-050
+EXHIBIT C
+FINAL PLAT
+=====PAGE 40=====
+Ordinance 2025-050
+1333ButterfieldRoad,Suite300
+JACOB ＆ HEFNER DownersGrove,IL60515
+ASSOCIATES P630-652-4600
+F630-652-4601
+"KEEP IN FILE"
+PafCabinet11
+Slide#112-C
+December 17,2025 0260003/7
+Towhom it may concern:
+I,Timothy G.Wolfe,do hereby autkorizeJakeLadzinski,withJacob&
+Hefner Associates,to record the Chicagowest Business Center-Region II plat of
+subdivision. 1333Bucrfie1）Rd,Se
+DownersGzrove , 1L G0575
+Sincerely
+035-003535
+PROFESSIONAL Jacob&/HefnerAssociates,Inc.
+LANDSURVEYOR
+STATEOF
+ILLINOIS thy
+Timothy G.Wolfe,P.L.S.
+CIVILENGINEERING·LANDSURVEYING·ENVIRONMENTALSERVICES
+20260003171/5
+=====PAGE 41=====
+Ordinance2025-050
+PARCELINDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEX NUMBER:11-03-200-056 PARCELINDEX NUMBER:11-03-400-015 11-03-200-057 11-03-400-011 11-03-200-064 OF FINALPLATOFSUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGION
+PART OF THEEASTHALFOF SECTION 3,TOWNSHIP 39 NORTH,RANGE4EAST OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY.ILLINOIS
+HWEST S89*38°04°E65.63 THENORTHEASTQUARTER POINTOFCOMMENCEMENT 3-3- 3-9-4 3-39-4 589°532° 1,266.24 L0T 47 (89621）) () rn Fipe Orf S8935'52T 1,331.87 00 Fond 3/ r Pee 0. C 406.20 S89*3552"E Found 3/4" )nn Pipe 200064 NATALE a BRADLEY GURLERROAD UEDMSION 2016- (50.0) 50IGHTOF WY HERETOFOREDEDICATED PER 04285 ef Sec Scale1” 100'200' BASS OE BEARNGS ALINOISSTATEPLANE EAST ZONE 120r (NAD 8.3) 三 200 400
+Wet Lie f Eest 590.00 V1,042.
+090002-0-11 101
+POB TRACT2PAROEL2 Fond 3/4 S002713"W PI8. 1103 司
+y
+AND 065 -063
+TRACT （PARCEL1）& 25.00 (Poc2017-007738) {EXCEPTIONLP7_OF_P2) S87*3653°E (S31.38) 532.28 (15.00) (9oc. (EXCEPTON PE_DFP2) 2914003836 107
+211.15 .' E of Con
+1965
+TRACT (PARCEL_2)
+P.LN.1103-200054 1,203.18'
+FLP.3/4
+100 DOC. 1965-328094 GAS EASEMENT
+PN.↑103200 (PARCEL2） WESTERLY RICHTOFWAYLNEOF S.BU, ROUTE 23 PER D0CUMENT NUMBER 1973375200  Cormer Fourd 5/e° .2'S.en0.7 SN
+Foni3/4*Ir FLP.3/4 (114'3822) (6521'38) nd3/e Ppe o NORTH LNEOFTHE N8948'33'E (2) 2,128.60 NE.1/4 ane 0.2  of Coer 388 of the
+AND N.and 1.0E.of Coer Found 3/4IronPipe 0.4 VEST S.BL ROUTE 23 PER DOCUMENT NUMBER.1973376052
+HICAG
+TRACT (PARCEL1) 900000)
+P.LN.1103400011 LP: 1/2 0.1 N 0.1WL
+OF THE CHICAGOAND NORTHWESTERLYRAILROAD ERN ILLINOIS GAS 1967337676 1973-371407 BER
+3
+N00'2745°E 169.03' (99891) （99.65.99） POINT OF BEGINNING
+TOTRACT3 68S 16.5' (8916°57) (90430) -6-0 EAST UNE OF THE WEST 16.5 S894510w N8945°0°E 2,028.21′ (2043) SECTION3-39-4 SOUTHLINE OF THE LNE PARALLEL WTHTHE (8916"52") 器 M818Z.0 S002818"W 5.8LROL ESTERLYRHTOF P,LN.1103-400 S0NORTHERN DOCUMENT.NUMBER 1967337675 1973- DO 210 6062
+WEST LNE OF THE 8 TRACT3 FJP. 3/s*a.1'E & 0.r' 5 FJP.3/AT CONER S89*31'42E P.N.11-03-400-007 (544.50) 544.50 1973371407 EASTERLY RIGHT OF WAY LINE OF LUNOIS
+鑫 1450 P.N.↑1-03-400015 ESTERLY IOHT OFWAYLNE OF 60] .09 EASTERLYRIGHT OF
+NO026'05E 1973371905 DOCUMENTNUMBER
+HE HEWEST16.5FEET0F SOUTHEAST QUARTER
+EXCEPTION TOTRACT 3 EASTERLYRIGHTOF
+BEGINNING POINT OF 1973-376923
+SOUTHWEST Survey No.: THE SOUTHEAST QUARTER POINTOF TRACT D460z (LAST N8945'0° 2587.42 007 ROAD KESLINGER S89*45'10W-2571.8 SOUTHEAST PJN.1110200007 SOUTHLNEOFTHE OF SECTON3-39-4 QUARTER PLN. 1110200002 &0.5E OF SPKE NAIL SOUTHEASTCORNER OF THE 3-39-4.SPKENALFOUNDAT CORNERPERDOCUMENTNUMER SOUTHEASTQUARTER OFSECTION 2015-004286.DI5KFOUND0.5N PREPARED BY/RETURN TO:
+Seale: Dete Prepared: Ordered By: Description: 1= 200' PLATOF SUBDIVISION JIK343.1LC NOVEMBER 10.2025 Finld orie 202466031 SHEET1OF4 1333B LoeseNe. 134-033p,43627 JACOB&HEFNER ASSOCIATES
+=====PAGE 42=====
+Ordinance 2025-050
+PARCEL INDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEXNUMBER:11-03-400-015 PARCELINDEXNUMBER:11-03-200-056 PARCELINDEXNUMBER:11-03-200-064 11-03-400-011 11-03-200-057 FINAL OF PLATOFSUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGION
+OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY,ILLINOIS
+TOTAL LOT1 PUBLICROW PUBLICROW GURLERROAD KESLINGER ROAD LOTAREA SUMMARY SQUARE FEET 9,343,769 9,449,506 20,867 84,870 216.931 214.503 ACRES 0.479 1.948 UTILITY EASEMENT NON-EXCLUSIVE- 20F0OT PUBLIC HEREBY GRANTED 428.49 S89'35'52"E S893552E 406.20 992.62 S00*2713"W 1,042. 50FEET OFWAY FORPUBICRIGHT HEREBY DEDICATED GURLER ROAD Scale1 SAHE EAST ZONE(201(NAD 83) RLNGISSTAIEPUANE BASIS OF BEARINGS 200
+S873653°E532.28 1107
+UTILITY EASEMENT NON-EXCLUSIVE- 20 FOOT PUBLIC
+HEREBY GRANTED
+1,203.18
+2
+HEREBYGRANTED SEWER EASEMENT 30FOOT SANITARY
+N89'31'42"W 544.50'
+N0O'27'45"E 169.03 ROUTE23 ROL
+S89'31'42"E544.50°
+NO0°26°05°E1450.87 NO026'05°E1417.87 UTLITY EASEMENT NON-EXCLUSIVE 20FOOTPUBLIC HEREBY GRANTED UTILTY EASEMENT NON-EXCLUSIVE- 40FO0T PUBLIC HEREBY GRANTED
+NON-EXCLUSIVE- HEREBY GRANTED SEWEREASEMENT 30FOOTSANITARY
+SEWEREASEMENT HEREBY GRANTED 30FOOT SANITARY 33FEET HEREBYDEDICATED FORPUBLIC RIGHT OF WAY S894510W -2571-84 UTLITY EASEMENT 20FOOT PUBLIC HEREBY GRANTED
+KESLINGER S89*4510W-2571:81
+ROAD
+Soale: Date Prepered: Description: Ordered By: Survey No.: 1°=200 PLAT OP SUBDIVISION NOVEMBER10.2025 JIK343,LLC D460z Preparec By Peld fork ME/DR 202500317 SHEET20F4 PREPARED BY/RETURN TO: tead, Suite 300, Dg maos Prfssenal Deia Firm Lemse No.184-003973Exp,43627 ASSOCIATES ww.jacsbsodefser.co JACOB&HEFNER ve,I60515
+=====PAGE 43=====
+Ordinance2025-050
+PARCELINDEX NUMBER: PARCELINDEXNUMBER:11-03-400-011 PARCELINDEX NUMBER:11-03-400-015 PARCELINDEX NUMBER:11-03-200-056 PARCELINDEXNUMBER:11-03-200-064 11-03-200-057 FINALPLAT OF QF SUBDIVISION
+CENTER REGIONII
+OFTHE THIRD PRINCIPALMERIDIAN,DEKALBCOUNTY.ILLINOIS PARTOF THEEASTHALF OFSECTION 3.TOWNSHIP 39NORTH,RANGE4EAST
+SURVEYOR'S CERTIFICATE
+COUNTY OF STATEOF DUngis) SS CERTFICATE OF OWNER STATE OF ILLINOIS COUNTY OF DUPACE SS MOTHYCWOLFENOISPROFESSIONALLANDSURVEYORNO35OO3535DO HEREBYCERTFYTHATATTHEREQUEST DFTHEONERTHEREOF,HAVE SURVEYEDANDSUBODED INTO
+JRACT1
+stye ond title thereon indicated December SCHOOL DISTRICT STATEMENT therein set forth,ond does hereby cknowledge ond adopt the same under the owner of the property described hereon ond has coused the some to be surveyed, subdividedpttedndrecrdedasindicted threnfrtheusesndpuroses 2025 OFFICIALSEAL yComEr2.2 ANGIEMOJICA TOWNSHIP,DEKALB COUNTYILLINOIS (PARCEL 1):(P.LN.11-03-200056) (PARCEL2):(P.N.1103200064) THATPARTOFTHEWESTHAFOFTHENORTHEASTQUARTEROFSECTION3,TONSHIP39NORTHRANGE4EASTOFTHETHIRDPRINOPALMERIDUANDESCRIBEDASFOLLOWS: SECONDSEASUREDCOUTERCLCOKSEFROMTHEASTDESORIBEDCOURSEALONGSADSOUTHEASTERLYRIGHFWAYLNEI.8FETTOTHEPOINTOFEGININGALINAFTON MEASUREDCOUNTEROKWSEFROMSADWESTNZ1FETTSADSOUTHEASTERLRTALNE:THENCENORTHEASTERLTANANEFDEREESMNTESS COMMENCINGATTHENORTHEASTCORNEROFSOUTHPONTEGREENSPUDUNITTWOTHENCESOUTHERLYALONGTHEEASTLNEOFSAIDSUBDIMSIONSADEASTLNEBEINGTHEEAST UNEOFTHEWESTHALFOFSADNORTHEASTQUARTER7S3O2FELTTOTHESOUTHEASTERLYRGHTOFWAYLINEOFTHECHICAGOANDNORTHESTERNTRANSPORTATIONCOMPANYRIGHT OFWAYFORTHEPONTOFBEGINNNGHENCECONTINUNGSOUTHERLYALONGSADWESTLINE47416FEETTHENCEWESTERLATANANGLEOF90DEGREESQ3MNUTES39SECONDS
+LESSAND EXCEPT THEFOLLOWNG DESCRIBED PARCELS: THE EAST HALF (E 1/2) OF THE NORTH EAST QUARTER (NE 1/4) OF SECTION THREE (3), EXCEPTING THE RiGHTOFWAY OF THE CHICAGO AND NORTHWESTERN RAILWAY COMPANY;
+District(s): Dekolb,inois 60115 DeKdlb School District 428 School District(s) in which the tractof land lies,is in the following School J0 THEPLACE OF BEGINNING EXCEPTION PARCEL 2: (EXCEPTION P2 OF P2) EXCEPTION PARCEL1:(EXCEPION P1 OF P2) THATPARTOFTHENORTHEASTFRACTIONALQUARTEROFSECTION3TONNSHP39NORTHRANGE4EASTOFTHETHRDPRINOPALMERIDIANDEKALCOUNTYLINDISDESCRBEDAS ANANGLEOFODEREESOMNUTESMEASUREDCOUNTERQOOWSEFRDMHELASTDESCRBEDCOUREDISTANCEOFSOOOFETTHENENORTHERLPARALLELHTHEEAST FOLLOWS:BEQINNGATTHENORTHEASTCORNEROFSADSECTION3THENCESOUTHERLYALONGTHEEASTLNEOFSADSECTONADISTANCEOF6369OFEET:THENCEWESTERLAT LNEOFSAIDSECTIONADISTANCEOF63753FEETTOTHENORTHLNEOFSAIDSECTION3THENCEEASTERLYALONGHENORTHLINEOFSAIDSECTON3ADISTANCEOF.00FEET
+K343,LLC,on ited liobility company PARTICULARLY DESCRIBED ASFOLLOWS: THATPARTOFEEASTHAFOFHENOTHEASTQUARTEROFSECTON3,TOWNSHP9NORTHRANGE4EASTOF THETHRD PRNCPALMERDIANEKALBCOUNTYILNISMORE COMMENCNGATTHE NORTHEASTCORNEROFSAIDSECTION3THENCE SOUTHODEREES46MINUTESWESTALONGTHEEASTLNEOFSADSECTION3THEBEARINGFORTHESADEAST
+By: Title: Manoger Owner Address: 2107 Swif Drive Ouk Brook,IL 60523 Nome Jery R.Knusink K343LLCninisimiedlty comny EXCEPTION PARCEL3:(EXCEPTION P3 OF P2) DEGREES46MINUTESEASTALONCTHEEASTNEOFSNDSECTION3FORADISTANCEOF193979FEETTOTHEPLACEOFBEINNING LOT4AND LOT 5 OF CARONA SUBOIVSON INTHE NORTHEAST FRACIONAL QUARTER OF SECTON3TOWNSHP 39 NORTHRANCE 4EAST OTHE 3RD PMDEKALB COUNTY,ILINOS. CENTERUNEFORFEDERALADROUTE24:THENCESOUTHDEGREES345MINUTESWESTPARALLELTOTHESADCENTERINEOFFEDERALAIDROUTE24ANDTHETANGENTTOHE BEGNNNCTHENCENORTH7DEREES25.5MNUTESESTFORADISTANCEOF27.85FEETTOAPOINTCHPONTS400FEETLEFTASMEASUREDATRHTANGLESFROMTHE QUARTEROFSAIDSECTON3WHIHPOINTS60OFEETLEFTASMEASUREDATIGHTANGLESFROMTHESADCENTERINEOFFEDERALADROUTE24:THENCESOUTH9DEGREES53 MINUTESEASTALONGTHESOUTHLINEOFTHE NORTHEASTQUARTEROFSECTION3FORADISTANCEOF6OOFEETTOAPOINTONTHEEASTUNEOFSADSECTION3;THENCE NORTHD TOAPOINTWHICHPOINTS6COFEETLFTASMEASUREDATRICHTANGLESFROMTHECENTERLINEFORFEDERALADROUTE24:THENCESOUTHODEGREES5MINUTESESTFORA DISTANCEOF122143EETTOAPOINTTHNCEOONTINUINGSOUTHDEORES4MNUTESWESTFORDISTANCEOF388FEETTOAPOINTONTHESOUTHNEOFTHENORTHEAST CURVEOFTHECENTERUNEOFFEDERALADROUTE24ADISTANCEOF33219FEETTOANANGLEPOINTTHNCENORTHBDEGREES17MINUTESWESTFORADSTANCEOF20FEET LNEOFSADSECTION3BENGESTABUSHEDINRELATIONTOTHEASSUMED BEARINCASSIGNEDTOTHECENTERLINEOFLLINOISROUTE23)ADISTANCEOF711.49FEETTOTHEPLACEOF
+COUNTYOF STATE OF County,in Dupage AagieMoice Lllineis) )SS CERTIFICATE OF NOTARY  Notary Public in ond for soid EXCEPTION PARCEL 4: (EXCEPTION P4OF P2) THATPART OFTHEEAST1/2OFTHENORTHEASTQUARTERFSECTON3TOWNSHIP39NORTHRANGE4EASTOFTHETHRD PRNCIPALMERDIANOESCRBEDASFOLLOWS: VORTHEASTERLYATANANGLEOF24DEGREESMINUTESMEASUREDCLOCKMSEFROMSADEASTLNEALONGSADNORTHNESTERLYLNE55542FEETTOTHENORTHLNEOFSAD OFTHEEASTHALFOFSAIDNORTHEASTQUARTER6O7.16FEETTOTHENORTHWESTERLYLNEOFTHECHICAGOANDNORTHIESTERNTRANSPORTATIONCOMPANYRICHTOFWAT;THENCE RHEASTQUARTETHENCEESTERLATAANGLOFDEREESMTES0SECONDMEASUREDOXNSEFROTHELASTDESCREDCUSEALONGSADNORTH BEGNNINGTHENORTHEASTCORNEROFSOUTHPOINTEREENSPUDUNITWOTHENCESOUTHERLYALONGHEEASTLNEOFSADSUBDMSIONSAEASTLNEBEINCTHEWESTINE
+the same person whose name is subscribed to the loregoingOwner Cerlificata 343LLCnisiiedlbiliycmanysernallnwm the State oforesid,do herebycertify thotJerryR.Krusinskithe MangertJJK EXEPON PARCEL5:(EXCEPON P5OF P2) RT OF THENORTHEASTFRACTIONALQUARTEROF SECTON3,OWNSHP39NORTHANGEEASTOF THETHRO PRINCIPALERIDIANDEKALB COUNTY,ILLNOSDESOEDASFOLOWS
+set forth, Given under my hond ond notaricl seol os the free and voluntary act of said entity for the uses ond purposes therein signed and delivered the saidinstrument as his own free ond voluntary oct and DHEXCEWESTE TION PAR RDPRICIPAL MERIDIANINDEKALECOUNTYINDIS:ALSO EXCEPTINCTHEREFROMTHATPART DESCRIBEDINDOCUMENT2014003837 PRALLELWTHTEEASTLNEOFSADSECTION3ADISTANCEOF3956BFEETTHENCEEASTERLYATANANGLEOF90DEGEESODMINUTESMEASUREDCLOCKWSEFROMTHELAST COMESATTHENORTHEASTCORNEROF SAIDSECTION3:THENCESOUTHERLYALONGTHEEASTLINEOFSADSECTON3ADISTANCEOF636.9UFEETFORTHEPLACEOFBEGINNING; ESDRIBEDOURSEADSTANCEOFS9OO0FEETTOTHEEASTLNEOFSADSECTION3THENCENORTHERLYALONGTHEEASTLNEOFSADSECTIONDISTANCEOF395.SFET THEPLAEBEINNINGEXCEPTINCTHEREFROMLOTS4AND5INCARONASUBDVSONOFTHENORTHEASTFRACTONALQUARTEROFSECTION3TOWNSHIP39NORHRANGE4EASTOF YATANANGLEOF9ODEGRESOOMINUTESMEASUREDCOUNTERCLOOKWSEFROMTHELASTDESCRBEDCOURSEADISTANCEOFSSO.OOFEET:THENCESOUTHERLY
+202 PART ARTER SECTION 3, TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRO PRINOPAL MERIOIAN, DESORIBED AS FOLLOWS:
+N Public) NORPYPEUCSNEFLINS OF BEGINNING, ALL 80 EGREES DEKALB-COUNN ILINOIS. SSSECONSMEASUREDCLOCKISEFROMTHELASTDESCRIBEDCOURSEALONGSAIWESTERLYRIGHTOFWAYUNE139FEETTOTHEPOINT JOGTSAIWESTERLYRIGHTOFWAYIN1846FEETTOSADESTERLRIGHTOFWAYLNEOFLNOISROUTE23THENCENORTHERLY NEEXTENDED27681FEET:THENCESOUTHEASTERLYATANANGLEOF2DECREES59MINUTES52SECONDSMEASUREDCLOKSEFROMSAD FIVEINCARONASUBOMSIONACCORDINCTOTHEPLATTHEREOFRECORDEDNBOOKOFPLATSPAGE63THNCEWESTERLYALONGTHE OFWAYLNEOFILINOISROUTE23:THENCEEASTERLYATANANGLEOF176DEGREES30MINUTES58SECONDSMEASUREDCLOCKWSE
+5 EXCEPTION PAI THAT PART OF HEAST PTON P2 TOWNHP39NORTHRANGEEASTFTHETRDPRNCPALMEROIANESRBEDASFOLOWS:
+PUBLUCUBLUTY EASEMENT PROMSIONS COMMENOING ATTRESOUTHEA COURSE.533.38FEETT0POIN TOWNSHIPEKALCOUNTYILINOS THESOUTHLINEOFSADLOANDSA EXTENSIONFHESOUTHLESADTIVE HOO ONTHE SOUTH LNE250FEET:NCEEASTETAEASUEDOUNTERCLOOWSEFRSAWESTNE7411FETOTEINFNALT SAIOSOUTHLINE258.71ETTOEWESTERIGHTOFWAYUNEOFLLINOSROUTE23:THENCESOUTHERLYATANANGLEOF93DO0MEASURED COUNTEROLOCKSEFROTHE ALONGSNDWESTELYRIGHOFWAYUNE15.00FEET:THENCEWESTERLATANANGLEOFBBO42MEASUREDCOUNTEROLOXWSEFROMTHELASTDESCRBED NESTLINNOFTHEEAST590.00FEETOFTHENORTHEASTQUARTEROFSADSECTIONTHATIS10.57FEETSOUTHERLYOFTHEWESTERLY NEECENDED276.8FEETFORTHEPOINTOFBEGINNINGTHENCESOUTHEASTERLYATANANGLEOF2952ASUREDCLOCKMSEFROM HENCENORTHERLYATANANGEOF915627MEASUREDCOUNTERDLOCWSEFROMTHELASTDESORBEDCOURSEALONGSAIWEST RONASUBDMSIONACCORINGTOTHEPLATTHEREFRECORDEDNBOOKOFPLATSPAGE63THNCEWESTERALONG
+REASONABLERIGHT OF ACCESS DESIGNOFTHEQTYOFDEKALBSOASNOTTOINTERFEREWHTHEMUNCPALUTLTESUPON CUTDOWNTRORREMOVEANYTREESHRUSOROTHERPLANTSHATTERFEREWHTHE COMPLETONOFANWORKGRANTEESSHALLREASONABLRESTOREANYMPROVEMENTSORLAND UTLTIESANDOTHERENTTESSHALLBESUBUECTTOTHEPRIORAPPROVALASTOLOCAIONAND EASEMENTAREASBUTTHESAMEMAYBEUSEDFORGARDENSSHBSLANDSCAPINGDRIVEWAYS ANDRESERNGFORTHEGRANTESTHEPERPETUALRIGHTPRIVLEGEANDAUHORITYTONSTAL SUCHEASEMENTAREASNOPEMANNTBULDINGSECERTREESSHALLEPLACEDONSU ONSTTWA SUCHOTHERNSTALLATIONASMAYBEREQUREDTOFURNISHUTUTYANDSMARSERVCETOTHE ANYANDALLECESSARYMANHOLESPPESCONNECTIONSCATCHBASINSANDTHOUTLMTAON COUNTYINGISANDTOHOEUTLTYANDTHERENESOPERAINGNOWORINTHEFUURE ATTACHEDAREAANDSUCHAPPURTENANCESANDADDITONSTHERETOASTHEGRANTEESMAYDEEM CURBINGAND OTHERPURPOSESTHATDONOTTHENORLATERINTERFERE WTHTHE AFORESADUSES OPERATIONOFORCCESSTOSUHINSTAATIONINONUPONACROSSOVERUNERORTOUG UNDERFRANCHSEFROTHETYOFDEKALBCOLECTVELTHERANTEESINCLUINGBUTNOT ANDLABELEDPUBLCMUTYEASEMENTONHISPLATOFSUBDWSONSUCHEASEMENTSGRANTING DISTURBED BYANYGRANTEEWORKTOTHECONDITIONEXSTINGPRORTOSUCHWORK.THECRANTEES ANDRIGHTSWHREANEASEMENTSUSEDFORMUMIOPALOWMEDUTLTESOTHERINSTALLATIONOF TODOANYORALOFTHEABOVEWORKHERIHTSALSO HEREBYGRANTEDTOTHEORANTEESTO LMTEDTOVERIZONCOMCASTNICORCOMMONWEALTHEDSONCOMPANYANDTOTHERSUCCESSORS RICHTOFACCESSOVERTHEBALANCEOFTHEPROPERTYINORDERTOEXERCISEEASEMENTRIGHTSISA ANDREALESTATESHOWNONTHISPLATOFSUBDIMSIONFORTHENECESSARYPERSONSANDEQUIPMENT ANDASSINSINONPONAROSSOVERUDERANDTOUGTEARASWNBDASHEDINES ANONEXCLUSIVEEASEMENTISHEREBYRESERVEDFORANDGRANTEDTOTHECTYOFDEKALBDEKALB CLEANANDMANTAINVARIOUSUTIUTYANDSMILARTRANSMISSIONRECEIVINGANODISTRBUTONSYSTEMS INOLUINBUTTITEDTOCABESNESTANSFMERSCOMPUTEREESTORMSEWERSAD NECESSARYUSEFULORCONVENENTTOGETHERTHAPERMANENTRHTOFACCESSACROSSTHELOTS FOLLOWS: FOLLOWS: IRACT2 （PARCEL1）:(PER TRUSTEE'SDEEDP THATPARTOFTHENORTHHALF OFTHE SUTHE WESTERLYRGHTOFWAYLNEOFS.S..ROUT23: COMMENONGATTHESOUTHEASTCORNEROPSAD MINUTESS2SECONDSMEASUREDCLOCKWSEFROIN COUNTERCLOCKWSEFROMTHELASTDESORBEDCOURSE COURSEALONGSAIDSOUTHEASTERLYROHTOFWAYLN NORTHWESTERLYRALROAD:THENCE NORTHEASTERLYAT DEGREES3BMINUTES22SECONDSMEASUREDCOUNTERC THENCENORTHERLY,ATRICHTANGLETOTHELASTDESOR (PARCEL2):(PERWARRANTYDEEDPERDOCUMENT NUM OFWAYLINE:THENCESOUTHERLYATANANGLEOFB9DLE EASTLNEOFTHEWEST16.5FETDFSAIDSOUTHEASTOAR7ER WESTERLYRIGHTOFWAYLNE.56S.57FEET:THENCEWESTERLYATRI COMMENCNGATTHENORTHIWESTCORNEROFSAIDNORTHEASTQUARTER: 855.86FEETTOSADSOUTHEASTERLYRIGHTOFWAYLNE:THENCENORTHEASTERY THATPARTOFTHEWESTHALFOFTHENORTHEASTQUARTEROFSECR3TOVSHIPNORT THEN WAYL AN AN LONG EASTOU OESCR COUROCSDOELGEASEAE0FETE COURS 73.47 RTER: FROM 21MINUTES HENC EAS EDGOURSE NORTHE ANANGLEOF9ODEGREES38MNUTES2ISECONOSMEASUREDCOUNTERCLOCKSEFOMSADWESTLNEALONGTHESOUTHNEOFSADNORTHEASTQUARTER THENORTHEASTCORNEROFSADWESTHALF:THENCESOUHERLATANGLEB9DGREES56MNTES21SECONDSMEASUREDCOUNTERCLOKWSEFROSAD 0411) APOINTOFBEGNNNGTHENCECONTNUNGSOUHERLYALONGSADEASTLNE192FEETTOTHESOUTHEASTCORNEROFSAIDWESTHAFTHENCEWESTERLYAT NORTHLNEALONGTHEEASTLINEOFSADWESTHALF,753O2FEETTOTHESGTHEASERLYRGHTOFWAYLINEOFTHECHICAGOANDNORTHWESTERNRALROADFOR VORTA SECONDSMEASUREN VSHIP, BEKALB COUNTY.ILLINGIS. TANANGLEOF65DEGREES21MINUTES38SECONDSMEASURED YATANANGLEOF89DEGREES16MINUTES57SECONDSMEASURED HNCEESTERLALONGTHENORTHLNEOFSAINORTHEASTQUARTER1331.86FEETTO ANANGLEGF89DEQREES16MINUTES52SECONDSMEASUREDCOUNTERCLOCKWSEFROM HENCEWESTERLYALONGTHESOUTHLNEOFSAIDSOUTHEASTQUARTER6O.OFEETTOTHE THENCEWESTERLATRIOHTANCLETOSAIDWESTERLROHTOFWAYLNE5450FEET WNSHIP39NORTHRANGE4EASTOFTHE THRD PRINCIPALMERiDIANDESCRBEDAS EETFORTHEPOINTOFBEGINNNGTHENCENESTERLYATARANGLEOFDEREES16 TOTHELASTESCRILEDCOURSES44.0FEET:THENCESOUTHERLYATRIGHTANGLE FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGOAND PARALELWTHHESOUTHLINEOFSAIDSOUHEASTQUARTER204292FEETTOTHE DESORBEDCOE.ALONGSAIDNORTHLINE2127.83FEETTOSAIDWESTERLYRICHT LNEOFSAIDSOUTHEASTQUARTERTHENCEEASTERLYATANANGLEOF114 MINUTES56SECONDSMEASUREDCOUNTERCLOCKMSEFROMTHELASTDESCRIBED .RANGE4EAST OFTHE THRD PRINOIPALMERIDIAN,DESCRBED AS COUNTEROLOOKWSEFROMSAIDNORTHLINEALONGSAID
+THEONNEROFLOT(GRANTOR）DOES HEREBY CONVEYANDCRANTTOKISHIWAUKEEWATER DRVEWVDAIUTCON HEREONINDEKALBILINOISTHEPROPERTYTHERGHTISALSOGRANTEDTOTHEKISHWAUKEE RECONSTRUCTSANITARYSEWERSANDTHERAPPURTENANCESTOSERVETHEPROPERTYDESORBED RECLAMATIONDISTRCT（GRANTEE，APERMANENTEXCLUSVESEWEREASEMENTTHEEASEMENT） EASEMENTSRANTEDTOINSTALLCONSTRUCTREPARREPLACERENEWOPERATEMAINTANAND THEPRMSESBUTADAREAMAYESEDFORARDENSHUANDSCAPNGPARKRS WATERRECLAAOISTRICTTOCUTRMOEMOVETREESBUSHESFENCESNDSNSASMAY CROSINGTHEEASEMENTAREACOLLECTVELYTHEMPROVEMENTSANDOTHERPURPOSESTHATDO RELATEDMPOVEMENTSANSTALLAONOPERTIONANDANTEANCEDFUNERUNUTES WITHINTHOSEAREASDESIGNATED ASSANITARYSEWEREASEMENTORSEONTHEPLATATTACHED HERETOANDNCORPORATED HERENBYREFERENCEANDASLEGALLYDESORIBED(THEPREMISES)THE KISHWAUKEE WATER RECLAMATION DISTRICTEAJEMENT PROMSIONS ILLANOIS, TRACT3: TOWNSHP,DEKALB COUNTY,ILLNOS THAT PARTOFTHESOUTHEASTQUARTEROF SECTION3,TOWNSHIP39NGRTHRANGEEAST GFTHETHIRO PRINCIPALMERIDIANDESCRIBEDASFOLLOWS: LASTDESORBEDCOURSEPARALLELMTHSADSOUTLNE2042.92FEETTOSAIDEASTLIN:THENCESOUTHERLYATANANQEOFSODEGREES43MINUTES03 WESTLNEZI2IFETTOSASOUTHEASTERLYRIGHTOFWAYLNETHENCENORHEASTERLYATANANGLEOF65DEQREES5ANUTES19SECONDSMEASURED COUNTERCLOCKIMSEFROMTHELASTDESORIBEDCOURSEALONGSAIDSOUTHEASTERLYRIGHTOFWAYLNE592BFEETTOTHEPOINTOFBEGINNNGALLINAFTOH WESTERLYRIHTOFWAYLINE87347FLETHENCEWESTERLATRGHTANGETUSADWESTERLYRGHTOFWAYUN54450FEETHENCENORTHERLYATRIGHT ANGLETOTHELASTDESCRBEDCOURSE,570.58FEET:THENCEWESTERLYATANANGLEOFB9DEOREES16MINUTES52SECONDSMEASUREDCLOCKWSEFROMTHE SOUTHERLYALONGSAIDWESTLINE47416FET:THENCEWESTERLYATANANGLEOF90DEGREES03MIUTES39SECONDSMEASUREDCOUNTERCLOCKWSEFROM WAYDFLUNOISROUTE23:THENCENORTHERLYATANANGLEOFSODEGREES43MINUTESO8SECONDSMEASUREDCLOOKWSEFROMSAIDSOUTHLNEALONGSAD EXCEPTINGTHATPARTOFTHESAIDWESTHALFDESCRIBEDASFOLLOWS:COMMENCINGATTHENORTHEASTCORNEROFSOUTHPOINTEGREENSPUDUNTTWO:THENCE SOUTHERLYALONGTHEEASTLINEOFSADSUBOMSIONSAIDEASTLINEBEINGTHEEASTLNEOFTHEWESTHALFOFSAIDNORTHEASTQUARTER,753O2FEETTOTHE TESFEETOFSASOUTHEASTQUARTERFORAPOINTOFBEGINNNGTHENCECONTNUINGEASTERLALONGSADSOUTHLINE258742FEETTOHEWESTERLYRCHTOF COMMENCNGATTHESOUTHWESTCORNEROFTHESOUTHEASTQUARTER:THENCEEASTERLYALONGTHESOUTHLINETHEREOF16.SFEETTOTHEEASTLNEOFTHEWEST SOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGOANDNORTHBWESTERNTRANSPORTATIONCOMPANYRICHTOFWAYFORTHEPOINTOFBEGINNINGTHENCECONTINUING SECONOSMEASUREDCLOCKWSEFROMSAIDPARALLELLINE,ALONGSADEASTLINE1450.88FEETTOHEPOINTOFBEGINNNGALLINAFTONTOWNSHP,DEKALBCOUNTY SAID
+HERENRANTORISAWAREOFANDWAVESTSRICHTPROMDEDBYTHEUNFORMRELOCATON BERESTOREDASNEARLYASPOSBLETOTHEIRORGINALCONDITIONAFTERTHECOMPLTIONOF ANDKEEPHARMLESSTHEGRANTORTHESAD PREMISESANDTHE REMANDEROFTHEGRANTORS ASSISTANCEANDREALPROPERTY AOUISITON POLOESACTOF1970（PL91-646)ANDGRANTOR FURTHERAGREES THATITISRECEIMNGFAIRANDREASONABLE COMPENSATION FOR THEEASEMENT. UNTOITSDLFTHEFEESMPLETTLETOTHEPROPERTYSUBJECTONLYTOTHEEASEMENTDESORIBED INALLWORKPERFORMEDBYTHEGRANTEEONTHEPROPERTYTHEGRANTORSPEQIFCALLYRESERVES ADJACENTLANDSFROMANYLENSOFANYKINDFORDITHERWORKORMATERIALSUSEDOREMPLOYED ANYWORKAUTHORIZEDUNDERTHEEASEMENTSHALLBEPERFORMEDBYTHEGRANTEECAREFULYSO ASTOCAUSE ASLITTLEDAMACEASPOSSBLETOTHE PREMISESANDTWILLCAUSETHEPREMISESTO NECESSARCONSTRUCTIONPRFOREDYTHERANTEEHGRANTEELSAVEPOTECTINDEF OFILINOIS EXCEPTINGTHEREFROMTHEFOLLOWNGDESORIBED PROPERTY: CITY PLANAND SEXEROSINGTHESPECALPOWERSAUTHORZED BYDIVSION 12OFARTICLE11OF THE ILUNDISMUNIOPAL CODE 14.9FEETEASTERLYOFTHEPOINTOFBEGNMNG:THENCEWESTERLY14.9FEETTOTHEPOINTOFBEGINNNGINAFTONTOWNSHP,DEKALBCOUNTY.ILLINCIS APONTONTHEEASTLNEOFTHEWEST165FEETOFSADSOUTHEASTQUARTERTHATIS145OB8FEETNORTHOFTHESOUTHLNETHEREOF:THENCESOUHERL THATPARTOFTHESOUTHEASTQUARTEROFSECTION3TOWNSHP39NORTHRANGE4EASTOFTHETHRDPRINCIPALMERDIANDESCRBEDASFOLLOWS:BEGNNNGAT 1FURTHER CERTIFY THAT THE PLAT HEREON DRAN ISA CORRECT REPRESENTATIN OF SAID SURVEYAND SUBDIVSON WHICH WAS PREPARED IN COMPUANCE WITH THE LABS OF THE STATE ALONGSADEASTLINE145O.B8FEETTOSAIDSOUTHLNE:THENCEEASTERLYALONGSAIDSOUTHLNE15.6FEET:THENCENORTHERLY1450.9FEETTOAPOINTTHATS
+LOCATEDINZONE(AREAS DETERMINED TO BE OUTSDE THE0.2% ANNUALCHANCE FLOODPLAIN) FURTHER CERTFYTHATACCORDINGTOASCALEDNTERPRETATIONOFTHEFEDERALEMEROENCYMANAGEMENTAGENCYFLOODINSURANCERATEMAPFORDEKALBCOUNTYLINOISAND INCORPORATEDAREASHAVNGMAPNUMER17037C0244ETHANEFFECTIVEDATEOFSEPTEMBER212000ANDAMAPEVSEDDATEOFJANUARY2,2009THSSITEAPPEARSTOBC
+Sesle: Date Prepared: OrderedBy: Description: Survey No.: 1°=200' NOVEMBER10,2025 D460z JK343,1LC PLAT OF SUBDIVTSION Prepared 8y M3/DR TGV SHEET3OF4 TIMOTHY G.WOLFE JACOB&HEFNERASSOCIATES 112UYCENSEEXPRESNOVEMBER30.2026 LLINOIS PROFESSIONALLAND SURVEYOR NO.35003535 GVEN UNDER MY HAND AND SEAL THIS10th DAY OF NOVDMBER IN THE YEAR 2025. 2026000317 PREPARED BY/RETURN 70: PBONE:(6365-60FAX(63657-41 LN03027 JACOB&HEFNER ASSOCIATES
+=====PAGE 44=====
+Ordinance2025-050
+PARCEL PARCEL PARCELINDEX NUMBER: INDEX NUMBER: INDEX NUMBER: PARCEL INDEXNUMBER:11-03-400-015 PARCELINDEX NUMBER:11-03-200-056 11-03-200-064 11-03-200-057 11-03-400-011 OF FINALPLATOFSUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGIONII
+PART OFTHE EASTHALF OF SECTION 3,TOWNSHIP 39NORTH,RANGE4EAST OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY,ILLINOIS 2026000317
+TASHA SIMS RECORDER-DEKALBCOUNTY.IL RECORDED:113/22603:08PM
+REC FEE: 98.90 RHSPS FEE: 18.00 PAGES:5
+STATE OF ILLINOIS COUNTY OF DEKALB CERTIFICATE OF CITY ENGINEER STATE OF ILLINOIS COUNTY OF DEKALB SS CERTFICATE OF COUNTY CLERK Plat Cabuot11 Shd#112-C "KEEPINFILE"
+bond controct OR irrevocoble letter of credit to my approvol. Allrequred publicimprovements including streets,sidewalkssonitary sewer,storm sewers watermcins,and drainage structures have been built,as required,or have been provided for by IASHA ims taxes,nounpaid special taxes,no unpoid forfeited toxesandno redeemable tax hereby certify tht there aren delinquentgenerd taxesno unpid current generol as County Clerk of Dekalb County,llinois,do
+Approvedthis22doyofDECEMBER2025
+ByJOHNLASKOWSKI property described hereon. Given under my hand ond seal of the County Clerk at: further certify thathave receivedolstatutory fees in connection with the ACAWORE 'lllinois,
+This13doyofn 2026
+(PLEASE SIGN&PRINT)
+IASHK
+CERTIFICATE OF CITY COUNCI DeKalb County Clerk （PLEASE SIGN &cPRINT)
+STATE OF ILLINOIS
+COUNTY OF DEKALB This is to certify that the attoched plat was opproved b ofDekalb,DealbCounty,linisS- the yorond Cit counc of the City
+on thin&hdy orecebe202S
+Attest: COUNTY RECORDER'S CERTFICATE
+Cohen Barnes RuthA.Scott STATE OF ILLINOIS PLAT CABINET //
+(PLEASE SIGN&PRINT) Mayor (PLEASE SIGN&:PRINT Executive Assistant COUNTY OF DEKALB SUDE NO. 112-C
+This instrument number 2026000317
+was fled for the record in the Recorder's Office of Dekalb County.llinois
+lanuary 202
+TaohaSura
+STATE OF ILLINOIS SS CERTIFICATE OF CITY PLANNING_AND ZONING COMMISSION (PLEASE SIGNPRINT) DeKalb County Recorder TashaSims
+COUNTY OF DEKALB
+the City of DeKalb, Dekalb County, linois, This is to certily that the ottoched plat wos opproved by the Planning and Zoning Commission of
+cn thiss± dayofDecembe.202.25
+axMaxwell
+Choirman of the Plan Commission (PLEASE SIGN & PRINT)
+STATE OF ILLINOIS COUNTY OF DEKALB) District,DeKob County Illinos, SS This is to certify that the ottoched plat was opprov CERTIFICATE OF SANITARY DISTRICT Water Reclamation This plot hos beer to roodway access pots,os amended. LD.O.T.CERTINCATE Department's “Pollicy on required by the Deparm ved the inois Department of meets the requirements contoined in the Access Driveways to State Highwayswil，be ofAnAolloFevindthe-lew inreiatiorle SILCS205/2 Transportation withrespect
+By. Attest: 2026 Region Two Engineer Trisha Thampson Date
+DennisGlios _MARKEDONToN.
+President (PLEASE SIGN &PRINT) (PLEASE SIGN & PRINT)
+PREPARED BY/RETURN TO:
+Scale: Date Prepared: Ordered By: Description: Survey Ne.: 1°-200 PLAT OF SUBDIVISION NOVEMBER 10,2025 D460z JIK343,1LC Feld ork 1/E 2024000317 SHEET4OF4 JACOB&HEFNER ASSOCIATES
+=====PAGE 45=====
+Ordinance2025-050
+1333ButterfieldRoad,Suite300
+JACOB & HEFNER DownersGrove,IL 60515
+ASSOCIATES P630-652-4600
+F630-652-4601
+"KEEPIN FILE”
+Pateabinef11
+#112-D
+December17,2025 2b26000318
+To whom it may concern:
+I, Timothy G.Wolfe,do hereby autkorizeJake Ladzinski,with Jacob&
+Hefner Associates,to record the Chicagovest Business Center -Region Ill plat of
+subdivision. 1333 BuHerfie1 Rd.,Suic300
+Dhunes Growe, 1L (00515
+Sircerel
+035-003535 Jacob&/HefnerAssociates,Inc.
+PROFESSIONAL
+LANDSURVEYCR
+STATEOF
+ILLINOIS
+Timothy G. Wolfe, P.L.S.
+GR
+CIVILENGINEERING·LAND SURVEYING·ENVIRONMENTALSERVICES
+20260003181/6
+=====PAGE 46=====
+Ordinance 2025-050
+PARCEL PARCEL PARCEL. PARCEL PARCEL PARCEL PARCEL INDEX INDEX INDEX NUMBER: INDEX NUMBER: NUMBER: NUMBER: INDEXNUMBER:11-02-300- INDEXNUMBER:1102-40G-002 INDEXNUMBER:11-02-100-006 11-02- 11-02-300 11-02-400 11-02-300 300 -015 001 BLO 006 002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PARTOFSECTION2.TOWNSHIP39NORTH.RANGE4EASTOFTHETHIRD PRINGIPALMERIDIAN.DEKALB COUNTY.ILLINOIS
+WE.ST-SU Hitst osi or H
+assco TE NR7
+DF.
+LOT-
+N895705E 2606.19 Sealel 250
+B4950F SASNSS
+NST CLE GL
+PARCEL3
+,D.FARC3 FOF_
+PARCEL1
+POBPAGL1
+F
+RD.CPAROETND PARCEL3 2011 OF. STONE PW SSC
+PARCEL1 PARCEL_6
+E
+ROU
+PARCEL7
+P.OBPANOL7
+PARCE ANO 0.2 5/
+O.Z.005
+5355W 1560.44"
+/ PARCEL5
+PARCEL 4
+175.00 N895J'55W
+POE 25.00 559 33557_786.40 RESLINGERROAD-SLSSUZOLD
+TOA_ATG SK: 1/4 PPE_PCF2
+FIEPARED BYREIURIN TO
+JACOB&HEFNER ASSOCIATES Ontend y: Surveg Ne. JJK343.LLC PLAT OF SUBDIVISION D460z
+2026000318 12-D SHEETOF5 Snxlte Dise Prepud 250 NOVZMRRR10.2086 Pd WarA
+=====PAGE 47=====
+Ordinance 2025-050
+PARCF PARCEI PARCEI PARCEI PARCEI PARCEI PARCEI_ INDEX1 INDEX MOEX INDEX NUMBER: INDEXNUMBER: NUMBER: NUMBER: WMBER: INDEXNUMBER:11-02-400-002 INOEXNUMBER:11-02-100-Q06 11-02-300-0 11-02-300-015 13-02-300-019 11-02-300-002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PART OFSECTON2TOWNSHIP S NORTHRANGE 4EASTOFTHE THRD PRINGIPALMERIDIAN.DEKALR COUNTY.ILLINOIS
+LOTAREA SUMMARY
+SQUAREFEET ACRES
+LOT1 6,191,073 142127
+50.0U 5003230h H8957'05”E 2606.19 LOT2 LOT3 1,305.471 389,984 29.969 8.953 ScaleI" 250
+3,0C.Z5.00 HON-EOLLS POOTPUBUC URUTY EASEMEN HG(ESY.OEANTE) LOT4 LOT5 PUBLICROW CREGO ROAD 6,303.262 459,977 85,768 144.703 10.560 1,969 E57 2DE er (E 8L) RMSRNE RASS DE.SARNGS
+PUBLICROW KELINGERROAD 172.83 3.968
+TOTAL .906 .249
+S895705*w 75.00'
+DRTESEAS 50FOOTWGEWR DSTRSLTIORUEASEMNT HEREBY ORANTED 15GFOOTWDEOMED 5805705w1070.06" ASOFUUTMDEVCTO PROPEATESEASEMDNT HERESY_CRANTED 160.01 5005251 180.01' N00'32'51'E HERE ENTO FOOT Y GRNITED- Lor s895705w2555.57 GT4 S00'2330 180.01
+ROUTE
+LOT
+206
+LOT1
+MOS.SZ.OOS
+144k248W70.48 3,1G.Z2.OON
+S55W1640 EASZMEA CRANTEL
+SAIL.
+175.00' HEREBY GRANTED SEWER EASEMENT 01000 UTUTYEASDMDNT REBY ORANTED NON-DDUUSIVE 20FUOTPUSLC URUTYLASEVENT HEREBYGRANTED RDHTDFBAY SEWERLASEMENT HEREBYTRANTED 30 FOOT SANITARP NON-EXCLUSIVE 20FOOTPUBUC HERDBY GRANTED
+N895355711.46 KESLINGER ROAD N805556L 256228 53582670.4
+PRPAA BRERTO:
+JACOB&HEENER ASSOCIATiS Onired By Sirny So. D460x 340.LLC
+2026000318 SHEET.2OF5 Seile: Tite Prpared Derorlptin: 250 PIATOSUONON TALML
+=====PAGE 48=====
+Ordinance2025-050
+PARCEL PARCEL PARCEL PARCEL INDEX NUMBER: INDEX NUMBER: INDEX NUMBER: PARCELINDEX NUMEER:11-0Z-100-006 PARCELINDEXNUMBER:11-02-300-006 PARCELINDEX NUMBER:11-02-400-002 INDEX NUMBER:11-02-300-002 11-02-300-019 11-02-400-001 11-02-300-015 CHICAGOWESTBUSINESSCENTER OF FINAE PLAT OFSUBDIVISION REGION
+PARTOFSECTIOM2TOWNSHIP39NORTH.RANGE4EASTOFTHETHIRD PRINCIPALMERIDIAN,DEKALBCOUNTY.ILLINOIS
+SURVEYOR'SCERTFICATE
+STATE OF LNO5
+CERTFCATE-OFQWNEHA5_TOPARCEISL2.4.5.6AND7 COUNTYOF DUPACE
+STAREOLLnOIS) SS PARCEL1: DEDICATED RGHTS-OFWAY THE FEREONDESCHEED IANDE LNOGWOUE_LNOSPIOESSDLLAM SEB NO-E5) TO DEBEYATTTHEFOST O QWNERS TEFANE SUIVEED SHOIV WVEUTSE
+thernlor lheae and rs therel forhnd daes hereby opirioifledge ono adpt thetome onoet tfe sye ond fte thieren incicatec: Thieryho34snely cny ower Preg1,2nd7ftheproperly dcrehreonos coused the ome to be murigyed,mubdisod. platled.ond ooore as ndlooted RANGEEASTDFTHETHRO PRINOIPALMERCYANDESRSED ASROLLOWG THATPARTOETHESOHSROOS(9OFSPEET] ORTHENORTHIESTFRACTONALUARTERWND TIENDRTH1/ZOFPESOUTOEST1/4OFSECTGN2FOWNSHP9AGRT NGRTHMEST/THENCEOUDODEPIESJSEOONSESTOMEEASMSADMOESSOETOTHESOUTIASTCORNERG NDHTHET/4THENSUHDODECRESMNTESECONDSWEST,ALONTHEEASTNEOFHESOUEST1/OFSADSECIOHS97.28FEETTDTHENOPTHEAST COENCNGA7TNESGUESTCORNERONENOHWSTOFSASECTONTHENCE5OUTHRSDEGREESSMNTES45SECONDSEASTQQFETTOTHE4STENRG OFWAYLIYCIFTEFRALADRGUTE24FORAPOINTOFBEGNNW次TENCENORTHOUOFCRITSS4MINUTESSSSECONOSEASTALONGSAEASTERLMHTOFWATXINEBSG TEET:TNCESGUTHBDEGRES5MNTESAECONDSASTPARALLLWHTHESOUTHNEOFTHEMORTHWESEAOFSADSECTON26O5FEETTGEEASTNFOFE
+2025 OPICIALSEAL EASTERLYRGOFMYLEOFETTOTHEPOOFBEGNRANATONTOWNSHRDEALBCOUNTYANOS 30ACRESSANOR/26O3BFICTOTHASERLTOFAYNEOFOERALRRUTE24HENCENORD0EGESNU7TSD5SECONOSEAST,AONGSA CORNEROETHESOUTH20ACRESOFTHENORT/2OFTSSOUHWEST1/ATHENEENOPIDEEES47MNUESS9SECONDSWESALNGTENORTRLNEOFSIDSOUPI
+SCHOO OSTRCT STAEVENT PARCEL_2
+DHafes（ 5405 DeKdbno 6015 Dekol Schoo ise428 Pnun to5tion .005ofePltAct765 L0S 205, Documenoll LNL SA/D SUUTHBEST SADSECTION THEPGNTOFBED NGRTHLINEDFTHE POINTS6CLOFEETF ALSOENCETNPATO HESDUTHTDOAORESOFTHESG NER OUTE ASMEAS AIGROU RIOHT ANGL 2.TO STANCEOFB2OFEETTOAPOINTWPONTeOQFEETRHTA5MEASIREDATNHTANGESTRONTHECENTE BRDEORES34MNUTESNESTFORDISTANCEOF6O.OFEETTDTHEWESTLNEOFSAILSECTONINDTHEPONTDFBEGNNING COUTHEDFSECOVAORESADMOREPARTLAARDESCREOASFOLDNSCORENONETHE HENCE CONTINUNGNORTHGODEGREES4BMINUTESEASTFORADISTANGEDFB2L2FEEFTDAPDIN7ONME 4DESASECION2HENESOUBDEGREES22MNUTESEASTFURADSTANCEOFBO7EETTOAPONTMCN UPORMANGEEAGETNPALMMAN_(XEPESOUBFEEEREOF, ARMGASSONEDTOTECENTERUINEOFLLINOSROUTE2S)ADSTANGEOFB3JOFETIOAPONTTHA REESAEMNUIESEAST LONGTHEWESTLNEDF SA SECTONZCHE SARINGFORHESADNESTLNED
+RCEL
+5[OSEET) OFHE NOPTHIE5TRACONALQUAPTEROFECIDN2YOWNHP J9NORTRANGE4EASTOF(RETHROPHNCIPAL MERAR
+abn DwneAderess) Nolerry Krusinl VOR EASTDRLY ADSOESAIDAOETHWESTQUAPTERTHENENORTH SDEOREESANUIESESECONSWESTALONGTHENORTHLINEUFTHESOUIHSSROOSDFSAD THBSDEGRFFSSTMINUTES6SECONDSEASTPARALLELWTHTHESOUTHLNEDFSAQNORTHIESTQUARTER26OS68FEETTOTHESOLTHEASTCORNEROFSND ARODE4:TNENCENORTHGDEQRES34ANUTESS9SECONDSEASTALONGTHESAIOEASTERRIQHTOFAYLINE88BOFEETFORAPOINTOFBEINNMQ UARTERHO7.OTFEETOTHEEASTERLYRHTOFAYLINEDFSAOFEDERALASROUTE24:THENCESOUTIOCDEGRELSJ7MNUTES3SECGNDSRESTALONGSAD RIITOFWAYLINESZO45EETOAPONT:THENCESOUHGDEORES34.MNUTE55SEOONDSWESTLONGSAEASTERLRNNTOEWAYUNE924FEETTUTE IAPTER:THENCENOIHO0DEORLLS4JMINUTES32SECONDSEASLALONGHEEASTLINEDFSADNORHWESTDUARTER7187OFEET70THENORTHEASTCORINE斤 ESCONERDESAHESERNNESOASNEONEESSMAUES46SECONOSEASETTELASTELYPWAINE
+2107SDve Dok Brook, I60523 k343,LCo inol r Hlifymgony ARCEL TOWNSHISNDRTHRANGEEASTQF THETHROPRNOPALMERDNINDEKALECOUNTLNOS. TESOLTH BSOFEET (MFASUREOALONGTHEWESTLNE) EXGEPT THE WESTITOOH4TEET YNEASURED 4LONG THESOUTH LINE) O FIESOUTHWESTQLARTEROFSECTON交
+STAELL CEKTIFICATE QF NO EXOPTINGTHEREFROMTHE FOLLOMNGARTOFTHESOUTHWESTQUARTEROFSECTIONTOM/PNORARANEEASTOFTHETHRDPRINCIRALMERDIANSOUNOEDAN DESCRIBEDASFDOLLOWECOMENCINGATHESOUHESCORNEROFRESOUHESIDUARESAUSECONNNCESOUHEFDECNESSMNUIESCESECONDSEAST
+COUNTY IDF SS H75OOFCTTHENCSOUTHOODGRESNUIES4SECONOSWESTADTANEOFOOREETHEPONOFBENNING AIDSOUDESTQUARTERDISTAVGEQF
+PARCEL5
+hatfby llly hae.Ktusln theManoger J DERALB WND S7ATE DF LLINOIS PESOU ACAOESOUEAST  O SON,OWWS39NOAEEAST OEN PAL MAENWONTOWSP, VTE DOTO
+petTorth. sgdd GPS verde AiBjun before yfo he ueond purposesthe dte Ihe Toreging Dener Certlicle In  own ond voiuntory oct ond person mdocnowllged thatfe PARCEL7 PARCEL_6 THATPARTHESOUESFQUARTEOFSCION2TOWNSPWORHRANGEEASTOFTIETHHDPNRALMEROANESRBCDASFOLLOWS THE NORIH ALEOF THESOIHEAST 1/4 OF SECTON2)ROWSEPJ9 NGRTKRANE EAST OETNE THRD PNAOPAL MEMOAN W AFTOV TOWNSHP, NEKALB IOUNTKLIWGS.
+iver COMNENCINGATHE SOUTHEASTCOHNEROFSAD 9OUTHAESTQUARTER SECTION THENGE NOPTHODEGHEES32ANUTESBTSCPONDSEAST(BASISOEREAINGS-LLINOISSTATE） PLANECOORDNATES-EASTONENAD83)ALOHCTHEEASTLNEOFSASOHESTOARTEECTOW63SEETTOTEADRTHEASCONEROFNESOEFTOOACRESF SADSOUTHNFSTQIMRTERSECONANOTEPOINOFDEGWNNGNENCNOGDEREESNUTESSSECONOSWESTALONGENGLINEFESPUOOAGHES
+2025. OFSAOUTHWESTQUARTERSECON26GDOFEETTOTEEASTERNRGHTOFWNEDFLNOSRGITE2PERDOCENT973-34O7HENCENOPTHDODEGPEES28 QUARTENSECTIONHENCESOUTHSDEGREESS8MNUTES25SECMDSEASTALINGDNENORIINEOFIHCSOUTH2OACRESOFTHENRHALFSASOUSMESTQOARTER MNFESSECONDSEASFALONGSMUEA5IERNGHTGFWYNE1278FETTOPGNTONTHENORTHNEDFTHESOUTH20CRFSOETHEMOPTHHAFGFMOSDUTHWEST
+VOIFOWZON LESSALLINDEKALBCOUNTY LLNDS SECONDS WESTEQNGTIEEASTLINFOFSAD SOUTIYREST QUANTEHSECTIOWTET9FEETTOTHE POINT OF BEGIWINGCONTAININEJT,7TSSOLARE FEE DRIBEACRESMOHEOR SECTOR2SO4.OSFEETTOHENORTHEASTCONNEIOTHESOUITHZO ACREEOTHEWORNHALFOSAESTUWESTQUARTERSECIDNTHENCESOUTHQODEREEEJ.NUTES5T
+IFURTHER CERTIEFY THAT THE RIAT HEREON DEANM IE A CORRECT AEPRESENTATIDNOF SAII SUINVEY AND SUEDIMSION HHICH WMS RREPAHED IN CDMFLIANCE WITH THE LAWS QF THE STATEOMILINOCS.
+EXEROSNGTHE SVERAL POWEISMTHORZED BT TIMSION 2 OF ARNEL T F THE LUINISMUNGPAL DRE FURTHER CERIPY AMEPROPERTY DESRED AMHOWN ONHE PLATHEPEON DRAN SWE DORORATE LMTSDEE IT DEOELALBLMOS HOH BAS ADOMEDRTY PLANAND
+DLNEDNTEDST220OGNMAPSTBATEORY0OTNSTEPST0ELOCAQNOXAREASDTNQOETEEXAHA LUWDEDERTTHATOORONCTESCAGINTESRBETATONOFTEFEDORALDROENCYMAAGEMENTADDCY FLDOOKSURANG RATE MAPS 2OE DEKALB-COUNTE LENSNGWGORROSTED AREASHAVNCMAEER17D37CO244ETHATTECTVEDAEOFSEFEMDI21200,ANDMAFREVZDDATEDFANUARY2200ANOALSOHAVNCAPMBER:17037CO.MTN
+CHANCS FUOODPLAINLI
+E3 HGEBAOR0_AYS3SNMYAONN
+D
+PREPARED BYJRETURNTO JACOB&HEFNER ASSOCIATES OOE JACOE&HETNTASSOCATTS MY LIOENSE EKPIMES HDYEMBER S0L 20T LINOEPROFSSOMALLAIDSUREYORIQ-UNS Drered By: Surey Na Deseriptien: 40343.12 D460x PUAT OF SUEDNISION
+2026000318 SHEET3OF5 Bonler Dide Prepured 0 NOVE0208 F
+=====PAGE 49=====
+Ordinance 2025-050
+PARCEL PARCEL PARCEL PARCEL PARCEL PARCEL XGONI INDEX NUMBER: NDEX NUMBER: INDEENUMBER: INDEX NUMBER: NUMDER: PAROELINDEXNUMBER51-02-400002 INDEXNUMBER:11-02-100-006 11-02-300- 900-00-20-1 11-02-300-019 11-02-400-D01 11-02-300-006 -002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PARTOFSECTION2.TOWNSNIP39 NORTH,RANGEEASTOFTHETHIRD PRINCIPALMERIDIAN,DEKALB COUNTY.ILLINGS
+CERDPCAIEOEQWNER AS.IQPARCEL3(PIN.11-0210-000)
+STATEOFIL SS
+COUNTYOFCOOK
+ThislrtythtogTiLnTru ComnySuce Truse Ct BorNasTrutenr Tust.rent dMn9200
+TtNm2707,fhefP3(PN11-02-1000） cheprlydenubsuydel
+aupu1oppqapu padndrsandpht
+lnydiogtet.
+h1StdyoDeneme/ 2025
+SCHOOL DISTRICT STAEMDNT
+Pursiont toSection.005ofhePialAct,7E51lCS205,thiDocumentnallmintve s
+905.4lhSlree Deklbcho Ditrlc
+DeKobno50115
+olNTrust  popjp as TnustNumbe2707.o
+Nomg OSpZyk
+OfCicer
+Owner-address: CcogoieLndTCnyuolllEkTo
+Fioo 35 W.Weckinr Drivst
+Dloo60601
+CERDFICATE DF NOHIARY
+STATEOFL
+COUNTVOCOOK
+MauraMani aNtory Pulicondfordi County
+ni State oforesaid, do Elizobeth erebyclyatGngryKasgrK
+Tnstoficer uhorgintinebdChg fOicogoTeLoidTrustCnys oulygtnrizd
+TAgmntdtedMorh92009dTNome2707n TaleLndsCScTrTnd
+pircnly nnme  ee someeraoomeet h lgCeifehcpypdbdnd
+volulory acsnnthe free ondoluntory oct of dani /r lees ond inwledgedthoteignednd detircthesoig hstrent he d
+urpos herin et foth
+Giri unde my hondondnoteria seal
+18nDe
+12.25.27
+(Natmry Pualic) （My Commiion Expres)
+PREPARED BYRETi nQ: Ordered-By Surrey o: D460x JK3431
+JACOB&HEFNER ASSOCIATES 2026000318 13-1 SHEET4OF5 Soale: Date Prepared: Deseripllon: °250 NOV0. PIATOF SUBDIYISION oYort
+N6W3Ep.
+=====PAGE 50=====
+Ordinance 2025-050
+PARCEL PARCEL PARCEL PARCEL PARCEL INDEX PARCEL INDEX NUMBER: INDEX NUMBER INDEX NUMBER: INDEX NUMBER: INDEXNUMBER NUMBER: PARCELINDEX NUMBER:11-02-100006 11-02- 11-02-300- 11-02-300- 11-02-400-002 11-02-300-002 11-02-300-015 -400- -019 -005 CHICAGOWEST BUSINESS CF FINALPLATOFSUBDIVISION CENTER REGIONIII 2026000318 TASHA SIMS RECORER-DEKALRCOUNT.H RCORDCD2k
+PART OFSECTION 2.TOWNSHIP S9NORTH.RANGEEASTOFTHETHIRD PRINCIPAEMERIDIAN.DEKALB COUNTYILLINOIS RECEERSPSFEEH0 PAGES
+"KEEPINFILE"
++@alng11
+CERIEICATE DF-CITENRNFER GERDFCAE DC_CITY FLANNNG AND ZOHNG COMMISSION CERTIFICATE_OF COUNTY CERK #113-D
+STATE OF ILLNOS COUNTY.OF.DEKALB STATE DF LUNOYS COUWOY DE DERALG 55 SIATE OF LLINOS COONTY:OF DERALB 5
+Asqdpubjweugls,dklary eestom j motominsondBaag toturashove teenitdiceguoecohobenngrovided foy he Cy Dak Dkol Cony linos Thls j3oisrtjfy.hgt he_ntfachn glin wne I hy 1h Pl0 CamSosCoiny Clef De Countyinodo
+让 ayDecenber hanebyceithireare dquengenerleeneurentgenei
+dyD20 Mwla sait iogoinst anyof tile pnoperty xoeoibed hereon
+maymaxuell prpertyreo
+Chon ofhe Plan Commissi   Au9 jo pspu Au pin DyCAmoREnoik
+JO.HNLKeSK) (PLEASESGNPRNT) Ths1dy LAmOMRY 0
+City Engineet (PIEASE SIGN PRN)
+IASHM
+FRTFICATE_CWCTY COAINCE CERTIFICATE_OF SANTARYDSIHYCT DeCorityCerk (PLEASE SIAN  PRINT)
+BTATEDELINOIS SIATE OF ILUNOIS SS
+COUNTY OF DEKALE OOUNTYOF DEKALB
+ekDeKolynodaC~SO infk ay. Dstriet,DK i cely  talche
+DOUNTY REOORQER'S CERIEICATE
+tst STATE OFHUNOIS PLAT CABINET
+RuthA.Scott EOOINETON COOWD CF OEIALB SUIEHO 113-D
+Mayor NNOS3SV2) (RLEASESNPHIN) Ekecutive Assittort XN NOSS Tkigy oririnent number 202000318
+1or Ihir.P6C In the Recor rorfice olDekola Cointynon
+202
+08
+aslreerus
+BUREC-VIKLYEASDIENt PROINSONS TashkSims (PIEASE SIONA PRINT) Deal County Recordee
+LD.O.T CERTIFICATE oroodmoyoccessoursent ofee Thlpi marowd yteno men msoedApin thlms ie regirns onloindn te Dotoicy oPeie toAcD toState lyil t75LCS.z052 ofTnrttowihct OERFRAY TaLoy -Dcu ADADUUUTYAOMENTNPATFSOMSONDHASMNRAN ANRSIS,NONUNASSOVRNDNHROHEARESHWNYHEDLNES ERZONCOCASTCORCOMEAHDONCOPANYANDTTHERSCCESOS EOAOCTHNESNGBUNT NTOTOSEUTYANTERESPERANGDEFTRE VE  EEDN NE ET EAA BATRREAMAONDRRCTANTEEAPERMANNTDYCUEEWEASEMENTE EASENIWNOSEEASNESONTEDASAAYSWTAENRSONHE TEWER D OT (O MLOT5(AAN D0RAONVE+O CANTO mSEE HAIEATERRECLMATOG TNT EAShT PEUSCHE
+RegionTwo Ergnee Trisha Thompon reggineo by the Deporrment. Dule DVDDNTMROVEANYSREDDENANTSATNE OONSTRCTONSCPECPERACEEALRARDMER SOHEALLAONASMAYEHEQURETOFURNVLTANDSMLARSAOEOB SUHEAONTAREASNGPANDNTUNCSENESORTRSSHALLBEPLAEDONI ANYANAEGESSARYMAANOESPPESONMECONSCOHBASNSANEWOUTLMITAON ATTAEDAREAANSUDAPURTANCSANADOONGTERETOASERANRLESMATDEE DPEAOWFACOSTOSUDHNSTALATONNUFONADROSSONERNDERHOU ANGREESTATESHNONTHSFUATOFSUROISONFOENECESSAY PERSONSANEOUENT NECSSAYOONVNENTEAERMAONTTFACSSAOROSSHES QLUFANANDMAINTANVARIOUSULITYNDSILANANSMSSONECEDWINGANDDISRBUONSYEEIS WONUTNGMTEDSLNSTASNCSCOMTRDEVCETREWOAND DRIVEASPANDAREASCUREINC NOTDN ORLATER INTERFEREMTHTHE AFORESAIO USES OR ROHIS HREIN SGISAS MAYBIEREASOMADLY RCQURCD NCRENT TO THE BOHIS HURON BANEED DSCRED HREONDEKALEELNOSESROPERTYERDHTSOORDTHE KHKEEEDSTCTTUTRREMRESE THEGRNTOR AAES ATN RMANNT BINGSTS ORENCESSAL S RAZDNHN TEPREUSSUTSADAEAAYDFORDARDDNSSHRUSSLANDSCIPINGAARXNGAREAE FMHESENSTACONSTRUCTEPLAOCEA MNTAAND RECONETRUCTSANTATSDERSAIOTHDRAPPURTEHANOCSTOSDROEEPROPEREY RLATEDROVENTSNNTALAFDTONAMNENNFUDROUNUUE DROSSNGTE EASLMDNTAREA(COLECTVLYTEMPROVEENTSANOOTHERUPOSESHATDO CURSCUSTRATCCONRDLMROVEENSOMGND
+PREPARED 9Y/RETUBI I0: ASSOCIATES JACOB&HEFNER EASONABLE RGHT DF ACCEX DESGNOHECTYOFDEKABSOASNDTTOMTERREIEMUAUEG URUEAORNTESHESUBEUTIOHPORAPPROAASTOLOCATINAN COMPLETICWOFANYORKGRANEEESHAELREASCNAELYRESTOREANYMPROEMENTEORLAND [ASOMNAAAEMUTRANSSHSNSNCDVE CURRNGANDOTHERRUAFOSESHATDONDTTFNORIATERINTERFREHHEAFOREAIUSEE SUMIANYRANEWORRUEOOMONDISTNGPRORTOSUCHREERANTES ARGNSEREANASEMENTSUSUORMNDPA-ONDIAUTESDERNSTALATON ROHTOFACCESSOVERHEBAAAEOFTMEPROPERTYNOROERTOEXERIDEEDAHENTRHTSS HERENGANTOR ISANAREOFANDNVESITSRICHTPIOVDEBYTHENFORMRELOCATION DERESTUMDASMEALYASPO8LETOHDRORGIN QOMTONAFERTIE COMPLETRNDF ANOKEEPHARESHEGANTOHESAMMSESANHERANUEROFTHEDRANTORS ASSSTAEANDREALPLRTYADOUSTONPOLESACTF9TOPL9I-66]AND ORANTOR UNTITSLFTHEFEESMPLETITETOHEPROPERTYSUSECTONLTOTEEASTUDNTDESCRED NALLWUREFERFORMEBYEURNTEEDITEPROPRTHECRANTORSPECRCALLRESERVES ANTWORRAUHOREUDEASEMDNTSABEPRMRERMTARUY SO ADUCEHLANDSFROMANYLIENSOFANTENDFORDTHER WORKIRMATERALSUSEI DREMPLOYED ASOCASEASLUTEDAMMEASPOSBLETOEPRDMSSANDJEWLCAUSETEPREMSLSTU NEESARTCOSRONPFRMDHEEANSANEET Orderel By Denptlos Surey.Ss Da602 08342LC FIATOF SUBDIVISION
+1026000318 SHEET50F5 Sealt= Date Prparnd NOVRO202
+=====PAGE 51=====
+Exhibit D toOrd 2025-050
+EXHIBIT D
+ZONING APPROVAL ORDINANCE
+=====PAGE 52=====
+ExhibitDtoOrd2025-050
+ORDINANCE2025-052 PASSED:DECEMBER8,2025
+ANDWESTSIDESOFILROUTE 23,NORTHOFKESLINGERROAD,AND
+WESTOF CREGOROAD,TOTHE“PD-I".PLANNEDDEVELOPMENT
+INDUSTRIALDISTRICTANDAPPROVINGADEVELOPMENTPLANAND
+FINALPLATFORTHEDEVELOPMENTOFADATACENTERAND
+ACCESSORY USES (PROJECTVECTOR).
+WHEREAS, the City of DeKalb (the “City") is a home rule unit of local government and may
+Vll,Section6,oftheIllinoisConstitutionof1970;and
+WHEREAS, JJK 343, LLC, an Illinois limited liability company (the“Owner") is the owner or
+contract-purchaser of property legally described in the attached and incorporated Exhibit A (the
+"Property"); and
+WHEREAS, on November 11, 2025, the Owner petitioned the City to annex the Property and,
+Residential District to the PD-I Planned Development - Industrial District (the “Rezoning"); (2)
+approve the development planattached and incorporated asExhibit B(the“Plans") foran industrial
+development offour(4) separatedatacenterbuildingstotalingapproximately2,965,000square-
+development standards set forth on the attached and incorporated Exhibit C (the“Development
+Standards") to authorize the construction on the Property,at the Owner's option,of additional
+data centerbuildings and associated improvements,components,infrastructure,equipment,and
+Manager determines comply with the Development Standards and Development Plan that may be
+developed “as of right”" within the Planned Development, all in accordance with the Annexation
+and Development Agreement dated December 8, 2025 between the City, the Owner, and Chicago
+Title Land Trust Company, as Successor Trustee to Castle Bank N.A. as Trustee under Trust
+Agreement dated March 9, 2009 and known as Trust Number 2707 approved by Ordinance 2025-
+051 (the“Annexation Agreement"); and (4) the approval of two (2) Plats of Subdivision attached
+collectively referred to as the“Zoning Petition"; and
+WHEREAS,on December 1,2025,upon due notice as provided by law,the City's Planning and
+WHEREAS, under 65 ILCS 5/11-15.1-1， et seq.,the City and the Owner negotiated the
+Annexation Agreement, which provided for: (1) the annexation of the Property into the City's
+corporate limits; and (2) the adoption of an ordinance granting the Zoning Petition; and
+WHEREAS, on December 8, 2025, upon due notice as provided by law, the City's corporate
+and
+WHEREAS, on December 8, 2025, the City's corporate authorities duly adopted an ordinance
+approving the Annexation Agreement before considering this ordinance; and
+WHEREAS, on December 8, 2025, the City's corporate authorities duly adopted an ordinance
+=====PAGE 53=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+regarding the Zoning Petition and further find that the Zoning Petition conforms to the applicable
+zoning factors under the City's Unified Development Ordinance ("UDO") for the following reasons:
+FINDINGSOFFACT-REZONING
+1. The proposed rezoning conforms to the Comprehensive Plan, or conditions have
+changed to warrant the need for different types of land uses in that area. The proposed
+rezoning is appropriate considering the length of time the property has been vacant,
+as originally zoned, and taking into account the surrounding areas trend in
+development.
+The City's Comprehensive Plan recommends Industrial uses for the Property. An approximately
+and technology uses are available in the areas to the north of the Property. The rezoning of the
+Property to the PD-1 Planned Development - Industrial District and the approval of a data center
+meets the intentof theCity's ComprehensivePlan and iscompatiblewith the trend of development
+inthearea.
+2. The proposed rezoning conforms to the intent and purpose of the UDo.
+The proposed rezoning of the Property to the PD-I Planned Development District and the
+UDOand theDevelopmentStandardsmadepartof the annexation and development agreement.
+The PD-l zoning classification, as provided under the UDO, is the most appropriate zoning
+use, and appearance of the Property. In addition, the Planned Development zoning allows the
+Development as described inArticle5.13.07 of theUDO.
+development of adjacent properties or adjacent land uses.
+The proposed rezoning will not have a detrimental effect on the adjacent properties or land uses
+as it entitles theProperty to a use that is complementary with the surrounding area.As already
+mentioned, the property immediately to the north of the site is improved with an approximately
+970,000 sq. ft. Meta data center. The property north of and along Gurler Road, between Rt. 23
+and Crego Road has been developed with large-scale warehousing and distribution facilities,
+including 2 Ferrara candy facilities, anAmazonwarehouse and distribution center, and a future
+KraftHeinzfooddistributioncenterandpackagingcenter.
+Areas to the east, south, and west are agricultural uses with some single-family homes to the west
+of the site along Rt. 23.The proposed zoning and land use are consistent with and compatible
+Planned Development Industrial District and the development of a data center will not have a
+detrimental effect on the adjacent properties or land uses. Infact, the extension of utilities and
+upgrading of roadways will appreciably increase the value of adjacent farm parcels for future
+development. The strategic placement of detention areas and deeper-than-required building
+setbacks are also planned to minimize the physical presence of the large data halls: Further, the
+data halls will have lower heights (approximately 25-35 feet) plus parapeted roof edges to disguise
+rooftopequipment.
+=====PAGE 54=====
+Exhibit D to Ord 2025-050
+Ordinance2025-052
+uses.
+The proposed rezoning for the Property is the PD-I Planned Development - Industrial zoning.
+The PD-l district designation and development of a data center will allow the site to be compatible
+with thesurrounding area.Inaddition,thedatacenterwill allowfor thecontinuationofanareawith
+high quality development under the PD-l classification, which is consistent with the
+Comprehensive Plan recommendations. Rezoning the Property to“PD-I” will allow for a well-
+complement the surrounding area. Additional acreage for future manufacturing, distribution,
+office/research,andtechnologyusesareavailableinthearea.
+5.Adequatepublicfacilitiesandservices existor canbeprovided.
+The Property is close to the full interchange access of Peace Road and I-88. Keslinger Road, Rt.
+efficient means of access for the data center. Sanitary sewer and watermain will be extended and
+Property per the UDo's requirements. Electrical power is readily available and more than
+ordinance is in the City's best interests for the protection of public health, safety, and welfare; and
+BE IT ORDAINED BY THE CITY COUNCIL OF THE CITY OF DEKALB, ILLINOIS:
+SECTloN 1: Recitals. The recitals to this ordinance are true, material, adopted and incorporated
+asSection1tothisordinance.
+Annexation Agreement and this ordinance, the City's corporate authorities grant the Zoning
+Petition.
+Property from the SRF1 Single-Family Residential District to the PD-l Planned Development
+Industrial District, and authorize and direct the City Manager to amend the “Official Zoning Map"
+SECTloN 4: Planned Development Approved.
+A.Approval of Plans. The City's corporate authorities approve the Plans as the Development
+Plan for the Property and the Planned Development.
+B. Approval of Development Standards. The City's corporate authorities approve the
+DevelopmentStandards.
+SECTloN 5: Plat of Subdivision Approved. The City's corporate authorities approve the Plat of
+Subdivision as the preliminary and final plat of subdivision for the Property, and further
+authorize and direct the City's PzC Chairperson, Mayor, Clerk, and Engineer to sign the Plat
+ofSubdivision.
+SECTloN 6: Recording Directed. The City's corporate authorities authorize and direct the City
+Manager or his designee to record and file, upon execution by all the parties, this ordinance and
+thePlatofSubdivisionwiththeDeKalbCountyClerkandRecorder.
+=====PAGE 55=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+SECTlON7:HomeRule.Thisordinanceshallbetheeffectivelegislativeactofahomerule
+       o n m    
+not delegated to municipalities by stafe law. It is the intent of the City's corporate authorities that if
+this ordinance is inconsistent with any non-preemptive state law, this ordinance shall supersede
+state law in theCity's jurisdiction.
+SECTlON 8:Effect ofApprovals.Upon and after the effective date of this ordinance,subject to
+Center Buildings and lmprovements in accordancewith the Plans and theprovisions of the
+Annexation Agreement; and, (2) construct any Additional Buildings and Improvements in
+accordance with the Development Standards and the provisions of the Annexation Agreement,
+subject to the review and determination by the City Manager that any plans for the Additional
+Buildings and Improvements comply with the Development Standards and the provisions of the
+AnnexationAgreement.
+SECTloN 9:EffectiveDate.Due to theurgent need to immediately effect therecording of this
+ordinance and the Plat of Subdivision,the City's corporate authorities,by a vote of two-thirds of
+those members then holding office, find and direct that this ordinance shall take effect immediately
+upon its passage and approval as provided by law.
+PASSED BY THE CITY COUNCIL of the City of DeKalb, Illinois at a Regular meeting held on
+December 8, 2025, and approved by me as Mayor on the same day. Passed on First Reading by
+Absent: Smith. Second Reading waived by a 7-0-1 roll call vote. Aye: Zasada, Larson, Carlson,
+Powell,Verbic,Walker,Barnes. Nay: None.Absent: Smith.
+COHEN BARNES,Mayor
+ATEST:
+RuthA.Scott,ExecutiveAssistant
+=====PAGE 56=====
+Exhibit D toOrd 2025-050
+Ordinance2025-052
+EXHIBITA
+(Legal Description of the Property)
+The Property is legally described as follows:
+REGION Il:
+TRACT 1
+(PARCEL 1): (P.1.N. 11-03-200-056)
+THAT PART OF THE WEST HALF OF THE NORTHEAST QUARTER OF
+SECTION 3, TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRD
+PRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHENORTHEASTCORNEROFSOUTHPOINTEGREENS
+OFSAIDNORTHEASTQUARTER,753.02FEETTOTHESOUTHEASTERLY
+RIGHTOFWAYLINEOFTHECHICAGOANDNORTHWESTERN
+TRANSPORTATIONCOMPANYRIGHTOFWAYFORTHEPOINTOF
+BEGINNING;THENCECONTINUINGSOUTHERLY,ALONGSAIDWESTLINE,
+MINUTES 39 SECONDS,MEASUREDCOUNTERCLOCKWISEFROMSAID
+THENCENORTHEASTERLY,ATANANGLEOF65DEGREES58MINUTES19
+SECONDS,MEASUREDCOUNTERCLOCKWISEFROMTHE LAST
+DESCRIBEDCOURSE,ALONGSAIDSOUTHEASTERLYRIGHTOFWAYLINE,
+519.28 FEET TO THE POINT OF BEGINNING,ALLIN AFTON TOWNSHIP,
+DEKALBCOUNTY,ILLINOIS.
+(PARCEL 2): (P.1.N. 11-03-200-064)
+THE EAST HALF (E 1/2) OF THE NORTH EAST QUARTER (NE 1/4) OF
+SECTION THREE (3), EXCEPTING THE RIGHT-OF-WAY OF THE CHICAGO
+ANDNORTHWESTERNRAILWAYCOMPANY;
+LESSANDEXCEPTTHEFOLLOWINGDESCRIBEDPARCELS:
+EXCEPTION PARCEL 1:(EXCEPTION P1OF P2)
+THATPART OF THE NORTHEASTFRACTIONALQUARTER OF SECTION3,
+TOWNSHIP 39 NORTH,RANGE 4 EAST OF THE THIRD PRINCIPAL
+BEGINNINGATTHENORTHEASTCORNEROFSAIDSECTION3,THENCE
+SOUTHERLYALONGTHEEASTLINEOFSAIDSECTION3,ADISTANCEOF
+636.90FEET;THENCEWESTERLYATANANGLEOF 90DEGREES 00
+COURSE,A DISTANCEOF 590.00FEET;THENCENORTHERLY PARALLEL
+PLACEOFBEGINNING.
+=====PAGE 57=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+EXCEPTION PARCEL2:(EXCEPTIONP2 OFP2)
+THAT PARTOF THE EAST HALF OF THE NORTHEASTQUARTER OF
+SECTION 3,TOWNSHIP 39 NORTH,RANGE 4 EAST OF THE THIRD
+PRINCIPALMERIDIAN,DEKALBCOUNTY,LLINOIS,MOREPARTICULARLY
+DESCRIBEDASFOLLOWS:
+SECTION3(THEBEARINGFORTHESAIDEASTLINEOFSAIDSECTION3
+BEINGESTABLISHEDINRELATIONTOTHEASSUMEDBEARINGASSIGNED
+TO THE PLACE OF BEGINNING;THENCE NORTH 87 DEGREES,25.5
+MINUTESWEST,FORADISTANCE OF 27.65 FEETTOAPOINT,WHICH
+POINTIS4O.OFEETLEFTASMEASUREDATRIGHTANGLESFROMTHE
+34.5MINUTESWESTPARALLELTOTHESAIDCENTERLINEOFFEDERAL
+AIDROUTE24ANDTHETANGENTTOTHECURVEOFTHECENTERLINE
+POINT;THENCENORTH88DEGREES,17MINUTESWEST,FORADISTANCE
+OF20.0FEETTOAPOINT,WHICHPOINTIS60.0FEETLEFTASMEASURED
+AT RIGHT ANGLES FROM THE CENTERLINE FOR FEDERALAID ROUTE 24;
+THENCESOUTHODEGREES51MINUTESWEST，FORADISTANCEOF
+SOUTHLINEOFTHENORTHEASTQUARTEROFSAIDSECTION3,WHICH
+SAID CENTERLINE OF FEDERAL AID ROUTE 24;THENCE SOUTH89
+DEGREES,53MINUTES EAST ALONG THE SOUTHLINE OF THE
+APOINTON THEEAST LINEOF SAIDSECTION 3;THENCENORTH0
+DEGREES, 46 MINUTES EAST ALONG THE EAST LINE OF SAID SECTION 3,
+EXCEPTION PARCEL3:(EXCEPTION P3 OF P2)
+LOT4ANDLOT5 OFCARONASUBDIVISIONINTHENORTHEAST
+FRACTIONALQUARTEROFSECTION3,TOWNSHIP39NORTH,RANGE4
+EASTOFTHE3RDP.M.,DEKALBCOUNTY,ILLINOIS.
+EXCEPTIONPARCEL4:(EXCEPTIONP4OFP2)
+THATPARTOFTHEEAST1/2OFTHENORTHEASTQUARTEROFSECTION
+3, TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL
+MERIDIAN,DESCRIBEDASFOLLOWS:
+BEGINNINGATTHENORTHEASTCORNEROFSOUTHPOINTEGREENS
+P.U.D.UNIT TWO; THENCESOUTHERLY,ALONG THEEASTLINE OF SAID
+SUBDIVISION,SAIDEASTLINEBEINGTHEWESTLINEOFTHEEASTHALF
+COMPANYRIGHTOFWAY;THENCENORTHEASTERLY,ATANANGLEOF
+24DEGREES00MINUTES,MEASUREDCLOCKWISEFROMSAIDEASTLINE,
+ALONGSAIDNORTHWESTERLYLINE,555.42FEETTOTHENORTHLINEOF
+SAIDNORTHEASTQUARTER:THENCEWESTERLY,ATANANGLEOF65
+=====PAGE 58=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+E
+POINT OF BEGINNING，ALL IN AFTON TOWNSHIP,DEKALB COUNTY,
+ILLINOIS.
+EXCEPTIONPARCEL5:(EXCEPTIONP5OFP2)
+PARTOF THE NORTHEASTFRACTIONALQUARTER OF SECTION3,
+TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL
+MERIDIAN,DEKALBCOUNTY,ILLINOIS,DESCRIBEDASFOLLOWS:
+ANGLEOF9ODEGREESOOMINUTESMEASUREDCOUNTERCLOCKWISE
+FROM THE LAST DESCRIBED COURSE, A DISTANCE OF 590.00 FEET;
+THENCESOUTHERLYPARALLELWITHTHEEASTLINEOFSAIDSECTION
+DESCRIBEDCOURSE,ADISTANCEOF590.00FEETTOTHEEASTLINEOF
+SAIDSECTION3;THENCENORTHERLYALONGTHEEASTLINEOFSAID
+SECTION 3,A DISTANCE OF 395.68 FEET TO THE PLACE OF BEGINNING;
+EXCEPTINGTHEREFROMLOTS4AND5INCARONASUBDIVISIONOFTHE
+NORTHEASTFRACTIONALQUARTER OFSECTION3,TOWNSHIP39
+NORTH,RANGE4EASTOF THE THIRDPRINCIPALMERIDIAN,INDEKALB
+DESCRIBEDINDOCUMENT2014003837.
+EXCEPTIONPARCEL6:(EXCEPTIONP6OFP2)
+THATPARTOFTHENORTHEASTQUARTEROFSECTION3,TOWNSHIP39
+NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN, DESCRIBED
+ASFOLLOWS:
+BEGINNINGATTHESOUTHEASTCORNEROFLOTFIVEINCARONA
+"Q"OFPLATS,PAGE63;THENCEWESTERLYALONGTHESOUTHLINEOF
+EASTERLY,ATANANGLEOF178DEGREES30MINUTES58SECONDS,
+MEASUREDCLOCKWISEFROMTHELASTDESCRIBEDCOURSE,ALONGA
+JOGINSAIDWESTERLYRIGHTOF WAY LINE,18.46FEET TOSAID
+NORTHERLY,ATANANGLEOF88DEGREES23MINUTES53SECONDS,
+MEASUREDCLOCKWISEFROMTHELASTDESCRIBEDCOURSE,ALONG
+BEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+THATPARTOFTHENORTHEASTQUARTEROFSECTION3,TOWNSHIP39
+NORTH,RANGE4EASTOFTHETHIRDPRINCIPALMERIDIAN,DESCRIBED
+ASFOLLOWS:
+=====PAGE 59=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+COMMENCINGATTHESOUTHEASTCORNEROFLOTFIVEINCARONA
+"Q"OFPLATS,PAGE 63; THENCEWESTERLY,ALONGTHESOUTH LINEOF
+SOUTHERLY，ATANANGLEOF93°00'10"，↑ MEASURED
+COUNTERCLOCKWISE FROMTHELASTDESCRIBEDCOURSE,ALONG
+SAID WESTERLY RIGHT OF WAY LINE, 15.00 FEET; THENCE WESTERLY, AT
+E
+LASTDESCRIBEDCOURSE,533.38FEETTOAPOINTONTHEWESTLINE
+OFTHE EAST 590.00FEETOFTHE NORTHEASTQUARTEROF SAID
+SECTIONTHATIS10.57FEETSOUTHERLYOFTHEWESTERLYEXTENSION
+OFTHESOUTHLINEOFSAIDLOTFIVE;THENCENORTHERLY,ATAN
+DESCRIBED COURSE,ALONG SAID WEST LINE,25.00 FEET;THENCE
+SOUTHEASTERLY， AT  AN ANGLE  OF  86°59'11", MEASURED
+COUNTERCLOCKWISEFROMSAIDWESTLINE,274.11FEETTOTHEPOINT
+OF BEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+TRACT2
+(PARCEL 1):(PER TRUSTEE'S DEED PER DOCUMENT NUMBER 2009-
+000411)
+THATPARTOF THENORTHHALF OF THE SOUTHEASTQUARTEROF
+PRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHEASTCORNEROFSAIDSOUTHEAST
+QUARTER;THENCE WESTERLY，ALONG THE SOUTHLINE OF SAID
+OFS.B.1.ROUTE23;THENCENORTHERLY,ATANANGLEOF89DEGREES
+SOUTHLINE,ALONGSAIDWESTERLYRIGHTOFWAYLINE,873.47FEET;
+THENCEWESTERLY,ATRIGHTANGLETOSAIDWESTERLYRIGHTOFWAY
+DESCRIBED COURSE,570.58 FEET FOR THE POINT OF BEGINNING;
+THENCEWESTERLY,ATANANGLEOF89DEGREES16MINUTES52
+SECONDS,MEASUREDCLOCKWISEFROMTHELASTDESCRIBED
+COURSE,PARALLEL WITHTHESOUTHLINE OF SAIDSOUTHEAST
+DEGREES16MINUTES57SECONDS,MEASUREDCOUNTERCLOCKWISE
+FROM THELASTDESCRIBED COURSE,ALONG SAIDEASTLINE,168.66
+FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGO
+ANDNORTHWESTERLYRAILROAD;THENCENORTHEASTERLYATAN
+COUNTERCLOCKWISE FROMTHELASTDESCRIBED COURSE,ALONG
+OF114DEGREES38MINUTES22SECONDS，MEASURED
+COUNTERCLOCKWISEFROMTHELASTDESCRIBEDCOURSE,ALONG
+SAID NORTH LINE, 2127.83 FEET TO SAIDWESTERLY RIGHT OF WAYLINE;
+=====PAGE 60=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+THENCE SOUTHERLY,AT AN ANGLE OF 89 DEGREES 21 MINUTES37
+SECONDS,MEASUREDCOUNTERCLOCKWISEFROMSAIDNORTHLINE,
+ALONG SAIDWESTERLY RIGHT OF WAY LINE,569.57 FEET;THENCE
+WESTERLY,ATRIGHTANGLETOTHELASTDESCRIBEDCOURSE,544.50
+FEET;THENCESOUTHERLY,ATRIGHTANGLETOTHELASTDESCRIBED
+COURSE,629.42 FEET TO THE POINT OF BEGINNING,ALLIN AFTON
+TOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+(PARCEL 2):(PER WARRANTY DEED PER DOCUMENT NUMBER 2009-
+000412)
+THATPARTOFTHEWESTHALFOFTHENORTHEASTQUARTEROF
+SECTION 3, TOWNSHIP 39 NORTH,RANGE 4 EAST OF THE THIRD
+PRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHENORTHWESTCORNEROFSAIDNORTHEAST
+QUARTER;THENCE EASTERLY,ALONG THE NORTH LINE OF SAID
+SAIDWESTHALF;THENCESOUTHERLY,ATANANGLEOF89DEGREES56
+MINUTES21SECONDS,MEASUREDCOUNTERCLOCKWISEFROMSAID
+THESOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGOAND
+CONTINUINGSOUTHERLY,ALONGSAIDEASTLINE,1912.59FEETTOTHE
+COUNTERCLOCKWISEFROMSAIDWESTLINE,ALONGTHESOUTHLINE
+RIGHT OF WAY LINE;THENCE NORTHEASTERLY,AT AN ANGLE OF 65
+DEGREES21MINUTES38SECONDS,MEASUREDCOUNTERCLOCKWISE
+THESAIDWESTHALFDESCRIBEDASFOLLOWS:COMMENCINGATTHE
+THENCESOUTHERLY,ALONGTHEEASTLINEOFSAIDSUBDIVISION,SAID
+EASTLINE BEING THE EASTLINE OFTHEWESTHALF OFSAID
+NORTHEASTQUARTER,753.02FEETTOTHESOUTHEASTERLYRIGHTOF
+WAYLINEOFTHECHICAGOANDNORTHWESTERNTRANSPORTATION
+COMPANYRIGHTOFWAYFORTHEPOINTOFBEGINNING:THENCE
+CONTINUINGSOUTHERLY,ALONGSAIDWESTLINE,474.16FEET;THENCE
+WESTERLY, AT ANANGLE OF 90 DEGREES 03 MINUTES 39 SECONDS,
+MEASUREDCOUNTERCLOCKWISEFROMSAIDWESTLINE,211.21FEETTO
+SAIDSOUTHEASTERLYRIGHTOFWAYLINE;THENCENORTHEASTERLY,
+ATANANGLEOF65DEGREES56MINUTES19SECONDS,MEASURED
+COUNTERCLOCKWISEFROMTHELASTDESCRIBEDCOURSE,ALONG
+SAIDSOUTHEASTERLYRIGHTOFWAYLINE,519.28FEETTOTHEPOINT
+OFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+TRACT3:
+THATPARTOFTHESOUTHEASTQUARTEROFSECTION3,TOWNSHIP39
+NORTH, RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN DESCRIBED
+ASFOLLOWS:
+COMMENCING AT THE SOUTHWESTCORNER OF THE SOUTHEAST
+=====PAGE 61=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+QUARTER:THENCEEASTERLYALONGTHESOUTHLINETHEREOF,16.5
+FEETTOTHEEASTLINEOFTHEWEST16.5FEETOFSAIDSOUTHEAST
+OFILLINOIS ROUTE23;THENCENORTHERLYATANANGLEOF90
+DEGREES43MINUTES08SECONDS,MEASUREDCLOCKWISEFROMSAID
+SOUTHLINE,ALONGSAIDWESTERLYRIGHTOFWAYLINE873.47FEET;
+THENCEWESTERLYATRIGHTANGLETOSAIDWESTERLYRIGHTOFWAY
+LINE,544.50FEET;THENCENORTHERLYATRIGHTANGLE TOTHELAST
+DESCRIBEDCOURSE,570.58FEET;THENCEWESTERLYATANANGLEOF
+THELASTDESCRIBEDCOURSE,PARALLELWITHSAIDSOUTHLINE
+90DEGREES43MINUTES03SECONDS,MEASUREDCLOCKWISEFROM
+SAIDPARALLELLINE,ALONGSAIDEASTLINE1450.88FEETTOTHEPOINT
+OFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+EXCEPTINGTHEREFROMTHEFOLLOWINGDESCRIBEDPROPERTY:
+THATPARTOFTHESOUTHEASTQUARTEROFSECTION3,TOWNSHIP39
+NORTH,RANGE4EASTOFTHETHIRDPRINCIPALMERIDIANDESCRIBED
+ASFOLLOWS:BEGINNINGATAPOINTONTHEEASTLINEOFTHEWEST
+16.5FEETOFSAIDSOUTHEASTQUARTERTHATIS1,450.88FEETNORTH
+OFTHESOUTHLINETHEREOF;THENCESOUTHERLYALONGSAIDEAST
+SOUTHLINE15.6FEET;THENCENORTHERLY1450.9FEET TOAPOINT
+THATIS14.9FEETEASTERLYOFTHEPOINTOFBEGINNING;THENCE
+WESTERLY14.9FEETTOTHEPOINTOFBEGINNINGINAFTONTOWNSHIP,
+DEKALBCOUNTY,ILLINOIS.
+PERILLINOISMUNICIPALCODE65ILCS5/7-1-1.(THENEWBOUNDARYOF
+THEANNEXATIONSHALLEXTENDTOTHEFARSIDEOFANYADJACENT
+AREAANNEXED).ADJACENTROADSARESHOWNASANNEXED,BECAUSE
+ANNEXEDEVENTHOUGHNOTINCLUDEDINTHELEGALDESCRIPTIONSET
+FORTHINTHEPETITIONFORANNEXATION.65ILCS5/7-1-1.
+REGIONIIl:
+PARCEL1:
+THATPART OFTHESOUTH55RODS(907.5FEET)OF THE NORTHWEST
+SECTION2,TOWNSHIP 39 NORTH,RANGE 4 EAST OF THE THIRD
+PRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHWESTCORNEROFTHENORTHWEST1/4OF
+SAIDSECTION;THENCESOUTH89DEGREES51MINUTES46SECONDS
+ROUTE24FORAPOINTOFBEGINNING;THENCENORTH00DEGREES34
+EAST,PARALLELWITHTHESOUTHLINEOFTHENORTHWEST1/4OFSAID
+SECTION 2605.68FEET TO THE EAST LINE OF THE NORTHWEST 1/4;
+=====PAGE 62=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+THENCESOUTH00DEGREES43MINUTES32SECONDSWEST,ALONG
+THEEASTLINEOFSAIDNORTHWEST1/4188.80FEETTOTHESOUTHEAST
+CORNEROFSAIDNORTHWEST1/4;THENCESOUTH00DEGREES43
+SOUTH20ACRESOFTHENORTH1/2OFTHESOUTHWEST1/4;THENCE
+NORTH89DEGREES47MINUTES59SECONDSWEST,ALONGTHENORTH
+EASTERLYRIGHTOFWAYLINEOFFEDERALROUTE24;THENCENORTH
+00DEGREES39MINUTES05SECONDSEAST,ALONGSAIDEASTERLY
+RIGHT OF WAYLINE, 994.04 FEET TO THE POINT OF BEGINNING,ALL IN
+AFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+PARCEL2:
+THE SOUTH100ACRES OF THESOUTHWEST 1/4OF SECTION2,
+TOWNSHIP 39 NORTH，RANGE 4,EAST OF THE THIRD PRINCIPAL
+PARTOFTHESOUTH100ACRESOFTHESOUTHWEST1/4OFSECTION2
+AFORESAID,MORE PARTICULARLYDESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHWESTCORNEROFSAIDSECTION2;AND
+OF SAID SECTION 2 (THE BEARING FOR THE SAID WEST LINE OF SAID
+SECTION2BEINGESTABLISHEDINRELATIONTOTHEASSUMEDBEARING
+ASSIGNEDTOTHECENTERLINEOFILLINOISROUTE23),ADISTANCEOF
+ONTHENORTHLINEOFTHESOUTH100ACRESOFTHESOUTHWEST1/4
+OFSAIDSECTION2;THENCESOUTH89DEGREES22MINUTESEASTFOR
+AIDROUTE24;THENCESOUTH00DEGREES48MINUTESWEST
+AIDROUTE24;THENCENORTH89DEGREES34MINUTESWESTFORA
+DISTANCEOF60.0FEETTOTHEWESTLINEOFSAIDSECTION2ANDTHE
+POINTOFBEGINNING,INDEKALBCOUNTY,ILLINOIS.
+PARCEL3:
+EASTOFTHETHIRDPRINCIPALMERIDIAN,DESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHWESTCORNEROFSAIDNORTHWEST
+24;THENCENORTH00DEGREES34MINUTES59SECONDSEAST,ALONG
+THESAIDEASTERLYRIGHTOFWAYLINE,188.80FEETFORAPOINTOF
+BEGINNING;THENCESOUTH89DEGREES51MINUTES46SECONDSEAST,
+FEETTOTHESOUTHEASTCORNEROFSAIDNORTHWESTQUARTER;
+THENCENORTH00DEGREES43MINUTES32SECONDSEAST,ALONGTHE
+=====PAGE 63=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+EASTLINEOFSAIDNORTHWESTQUARTER718.70FEETTOTHE
+NORTHEASTCORNEROFTHESOUTH55RODSOFSAIDNORTHWEST
+QUARTER;THENCENORTH89DEGREES51MINUTES46SECONDSWEST,
+ALONGTHENORTHLINEOFTHESOUTH55RODSOFSAIDNORTHWEST
+QUARTER2607.01FEETTOTHEEASTERLYRIGHTOFWAYLINEOFSAID
+SECONDSWEST,ALONGSAIDEASTERLYRIGHTOFWAYLINE520.45FEET
+OFBEGINNING,ALLINAFTONTOWNSHIP,DEKALBCOUNTY,ILLINOIS
+PARCEL 4:
+THESOUTH833.0FEET(MEASUREDALONGTHEWESTLINE)EXCEPT THE
+WEST 1,700.44 FEET (MEASURED ALONG THE SOUTH LINE) OF THE
+SOUTHWEST QUARTER OF SECTION 2, TOWNSHIP 39 NORTH,RANGE 4,
+THIRDPRINCIPALMERIDIANBOUNDEDANDDESCRIBEDASFOLLOWS:
+COMMENCINGATTHESOUTHWESTCORNEROFTHESOUTHWEST
+08SECONDSEASTALONGTHESOUTHLINEOFTHESOUTHWEST
+QUARTEROFSAIDSECTION2,ADISTANCEOF1700.48FEET TOTHE
+POINT OFBEGINNING OF THEHEREINAFTERDESCRIBEDTRACT OFLAND;
+THENCECONTINUINGSOUTH89DEGREES54MINUTES08SECONDS
+EAST,ALONG SAID SOUTH LINE,A DISTANCE OF 175.00FEET;THENCE
+WEST,PARALLELWITHTHESOUTHLINEOFSAIDSOUTHWESTQUARTER,
+ADISTANCEOF175.00FEET;THENCESOUTH00DEGREES28MINUTES14
+BEGINNING.
+PARCEL 5:
+NORTH,RANGE4,EAST OF THE THIRD PRINCIPALMERIDIAN,BEINGIN
+AFTONTOWNSHIP,INTHECOUNTYOFDEKALBANDSTATEOFILLINOIS.
+PARCEL 6:
+THENORTHHALFOFTHESOUTHEAST1/4OFSECTION2,TOWNSHIP39
+NORTH,RANGE 4 EAST OF THE THIRD PRINCIPAL MERIDIAN,IN AFTON
+TOWNSHIP,DEKALBCOUNTY,ILLINOIS.
+PARCEL 7:
+THATPARTOFTHESOUTHWESTQUARTEROFSECTION2,TOWNSHIP39
+NORTH,RANGE4EAST,OFTHETHIRDPRINCIPALMERIDIANDESCRIBED
+ASFOLLOWS:
+COMMENCINGATTHESOUTHEASTCORNEROFSAIDSOUTHWEST
+QUARTER SECTION; THENCE NORTH 00 DEGREES 32 MINUTES 51
+=====PAGE 64=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+SECONDSEAST(BASISOFBEARINGS-ILLINOISSTATEPLANE
+CORNEROFTHESOUTH10OACRESOFSAIDSOUTHWESTQUARTER
+SECTIONANDTOTHEPOINTOFBEGINNING;THENCENORTH89
+DEGREES53MINUTES55SECONDSWESTALONGTHENORTHLINEOF
+THE.SOUTH100ACRESOFSAIDSOUTHWESTQUARTERSECTION2604.00
+FEETTOTHEEASTERNRIGHTOFWAYLINEOFILLINOISROUTE23PER
+DOCUMENT1973-371407;THENCENORTH00DEGREES28MINUTES18
+HALFOFSAIDSOUTHWESTQUARTERSECTION;THENCESOUTH89
+DEGREES58MINUTES25SECONDSEASTALONGTHENORTHLINEOF
+THESOUTH2OACRESOFTHENORTHHALFOFSAIDSOUTHWEST
+ALONGTHEEASTLINEOFSAIDSOUTHWESTQUARTERSECTION16.19
+FEET TO THE POINT OF BEGINNING, CONTAINING 37,715 SQUARE FEET,
+OR0.866ACRES,MOREORLESS,ALLINDEKALBCOUNTY,ILLINOIS.
+PERILLINOISMUNICIPALCODE65ILCS5/7-1-1.(THENEWBOUNDARYOF
+THEANNEXATIONSHALLEXTENDTOTHEFARSIDEOFANYADJACENT
+HIGHWAYANDSHALLINCLUDEALLOFEVERYHIGHWAYWITHINTHE
+AREAANNEXED).ADJACENTROADSARESHOWNASANNEXED,BECAUSE
+BY OPERATION OF LAW,ADJACENT ROADS SHALLBE CONSIDERED
+ANNEXEDEVENTHOUGHNOTINCLUDEDINTHELEGALDESCRIPTIONSET
+FORTHINTHEPETITIONFORANNEXATION.65ILCS5/7-1-1.
+=====PAGE 65=====
+ Ordinance 2025-052 Exhibit D to Ord 2025-050
+EXHIBITB
+(Final Plans)
+=====PAGE 66=====
+ExhibitDtoOrd2025-050
+LEGEND SITE DATA TABLE
+EXHIBIT B PROPOSEO RIGHT-OFWAY TO BE DEDICATED LOT AREAS
+门 PROPOSED CCMED KARE EASEMENT PROPOSED EASEMENT TO BE COMVEYEO TO COMED (T.8.0.) 107 LOT 4 107 107 ±30.0 ±142.1 ±9.0 ±10.6 AC AC AC AC 150° GRAPHC SCALE 1’=300' 300' 600' REWSEDPER N3rO
+LOT 5 144.7 AC 2 T
+PROPOSED VECTOR PROPERNES EASEWENT (T.8.D.) LOT 6 ±214.5 AC
+PROPOSEDS0 C PROPOSED COMED DISTRIBUTON EASEMENT (T.8.D.) SUBTOTAL. RIGHTOF~WAY TO ±550.8 BE DEDICATED AC
+PROPOSED U/TIUTY EASEMENT R.O.W. ±8.3 AC
+PROPOSED SANITARY EASEMENT SUBTOTAL ±8.3 AC CENTER
+TOTAL ±559.1 AC PLAN
+LLC. ILLINOIS
+BUSINESS
+343,
+DEVELOPMENT JJK DEKALB,
+05L030 PROPERTY META CHICAGOWEST
+PROPERTY META
+PROPOSED 490.00Sf BUILDING4 fOuPVr 515,000 SF PROPOSED BUILDING2 57.2%
+GSOOK NO [ASONExT WONi SPEOFCO [OSMCTURCAO PER 00C1953-251178(BK245PC823)
+LOT 6
+MES (T0.) toUPMD JACOB &HEFNER ASSOCIATES 1339 Buliterfield Ral Xuile Sam, Dlawhers Crave, IL, 515
+99 [[9] 
+RR! MC.O LPOPOSD3 WUPY EASMON LOT 2 980.000sf PROPOSED BUILDING1
+SURSTATON
+COMED KESLINGER
+SUBSTATION (±160 AC)
+PROPOSED BUILDING3
+980.00SF LOT 5
+3
+MURECAS
+LOT 1
+PROPOSEO COMCD EAELYI DETENO NOWAGL30 PAOPOSD)0
+VO BRI DCTDMMON TrUSO SHURYEASTVOIT Peg PHOPOSCDJS NO000
+4,6
+SwfiaeY (ASCuDIT MOPOSED DERCENCY DTUHCL WITY DS NOPOSO3 MUY USED AD BERV POPOLEJO TARYLEE POPOSL D460z =300
+EXHIBIT A
+=====PAGE 67=====
+ExhibitDtoOrd2025-050
+EXHIBIT B
+ChicagoWest
+DeKalb'sPremierBusinessPark
+Equipment Area Screen Wall/Acoustic Panels ± 22
+Rooftop Equipment Screen/Acoustic Panels ± 41
+4 AdministrativeParapet±25
+个32
+2S
+个22
+Administrative Office Entrance
+Preliminary Design Elevations and Renderings
+www.chlcagowestbusinesscenter.com
+=====PAGE 68=====
+Exhibit D to Ord 2025-050
+ChicagoWest
+DeKalb'sPremierBusinessPark
+www.chicagowestbusinesscenter,com
+=====PAGE 69=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+EXHIBIT C
+(DevelopmentStandards)
+1.Construction of Additional Buildingsand Improvements:
+The Owner shall have the right, but not the obligation, to construct Additional Buildings and
+Improvements on the Property as part of the Planned Development, without further zoning
+review or approval by the corporate authorities·of the City, if: (a) the Owner submits to the City
+Manager site plans, elevations, and landscape plans depicting the Additional Buildings and
+Improvements; and (b) the City Manager determines, in his reasonable judgment, that the
+Additional Buildings and Improvements depicted onsuchplans complywith theDevelopment
+Buildings and Improvements in good faith, diligently, and expeditiously,and the City Manager's
+determinationwhetheranyAdditionalBuildingsandImprovementscomplywiththe
+conditioned,or delayed.Notwithstanding any other provision of the Development Standards
+and this Ordinance, the City Manager shall make such determination not later than 14
+calendar days after receipt from the Owner of site plans, elevations, and landscape plans
+depicting Additional Buildingsand Improvements.Any determinationby the CityManager that
+anyAdditional Buildings and Improvements comply with the Development Standards and
+Development Plan shall be final.
+2. Permitted Uses:
+Data Center,electrical substations, and accessory uses.
+3.Minimum Building Setbacks:
+Rt.23-Data Centerbuildings 300
+Rt. 23 - Accessory buildings 150'
+Rt. 23 - Guard house/security building 100'
+Keslinger/Crego-Data Center building 100
+Keslinger/Crego -Accessory buildings 100'
+Keslinger/Crego-Guard house/security building 100
+4.MinimumParking Setbacks(except points of access and turnarounds):
+Rt.23-Data Center 100
+Rt. 23-Accessorybuildings 100
+Keslinger/Crego -- Data Center building 50
+Keslinger/Crego - Accessory buildings 50'
+5.MaximumSite Coverage(area covered bybuildings,paving):
+None.
+6. MaximumBuildingHeight:
+75'
+7. Landscaping:
+Per the Unified Development Ordinance in effect on the effective date of this Ordinance (the
+UDO") and the City Manager's approval.
+=====PAGE 70=====
+ExhibitDtoOrd2025-050
+：Ordinance2025-052
+The City's UDO establishes standards for landscaping improvements for the Project.
+Considering the secured nature of the campus,the Owner and the Cityhave agreed to
+the screening characteristics of the plant material.In no case will this reduce the amount of
+planting materialsorgroundcoverageareas.
+8. Lighting:
+Per the UDO.
+9.Parking:
+Per the UDo. Parking formula (number of spaces required) shall be determined in
+consultationwithOwnerandCityStaffbasedonOwner'sneedsandparkingdemandata
+accommodate employees,visitors and servicepersonnel.
+10.ScreenWalls,ParapetWalls,andRoofingEquipmentScreens:
+The Owner and the City acknowledge and agree thatvisual screening of exterior equipment shall
+be an important consideration to ensure high quality and attractive structures. To preserve the
+aestheticsandidentityoftheProject,itisagreedbytheOwnerandtheCitythatbesteffortswill
+beutilized toobstruct theviewsfromadjacentPublicStreet Right-of-Ways andexistingresidential
+properties from a ground elevation benchmark. This may be accomplished with Landscaped
+Berms, Prefabricated Screen and/or Acoustical Walls, Solid Security Fencing Products, Parapet
+Walls extended above the Roof Lines and/or Rooftop EquipmentScreensas approved by the
+CityManager.These areaswill notbe restricted in height to helpensurecompatibilitywith the
+adjacentbuildingstructuresandtomaintainappropriatemassingfortheneighboring areas.
+The Owner and the City acknowledge and agree this type of visual obstruction is not required on
+adjacent Industrial Zoned Properties' Elevations or between existing campus structures.
+11. Fencing:
+Fencing shall be approved by the City Manager. The Owner and the City acknowledge that
+Fencing is a critical component to Data Centers' safety, security, and potentially acoustical
+treatments.It is alsoagreed that aesthetics are important to thedevelopmentfor thoseareas
+Fencing is visible from the adjacent Public Street Right-of-Way.
+ThemaximumFencing heighttobeallowedwillbeupto8-foot-tall andshall not allowBarbed
+Wire or Razor Wire as part of the system. Fencing shall be an attractive Black Steel type picket
+style fencing for all areas that are in view from a Public Street Right-of-Way. The remaining
+fencing may be other forms of fencing such as Chain Link with a black painted or black vinyl
+finish.Thisincludesbuildingareasandelectrical substations.
+12. Signage:
+To create a consistent identification, information and directional communication, the attached
+"CWBC～EXTERIOR SIGNAGE STANDARD”exhibit shall be approved and incorporated into
+theseDevelopmentStandards.TheBuildingIdentificationSignage shall be freestanding and
+additionalsignageshallbepertheUDO.
+13. Conservation Area:
+On the Building 4 site depicted on the Development Plan in Exhibit B in an area marked
+=====PAGE 71=====
+ExhibitDtoOrd2025-050
+Ordinance2025-052
+"Detention" and consisting of approximately 15 acres, bordering Gurler Road to the north and the
+Union Pacific right of way to the west, no permanent building structures will be permitted. The
+paragraph shall not be amended on anypresent or futureplans.
+=====PAGE 72=====
+ExhibitDtoOrd2025-050
+CWBC-EXTERIOR SIGNAGE STANDARD EXHIBIT
+=====PAGE 73=====
+ExhibitD toOrd2025-050
+CWBC - EXTERIOR SIGNAGE STANDARD
+5'
+[COMPANY NAME]
+2'3" 1"Bleed
+[COMPANYLOGO] PANEL1*
+T3"
+801E.GURLER ROAD 3"I8O1E.GURLERROAD
+DISTRIBUTION DISTRIBUTION
+CENTER EMPLOYEE CENTER EMPLOYEE
+&VISITOR PARKING &VISITORPARKING
+TRUCK ENTRANCE TRUCK ENTRANCE 1"Bleed
+PARVEL DELIVERIES ROTATING ARROWS iD PARVEL DELIVERIES PANEL2
+MANUFACTURING MANUFACTURING
+EMPLOYEE& EMPLOYEE&
+VISITORPARKING VISITORPARKING
+ PANEL 1:
+ALTERNATE REVERSLD
+COLORSCHEME
+FRAME: [COMPANY NAME]
+REFERTOHARRISARCHITECT FRAMEDESIGN&SPECIFICATION [COMPANYLOGO] PANEL 1 ALTERNATE
+801E.GURLERR0AD
+COLOR DETAILS FONT DETAILS
+PANEL1BASE: PANEL2BASE: TERMINA:BOLD
+PANTONE(TBD BYCLIENT) PANTONE532C(8O%TINT) HTTPS://FONTS.ADOBE.COM/FONTS/TERMINA
+CMYK(TBDBYCLIENT) CMYK(73,65,52,35)
+PANEL1TYPE PANEL2TYPE: ALIGNMENT DETAILS
+PANTONE(TBD BYCLIENT) WHITE:CMYK(O,O,O,O)
+CMYK(TBDBYCLIENT) PANEL1TYPE:
+FRAME: CENTERALIGNED
+PANTONE532C(8O%TINT) PANEL2TYPE:
+CMYK（73,65,52,35) LEFT ALIGNED
+CHICAGOWEST TENANT SIGN
+BUSINESS CENTER (SIZES ARE NOT EXACT TO SCALE)
+=====PAGE 74=====
+.Ordinance 2025-052 Exhibit D to Ord 2025-050
+GROUPEXHIBITD
+(Plat of Subdivision)
+=====PAGE 75=====
+ExhibitDtoOrd2025-050
+1333ButterfieldRoad,Suite300
+JACOB ＆ HEFNER DownersGrove,IL60515
+ASSOCIATES P630-652-4600
+F630-652-4601
+"KEEP IN FILE"
+PafCabuet11
+Slide#112-C
+December 17,2025 0260003/7
+Towhom it may concern:
+I,Timothy G.Wolfe,do hereby autkorizeJakeLadzinski,withJacob&
+Hefner Associates,to record the Chicagowest Business Center-Region II plat of
+subdivision. 1333Bufi1Rd,e30
+DownersGzrove , 1L G0575
+Sincerely
+035-003535
+PROFESSIONAL Jacob&/HefnerAssociates,Inc.
+LANDSURVEYOR
+STATEOF
+ILLINOIS thy
+Timothy G. Wolfe, P.L.S.
+CIVILENGINEERING·LANDSURVEYING·ENVIRONMENTALSERVICES
+20260003171/5
+=====PAGE 76=====
+ExhibitDtoOrd2025-050
+PARCELINDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEX NUMBER:11-03-200-056 PARCELINDEXNUMBER:11-03-400-015 11-03-200-057 11-03-400-011 11-03-200-064 INAL OF OF SUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGION
+PART OF THEEASTHALFOF SECTION 3,TOWNSHIP 39NORTH,RANGE4EAST OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY.ILLINOIS
+EST S89*38°04°E65.63 THENORTHEASTQUARTER POINTOFCOMMENCEMENT 3-3- 3-9-4 3-39-4 est Quorter et 589°532° 1,266.24 L0T 47 (89621）) () S8935'52T Fond 3/ r Pee 0. C 406.20 S89*3552"E Found 3/4" )nn Pipe ORDNNE1/ 200064 NATALE a BRADLEY GURLERROAD UEDMSION 2016- (50.0) 50IGHTOF WY HERETOFOREDEDICATED PER 04285 ef Sec Scale1” 100'200' BASS OE BEARNGS ALINOISSTATEPLANE EAST ZONE 120r (NAD 8.3) 200 400
+Wet Lie f Eest 590.00 V1,042.
+090002-0-11 101
+POB TRACT2PAROEL2 Fond 3/4 S002713"W PI8. 1103 司
+y
+AND 065 -063
+TRACT （PARCEL1）& 25.00 (Poc2017-007738) {EXCEPTIONLP7_OF_P2) S87*3653°E (S31.38) 532.28 (15.00) (9oc. (EXCEPTON PE_DFP2) 2914003836 107
+211.15 .' E of Con
+1965
+TRACT (PARCEL_2)
+P.LN.1103-200054 1,203.18'
+FLP.3/4
+100 DOC. 1965-328094 GAS EASEMENT
+PN.↑103200 (PARCEL2） WESTERLY RICHTOF WAYLNEOF S.BU, ROUTE 23 PER D0CUMENT NUMBER 1973375200  Cormer Fourd 5/e° .2'S.en0.7 ASN
+Foni3/4*Ir FLP.3/4 (114'3822) (6521'38) nd3/e Ppe o NORTH LNEOFTHE N8948'33'E (2) 2,128.60 NE.1/4 ane 0.2  of Coer 388 of the
+AND N.and 1.0E.of Coer Found 3/4IronPipe 0.4 VEST S.BL ROUTE23 PER DOCUMENT NUMBER.1973376052
+TRACT (PARCEL1) 2 900000)
+P.LN.1103400011 LP: 1/2 0.1 N 0.1
+OF THE CHICAGOAND NORTHWESTERLYRAILROAD ERN ILLINOIS GAS 1967337676 1973-371407
+3
+N00'2745°E 169.03' (99891) （99.65.99） POINT OF BEGINNING
+TOTRACT3 68S 16.5' (8916°57) (90430) -6-0 EAST UNE OF THE WEST 16.5 S894510w N8945°0°E 2,028.21′ (2043) SECTION3-39-4 SOUTHLINE OF THE LNE PARALLEL WTHTHE (8916"52") 器 M818Z.0 S002818"W 5.8LROL ESTERLYRHTOF P,LN.1103-400 S0NORTHERN DOCUMENT NUMBER 1967337675 1973- DO 210 6062 GAS
+WEST LNE OF THE 8 TRACT3 FJP. 3/s*a.1E & 0.1' 5 FJP.3/AT CONER S89*31'42E P.N.11-03-400-007 (544.50) 544.50 1973371407 EASTERLY RIGHT OF WAY LINE OF LUNOIS
+鑫 1450 P.N.↑1-03-400015 ESTERLY RIOHT OFWAYLNE OF 60] .09 EASTERLYRIGHT OF
+NO026'05E 1973371905 DOCUMENTNUMBER
+HE HEWEST16.5FEET0F SOUTHEAST QUARTER 2
+EXCEPTION TOTRACT 3 EASTERLYRIGHTOF
+BEGINNING POINT OF 1973-376923
+SOUTHWEST Survey No.: THESOUTHEAST QUARTER POINTOF TRACT D460z (LAST N8945'0° 2587.42 ROAD KESLINGER S89*4510W-2571.8 SOUTHEAST PJN.1110200007 SOUTHLNEOFTHE OF SECTON3-39-4 QUARTER &0.5E OF SPKE NAIL SOUTHEASTCORNER OFTHE 3-39-4.SPKENAILFOUNDAT CORNERPERDOCUIMENTNUMBER SOUTHEASTQUARTER OFSECTION 2015-004286.DI5K FOUND0.5N PREPARED BY/RETURN TO:
+Seale: Dete Prepared: Ordered By: Description: 1=200° PLATOF SUBDIVISION NOVEMBER 10.2025 JIK343.1LC Finld orie 202466031 SHEET1OF4 13337 LoeseNe. 134-033p,43627 JACOB&HEFNER ASSOCIATES
+=====PAGE 77=====
+ExhibitDtoOrd2025-050
+PARCELINDEX NUMBER: PARCELINDEX NUMBER: PARCELINDEXNUMBER:11-03-400-015 PARCELINDEX NUMBER:11-03-200-056 PARCELINDEXNUMBER:11-03-200-064 11-03-400-011 11-03-200-057 FINAL OF OF SUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGION
+OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY,ILLINOIS
+TOTAL LOT1 PUBLICROW PUBLICROW GURLERROAD KESLINGER ROAD LOTAREA SUMMARY SQUARE FEET 9,343,769 9,449,506 20,867 84,870 216.931 214.503 ACRES 0.479 1.948 UTILITY EASEMENT NON-EXCLUSIVE- 20F0OT PUBLIC HEREBY GRANTED 428.49 S89'35'52"E S893552E 406.20 992.62 S00*2713"W 1,042. 50FEET OFWAY FORPUBICRIGHT HEREBY DEDICATED GURLER ROAD Scale1 SAHE EAST ZONE(201(NAD 83) RLNGISSTAIEPUANE BASIS OF BEARINGS 200
+S873653°E532.28 1107
+UTILITY EASEMENT NON-EXCLUSIVE- 20 FOOT PUBLIC
+HEREBY GRANTED
+1,203.18
+2
+HEREBYGRANTED SEWER EASEMENT 30FOOT SANITARY
+N89'31'42"W 544.50'
+N0O'27'45"E 169.03 ROUTE23
+1260
+S89'31'42"E544.50°
+NO0°26'05°E1450.87 NO026'05°E1417.87 UTLITY EASEMENT NON-EXCLUSIVE 20FOOTPUBLIC HEREBY GRANTED UTILTY EASEMENT NON-EXCLUSIVE- 40FO0T PUBLIC HEREBY GRANTED
+NON-EXCLUSIVE- HEREBY GRANTED SEWEREASEMENT 30FOOTSANITARY
+SEWEREASEMENT HEREBY GRANTED 30FOOT SANITARY 33FEET HEREBYDEDICATED FORPUBLIC RIGHT OF WAY S894510W -2571-84 UTLITY EASEMENT 20FOOT PUBLIC HEREBY GRANTED
+KESLINGER S89*4510W-2571:81
+ROAD
+Soale: Date Prepered: Description: Ordered By: Survey No.: 1°=200 PLAT OP SUBDIVISION NOVEMBER10.2025 JIK343,LLC D460z Preparec By Peld fork ME/DR 202500317 SHEET20F4 PREPARED BY/RETURN TO: tead, Suite 300, Dg mlaos Profssenal Deiga Firm Lemse No.184-003973Exp,43627 ASSOCIATES ww.jasbsodefser.co JACOB&HEFNER ve,I60515
+=====PAGE 78=====
+ExhibitDtoOrd2025-050
+PARCELINDEX NUMBER: PARCELINDEXNUMBER:11-03-400-011 PARCELINDEX NUMBER:11-03-400-015 PARCELINDEX NUMBER:11-03-200-056 PARCELINDEXNUMBER:11-03-200-064 11-03-200-057 FINALPLAT OF OF SUBDIVISION
+CENTER REGIONII
+OFTHE THIRD PRINCIPALMERIDIAN,DEKALBCOUNTY.ILLINOIS
+SURVEYOR'S CERTIFICATE
+COUNTY OF STATEOF DUngis) SS CERTFICATE OF OWNER STATE OF ILLINOIS COUNTY OF DUPACE SS MOTHYCWOLFENOISPROFESSIONALLANDSURVEYORNO35OO3535DO HEREBYCERTFYTHATATTHEREQUEST DFTHEOWNERTHEREOF,HAVE SURVEYEDANDSUBODED INTO
+JRACT1
+stye ond titte thereon indicated December SCHOOL DISTRICT STATEMENT therein set forth.ond does hereby cknowledge ond adopt the same under te owner of the property described hereon ond has coused the some to be surveyed subdividedpttedndecrdedasindicted threnfrtheuesndpurses 2025 OFFICIALSEAL yComEr2.2 ANGIEMOJICA TOWNSHIP,DEKALB COUNTYILLINOIS (PARCEL 1):(P.LN.11-03-200056) (PARCEL2):(P.N.1103200064) THATPARTOFTHEWESTHAFOFTHENORTHEASTQUARTEROFSECTION3,TONSHIP39NORTHRANGE4EASTOFTHETHIRDPRINOPALMERIDUANDESCRIBEDASFOLLOWS: SECONDSEASUREDCOUTERCLCOKSEFROMTHELASTDESORIBEDCOURSEALONGSADSOUTHEASTERLYRIGHFWAYLNEI.8FETTOTHEPOINTOFEGININGALINAFTON MEASUREDCOUNTEROKWSEFROMSADWESTNZ1FETTSADSOUTHEASTERLRTALNE:THENCENORTHEASTERLTANANEFDEREESMNTESS COMMENCINGATTHENORTHEASTCORNEROFSOUTHPONTEGREENSPUDUNITTWOTHENCESOUTHERLYALONGTHEEASTLNEOFSAIDSUBDIMSIONSADEASTLNEBEINGTHEEAST UNEOFTHEWESTHALFOFSADNORTHEASTQUARTER7S3O2FELTTOTHESOUTHEASTERLYRGHTOFWAYLINEOFTHECHICAGOANDNORTHESTERNTRANSPORTATIONCOMPANYRIGHT OFWAYFORTHEPONTOFBEGINNNGHENCECONTINUNGSOUTHERLYALONGSADWESTLINE47416FEETTHENCEWESTERLATANANGLEOF90DEGREESQ3MNUTES39SECONDS
+LESSAND EXCEPT THEFOLLOWNG DESCRIBED PARCELS: THE EAST HALF (E 1/2) OF THE NORTH EAST QUARTER (NE 1/4) OF SECTION THREE (3), EXCEPTING THE RiGHTOFWAY OF THE CHICAGO AND NORTHWESTERN RAILWAY COMPANY;
+District(s): Dekolb,inois 60115 DeKdlb School District 428 School District(s)in which the tractof land lies,is in the following School J0 THEPLACEOF BEGINNING EXCEPTION PARCEL 2: (EXCEPTION P2 OF P2) EXCEPTION PARCEL1:(EXCEPION P1 OF P2) THATPARTOFTHENORTHEASTFRACTIONALQUARTEROFSECTION3TONNSHP39NORTHRANGE4EASTOFTHETHRDPRINOPALMERIDIANDEKALCOUNTYLINDISDESCRBEDAS ANANGLEOFODEREESOMNUTESMEASUREDCOUNTEROOCKNSEFRDHELASTDESCRBEDCOURSEDISTANCEOFSOOOFEETHENENORTHERLYPARALLELTHEEAST FOLLOWS:BEQINNGATTHENORTHEASTCORNEROFSADSECTION3THENCESOUTHERLYALONGTHEEASTLNEOFSADSECTONADISTANCEOF6369OFEET:THENCEWESTERLAT LNEOFSAIDSECTIONADISTANCEF63753FEETTOTHENORTHLNEOFSAIDSECTION3THENCEEASTERLYALONGHENORTHLINEOFSAIDSECTON3ADISTANCEOF.00FEET
+K343,LLC,on ited liobility compony PARTICULARLY DESCRIBED ASFOLLOWS: THATPARTOFEEASTHAFOFHENOTHEASTQUARTEROFSECTON3,TOWNSHP9NORTHRANGE4EASTOFTHETHRD PRNCPALMERDIANEKALBCOUNTYNISMORE COMMENCNGATTHE NORTHEASTCORNEROFSAIDSECTION3THENCE SOUTHODEREES46MINUTESWESTALONGTHEEASTLNEOFSADSECTION3THEBEARINGFORTHESADEAST
+By: Title: Manoger Owner Address: 2107 Swif Drive Ouk Brook.IL 60523 Nome Jery R.Knusink K343LLCninsimiedblty comny EXCEPTION PARCEL3:(EXCEPTION P3 OF P2) DEGREES46MINUTESEASTALONCTHEEASTNEOFSNDSECTION3FORADISTANCEOF193979FEETTOTHEPLACEOFBEINNING LOT4AND LOT5 OF CARONA SUBOIVSONINTHE NORTHEAST FRACIONALQUARTER OF SECTON3TOWNSHP 39 NORTHRANCE4EASTOTHE3RD PMDEKALB COUNTY,ILLINOS. CENTERUNEFORFEDERALADROUTE24:THENCESOUTHDEGREES345MINUTESWESTPARALLELTOTHESADCENTERINEOFFEDERALAIDROUTE24ANDTHETANGENTTOHE BEGNNNCTHENCENORTH7DEREES25.5MNUTESESTFORADISTANCEOF27.85FEETTOAPOINTCHPONTS400FEETLEFTASMEASUREDATRHTANGLESFROMTHE QUARTEROFSAIDSECTON3WHIHPOINTISOOFEETLEFTASMEASUREDATIGHTANGLESFRONTHESADCENTERLINEOFFEDERALADROUTE24:THENCESOUTH9DEGREES53 MINUTESEASTALONGTHESOUTHLINEOFTHE NORTHEASTQUARTEROF SECTION3FORADISTANCEOF6OOFEETTOAPOINTONTHE EASTUNEOFSADSECTION3;THENCE NORTHD TOAPOINTWHICHPOINTS6COFEETLFTASMEASUREDATRICHTANGLESFROMTHECENTERLINEFORFEDERALADROUTE24:THENCESOUTHODEGREES5MINUTESESTFORA DISTANCEOF122143EETTOAPOINTTHNCEOONTINUINGSOUTHDEOREES4MNUTESWESTFORADISTANCEDF38822FEETTOPOINTONTHESOUTHNEOFHENORTHEAST CURVEOFTHECENTERUNEOFFEDERALADROUTE24ADISTANCEOF332.19FEETTOANANGLEPOINTTHNCENORTH8BDEGREES17MINUTESWESTFORDISTANEOF20FEET LNEOFSADSECTION3BENGESTABUSHEDINRELATIONTOTHEASSUMED BEARINCASSIGNEDTOTHECENTERINEOFLLINOISROUTE23)ADISTANCEOF711.49FEETTOTHEPLACEOF
+h COUNTYOF STATEOF County,in Dupage HngieMoice Lllineis_) )SS CERTIFICATE OF NOTARY  Notary Public in ond for soid EXCEPTION PARCEL 4: (EXCEPTION P4OF P2) THATPARTOFTHEEAST1/2OFTHENORTHEASTQUARTERFSECTON3TOWNSHIP39NORTHRANGE4EASTOFTHETHRD PRNCIPALMERDIANOESCRBEDASFOLLOWS: VORTHEASTERLYATANANGLEOF24DEGREESMINUTESMEASUREDCLOCKMSEFROMSADEASTLNEALONGSADNORTHNESTERLYLNE55542FEETTOTHENORTHLNEOFSAD OFTHEEASTHALFOFSAIDNORTHEASTQUARTER607.16FEETTOTHENORTHWESTERLYLNEOFTHECHICAGOANDNORTHIESTERNTRANSPORTATIONCOMPANYRICHTOFWAT;THENCE RHEASTQUARTETHENCEESTERLATAANGLOFDEREESMTES0SECONDSMEASUREDLOOXNSEFOTHELASTDESCREDCOEAONGSDNOTNE BEGNNINGTHENORTHEASTCORNEROFSOUTHPONTEREENSPUDUNTWOTHENCESOUTHERLYALONGHEEASTLNEOFSADSUBDSIONSAEASTLNEBEINCTHEWESTINE
+the same person whose name is subscribed to the loregoingOwner Cerlificata 343,LLCnisimiedlobilitycmanywsersnallynowtm the State oforesiddo hereby certify that erry R.Krusinkithe ManogertJK EXEPON PARCEL5:(EXCEPON P5OF P2) RTOFTHENORTHEASTFRACTIONALQUARTERF SECTON3,OWNSHP39NORTHANGEEASTOF THETHRO PRINCIPALERIDIANDEKALBCOUNTY,ILLNOSDESOEDASFOLWS
+set forth, Given under my hond ond notaricl seol os the free and voluntary act of said entity for the uses ond purposes therein signed and delivered the saidinstrument as his own free ond voluntary octand DHEXCEWESTE TION PAR RDPRICIPAL MERIDANINDEKALBCOUNTY,ILNDIS:ALSOEXCEPTINCTHEREFROMHATPARTDESCRIBEDINDOCUMENT2014003837 PRALLELWTHTEEASTLNEOFSADSECTION3ADISTANCEOF3956BFEETTHENCEEASTERLYATANANGLEOF90DEGEESODMINUTESMEASUREDCLOCKWSEFROMTHELAST COMESATTHENORTHEASTCORNEROF SAIDSECTION3:THENCESOUTHERLYALONGTHEEASTLINEOFSADSECTONADISTANCEOF636.9UFEETFORTHEPLACEOFBEGINNING; ESDRIBEDOURSEADISTANCEOFS9LOFEETTOTHEEASTLNEOFSADSECTION3:THENCENORTHERLYALONGTHEEASTLNEOFSADSECTONDISTANCEOF3956FEETTO THEPLPBEINNINGEXCEPTINCTHEREFROMLOTS4AND5INCARONASUBDVSONOFTHENORTHEASTFRACTONALQUARTEROFSECTION3TOWNSHIP39NORHRANGE4EASTOF YATANANGLEOF9ODEGRESOOMINUTESMEASUREDCOUNTERCLOOKWSEFROMTHELASTDESCRBEDCOURSEADISTANCEOFSSO.OOFEET:THENCESOUTHERLY
+202 PART ARTER SECTION 3, TOWNSHIP 39 NORTH, RANGE 4 EAST OF THE THIRO PRINOPAL MERIOIAN, DESORIBED AS FOLLOWS:
+Public) NORPYPEUCSNEFLINS OF BEGINNING, ALL 80 EGREES DEKALB-COUNN ILINOIS. SSSECONSMEASUREDCLOCKISEFROMTHELASTDESCRIBEDCOURSEALONGSAIWESTERLYRIGHTOFWAYUNE139FEETTOTHEPOINT JOGTSAIWESTERLYRIGHTOFWAYIN1846FEETTOSADESTERLRIGHTOFWAYLNEOFLNOISROUTE23THENCENORTHERLY NEEXTENDED27681FEET:THENCESOUTHEASTERLYATANANGLEOF2DECREES59MINUTES52SECONDSMEASUREDCLOKSEFROMSAD FIVEINCARONASUBOMSIONACCORDINCTOTHEPLATTHEREOFRECORDEDNBOOKOFPLATSPAGE63THNCEWESTERLYALONGTHE OFWAYLNEOFILINOISROUTE23:THENCEEASTERLYATANANGLEOF176DEGREES30MINUTES58SECONDSMEASUREDCLOCKWSE
+5 EXCEPTION PAI THAT PART OF HEAST PTON P2 TOWNHP39NORTHRANGE4EASTFTHETIRPRNCPALMEROIANOESCRBEDASFOOWS
+PUBLUCUBLUTY EASEMENT PROMSIONS COMMENOING ATTRESOUTHEA COURSE.533.38FEETT0POIN TOWNSHIPEKALBCOUNTYILINOS THESOUTHLINEOFSADLOANDSA EXTENSIONFHESOUTHLESADTIVE HOO ONTHE LNE250FEET:NCEEASTETAEASUEDOUNTERCLOOWSEFRSAWESTNE7411FETOTEINFNALT SAIOSOUTHLINE258.71ETTOEWESTERIGHTOFWAYUNEOFLLINOSROUTE23:THENCESOUTHERLYATANANGLEOF93DO0MEASURED COUNTEROLOCKSEFROTHE ALONGSNDWESTELYRIGHOFWAYUNE15.00FEET:THENCEWESTERLATANANGLEOFBBO42MEASUREDCOUNTEROLOXWSEFROMTHELASTDESCRBED NESTLINNOFTHEEAST590.00FEETOFTHENORTHEASTQUARTEROFSADSECTIONTHATIS10.57FEETSOUTHERLYOFTHEWESTERLY SOUTHNEEENDED276.FEETFORTHEPOINTOFBEGINNING:THENCESOUTHEASTERLYATANANGLEOF25952MEASUREDCLOCKMSEFROM HENCENORTHERLYATANANGEOF915627MEASUREDCOUNTERDLOCWSEFROMTHELASTDESORBEDCOURSEALONGSAIWEST RONASUBDMSONACCORINGTOTHEPLATTHEREOFRECORDEDINBOOKOFPLATSPAGE63THNCEWESTERYALONG
+REASONABLERIGHT OF ACCESS DESIGNOFTHEQTYOFDEKABSOASNOTTOINTERFEREWTHTHEMUNCPALUTLESUPON CUTDOWNTRMORREMOVEANYTREESSHRUSOROTHERPLANTSHATNTERFEREWHTHE COMPLETONOFANWORKGRANTEESSHALLREASONABLRESTOREANYMPROVEMENTSORLAND UTLTIESANDOTHERENTTESSHALLBESUBUECTTOTHEPRIORAPPROVALASTOLOCAIONAND EASEMENTAREASBUTTHESAMEMAYBEUSEDFORGARDENSSHBSLANDSCAPINGDRIVEWAYS ANDRESERNGFORTHEGRANTESTHEPERPETUALRIGHTPRIVLEGEANDAUHORITYTONSTAL SUCHEASEMENTAREASNOPEMANNTBULDINGSECERTREESSHALLEPLACEDONSU ONSTTWA SUCHOTHERNSTALLATIONASMAYBEREQUREDTOFURNISHUTUTYANDSMARSERVCETOTHE ANYANDALLECESSARYMANHOLESPPESCONNECTIONSCATCHBASINSANDTHOUTLMTAON COUNTYINGISANDTOTHOEUTLITYANDOTHERENTESOPERAINGNOORINTHEFUURE ATTACHEDAREAANDSUCHAPPURTENANCESANDADDITONSTHERETOASTHEGRANTEESMAYDEEM CURBINGAND OTHERPURPOSESTHATDONOTTHENORLATERINTERFERE WTHTHE AFORESADUSES OPERATIONOFORACCESSTOSUHINSTALATIONINONUPONACROSSOVERUNDERORTHOUGH UNDERFRANCHSEFROTHETYOFDEKALBCOLECTVELTHERANTEESINCLUINGBUTNOT ANDLABELEDPUBLCMUTYEASEMENTONHISPLATOFSUBDWSONSUCHEASEMENTSGRANTING DISTURBED BYANYGRANTEEWORKTOTHECONDITIONEXSTINGPRORTOSUCHWORK.THECRANTEES ANDRIGHTSWHREANEASEMENTSUSEDFORMUMIOPALOWMEDUTLTESOTHERINSTALLATIONOF TODOANYORALOFTHEABOVEWORKHERIHTSALSOHEREBYGRANTEDTOTHEORANTEESTO LMTEDTOVERIZONCOMCASTNICORCOMMONWEALTHEDSONCOMPANYANDTOTHERSUCCESSORS RICHTOFACCESSOVERTHEBALANCEOFTHEPROPERTYINORDERTOEXERCISEEASEMENTRIGHTSSA ANDREALESTATESHOWNONTHISPLATOFSUBDIMSIONFORTHENECESSARYPERSONSANDEQUIPMENT ANDASSINSINONPONAROSSOVERUDERANDTOUGTEARASWNBDASHEDINES ANONEXCLUSIVEEASEMENTISHEREBYRESERVEDFORANDGRANTEDTOTHECTYOFDEKALBDEKALB CLEANANDMANTAINVARIOUSUTIUTYANDSMILARTRANSMISSIONRECEIVINGANODISTRBUTONSYSTEMS INOLUDINGBUTOTLIITEDTOCABLESUNESTRANSFORMERSCOMPUTERDECESSTORMSEWERSAND NECESSARYUSEFULORCONVENENTTOGETHERTHAPERMANENTRHTOFACCESSACROSSTHELOTS FOLLOWS: FOLLOWS: IRACT2 （PARCEL1）:(PER TRUSTEE'SDEEDP THATPARTOFTHENORTHHALF OFTHE SUTHE WESTERLYRGHTOFWAYLNEOFS.S..ROU7K23: COMMENONGATTHESOUTHEASTCORNEROPSAD MINUTESS2SECONDSMEASUREDCLOCKWSEFRO COUNTERCLOCKWSEFROMTHELASTDESORBEDCOURSE COURSE.ALONGSAIDSOUTHEASTERLYROHTOFWAYLN NORTHWESTERLYRALROAD:THENCE NORTHEASTERLYAT DEGREES3BMINUTES22SECONDSMEASUREDCOUNTERC THENCENORTHERLYATRICHTANGLETOTHELASTDESOR (PARCEL2):(PERWARRANTYDEEDPERDOCUMENT NUM OFWAYLINE:THENCESOUTHERLYATANANGLEOFB9DLE EASTLNEOFTHEWEST16.5FETDFSAIDSOUTHEASTOAR7ER WESTERLYRIGHTOFWAYLNE.56S.57FEET:THENCEWESTERLYATRI COMMENCNGATTHENORTHIWESTCORNEROFSAIDNORTHEASTQUARTER: 855.86FEETTOSADSOUTHEASTERLYRIGHTOFWAYLNE:THENCENORTHEASTERY THATPARTOFTHEWESTHALFOFTHENORTHEASTQUARTEROFSECRN3TOVSHIPNORT THEN WAYL AN AN 1129 LONG EASTOU OESCR COURSOEGEASEAE0FETE COURS 73.47 RTER: FROM 21MINUTES HENC EAS EDGOURSE NORTHE LA.S ANANGLEOF9ODEGREES38MNUTES2ISECONOSMEASUREDCOUNTERCLOCKSEFOMSADWESTLNEALONGTHESOUTHNEOFSADNORTHEASTQUARTER THENORTHEASTCORNEROFSADWESTHALF:THENCESOUHERLATANGLEB9DGREES56MNTES21SECONDSMEASUREDCOUNTERCLOKWSEFROSAD 0411) APOINTOFBEGNNNGTHENCECONTNUNGSOUHERLYALONGSADEASTLNE192FEETTOTHESOUTHEASTCORNEROFSAIDWESTHAFTHENCEWESTERLYAT NORTHLNEALONGTHEEASTLINEOFSADWESTHALF,753O2FEETTOTHESGTHEASERLYRGHTOFWAYLINEOFTHECHICAGOANDNORTHWESTERNRALROADFOR VORTA SECONDS.MEASURE VSHIP, BEKALB COUNTY.ILLINGIS. TANANGLEOF65DEGREES21MINUTES38SECONDSMEASURED YATANANGLEOF89DEGREES16MINUTES57SECONDSMEASURED HNCEESTERLALONGTHENORTHLNEOFSAINORTHEASTQUARTER1331.86FEETTO ANANGLEGF89DEQREES16MINUTES52SECONDSMEASUREDCOUNTEROLOCKWSEFROM HENCEWESTERLYALONGTHESOUTHLNEOFSAIDSOUTHEASTQUARTER6O.OFEETTOTHE THENCEWESTERLATRIOHTANCLETOSAIDWESTERLROHTOFWAYLNE5450FEET WNSHIP39NORTHRANGE4EASTOFTHE THRD PRINCIPALMERiDIANDESCRBEDAS EETFORTHEPOINTOFBEGINNNGTHENCENESTERLYATARANGLEOFDEREES16 TOTHELASTESCRILEDCOURSES44.0FEET:THENCESOUTHERLYATRIGHTANGLE FEETTOTHESOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGOAND PARALELWTHHESOUTHLINEOFSAIDSOUTHEASTQUARTER204292FEETTOTHE DESORIBEDCOEALONGSAIDNORTHLINE2127.83FEETTOSAIDWESTERLYRICHT LNEOFSAIDSOUTHEASTQUARTERTHENCEEASTERLYATANANGLEOF114 MINUTES55SECONDSMEASUREDCOUNTERCLOCKMSEFROMTHELASTDESCRIBED .RANGE4EAST OFTHE THRD PRINOIPALMERIDIAN,DESCRBED AS COUNTEROLOOKWSEFROMSAIDNORTHLINEALONGSAID
+THEONNEROFLOT(GRANTOR）DOES HEREBY CONVEYANDCRANTTOKISHIWAUKEEWATER DRVEWVDAIUTCON HEREONINDEKALBILINOISTHEPROPERTYTHERGHTISALSOGRANTEDTOTHEKISHWAUKEE RECONSTRUCTSANITARYSEWERSANDTHERAPPURTENANCESTOSERVETHEPROPERTYDESORIBED RECLAMATIONDISTRCT（GRANTEE，APERMANENTEXCLUSVESEWEREASEMENTTHEEASEMENT） EASEMENTSRANTEDTOINSTALLCONSTRUCTREPARREPLACERENEWOPERATEMANTANAND THEPRMSESBUTADAREAMAYESEDFORARDENSHUANDSCAPNGPARKRS WATERRECLAAOISTRICTTOCUTRMOEMOVETREESBUSHESFENCESNDSNSASMAY CROSSINGTHEEASEMENTAREACOLLECTVELYTHEMPROVEMENTSANDOTHERPURPOSESTHATO RELATEDMPOVEMENTSANSTALLAONOPERTIONANDANTEANCEDFUNERUNUTES WITHINTHOSEAREASDESIGNATED ASSANITARYSEWEREASEMENTORSEONTHEPLATATTACHED HERETOANDNCORPORATED HERENBYREFERENCEANDASLEGALLYDESORIBED(THEPREMISES)THE KISHWAUKEE WATER RECLAMATION DISTRICT EAJEMENT PROMSIONS ILLANOIS, TRACT3: TOWNSHP,DEKALB COUNTY,ILLNOS THAT PARTOFTHESOUTHEASTQUARTEROF SECTION3,TOWNSHIP39NGRTHRANGEEAST GFTHETHIRO PRINCIPALMERIDIANDESCRIBEDASFOLLOWS: LASTDESORBEDCOURSEPARALLELMTHSADSOUTLNE2042.92FEETTOSAIDEASTLIN:THENCESOUTHERLYATANANQEOFSODEGREES43MINUTES03 WESTLNEZI2IFETTOSASOUTHEASTERLYRIGHTOFWAYLNETHENCENORHEASTERLYATANANGLEOF65DEQREES5ANUTES19SECONDSMEASURED COUNTERCLOCKIMSEFROMTHELASTDESORIBEDCOURSEALONGSAIDSOUTHEASTERLYRIGHTOFWAYLNE592BFEETTOTHEPOINTOFBEGINNNGALLINAFTOH WESTERLYRIHTOFWAYLINE87347FLETHENCEWESTERLATRGHTANGETUSADWESTERLYRGHTOFWAYUN54450FEETHENCENORTHERLYATRIGHT ANGLETOTHELASTDESCRBEDCOURSE,570.58FEET:THENCEWESTERLYATANANGLEOFB9DEOREES16MINUTES52SECONDSMEASUREDCLOCKWSEFROMTHE SOUTHERLYALONGSAIDWESTLINE47416FET:THENCEWESTERLYATANANGLEOF90DEGREES03MIUTES39SECONDSMEASUREDCOUNTERCLOCKWSEFROM WAYDFLUNOISROUTE23:THENCENORTHERLYATANANGLEOFSODEGREES43MINUTESO8SECONDSMEASUREDCLOOKWSEFROMSAIDSOUTHLNEALONGSAD EXCEPTINGTHATPARTOFTHESAIDWESTHALFDESCRIBEDASFOLLOWS:COMMENCINGATTHENORTHEASTCORNEROFSOUTHPOINTEGREENSPUDUNTTWO:THENCE SOUTHERLYALONGTHEEASTLINEOFSADSUBOMSIONSAIDEASTLINEBEINGTHEEASTLNEOFTHEWESTHALFOFSAIDNORTHEASTQUARTER,753O2FEETTOTHE TESFEETOFSASOUTHEASTQUARTERFORAPOINTOFBEGINNNGTHENCECONTNUINGEASTERLALONGSADSOUTHLINE258742FEETTOHEWESTERLYRCHTOF COMMENCNGATTHESOUTHWESTCORNEROFTHESOUTHEASTQUARTER:THENCEEASTERLYALONGTHESOUTHLINETHEREOF16.SFEETTOTHEEASTLNEOFTHEWEST SOUTHEASTERLYRIGHTOFWAYLINEOFTHECHICAGOANDNORTHBWESTERNTRANSPORTATIONCOMPANYRICHTOFWAYFORTHEPOINTOFBEGINNINGTHENCECONTINUING SECONOSMEASUREDCLOCKWSEFROMSAIDPARALLELLINE,ALONGSADEASTLINE1450.88FEETTOHEPOINTOFBEGINNNGALLINAFTONTOWNSHP,DEKALBCOUNTY SAID
+HERENRANTORISAWAREOFANDWAVESTSRICHTPROMDEDBYTHEUNFORMRELOCATON BERESTOREDASNEARLYASPOSBLETOTHEIRORGINALCONDITIONAFTERTHECOMPLTIONOF ANDKEEPHARMLESSTHEGRANTORTHESADPREMISESANDTHEREMANDEROFTHEGRANTORS ASSISTANCEAND REALPROPERTY AOUISITON POLOESACTOF1970（PL91-646)ANDGRANTOR FURTHERAGREES THATITISRECEIMNGFAIRANDREASONABLE COMPENSATION FOR THEEASEMENT UNTOITSDLFTHEFEESMPLETTLETOTHEPROPERTYSUBJECTONLYTOTHEEASEMENTDESORIBED INALLWORKPERFORMEDBYTHEGRANTEEONTHEPROPERTYTHEGRANTORSPEQIFCALLYRESERVES ADJACENTLANDSFROMANYLENSOFANYKINDFORDITHERWORKORMATRIALSUSEDOREMPLOYED ANYWORKAUTHORIZEDUNDERTHEEASEMENTSHALLBEPERFORMEDBYTHEGRANTEECAREFULYSO ASTOCAUSE ASLITTLEDAMACEASPOSSIBLETOTHE PREMISESANDTWILLCAUSETHEPREMISES TO NECESSARONSTRUCTIONPRFOREDYTHEANTEETHERANTEEWLSAVEPOTECTINDEM OFILINOIS EXCEPTINGTHEREFROMTHEFOLLOWNGDESORIBED PROPERTY: CITY PLANAND SEXEROSINGTHESPECALPOWERSAUTHORZED BYDIVSION 12OFARTICLE11OF THE ILUNDISMUNIOPAL CODE 14.9FEETEASTERLYOFTHEPOINTOFBEGNNNG:THENCEWESTERLY14.9FEETTOHEPOINTOFBEGINNNGINAFTONTOWNSHIP,DEKALBCOUNTY.ILLINCIS APONTONTHEEASTLNEOFTHEWEST165FEETOFSADSOUTHEASTQUARTERTHATIS145OB8FEETNORTHOFTHESOUTHLNETHEREOF:THENCESOUHERL THATPARTOFTHESOUTHEASTQUARTEROFSECTONJTOWNSHP39NORTHRANGE4EASTOFTHETHRDPRINCPALMERDIANDESCRBEDASFOLLOWS:BEGNNNGAT 1FURTHER CERTIFY THAT THE PLAT HEREON DRAN ISA CORRECT REPRESENTATIN OF SAID SURVEY AND SUBDIVSON WHICH WAS PREPARED IN COMPUANCE WITH THE LABS OF THE STATE ALONGSADEASTLINE145O.B8FEETTOSAIDSOUTHLNE:THENCEEASTERLYALONGSAIDSOUTHLNE15.6FEET:THENCENORTHERLY1450.9FEETTOAPOINTTHATS
+LOCATEDINZONE(AREAS DETERMINED TO BE OUTSDE THE0.2% ANNUALCHANCE FLOODPLAIN) FURTHERCERTFYTHATACCORDINGTOASCALEDNTERPRETATIONOFTHEFEDERALEMEROENCYMANAGEMENTAGENCYFLOODINSURANCERATEMAPFORDEKALBCOUNTYLINOISAND INCORPORATEDAREASHAVNGMAPNUMER17037C0244ETHANEFFECTIVEDATEOFSEPTEMBER212000ANDAMAPEVSEDDATEOFJANUARY2,2009THSSITEAPPEARSTOBC
+Sesle: Date Prepared: OrderedBy: Description: Survey No.: 1°=200' NOVEMBER10,2025 D460z JK343,1LC PLAT OF SUBDIVTSION Prepared 8y M3/DR TGV SHEET3OF4 TIMOTHY G.WOLFE JACOB&HEFNERASSOCIATES 112UYCENSEEXPRESNOVEMBER30.2026 LLINOIS PROFESSIONALLAND SURVEYOR NO.35003535 GVEN UNDER MY HAND AND SEAL THIS10th DAY OF NOVDMBER IN THE YEAR 2025. 2026000317 PREPARED BY/RETURN70: PBONE:(6365-60FAX(63657-461 LlN4035/27 JACOB&HEFNER ASSOCIATES
+=====PAGE 79=====
+ExhibitDtoOrd2025-050
+PARCEL PARCEL PARCELINDEX NUMBER: INDEX NUMBER: INDEX NUMBER: PARCEL INDEXNUMBER:11-03-400-015 PARCELINDEX NUMBER:11-03-200-056 11-03-200-064 11-03-200-057 11-03-400-011 OF FINALPLATOFSUBDIVISION
+CHICAGOWESTBUSINESS CENTER REGIONII
+PART OFTHE EASTHALF OF SECTION 3,TOWNSHIP 39NORTH,RANGE4EAST OFTHE THIRD PRINCIPALMERIDIAN,DEKALB COUNTY,ILLINOIS 2026000317
+TASHA SIMS RECORDER-DEKALBCOUNTY.IL RECORDED:113/22603:08PM
+REC FEE: 98.90 RHSPS FEE: 18.00 PAGES:5
+STATE OF ILLINOIS COUNTY OF DEKALB CERTIFICATE OF CITY ENGINEER STATE OF ILLINOIS COUNTY OF DEKALB SS CERTFICATE OF COUNTY CLERK Plat Cabuot11 Shd#112-C "KEEPINFILE"
+bond controct OR irrevocoble letter of credit to my approvol. Allrequred publicimprovements including streets,sidewalkssonitary sewer,storm sewers watermcins,and drainage structures have been built,as required,or have been provided for by IASHA ims taxes,nounpaid special taxes,no unpoid forfeited toxes and no redeemable tax herebycertifythtthere arendelinquentgenera taxesnunpid currentgenerl as County Clerk of DeKalb County,llinois,do
+Approvedthis22dayofDECEMBER.2025
+ByJOHNLASKOWSKI property described hereon. Given under my hand ond seal of the County Clerk at: further certify thathavereceivedolstatutory feesin connection with the ACAWORE 'lllinois,
+This13doyofn 2026
+(PLEASE SIGN&PRINT)
+By:laaO IASHK
+CERTIFICATE OF CITY COUNCI DeKalb County Clerk （PLEASE SIGN &cPRINT)
+STATE OF ILLINOIS
+COUNTY OF DEKALB This is to certify that the attoched plat wos opproved by ofDekalb,DekalbCounty,linoisdaS-D the yorond Cit counc of the City
+on thin&hdy orecebe202S
+Attest: COUNTY RECORDER'S CERTFICATE
+Cohen Barnes RuthA.Scott STATE OF ILLINOIS PLAT CABINET //
+(PLEASE SIGN&PRINT) Mayor (PLEASE SIGN&:PRINT Executive Assistant COUNTY OF DEKALB SUDE NO. 112-C
+This instrument number 2026000317
+was fled for the record in the Recorder's Office of Dekalb County.llinois
+lanuary 202
+TaohaSura
+STATE OF ILLINOIS SS CERTIFICATE OF CITY PLANNING_AND ZONING COMMISSION (PLEASE SIGNPRINT) DeKalb County Recorder TashaSims
+COUNTY OF DEKALB
+the City of DeKalb, Dekalb County, linois This is to certily that the ottoched plat wos opproved by the Planning and Zoning Commission of
+cn thiss± dayofDecembe.202.25
+axMaxwell
+Choirman of the Plan Commission (PLEASE SIGN & PRINT)
+STATE OF ILLINOIS COUNTY OF DEKALB) District,DeKob County Illinos, SS This is to certify that the ottoched plat was opprove CERTIFICATE OF SANITARY DISTRICT Water Reclamation This plot hos beer to roodway access pots,os amended. LD.O.T.CERTINCATE Department's “Pollicy on required by the Deparm ved the inois Department of meets the requirements contoined in the Access Driveways to State Highwayswil，be ofAnAolloFevindthe-lew inreiatiorle SILCS205/2 Transportation withrespect
+By. Attest: 2026 Region Two Engineer Trisha Thampson Date
+DennisGlios _MARKENToN.
+President (PLEASE SIGN &PRINT) (PLEASE SIGN & PRINT)
+PREPARED BY/RETURN TO:
+Scale: Date Prepared: Ordered By: Description: Survey Ne.: 1°-200 PLAT OF SUBDIVISION NOVEMBER 10,2025 D460z JIK343,1LC Feld ork 1/E 2024000317 SHEET4OF4 JACOB&HEFNER ASSOCIATES
+=====PAGE 80=====
+ExhibitD toOrd2025-050
+1333ButterfieldRoad,Suite300
+JACOB ＆ HEFNER Downers Grove,IL 60515
+ASSOCIATES P630-652-4600
+F630-652-4601
+"KEEPIN FILE”
+Pateabinef11
+#112-D
+December17,2025 2b26000318
+To whom it may concern:
+I, Timothy G.Wolfe,do hereby autkorizeJake Ladzinski,with Jacob&
+Hefner Associates,to record the Chicagovest Business Center -Region Ill plat of
+subdivision. 1333 BuHerfie1 Rd.,Suic300
+Dhunes Growe, IL (0515
+Sircerel
+035-003535 Jacob&/HefnerAssociates,Inc.
+PROFESSIONAL
+LANDSURVEYCR
+STATEOF
+ILLINOIS
+Timothy G. Wolfe, P.L.S.
+GR
+CIVILENGINEERING·LAND SURVEYING·ENVIRONMENTALSERVICES
+20260003181/6
+=====PAGE 81=====
+ExhibitD toOrd2025-050
+PARCEL PARCEL PARCEL. PARCEL PARCEL PARCEL PARCEL INDEX INDEX INDEX NUMBER: INDEX NUMBER: NUMBER: NUMBER: INDEXNUMBER:11-02-300- INDEXNUMBER:1102-40G-002 INDEXNUMBER:11-02-100-006 11-02- 11-02-300 11-02-400 11-02-300 300 -015 001 BLO 006 002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PARTOFSECTION2.TOWNSHIP39NORTH.RANGE4EASTOFTHETHIRD PRINGIPALMERIDIAN.DEKALB COUNTY.ILLINOIS
+WE.ST-SU Hitst osi or H
+TE NR7
+DF.
+LOT-
+N895705E 2606.19 Sealel 250
+B4950F SASNSS
+Wnw ar S
+PARCEL3
+,D.FARC3 FOF_
+PARCEL1
+POBPAGL1
+F
+RD.CPAROELTND PARCEL3 2011 OF. STONE PW SSC
+PARCEL1 PARCEL_6
+E
+ROU
+PARCEL7
+P.OBPANOL7
+PARCE 3/o-P ANO 0.2 5/
+O.Z.005
+5355W 1560.44"
+/ PARCEL5
+PARCEL 4
+175.00 N895J'55W
+POE 25.00 559 33557_786.40 RESLINGERROADL3SU2OLD
+TOAATG SK: 1/4 PPE_PCF2
+FREPARED BYREIURNTO
+JACOB&HEFNER ASSOCIATES Ontend y: Deeriptiat: Surveg Ne. JJK343.LLC PLAT OF SUBDIVISION D460z
+2026000318 12-D SHEETOF5 Snxlte Dise Prepud 250 NOVZMRRR10.2086 Pd WarA
+=====PAGE 82=====
+ExhibitD toOrd2025-050
+PARCF PARCEI PARCEI PARCEI PARCEI PARCEI PARCEI_ INDEX1 INDEX MOEX INDEX NUMBER: INDEXNUMBER: NUMBER: NUMBER: WMBER: INDEXNLMBER:11-02~400-002 NOEXNUMBER:11-02-100-Q06 11-02-300-0 11-02-300-015 13-02-300-019 11-02-300-002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PART OFSECTON2TOWNSHIP S NORTHRANGE 4EASTOFTHE THRD PRINGIPALMERIDIAN.DEKALR COUNTY.ILLINOIS
+LOTAREA SUMMARY
+SQUAREFEET ACRES
+LOT1 6,191,073 142127
+50.0U 5003230h H8957'05”E 2606.19 LOT2 LOT3 1,305.471 389,984 29.969 8.953 ScaleI" 250
+3,0C.Z5.00 HON-EOLLS POOTPUBUC URUTY EASEMEN HG(ESY.OEANTE) LOT4 LOT5 PUBLICROW CREGO ROAD 6,303.262 459,977 85,768 144.703 10.560 1,969 E57 2DE er (E 8L) RMSRNE RASS DE.SARNGS
+PUBLICROW KELINGERROAD 172.83 3.968
+TOTAL .906 .249
+S895705*w 75.00'
+DRTESEAS 50FOOTWGEWR DSTRSLTIORUEASDMNT HEREBY ORANTED 15GFOOTWDEOMED 5805705w1070.06" ASOFUUTMDEVCTO PROPEATESEASEMDNT HERESY_CRANTED 160.01 5005251 180.01' N00'32'51'E HERE ENTO FOOT Y GRNITED- Lor s895705w2555.57 GT4 S00'2330 180.01
+ROUTE
+LOT
+206
+LOT1
+MOS.SZ.OOS
+144k248W70.48 3,1G.Z2.OON
+S55W140 EASZMEA CRANTEL
+175.00' HEREBY GRANTED SEWER EASEMENT 01000 UTUTYEASDMDNT REBY ORANTED NON-DDUUSIVE 20FUOTPUSLC HERERYCRANTED URUTYLASEVENT RDHTDFBAY SEWERLASEMENT HEREBYTRANTED 30 FOOT SANITARP NON-EXCLUSIVE 20FOOTPUBUC HERDBY GRANTED
+N895355711.46 KESLINGER ROAD N805556L 256228 53582670.4
+PRSPAA BRERTO:
+JACOB&HEFNER ASSOCIATiS Onired By Sirny So. D460x 340.LLC
+2026000318 SHEET.2OF5 Seile: Tite Prpared Derorlptin: 250 PIATOSUONON TALML
+=====PAGE 83=====
+ExhibitD toOrd2025-050
+PARCEL PARCEL PARCEL PARCEL INDEX NUMBER: INDEX NUMBER: INDEX NUMBER: PARCELINDEX NUMEER:11-0Z-100-006 PARCELINDEXNUMBER:11-02-300-006 PARCELINDEX NUMBER:11-02-400-002 INDEX NUMBER:11-02-300-002 11-02-300-019 11-02-400-001 11-02-300-015 CHICAGOWESTBUSINESS OF FINAE PLAT OFSUBDIVISION CENTER REGIONII
+PARTOFSECTIOM2TOWNSHIP39NORTH.RANGE4EASTOFTHETHIRD PRINCIPALMERIDIAN,DEKALBCOUNTY.ILLINOIS
+SURVEYOR'SCERTFICATE
+STATE OF LNO5
+CERTFCATE-OF QWNEHA5_TOPARCEISL2.4.5.6AND7 COUNTYOF DUPACE
+STAREOLLnOIS) SS PARCEL1: DEDICATED RGHTS-OFWAY THE FEREONDESCHEED IANDE LNOGWOUE_LNOSPIOESSDLLAM SEB NO-E5) TO DEBEYATTTHEFOST O QWNERS TEFANE SUIVEED SHOIV WVEUTSE
+thernlor lheae and rs thereltorhnd daes hereby opiribifledge ono adpt thetome onoet tfe sye ond fte thieren incicatec: Thieyh34snely cy ower Preg1,2nd7ftheproperly dcrehreonos coused the ome to be murigyed,mubdisod. platled.ond ooore as ndlooted RANGEEASTDFTHETHRO PRINOIPALMERCYANDESRSEDASROLLOWG THATPARTOETHESOHSROOS(9OFSPEET] ORTHENORTHIESTFRACTONALUARTERWND TIENDRTH1/ZOFPESOUTOEST1/4OFSECTGN2FOWNSHP9AGRT NGRTHMEST/THENCEOUDODEPIESJSEOONSESTOMEEASMSADMOESSOETOTHESOUTIASTCORNERG NDHTHET/4THENSUHDODECRESMNTESECONDSWEST,ALONTHEEASTNEOFHESOUEST1/OFSADSECIOHS97.28FEETTDTHENOPTHEAST COENCNGA7TNESGUESTCORNERONENOHWSTOFSASECTONTHENCE5OUTHRSDEGREESSMNTES45SECONDSEASTQQFETTOTHE4STENRG OFWAYLIYCIFTEFRALADRGUTE24FORAPOINTOFBEGNNW次TENCENORTHOUOFCRITSS4MINUTESSSSECONOSEASTALONGSAEASTERLMHTOFWATXINEBSG TEET:TNCESGUTHBDEGRES5MNTESAECONDSASTPARALLLWHTHESOUTHNEOFTHEMORTHWESEAOFSADSECTON26O5FEETTGEEASTNFOFE
+2025 OPICIALSEAL EASTERLYRGOFMYLEOFETTOTHEPOOFBEGNRANATONTOWNSHRDEALBCOUNTYANOS 30ACRESSANOR/26O3BFICTOTHASERLTOFAYNEOFOERALRRUTE24HENCENORD0EGESNU7TSD5SECONOSEAST,AONGSA CORNEROETHESOUTH20ACRESOFTHENORT/2OFTSSOUHWEST1/ATHENEENOPIDEEES47MNUESS9SECONDSWESALNGTENORTRLNEOFSIDSOUPI
+SCHOO OSTRCT STAEVENT PARCEL_2
+DHafes（ 5405 DeKdbno 6015 DeKolb Sehooi Diaie] 428 Pnun to5tion .005ofePltAct765 L0S 205,  Documenoll LNL SA/D SUUTHBEST SADSECTION THEPGNTOFBED NGRTHLINEDTHE POINTS6CLOFEETF ALSOENCETNPATOFT HESDUTHTDOAORESOFTHESG NER OUTE ASMEAS AIGROU RIOHT ANGL 2.TO STANCEOFB2OFEETTOAPOINTWPONTeOQFEETRHTA5MEASIREDATNHTANGESTRONTHECENTE BRDEORES34MNUTESNESTFORDISTANCEOF6O.OFEETTDTHEWESTLNEOFSAILSECTONINDTHEPONTDFBEGNNING COUTHEDFSECOVAORESADMOREPARTLAARDESCREOASFOLDNSCORENONETHE HENCE CONTINUNGNORTHGODEGREES4BMINUTESEASTFORADISTANGEDFB2L2FEEFTDAPDIN7ONME 4DESASECION2HENESOUBDEGREES22MNUTESEASTFURADSTANCEOFBO7EETTOAPONTMCN UPORMANGEEAGETNPALMMAN_(XEPESOUBFEEEREOF, ARMGASSONEDTOTECENTERUINEOFLLINOSROUTE2S)ADSTANGEOFB3JOFETIOAPONTTHA REESAEMNUIESEAST LONGTHEWESTLNEDF SA SECTONZCHE SARINGFORHESADNESTLNED
+RCEL
+5[OSEET) OFHE NOPTHIE5TRACONALQUAPTEROFECIDN2YOWNHP J9NORTRANGE4EASTOF(RETHROPHNCIPAL MERAR
+abn DwneAderess) Nolerry Krusinl VOR EASTDRLY ADSOESAIDAOETHWESTQUAPTERTHENENORTH SDEOREESANUIESESECONSWESTALONGTHENORTHLINEUFTHESOUIHSSROOSDFSAD THBSDEGRFFSSTMINUTES6SECONDSEASTPARALLELWTHTHESOUTHLNEDFSAQNORTHIESTQUARTER26OS68FEETTOTHESOLTHEASTCORNEROFSND ARODE4:TNENCENORTHGDEQRES34ANUTESS9SECONDSEASTALONGTHESAIOEASTERRIQHTOFAYLINE88BOFEETFORAPOINTOFBEINNMQ UARTERHO7.OTFEETOTHEEASTERLYRHTOFAYLINEDFSAOFEDERALASROUTE24:THENCESOUTIOCDEGRELSJ7MNUTES3SECGNDSRESTALONGSAD RIITOFWAYLINESZO45EETOAPONT:THENCESOUHGDEORES34.MNUTE55SEOONDSWESTLONGSAEASTERLRNNTOEWAYUNE924FEETTUTE IAPTER:THENCENOIHO0DEORLLS4JMINUTES32SECONDSEASLALONGHEEASTLINEDFSADNORHWESTDUARTER7187OFEET70THENORTHEASTCORINE斤 ESCONERDESAHESERNNESOASNEONEESSMAUES46SECONOSEASETTELASTELYPWAINE
+2107SDve Dok Brook, I60523 k343,LCo inol r Hlifymgony ARCEL TOWNSHISNDRTHRANGEEASTQF THETHROPRNOPALMERDNINDEKALECOUNTLNOS. TESOLTH BSOFEET (MFASUREOALONGTHEWESTLNE) EXGEPT THE WESTITOOH4TEET YNEASURED 4LONG THESOUTH LINE) O FIESOUTHWESTQLARTEROFSECTON交
+STAELL CEKTIFICATE QF NO EXOEPTINGTHEREFROUTHEFIXLONGRARTOFTHESOUTHWEST QUARTEROFSETONTOIP3NORIARAAEEASTSFTHETHRDPRINCIRALMERDAN BOUNOEDAN DESCRIBEDASFDOLLOWECOMENCINGATHESOUHESCORNEROFRESOUHESIDUARESAUSECONNNCESOUHEFDECNESSMNUIESCESECONDSEAST
+COUNTY IDF SS H75OOFCTTHENCSOUTHOODGRESNUIES4SECONOSWESTADTANEOFOOREETHEPONOFBENNING AIDSOUDESTQUARTERDISTAVGEQF
+PARCEL5
+hatfby llly he.Ktusln theManoger J DERALB WND S7ATE DF LLINOIS PESOU ACAOESOUEAST  O SON,OWWS39NOAEEAST OEN PAL MAENWONTOWSP, VTE DOTO
+petTorth. sgdd GPS verde AiBjun before yfo he ueond purposesthe dte Ihe Toreging Dener Certlicle In  own ond voiuntory oct ond person mdocnowllged thatfe PARCEL7 PARCEL_6 THATPARTHESOUESFQUARTEOFSCION2TOWNSPWORHRANGEEASTOFTIETHHDPNRALMEROANESRBCDASFOLLOWS THE NORIH ALEOF THESOIHEAST 1/4 OF SECTON2)ROWSEPJ9 NGRTKRANE EAST OETNE THRD PNAOPAL MEMOAN W AFTOV TOWNSHP, NEKALB IOUNTKLIWGS.
+iver COMNENCINGATHE SOUTHEASTCOHNEROFSAD 9OUTHAESTQUARTER SECTION THENGE NOPTHODEGHEES32ANUTESBTSCPONDSEAST(BASISOEREAINGS-LLINOISSTATE） PLANECOORDNATES-EASTONENAD83)ALOHCTHEEASTLNEOFSASOHESTOARTEECTOW63SEETTOTEADRTHEASCONEROFNESOEFTOOACRESF SADSOUTHNFSTQIMRTERSECONANOTEPOINOFDEGWNNGNENCNOGDEREESNUTESSSECONOSWESTALONGENGLINEFESPUOOAGHES
+2025. OFSAOUTHWESTQUARTERSECON26GDOFEETTOTEEASTERNRGHTOFWNEDFLNOSRGITE2PERDOCENT973-34O7HENCENOPTHDODEGPEES28 QUARTENSECTIONHENCESOUTHSDEGREESS8MNUTES25SECMDSEASTALINGDNENORIINEOFIHCSOUTH2OACRESOFTHENRHALFSASOUSMESTQOARTER MNFESSECONDSEASFALONGSMUEA5IERNGHTGFWYNE1278FETTOPGNTONTHENORTHNEDFTHESOUTH20CRFSOETHEMOPTHHAFGFMOSDUTHWEST
+VOIFOWZON LESSALLINDEKALBCOUNTY LLNDS SECONDS WESTEQNGTIEEASTLINFOFSAD SOUTIYREST QUANTEHSECTIOWTET9FEETTOTHE POINT OF BEGIWINGCONTAININEJT,7TSSOLARE FEE DRIBEACRESMOHEOR SECTOR2SO4.OSFEETTOHENORTHEASTCONNEIOTHESOUITHZO ACREEOTHEWORNHALFOSAESTUWESTQUARTERSECIDNTHENCESOUTHQODEREEEJ.NUTES5T
+IFURTHER CERTIEFY THAT THE RIAT HEREON DEANM IE A CORRECT AEPRESENTATIDNOF SAII SUINVEY AND SUEDIMSION HHICH WMS RREPAHED IN CDMFLIANCE WITH THE LAWS QF THE STATEOMILINOCS.
+EXEROSNGTHE SVERAL POWEISMTHORZED BT TIMSION 2 OF ARNEL T F THE LUINISMUNGPAL DRE FURTHER CERIPY AMEPROPERTY DESRED AMHOWN ONHE PLATHEPEON DRAN SWE DORORATE LMTSDEE IT DEOELALBLMOS HOH BAS ADOMEDRTY PLANAND
+DLNEDNTEDST220OGNMAPSTBATEORY0OTNSTEPST0ELOCAQNOXAREASDTNQOETEEXAHA LUWDEDERTTHATOORONCTESCAGINTESRBETATONOFTEFEDORALDROENCYMAAGEMENTADDCY FLDOOKSURANG RATE MAPS 2OE DEKALB-COUNTE LENSNGWGORROSTED AREASHAVNCMAEER17D37CO244ETHATTECTVEDAEOFSEFEMDI21200,ANDMAFREVZDDATEDFANUARY2200ANOALSOHAVNCAPMBER:17037CO.MTN
+CHANCS FUOODPLAINLI
+E3 HGEBAOR0_AYS3SNMY AONN
+D
+PREPARED BYJRETURNTO JACOB&HEFNER ASSOCIATES OOE JACOE&HETNTASSOCATTS MY LIOENSE EKPIMES HDYEMBER S0L 20T LINOEPROFSSOMALLAIDSUREYORIQ-UNS Drered By: Surey Na Deseriptien: 40343.12 D460x PUAT OF SUEDNISION
+2026000318 SHEET3OF5 Bonler Dide Prepured 0 NOVE0208 F
+=====PAGE 84=====
+ExhibitD toOrd2025-050
+PARCEL PARCEL PARCEL PARCEL PARCEL PARCEL XGONI INDEX NUMBER: NDEX NUMBER: INDEENUMBER: INDEX NUMBER: NUMDER: PAROELINDEXNUMBER51-02-400002 INDEXNUMBER:11-02-100-006 11-02-300- 900-00-20-1 11-02-300-019 11-02-400-D01 11-02-300-006 -002 CHICAGOWESTBUSINESS OF FINALPLATOFSUBDIVISION CENTER REGIONIII
+PARTOFSECTION2.TOWNSNIP39 NORTH,RANGEEASTOFTHETHIRD PRINCIPALMERIDIAN,DEKALB COUNTY.ILLINGS
+CERDPCAIEOEQWNER AS.IQPARCEL3(PIN.11-0210-000)
+STATEOFIL SS
+COUNTYOFCOOK
+ThislrtythtogTiLnTru ComnySuce Truse Ct BorNasTrutenr Tust.rent dMn9200
+TtNm2707,fhefP3(PN11-02-1000） cheprlydenubsuydel
+aupu1oppqapu padndrsandpht
+lnydiogtet.
+h1StdyoDeneme/ 2025
+SCHOOL DISTRICT STAEMDNT
+Pursiont toSection.005ofhePialAct,7E51lCS205,thiDocumentnallmintve s
+905.4lhSlree Deklbcho Ditrlc
+DeKobno50115
+olNTrust  popjp as TnustNumbe2707.o
+Nomg OSpZyk
+OfCicer
+Owner-address: CcogoieLndTCnyuolllEkTo
+Fioo 35 W.Weckinr Drivst
+Dloo60601
+CERDFICATE DF NOHIARY
+STATEOFL
+COUNTVOCOOK
+MauraMani a Notory Poolicndford County
+ni State oforesaid, do Elizobeth erebyclyatGngryKasgryK
+Tnstoficer uhorgintinebdChg fOicogoTeLoidTrustCnys oulygtnrizd
+TAgmntdtedMorh92009dTNome2707n TaleLndsCScTrTnd
+pircnly nnme  ee someeraoomeet h lgCeifehcpypdbdnd
+volulory acsnnthe free ondoluntory oct of dani /r lees ond inwledgedthoteignednd detircthesoig hstrent he d
+urpos herin et foth
+Giri unde my hondondnoteria seal
+18nDe
+12.25.27
+(Natmry Pualic) （My Commiion Expres)
+PREPARED BYRETi nQ: Ordered-By Surrey o: D460x JK3431
+JACOB&HEFNER ASSOCIATES 2026000318 13-1 SHEET4OF5 Soale: Date Prepared: Deseripllon: °250 NOV0. PIATOF SUBDIYISION oYort
+=====PAGE 85=====
+ExhibitD toOrd2025-050
+PARCEL PARCEL PARCEL PARCEL PARCEL INDEX INDEX. INDEX INDEX NUMBER: NUMBER: NUMEER: NUMBER: PARCELINDEX NUMBER:1102-100-006 PARCELINDEXNUMBER:11-02-300-005 11-02-300-015 11-02-300-019 11-02-400-001 11-02-300-002 CHICAGOWESTBUSINESS CF FINALPLATOFSUBDIVISION CENTER REGIONIII 2026000318 TASHASIMS RICORIER-DEKALCOUNT
+PARI OFSECTION 2.TOWNSHIF S9NORTH.RANGEEASTOFTHETHIRD PRINCIPALMERIDIAN.DEKALB COUNTYILLINOIS RECFEE RISPSFE: H0 PAGES6
+"KEEPINFILE"
+11r
+CERIFEICATE_OF-CDT-ENGRNEER CERDFCATE_DE_CITY FLANNNANDZONNG COMMISINN CERTIFICATE_OF COUNTY CFRK l#11a-D
+STATE OFILLINOS COUNTY .OF DEKALB STATE DF ILLNOYS COUWY DE DERALG 55 SIATEOF LLINGS COONTY:OFDOKALB 5
+dipj Aqedpubccwaleugelsdlkserysstorj nneterf 让 he C DaKDk(ole Coiny ilinos Thls j:1o isrtify. ihgt Ihe_ntachnd glint wns apprnv ayaRecenber S vn hy 1hse Pio nd:7M MSKM (as，npid sec gattcupci foleeTeesndn edeemal x haceby oeiy t there are e denquengenr Lxne unci current guneroi CamSoCointyCler Dek Coutyinodo
+d202 Mwla seetgoinstanyof t proprty xonibed hereon
+maxmaxuell proprty encrbed. breon irthe ertlly thalhnve receiver oistaluitoryTees iioonnectlon aith the
+Cho ofh Plon Comisio Gin undor ny hond onit snai af the Tounty Om a DycAmoREini
+Jo.HNLokeSK (PLEASE SIGNAPRNT) Ths3dy LAmMtY 0
+City Engiet (PIEAEE SIGN VPRNF)
+FRTFICATF_CWICTY_COXUNGL CERTIFCATE OF SANTARY DSTKYCT Deitob Courity Clerk (PLEASE SIEN & PRINT)
+STATEDINOS SIATE OF ILINOIS 55
+COUNTY OF DEKALB COUNTY:OFDEKALB)
+w d    d inM ay Distriet.DaK icly htlhe
+DOUNTYREOOROERSCERIICATE
+STATE OFHUNOIS PRLAT CABINET
+CohenBarnes RuthA.Scotl EOOTNI-TON TOUN CF OEIALB. SUIENO 113-D
+Mayor (REASE SICN PHINT) (RLEASE SGNPRIMI) Ekecutivm_ Assistortt N NOSS Thisy ririent number 2021000318
+rd in theRecorderorfice o Defot Coinityinon
+702
+aslrerus
+BIRUC ITKITT EASDINt PRONSONS TashkSims (PIEASE SION Ar. PRINT) Dal County ecodee
+Laih LD.O.T_CERTIFICATE negoineo by the Deporrment d musosedApin thlms e regierns gonloindn the Detoicy oeite toAc toState y tp765LCS.205/2 ofTnporttiowitect LMITED DORFAY LON HDCLU ANORESGOERANTESTHEPOUARHTPRMLANAUTOYTONSTAL OONSTRUCTONSCECOPEREACEREALREAERMERR SOOHNEAONASMYEMQURETOFUNVTANDSMLARSOEE ANYAALNEGESSARYMANHESPPESOMECIONSCAOHBASNSAEWNOUTLMTATON AND LAILC IUTY TASOMENT ONHSPATFSBMSONICHEASDWNTSGRANNG ANSSISNONUPONAOSOVERNDDOEEASSHWNYDHHED LINES QUFANANDMAINTINAOUSULITYNOSEAIANSMISSONHECENGANDDISRIBUONSYETEIS NODNGUTNTMTEDTOCALNESTASNCRSCOPUTRDEWCESSTORSEWOAN ERZDNCOMCASTCOROMNEEOCOMANYANDTDTRSCCESSONS SEPMAOLEHCNEIGUNT ANTOTNSEUTYANDOTHERNESOPERANGDDEFUTE VE UASHO  REBY RBEPMED FDRND QRANED G TNE CTYDE ERALR(PLB BRREAMAONDERCTRNEEAPERMANNTSUESEWEASEMET3E DESREDRODEKANOSTESROPERTYERDHTORDOHE KSHUKEEWATEREAONDSTRCTTOUTTRORREMOERESSHESMCSANG ENIWOSEREASETEDAYSAMNTSN PLATATTATONDNCOORATED HERONBT IRNCEANDASLEGALDESED FHEMHEESESORTDTOSTALCONTRUTREPARLAOCENEEORRA MANTAMANDECONTRUCTSANTARSERSAOHERAPPURTENCSTOSRETEPROPERY TEEOTOM LOT5(A0RAONEMANTOEE NSHAREE RATER RECLAMATOL DSTIT LAShDIT PSONSCHS
+Teisha Thompoon Dule CVIDOMTMOOEANYSUEDERLANTSHATNEERE SUCHEASOMENTAEASNGEMANNTBULNCSENSORTRSSHALLBEPLCED ONIH ATTACHED AREAANDSUOHARFURTENANCESANADDONGERETOASEGRANTESMATDED DPDATIONFACO3STOSUDHNTALATONONUFONADROSSOVERINDEROHOG TOAAEAOWGMERTSASOANTTOTORNTTS0 ANGREALESTATESHOWNONTHSADFSUOOIMSIONFORTENEDESSAFYPLRSOVSANEOUONT NESSASDULONVNENTTEAADNTHFAOCESSAORSE DRIVEATSFAVED AREASCURGIN NOTHDI OR LATERINTERFEREITH THEAFORESAIO USES OR RIOHTS HIDEI THEGRNTOAGREESI4TNG RMMENTBLDINGS TRES ORTENGESSHALLAZDAHIN TERWSUTSADAREAYEDDRAROENSSHRUSLANDSDIPNGAARKNOAREAE CROSSNGE EASOMNTAREA(COLECTVLYTHEMPROVEENTSANOOERUPOESIHATDO RELATEDIPROVEENTSNOINSTALLAONDPDRATIONANMANTENANCEFDDRHOUNDUUTES CURS CUTSTRAFTCCONTRDLMPROVEHENSONAGAND
+EASOMENATARUISAEMBUSTORARNSSHRUSANSAINCDVEWS CRRNANDOTHERRURFOSESHATDONDTTHEN ORLATERINTERFEREHEAFOREAIDUSES ARGNISIEREANASEMENTSUSUORNDPAOIND AUESDERETALLATON ANTRAUEDASMDTSRES ASOCASEASLUTLEDAMMEASPOSSBLE TOE PRDMSSANDJEWLCAUSETEPREMSCST
+PREPARET SY/RETURVIO ASSOCIATES JACOB&HEFNER REASOMABLE AGHT DF ACCDSX DESGNOHECTYOFEKABSOASDTOMTERREIBEMPAUESGN UOEANOOINTTESSHLBESUBEUTOTHPRORAPPROAASTDLOCATONANG GOMPLETONOFANYNOKRANTEEESALREASCNASLYRESTOREANYMPROVEMENTEORLAND DSUIDANYRANCWORRUOOMIONDISTINGPRORTUCHRERANTES RHTOFACCESOVERE BAANCE OFTNEPOPERTYNORON OERD AENTTSS HEREGRANTOR ISAWARE OFNDUVESITSRICHTPIOVDEDBYTHEUNFORMRELDCATION ASSSTACE ANREALPDERTYADQUSTD POLDESACTDF9TD（PL9I-6 ORANTO ANKSZPHAESSEGNTORHESAMESANDHERLANROFTHEDRANTORS INALLWUREPERFORMEYSHEURNTEEDNTHEPROERDETHEGRANTORSPECRCALLRESERVES ADUCEHLANDSFRONANYLENSDFANYNFORDTHEWORKORMATERLSUSEOREMPLOED Onnre By Dengtlos Sureey.So D602 JK342LLC PLATOF SURDUVISION
+1026000318 SHEET5OF5 Seale: Date Prparnd NOVRM10205
+=====PAGE 86=====
+2026000073
+TASHA SIMS
+RECORDER-DEKALBCOUNTY,IL
+REC0RDED:1/6/202610:29AM
+REC FEE: 75.00
+STATE OF ILLINOIS ) PAGES: 80
+COUNTY OF DEKALB) SS
+CITY OF DEKALB ）
+POOR ORIGINAL OR CONTAINS COLORED INK
+RECORDERNOTRESPONSIBLE
+CERTIFICATION FOR REPRODUCTION
+I, Ruth A. Scott, do hereby certify that I am the duly qualified and appointed Executive
+Assistantof the Cityof DeKalb,DeKalb County, Illinois, as authorized by Local Ordinance
+No. 2019-059. In such capacity, I am the custodian and safe keeper of the official records
+and files of the Mayor and City Council of said City.
+I further certify that the document attached hereto is a true, correct, and complete copy of:
+ORDINANCE2025-050
+AUTHORIZINGANANNEXATIONANDDEVELOPMENTAGREEMENT
+WITH JJK 343, LLC (PROJECT VECTOR).
+PASSED BY THE CITY COUNCIL of the City of DeKalb, llinois, on the 8th day of
+December2025.
+WITNEsS my hand and the official seal of said City this 6th day of January 2026.
+D RUTH A.SCOTT,ExecutiveAssistant
+Prepared by and Return to:
+City of DeKalb
+OFILL City Manager's Office
+Attention:Ruth A.Scott
+164 E. Lincoln Highway
+DeKalb,Hlinois60115

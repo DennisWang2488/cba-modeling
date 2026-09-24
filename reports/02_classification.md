@@ -1,0 +1,12 @@
+# Clause classification methodology (subagent report)
+- Anchor: Nickerson et al. 2013 + Kundisch et al. 2022 (BISE) update: need meta-characteristic, ending conditions, evaluation.
+- Meta-characteristic proposed: "how a contractual term changes a city's decision problem (choice set, constraints, information, state dynamics)".
+- IG 2.0 (Frantz & Siddiki 2021, Public Admin; arXiv 2008.08937) A-D-I-B-Cac-Cex-O mapping to codebook fields; nested or-else; constitutive statements. No verified peer-reviewed LLM+IG2.0 paper -> contribution.
+- Ostrom rule types as secondary attribute.
+- Legal NLP: CUAD, LEDGAR, ContractNLI, MAUD (closest analogue: deal-points study), LegalBench; ContractEval 2025 (laziness); Codebook LLMs (Political Analysis 2026); Tornberg 2024 best practices.
+- Contract theory: Scott & Triantis 2006 front-end precision vs back-end verification -> deontic strength & verification as first-class.
+- Prior CBA coding: Gross/LeRoy 2005; Been 2010; Wolf-Powers 2010; Marantz 2015 JAPA (promise vs delivered); Sabin Center CBA database; Nolette 2026 blog on Lancaster; FAS Burns & Badea Aug 2026 (8 agreements, comparison report planned); WRI Saha et al Sept 2026; PA DEP 2026 ordinance guide.
+- Pipeline: corpus control -> section-aware chunking -> two-stage (segmentation, slot filling w/ evidence spans) -> few-shot frozen model (not fine-tune) -> unknown!=0 tagged union -> double annotation Krippendorff alpha>=0.8 on >=100 statements, per-field P/R/F1, hallucination rate, prompt-stability.
+- Level-1 roles R1..R9 (add definitions_scope; move alternative paths to R7 contingent_adaptation).
+- Mapping table taxonomy->model objects with control locus; realistic city DVs: R2 levels, R3 allocation, R5 audit intensity, R6 security/penalty, R7 menu design.
+- Codebook critique: missing stmt_id/parent link, ig_type, rule_type, control_locus, quantity status union, cap, frequency; pilot function labels drift (17 ad hoc vs 8); split security vs remedy.

@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "original": 2197,
+    "cleaned": 2197,
+    "csv": 2197,
+    "f9_embeddings": 2197,
+    "f9_embedding_dims": 384,
+    "stated_cleaned": 420,
+    "parsed_stated_cleaned": 381,
+    "stated_missing_unit": 0,
+    "stated_missing_denominator": 0,
+    "absent_with_value": 0,
+    "codebook_diff_paths": [
+      "fields.q_value_num",
+      "fields.quantity.denominator",
+      "fields.quantity.unit",
+      "fields.time.frequency",
+      "role_definitions.R6_security_remedy",
+      "role_definitions.R8_governance",
+      "version"
+    ],
+    "role_fit_flag_ids": [
+      "cedar_google-021",
+      "cedar_google-106",
+      "cedar_google-120",
+      "cedar_google-206",
+      "desoto-202",
+      "desoto-260",
+      "lancaster-083",
+      "stlouis_ord-010"
+    ]
+  },
+  "issues": {
+    "deleted_ids": [],
+    "added_ids": [],
+    "statement_text_changed_ids": [],
+    "csv_duplicate_ids": [],
+    "csv_missing_ids": [],
+    "csv_extra_ids": [],
+    "csv_statement_mismatch_ids": [],
+    "f9_missing_final_ids": [],
+    "f9_extra_final_ids": [],
+    "f9_duplicate_ids": [],
+    "f9_assignments_order_or_role_mismatch_ids": [],
+    "f9_assignments_length_mismatch": [],
+    "f9_text_or_role_changed_ids": [],
+    "q_value_num_mismatch_ids": [],
+    "q_status_mismatch_ids": [],
+    "proposal_mismatches": [],
+    "unexpected_codebook_diff_paths": []
+  }
+}

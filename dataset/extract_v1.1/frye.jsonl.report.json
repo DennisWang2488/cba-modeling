@@ -1,0 +1,45 @@
+{
+  "project_id": "frye",
+  "rows": 43,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.565,
+  "uncovered_obligation_sentences": 0,
+  "uncovered_examples": [],
+  "roles": {
+    "R8_governance": 14,
+    "R1_physical_mitigation": 4,
+    "R7_contingent_adaptation": 11,
+    "R5_information_verification": 3,
+    "R6_security_remedy": 10,
+    "R9_definitions_scope": 1
+  },
+  "deontic": {
+    "shall": 27,
+    "shall_not": 8,
+    "may": 5,
+    "reasonable_efforts": 1,
+    "none": 2
+  },
+  "obligor_type": {
+    "both": 13,
+    "developer": 11,
+    "city": 14,
+    "none": 5
+  },
+  "verification": {
+    "none_stated": 35,
+    "city_inspection": 4,
+    "self_report": 4
+  },
+  "quantity_status": {
+    "absent": 38,
+    "stated": 5
+  },
+  "ledger": {
+    "sections_listed": 30,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

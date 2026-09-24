@@ -1,0 +1,1800 @@
+
+=====PAGE 1=====
+1
+ 
+ 
+Town of Groton, Connecticut  Page 1 Printed on 03/26/2021 
+ 
+  Town of Groton, Connecticut 
+ 
+ Town Council Committee of the Whole 
+ 
+ Special Meeting Agenda 
+ 
+ 
+45 Fort Hill Road 
+Groton, CT 06340 
+ 
+Town Manager: 860-441-6630 
+ 
+Town Clerk: 860-441-6640 
+ 
+Mayor Patrice Granatosky, Councilor Portia Bordelon, Councilor Aundré Bumgardner, Councilor Rachael Franco, 
+Councilor Conrad Heede, Councilor Juan Melendez Jr., Councilor Lian Obrey, Councilor Juliette Parker, and 
+Councilor Joe Zeppieri 
+ 
+Tuesday, March 30, 2021 6:30 PM Virtual Meeting via Zoom 
+Broadcasted Live on GMTV & YouTube  
+ 
+ 
+1. CALL TO ORDER 
+ 
+2. ROLL CALL 
+ 
+3. NEW BUSINESS 
+ 
+3.a. 2021-206 - 1 Data Center Host Municipality Fee Agreement 
+ 
+4. ADJOURNMENT 
+ 
+  
+ 
+ 
+
+
+=====PAGE 2=====
+2
+2021-206 Page 1 of 1 3/22/2021 
+ 
+ 
+ 
+ Request for Council Discussion or Action 
+ 
+ 
+ 
+Initiator 
+Town Manager 
+ 
+Item 
+2021-206 Data Center Host Municipality Fee Agreement  
+ 
+Department 
+Town Manager 
+ 
+Date 
+3/26/2021 
+ 
+Background 
+ 
+Issue: 
+Data Center Host Municipality Fee Agreement 
+ 
+Background: 
+The Town of Groton will be reviewing a Municipal Host Fee Agreement that would allow the 
+construction of data centers in the Town of Groton.  This agreement does not guarantee a data 
+center(s) will locate in Groton, but it does allow for that possibility on certain properties located in two 
+areas and still requiring all required permits to be obtained. 
+ 
+ 
+Recommended Action (Draft Motion) 
+ 
+No motion. This item has already been recommended to the Town Council for their regular meeting on 
+April 6, 2021.  
+ 
+Attachments 
+Data Center Agreement 
+Data Center Host Fee Agreement Information Sheet 
+Host Agreement Map of Authorized Data Center Locations 
+Public Act 21-1 
+Public Act 21-1 Analysis 
+
+
+=====PAGE 3=====
+3
+{!02157109.DOCX; v.}1
+QUALIFIED DATA CENTER HOST MUNICIPALITY FEE AGREEMENT
+This QUALIFIED DATA CENTER HOST MUNICIPALITY FEE AGREEMENT (this “Agreement”) is
+entered into as of the ____day of _______, 2021 (the “Execution Date”), by and between the
+Town of Groton, Connecticut, a municipal corporation with its Town Hall located at 45 Fort Hill
+Road, Groton, CT 06340 (“Groton”) and Gotspace Data Partners LLC, a Massachusetts limited
+liability company with an office of 268 Newbury Street, 4th Floor, Boston, MA 02116
+(“Gotspace”). Groton and Gotspace, LLC are each referred to individually herein as a “Party and
+together as “Parties”
+WHEREAS, the State of Connecticut has enacted legislation known as House Bill No.
+6514, Public Act No. 21-1, to incentivize the development of large-scale data centers within
+Connecticut (the “Legislation”), which Legislation is effective July 1, 2021;
+WHEREAS, the Legislation sets forth that any person that anticipates that it will be an
+“Owner”, “Operator” or “Colocation Tenant” of or in a “Qualified Data Center” (as such terms
+are defined in the Legislation and/or Section 1 of this Agreement) may seek and apply for an
+exemption from certain taxes imposed under Chapters 203 and 219 of the Connecticut General
+Statutes subject to satisfying certain requirements required by such Legislation, including but
+not limited to the obligation to enter into and satisfy the requirements of a written host
+municipality fee agreement with the municipality in which such Qualified Data Center is located
+(the “Host Municipality”);
+WHEREAS Gotspace intends to develop and serve as the “Owner” (as such term is
+defined in the Legislation) of one or more Qualified Data Centers within Groton on the
+following parcel(s) of real property currently identified as: 0 Gold Star Highway (Account #
+260905091672); 20 Paulson Road (Account #169912965886); 0 North Road (Account
+#169908986488); 0 North Road (Account#169908974578); 0 North Road (Account
+#169908992057); and an approximately 64.01 acre portion of 0 Paulson Road (Account
+#260909059730), subject to the ability to acquire title, easement or other rights, including by
+land swap or otherwise, in contiguous or other real property in furtherance of its Qualified
+Data Center objectives contemplated herein in addition to or in substitution of said parcel(s).
+Such real property may also include off site locations for substations, relay stations or other
+infrastructure as may be required to operate the Facilities as Qualified Data Centers;
+WHEREAS, the development and operation of Qualified Data Centers are expected to
+contribute substantially to economic development and employment growth in the Host
+Municipality, accordingly, Groton expects to receive substantial benefits from hosting one or
+more Qualified Data Centers developed and operated by Gotspace within Groton;
+
+=====PAGE 4=====
+4
+{!02157109.DOCX; v.}2
+WHEREAS, Groton supports development of Qualified Data Centers within Groton and
+Gotspace appreciates and will continue to benefit from the successful operation of any
+Qualified Data Center located within Groton’s borders; and
+WHEREAS, the Parties mutually desire to enter into this Agreement pursuant to the
+requirements of the Legislation, subject the terms and conditions hereinafter contained.
+NOW THEREFORE, in consideration of the promises herein contained, and for other
+good and valuable consideration, the receipt and sufficiency of which are hereby
+acknowledged, the Parties hereto agree as follows:
+1. Definitions; Eligibility for Exemption.
+A. Definitions: The Parties agree that all defined terms set forth in the Legislation shall
+be deemed incorporated into this Agreement as if fully recited herein, including but not limited
+to the following defined terms:
+(a) "Eligible qualified data center costs" means expenditures made on or after July 1,
+2021, for the development, acquisition, construction, rehabilitation, renovation, repair
+or operation of a Facility to be used as a Qualified Data Center, including the cost of
+land, buildings, site improvements, modular data centers, lease payments, site
+characterization and assessment, engineering services, design services and data center
+equipment acquisition and permitting related to such data center equipment
+acquisitions. "Eligible qualified data center costs" does not include expenditures made
+in connection with real or personal property that is located outside the boundaries of
+the Facility to be used as a Qualified Data Center;
+(b) “Facility” means one or more contiguous tracts of land and any structure and personal
+property contained on such land.
+(c) “Qualified Data Center” means a Facility that is developed, acquired, constructed,
+rehabilitated, renovated, repaired or operated, to house a group of networked
+computer servers in one physical location or multiple contiguous locations to
+centralize the storage, management and dissemination of data and information
+pertaining to a particular business or classification or body of knowledge.
+(d) “Qualified investment” means the aggregate, nonduplicative eligible qualified data
+center costs expended by an owner, operator and colocation tenant of a qualified data
+center.
+To the extent the Legislation changes such that it materially alters the rights afforded by
+this Agreement or amends any definition utilized in section 1(A) above, this Agreement shall
+continue to control. In such event, either party may request that the other party modify this
+
+=====PAGE 5=====
+5
+{!02157109.DOCX; v.}3
+Agreement consistent with said modified Legislation; provided no modifications shall be made
+to this Agreement unless mutually agreed to in writing by both Parties.
+B. Eligibility for Exemption. The Parties agree that all requirements of the Legislation, as
+from time to time amended, are deemed incorporated into this Agreement as if fully restated
+herein. The Parties agree that Gotspace must satisfy all requirements of the Legislation and this
+Agreement in order to qualify for and to continue to maintain the benefit of that certain
+exemption authorized by the Legislation from taxes imposed by Chapter 203 of the Connecticut
+General Statutes, including but not limited to the following requirements pertaining to the
+Qualified Data Center(s) that are contemplated by this Agreement:
+(a) The Facility to be developed, acquired, constructed, rehabilitated, renovated,
+repaired or operated shall be used as a Qualified Data Center. For purposes of this
+Agreement, one or more Building(s) (as defined in section 2(a) of this Agreement)
+may be located on the Facility for Qualified Data Center purposes. The real
+property(ies) within Groton’s borders that will ultimately be the subject of this this
+Agreement shall be that which is the subject of Gotspace’s agreement with
+Commissioner of the Department of Economic and Community Development (the
+“DECD Commissioner”) pursuant to the Legislation and the site plan approval
+received by Gotspace by the Town of Groton Planning and Zoning Commision for
+construction of Qualified Data Centers contemplated by this Agreement ;
+(b) Notwithstanding anything in the Legislation to the contrary, for purposes of this
+Agreement, Gotspace shall make, on or before the fifth anniversary of the date in
+which construction, rehabilitation, renovation or repair of a Qualified Data Center
+first commences, a Qualified Investment of at least Two Hundred Million Dollars
+($200,000,000); provided, however, if the agreement entered into between
+Gotspace and the DECD Commissioner has a term of greater than twenty (20) years,
+such Qualified Investment shall be at least Four Hundred Million Dollars
+($400,000,000);
+(c) Gotspace shall make application for a building permit to construct a Building (as
+defined in section 2(a) of this Agreement) for use as a Qualified Data Center on each
+parcel (taking into account any contemplated subdivision, property split and/or
+boundary line adjustment or similar action) on which it intends to construct such a
+Qualified Data Center in Groton on or before thirty-six months after the Execution
+Date of this Agreement. In the event Gotspaces fails to make such timely application
+for such building permit(s), Groton may terminate this Agreement;
+(d) Gotspace shall enter into and satisfies all requirement of an agreement with the
+DECD Commissioner as required by the Legislation with respect to each such
+Qualified Data Center. In the event said agreement with the DECD Commissioner
+terminates for any reason whatsoever, this Agreement shall terminate, without
+limitation of any other right of Groton to sooner terminate this Agreement in
+accordance with the Legislation and/or this Agreement. As a condition precedent to
+the tax exemption afforded by this Agreement, Gotspaceshall furnish Groton with a
+duly executed copy of its agreement with the DECD Commissioner displaying to
+
+=====PAGE 6=====
+6
+{!02157109.DOCX; v.}4
+Groton’s reasonable satisfaction that Gotspace has satisfied all requirements of the
+Legislation related to such agreement with the DECD Commissioner. In the event
+Gotspace receives any written notice of default or termination from the DECD
+Commissioner with respect to said agreement, Gotspace shall promptly provide a
+copy of such notice to Groton and keep Groton reasonably informed as to
+Gotspace’s plan and actions in response to such notice; and
+(e) Gotspace or its permitted assign shall serve as the “Owner”, “Operator” or
+“Colocation Tenant” (as such terms are defined in the Legislation) of all Qualified
+Data Center(s) that is/are the subject of this Agreement continuously throughout
+the term of this Agreement. As a condition precedent to the tax exemption afforded
+by this Agreement, Gotspace, shall provide documentation to the satisfaction of
+Groton that it qualifies as an Owner, Owner or Colocation Tenant under the
+Legislation as it relates to the Facilities in Groton. Gotspace shall also keep Groton
+informed, and provide documentation reasonably requested by Groton to confirm
+all Owners, Operator(s) and Colocation tenant(s) located or to be located at the
+Qualified Data Centers in Groton and their respective rights to serve in such
+capacities. In the event Gotspace receives or sends any written notice of default or
+termination from any Owner, Operator or Colocation Tenant with respect to the
+Qualified Data Centers in Groton, Gotspace shall promptly provide a copy of such
+notice to Groton and keep Groton reasonably informed as to Gotspace’s plan and
+actions pertaining to such notice.
+(f) Upon commencement of construction, Gotspace shall provide documentation to the
+reasonable satisfaction of Groton of its anticipated construction schedule for each
+Building to be utilized as a Qualified Data Center and evidence that such
+construction is bonded to ensure the completion thereof.
+2. Gotspace Obligation to Pay Host Municipality Fee
+(a) Amount of Host Municipality Fee
+Gotspace shall pay to Groton in accordance with this Section 2 an annual host municipality
+fee (the “Host Municipality Fee”) for each building or other structure within a Qualified Data
+Center located in Groton that contains one or more group(s) of network computer servers
+utilized for purposes of centralizing the storage, management, and dissemination of data
+and information pertaining to a particular business, classification or body of knowledge
+(each a “Building”). The Host Municipality Fee for each Building, subject to annual increases
+as provided in section 2(b) below, shall be determined based on its designed data storage
+capacity, plus all other electricity utilized in connection with operation of the Building
+(“Electricity Load”, which Electricity Load for a Building, when added to the designed data
+storage capacity for such Building, shall be collectively referred to herein as “Capacity”),
+both measured in Megawatts (“MW”), as follows:
+
+=====PAGE 7=====
+7
+{!02157109.DOCX; v.}5
+ For each Building within the Qualified Data Center with a Capacity of less than 16
+MW, the Host Municipality Fee shall be Five Hundred Thousand Dollars ($500,000)
+per annum;
+ For each Building within the Qualified Data Center with a Capacity ranging from 16
+MW up to and including 32 MW, the Host Municipality Fee shall be One Million
+Dollars ($1,000,000) per annum;
+ For each Building within the Qualified Data Center with a Capacity greater than 32
+MW, the Host Municipality Fee shall be One Million Five Hundred Thousand Dollars
+($1,500,000) per annum.
+(b) Commencement and Payment Dates of Host Municipality Fees
+Gotspace’s first Host Municipality Fee payment for a Building shall be due one year (365
+days) from the date that a certificate of occupancy is issued for such Building. Each
+subsequent annual Host Municipality Fee for such Building shall be due on each anniversary
+of the date that a certificate of occupancy was first issued for such Building, and the amount
+to be paid each year shall be increased annually to be the greater of the following: (a) two
+(2%) percent over the immediately preceding year’s Host Municipality Fee payment for the
+applicable Building; or, if greater: (b) by the percentage increase, if any, reflected by the
+Consumer Price Index for the Northeast Region, All Urban Consumers, published by the
+Bureau of Labor Statistics of the United States Department of Labor (“CPI Index”) which
+occurred between: (i) the first day of the month that is thirteen months immediately prior
+to the month that the subject Host Municipality Fee is becoming due hereunder; and (ii) the
+first day of the month immediately prior to the month that the subject Host Municipality
+Fee is becoming due hereunder, provided, however, if such CPI Index percentage increase is
+greater than three (3%) percent, the increase shall then be capped at three (3%) percent.
+(c) Gotspace Obligation to Pay Preliminary Payments
+Notwithstanding anything in this Agreement to the contrary, prior to Gotspace’s
+entitlement to the municipal tax exemptions afforded by the Legislation with respect to
+a subject parcel of real property and the improvements and personal property thereon
+as a result of approval of Gotspace’s application to the DECD Commissioner and this
+Agreement (the “Approval”), Groton shall continue to tax all real and personal property
+in accordance with applicable law. Following qualification for such municipal tax
+exemptions, Gotspace shall pay Groton one or more annual preliminary payment(s)
+(each a “Preliminary Payment”) for each parcel of real estate (including but not limited
+to any parcel of real estate resulting from any subdivision, property split, boundary line
+adjustment or similar action) within Groton upon which Gotspace seeks to develop a
+Qualified Data Center. For purposes of this subsection, “Building” shall be as defined in
+this Section 2(a) of this Agreement. Such payments are made as a result of Groton’s
+support for development of Qualified Data Centers within its borders and Gotspace’s
+
+=====PAGE 8=====
+8
+{!02157109.DOCX; v.}6
+endeavors related to same. Nothing in the preceding sentence shall be deemed to
+create any relationship of partnership or joint venture between Groton and Gotspace or
+any other releationship other than as contemplated by this Agreement, nor shall such
+preceding sentence limit, modify, alter or usurp the independent decision making
+authority, discretion or duties of any agency, board, commission, council, officer or
+employee of Groton.
+The amount of each Preliminary Payment for each such parcel of real estate shall be
+calculated according to the following schedule:
+(1) For any year or part of a year between: (i) the date of the subject Approval with
+respect to a parcel and (ii) the date on which Groton issues the first building permit
+for purposes of constructing a Building on such parcel, the preliminary payment
+shall be in an amount equal to the total annual municipal property tax assessment
+for such parcel, including any structures thereon, for the Grand List date
+immediately preceding the Approval date (“the Previous Assessment”), and shall be
+calculated on a per diem basis.
+(2) For any year or part of a year between when Groton issues the first building permit
+for purposes of constructing a Building on such parcel until Groton issues a
+certificate of occupancy for the first Building on such parcel, the preliminary
+payment shall be in an amount equal to 150% of the of the Previous Assessment,
+and shall be calculated on a per diem basis.
+Gotspace’s obligation to pay a Preliminary Payment for a parcel shall terminate upon
+the issuance of a certificate of occupancy for the first Building on such parcel at which
+time the Host Municipality Fee contemplated by sections 2(a) and (b) shall commence
+with respect to such Building, provided, to avoid ambiguity, nothing herein shall release
+or be construed to release Gotspace from Preliminary Payments which are due and
+outstanding for such parcel immediately prior to the date of such certificate of
+occupancy. Gotspace shall pay the per diem amount for any partial year in which the
+certificate of occupancy issues.
+The initial Preliminary Payment for each parcel shall be paid in arrears within one year
+of the Approval date relating to such parcel but no later than the date that municipal
+property taxes would have been due for such parcel were it not exempt from municipal
+taxation. Subsequent annual Preliminary Payments shall be due on the one-year
+anniversary of the first Preliminary Payment.
+(d) Payment of Fees
+Gotspace is required to pay all regular and customary fees for any permits issued by
+Groton in accordance with Groton’s applicable fee schedules then in effect as may be
+
+=====PAGE 9=====
+9
+{!02157109.DOCX; v.}7
+required for purposes of the development, construction, rehabilitation, renovation
+and/or repair of each Qualified Data Center within the borders of Groton;
+(e) Effective Date, Term and Termination Events
+This Agreement shall be deemed made by and binding on the Parties as of the
+Execution Date first set forth above. The Agreement shall be deemed effective as of July 1,
+2021 (the “Effective Date”). Subject to the provisions concerning conditions precedent set
+forth in Section 2(f), below, and to the provisions of the following paragraph herein this
+section 2(e) setting forth grounds for termination, this Agreement shall shall remain in
+effect for a period of thirty (30) years (so long as a Qualified Investment of at least
+$400,000,000 is made pursuant to section 2(B)(b) above) or for a period of twenty (20)
+years (so long as a Qualified Investment of at least $200,000,000 but less than $400,000,000
+is made pursuant to section 2(B)(b) above) following the issuance of a certificate of
+occupancy for the Building constructed on each Qualified Data Center that is the subject of
+this Agreement. For the avoidance of doubt, and subject to earlier termination rights as set
+forth in this Agreement, if a Qualified Data Center consists of more than one (1) Building,
+then the term of this Agreement shall remain in effect for each such Building starting upon
+the date certificate of occupancy is issued for such Building.
+Provided, however, notwithstanding the foregoing, this Agreement shall terminate sooner
+upon the earliest occurrence of the following events:
+(i) Immediately upon termination of the agreement with the DECD Commissioner with
+respect to the Qualified Data Center(s) contemplated hereunder;
+(ii) Immediately upon failure to make the Qualified Investment pursuant to section
+2(B)(b) above within the five year period contemplated therein, and/or to timely
+make application for all building permit(s) required by section 2(B)(c) above;
+(iii) immediately as to a particular Building upon it no longer being used as a Qualified
+Data Center after the date when a certificate of occupancy is issued for such Building
+allowing such use; provided, if all Buildings on such parcel cease being used as a
+Qualified Data Center after the date when a certificate of occupancy is issued for all
+such Building(s) on such parcel allowing such use, this Agreement shall terminate as
+to such parcel in its entirety upon the last date the final Building on such parcel is no
+longer used as a Qualified Data Center;
+(iv) termination of this Agreement by mutual written agreement of the Parties;
+(v) upon future modification of the Legislation in such a manner that it materially
+eliminates, diminishes or otherwise impairs the tax exemptions, rights and benefits
+provided for in this Agreement based on the Legislation as initially enacted. The
+party(ies) negatively impacted by such modification shall have the termination right;
+(vi) termination of this Agreement pursuant to section 2(f) below; or
+
+=====PAGE 10=====
+10
+{!02157109.DOCX; v.}8
+(vii) termination of this Agreement by the non-breaching party upon an event of default
+by a breaching party, following written notice and expiration of all cure periods
+without cure pursuant to section 5 below.
+Either Party who concludes that a termination event has occurred shall give written
+notice to the other Party, at which time, absent a longer notice and/or cure period afforded
+be this Agreement, this Agreement shall be deemed terminated..
+Upon termination of its obligation to pay a Preliminary Payments or Host Municipality
+Fee for any Building, Gotspace shall pay Groton a final payment for such Building calculated
+as a percentage of the full annual Host Municipality Fee for the Building. Such percentage
+shall be equivalent to the percentage of the year that has expired since the date upon which
+the last full annual payment was due. Such final payable shall be payable one hundred and
+twenty (120) days from the date notice was given of the termination event as to the
+Building.
+(f) Condition Precedent to Obligation to Pay Preliminary Payments or Host Municipality
+Fee
+Gotspace’s obligation to pay Preliminary Payments or a Host Municipality Fee for any Building
+shall be conditioned on Gotspace entering into a binding power purchase agreement to serve
+the Qualified Data Center(s) contemplated herein on or before thirty-six months following the
+Execution Date of this Agreement meeting its satisfaction for purposes of obtaining power
+necessary for operation of Qualified Data Center(s) in Groton. In the event that Gotspace
+determines, in its sole discretion, that this condition has not been met and is not likely to be
+met, it shall give timely written notice to Groton of such determination on or before expiration
+of said thirty-six month period, in which case this Agreement shall become null and void on the
+date such notice is given. In the event Gotspace fails to provide such notice pursuant to the
+requirements of this section 2(f), the condition precedent set forth in this section 2(f) shall be
+deemed waived by Gotspace. Gotspace shall remain liable for any payments required under
+this Agreement owed to Groton before exercise of its condition precedent rights set forth in
+this section 2(f). In no event shall Gotspace be in default of this Agreement if it exercises its
+rights in accordance with this section 2(f).
+3. Information; Annual Visit
+Gotspace shall also perform or caused to be performed annual inspections of the
+Qualified Data Centers and furnish to Groton a copy of its annual inspection report. In
+addition, Gotspace agrees to provide, upon Groton’s request, any documents in the
+public domain, and in Gotspace’s possession or control, as may be requested by Groton
+to allow Groton, in its sole discretion, to determine that Gotspace is satisfying its
+pursuant to this Agreement. The Groton tax assessor shall be permitted on an annual
+basis to visit and tour on site, accompanied by Gotspace personnel, each Building
+covered by this Agreement.
+
+=====PAGE 11=====
+11
+{!02157109.DOCX; v.}9
+In addition, notwithstanding any exemption afforded by the Legislation, for at least two
+full tax years prior to the expiration date of this Agreement (or, if this Agreement is
+terminated prior to the expiration date hereof, for the two full tax years prior to such
+termination date), Gotspace shall file annual personal property declarations with the
+Groton Tax Assessor declaring all personal property located at the Facilities, along with
+income and expense statements pursuant to Connecticut General Statutes section 12-
+63c, for such tax years. Each declaration shall be accompanied by invoices of all
+equipment purchases for the prior year applicable to the Qualified Data Center.
+4. Events of Force Majeure
+For purposes of this Agreement, “Event Force Majeure” means acts of God, war,
+revolution, civil commotion, acts of public enemy, embargo, casualty or any other
+circumstances beyond the reasonable control and not involving any fault or negligence
+of the Party affected that prevents, restricts or interferes with that Party’s performance
+under this Agreement. A delay of performance hereunder by either Party shall not
+constitute and event of default or result in any liability under this Agreement to the extent
+caused by an Event of Force Majeure during the duration of such Event of Force Majeure. The
+occurrence of an action, circumstance, condition or event which gives rise to an “Event Force
+Majeure” shall not excuse, but merely shall delay as provided in this Agreement, the
+performance of the covenant, obligation or other undertaking, or the observance of a term or
+condition, contained in this Agreement by the party hereto relying on “Force Majeure” for such
+purposes and only for so long as the duration of such Event Force Majeure. The financial or
+fiscal inability of a party hereto to perform any of its obligations, agreements or other
+undertakings, or to observe any term or condition contained in the Agreement, shall not
+constitute “Force Majeure”
+5. Defaults and Remedies
+(a) Events of Default by Groton
+Each of the following shall be an event of default by Groton under this Agreement.
+(i)_Groton fails to observe and perform any material term, covenant or
+agreement contained in this Agreement and such failure continues for, or is
+not remedied within, a period of sixty (60) days after written notice to
+Groton specifying the nature of such failure and requesting that it be
+remedied; or
+(ii) Groton makes a general assignment for the benefit of creditors, files a
+petition in bankruptcy or a request to the Governor of the State of
+Connecticut to file such petition in bankruptcy, is adjudicated insolvent or
+bankrupt, petitions or applies to any tribunal for any custodian, receiver or
+trustee for it or any substantial part of its property, commences any
+
+=====PAGE 12=====
+12
+{!02157109.DOCX; v.}10
+proceeding related to it under any bankruptcy, reorganization, arrangement,
+re-adjustment of debt, dissolution or liquidation law or statute of any
+jurisdiction whether now or hereafter in effect, or if there shall have been
+filed any such proceeding, in which an order for relief is entered or which
+remains undismissed for a period of one hundred twenty (120) days or more
+or if by any act indicates its consent to, approval of or acquiescence in any
+such petition, application or proceeding or order for relief or the
+appointment of any custodian, receiver of or any trustee for it or any
+substantial part of its property or suffers any such custodianship,
+receivership or trusteeship to continue undismissed for a period of one
+hundred twenty (120) days or more.
+In no event shall Groton be in default or liable for monetary damages or other relief to
+Gotspace on account of declaration of termination event pursuant to 2(e), above, made in good
+faith.
+(b) Events of Default by Gotspace
+Each of the following shall be an event of default by Gotspace under this agreement:
+(i) Gotspace fails to pay any Preliminary Payments or Host
+Municipality Fee, which is properly due from Gotspace hereunder,
+within forty five (45) days after written notice of delinquency by
+Groton; provided;
+(ii) Gotspace fails to observe and perform any other material term,
+covenant or agreement contained in this Agreement and such
+failure continues for, or is not remedied within, a period of sixty
+(60) days after written notice to Gotspace specifying the nature of
+such failure and requesting that it be remedied;
+(iii) Gotspace makes a general assignment for the benefit of creditors,
+flies a petition in bankruptcy, is adjudicated insolvent or bankrupt,
+petitions or applies to any tribunal for any custodian, receiver or
+trustee for it or any substantial part of its property, commences
+any proceeding related to it under any bankruptcy,
+reorganization, arrangement, readjustment of debt, dissolution or
+liquidation law or statute of any jurisdiction whether now or
+hereinafter in effect, or if there shall have been filed any such
+proceeding, in which an order for relief is entered or which
+remains undismissed for a period of one hundred twenty (120)
+days or more or if by any act indicates its consent to, approval or
+acquiescence in any such petition, application or proceeding or
+order for relief or the appointment of any custodian, receiver of
+or any trustee for it or any substantial part of its property or
+
+=====PAGE 13=====
+13
+{!02157109.DOCX; v.}11
+suffers any such custodianship, receivership or trusteeship to
+continue undismissed for a period of one hundred twenty (120)
+days or more;
+(iv) Any representation or warranty made by Gotspace under this
+Agreement was materially inaccurate, misleading or incomplete
+when made as of the Effective Date of this Agreement; or
+(v) Gotspace’s agreement with the DECD Commissioner as
+contemplated herein terminates prior to the expiration date
+thereof.
+6. Remedies on Default
+Wherever any event of default shall have occurred and be continuing, the non-
+defaulting Party shall have, in addition to any other rights at law or equity, including but
+not limited to those afforded by the Legislation, the following rights and remedies:
+(a) Upon sixty (60) days written notice to Gotspace (unless a shorter or longer
+notice and cure period is afforded by section 5(b) above in which case the
+period set forth in section 5(b) shall control), if Gotspace is then in default,
+Groton shall have the option to terminate this Agreement unless the event of
+the default is cured prior to the expiration of such cure period or unless
+during such period Gotspace has taken remedial steps the effect of which
+would be to enable Gotspace to cure such event of default within a
+reasonable period of time (which, if the event of default is a default in the
+payment of monies and results from restraint by a court or regulatory
+agency, shall mean the undertaking and prosecution of prompt, diligent,
+good faith efforts to remove such restraint); or
+(b) Upon sixty (60) days written notice to Groton(unless a shorter or longer
+notice and cure period is afforded by section 5(a) above in which case the
+period set forth in section 5(b) shall control), if Groton is then in default,
+Gotspace shall have the option to terminate this Agreement unless the event
+of default is cured prior to the expiration of such cure period or unless during
+such period Groton has taken remedial steps the effect of which would be to
+unable Groton to cure such event of default within a reasonable period of
+time (which, if the event of default is a default in the payment of monies and
+results from restraint by a court or regulatory agency, shall mean the
+undertaking and prosecution of prompt, diligent, good faith efforts to
+remove such restraint).
+In no event shall either Party be liable to the other for monetary damages on account of the
+breach of the terms of this agreement caused by an Event of Force Majeure during the duration
+
+=====PAGE 14=====
+14
+{!02157109.DOCX; v.}12
+of such Event of Force Majeure. All rights and remedies under this Agreement are cumulative
+to, and not exclusive of, any rights or remedies otherwise available. If an Event of Force
+Majeure shall prevent the operation of a Building for its intended use, then a pro rata portion of
+the Host Municipality Fee shall be abated until the operation of such Building may re-
+commence. The pro rata portion shall be based upon a fraction the numerator of which shall
+be the number of days in the 365-day period during which the Building shall be unable to
+operate and the denominator of which shall 365.
+Without limitation of the generality of the foregoing or other rights and remedies available to Groton at
+law and in equity (including without limitation under this Agreement), upon the termination of this
+Agreement pursuant to Section (e)(5) of the Legislation and/or sections 2(e) or 5(b) of this Agreement,
+or subdivision (2) of subsection (f) of the Legislation, as from time to time amended, the Qualified Data
+Center, the Owner of the property on which such Qualified Data Center is located or such Owner's
+successors or assigns shall be subject to all applicable taxes imposed under chapter 203 of the
+Connecticut General Statutes and shall be liable for payment of such, and Groton may assess, collect and
+recapture, taxes that would have been assessed with respect to the Facilities during the term of this
+Agreement had they not been exempted from taxes as a result of this Agreement, retroactively from the
+date of notice of noncompliance under this Agreement or the date of termination by the DECD
+Commission of the agreement with Gotspace required of the Legislation, as applicable, whichever is
+earlier. Upon any such termination, Groton, through its Tax Assessor, may issue a supplemental tax bill
+to assess all such taxes within one hundred eighty (180) days of the date of any such termination. Such
+assessed taxes shall be payable within thirty (30) days of the associated supplemental tax bill issued by
+Groton. Any unpaid portion of such taxes which are not paid within said thirty (30) day period shall be
+subject to interest as provided by Connecticut General Statutes §12-146, as amended (or similar
+provision then in effect), which interest shall accrue from the date such payment was due until paid in
+full, and Groton shall retain all rights and remedies it may have under law if any such payment remains
+unpaid, including those afforded by Chapters 204 and 205 of the Connecticut General Statutes, including
+section 12-172 thereof. In addition to and without limitation of other rights and remedies available to
+Groton, said retroactively assessed tax shall constitute a lien on the Facilities and may be foreclosed
+upon in the same manner as tax liens, and Groton shall be entitled to collect is actual costs of collection
+and reasonable attorneys’ fees incurred in connection with the enforcement of such rights. As an
+express condition of this Agreement, Gotspace, on behalf of itself and all Owners of the Facilities and
+their successors and/or permitted assigns, shall not appeal, challenge, judicially or otherwise a
+retroactive assessment of the Facilities made pursuant to this section unless the value is manifestly
+excessive within the meaning of Connecticut General Statutes § 12-119, and hereby waives all rights
+otherwise on its behalf and on behalf of all Owners of the Facilities and their respective successors
+and/or permitted assigns. The Parties hereto acknowledge and agree that taxes authorized by this
+section 9 following termination of this Agreement shall be payable by Gotspace to Groton are taxes
+imposed pursuant to Connecticut General Statutes Chapter 204 (except to the extent such taxes are
+modified as to amount and timing of payment pursuant to this Agreement) and that all rights and
+remedies available to Groton under applicable law (including, without limitation, Connecticut General
+Statutes Chapter 205) with respect to nonpayment of taxes shall apply to the payment and collection of
+such taxes. The Town does not waive and expressly retains all rights and remedies at law or in equity for
+enforcement of this Agreement and collection of amounts due under this Agreement.
+
+=====PAGE 15=====
+15
+{!02157109.DOCX; v.}13
+7. Representations and Warranties
+(a) Representations and Warranties of Groton
+As of the Execution Date of this Agreement, Groton hereby represents and warrants
+to Gotspace that:
+(i) this Agreement has been executed by officers of Groton acting with the approval
+and under the authority of the necessary legislative body or bodies of Groton,
+and Groton has heretofore delivered to Gotspace evidence of such approval and
+authority;
+(ii) Groton has the full power and authority to execute and deliver this Agreement
+to Gotspace and carry out Groton’s obligations hereunder, all of which have
+been duly authorized in accordance with Applicable Law, and this agreement
+shall be in full force and effect and be legally binding upon, and enforceable
+against, Groton in accordance with its terms upon its due execution and delivery
+by Groton and Gotspace; and
+(iii) There is no action, suit, investigation, or other proceeding pending or, to the
+knowledge of Groton, threatened, which questions the enforceability of this
+Agreement or which affects or may affect the performance of eithers Party’s
+obligations hereunder.
+(b) Representations and Warranties of Gotspace;
+As of the Execution Date of this Agreement, Gotspace hereby represents and
+warrants to Groton that:
+(i) Gotspace has the full power and authority to execute and deliver the
+Agreement to Groton and to carry out Gotspace’s obligations hereunder, and
+this Agreement shall be in full force and effect and be legally binding upon,
+and enforceable against, Gotspace in accordance with its terms upon its due
+execution and delivery by Gotspace and Groton;
+(ii) there is no action, suit investigation or other proceedings pending or, to the
+knowledge of Gotspace threatened, which questions the enforceability of
+this Agreement or which affects or may affect the performance of either
+Party’s obligations hereunder;
+(iii) Gotspace will display as of the date it makes application to the DECD
+Commissioner how it anticipates to be an “Owner” of all of the Qualified
+Data Center(s) that are the subject of this Agreement as such term is defined
+in the Legislation;
+(iv) Gotspace is a limited liability company organized under the laws of the
+Commonwealth of Massachusetts and is registered to do business in the
+State of Connecticut. Gotspace is in good standing with the Secretaries of
+
+=====PAGE 16=====
+16
+{!02157109.DOCX; v.}14
+the State of Connecticut and Commonwealth of Massachusetts and is
+qualified to transact business in each such state;
+(v) The execution and delivery of this Agreement, the performance of the
+obligations of Gotspace contained in this Agreement, the consummation of
+the other transactions contemplated hereby, and the fulfillment of the
+compliance with the terms and conditions of this Agreement by Gotspace are
+not prevented by or result in a breach of, the terms, conditions or provisions
+of any statute, law, ordinance or regulation by which Gotspace is bound, or
+any contractual restriction, financing, agreement or instrument of whatever
+nature to which Gotspace is now a party by which it is bound, nor do they
+constitute default under any of the foregoing;
+(vi) This Agreement has been duly authorized by Gotspace, and is a valid and
+binding obligation of Gotspace and is enforceable in accordance with its
+terms against Gotspace; and
+(vii) The member of Gotspace executing this Agreement is authorized to execute
+and deliver this Agreement, in such capacity.
+8. Governing Law
+The interpretation and performance of this Agreement shall be governed by the laws of
+the State of Connecticut without regard to its conflict of law principles. In the event an action is
+brought to enforce any provision of this Agreement, the exclusive venue and jurisdiction shall
+be a court of competent jurisdiction located in the State of Connecticut. The prevailing party in
+any such legal action shall be entitled to recover its reasonable attorneys’ fees, arbitration and
+court costs.
+9. Assignment
+Groton may not assign or transfer, directly or indirectly, any of its rights or duties under
+this Agreement. Gotspace mayassign all or any portion of its rights and obligations
+under this Agreement or delegate any of its obligations under this Agreement at any
+time so long as such assignee or delegee shall be an Owner, Operator or Colocation
+Tenant of the Qualified Data Centers that are the subject of this Agreement,
+creditworthy and capable of performing the obligations of Gotspace under this
+Agreement.
+10. Entire Agreement
+This Agreement constitutes the entire agreement between the Parties in respect of the
+subject matter hereof. This Agreement supersedes all prior negotiations, representations,
+and agreements between the Parties with respect to the subject matter hereof.
+
+=====PAGE 17=====
+17
+{!02157109.DOCX; v.}15
+11. Waiver
+No delay in exercising or failure to exercise any right or remedy accruing to or in favor of
+any Party shall impair any such, remedy, or constitute a waiver thereof. Every right and
+remedy given hereunder or by law may be exercised from time to time and as often as may
+be deemed expedient by the Parties. Any extension of time for payment hereunder or
+other indulgences shall not alter, affect, or waive rights or obligations hereunder.
+Acceptance of any payment, whether partial or otherwise, after it shall have become due,
+shall not be deemed to alter, affect, or waive the obligations of either Party.
+12. Modifications
+This Agreement may not be modified or amended except in writing signed by or on behalf
+of both Parties by their duly authorized officers.
+13. Successors and Assigns
+This agreement shall inure to the benefit of and bind the respective successors and
+permitted assigns of the Parties. Without limitation of the generality of the preceding
+sentence, the provisions of this Agreement shall, during the term hereof, bind any Owner,
+Operator and/or Colocation tenant, or subsequent Owner, Operator,Colocation Tenant and
+all affiliates of each of them, of the Qualified Data Center(s) contemplated herein, provided
+the Facility continues to be used as a Qualified Data Center.
+14. Notices
+All notices, reports and other communications required or permitted under this Agreement
+shall be in writing and shall be deemed to have been given when delivered personally or
+deposited in the mails, postage prepaid, registered or certified mail, return receipt
+requested, or by commercial overnight courier addressed to the Party to whom notice is
+being given at its address set forth below. Either Party may change its address by notice
+similarly given.
+Town of Groton
+45 Fort Hill Road
+Groton, CT 06340
+Attention: Town Manager Mr. John Burt
+Gotspace Data Partners, LLC
+c/o Jepsen Rowthorn LLP
+9 Cumberland Road
+West Hartford, CT 06119
+Attention: Attorney George Jepsen
+
+=====PAGE 18=====
+18
+{!02157109.DOCX; v.}16
+15. Further Actions
+Each Party agrees that it will, at its own expense, to the extent not reimbursable by the
+other party under this Agreement, execute any and all certificates, documents and other
+instruments, and take such other further actions as may be reasonably necessary to give
+effect to the terms of this Agreement.
+16. Counterparts
+This Agreement may be executed in several counterparts, any one of which shall be
+considered an original hereof for all purposes.
+17. Severability
+In the event that any of the provisions, portions or applications of this Agreement are held to
+be unenforceable or invalid by any court of competent jurisdiction, the remaining provisions,
+portions, and applications thereof shall not be affected thereby. In such event, the Parties
+agree that the court making such determination shall have the power to alter or amend such
+provisions so that it shall be enforceable; provided, however, in the event the severed and
+unenforceable provision would release or relieve Gotspace from the obligation to pay any Host
+Municipality Fee or Preliminary Payment to Groton hereunder, or would materially alter the tax
+exemption afforded by this Agreement, despite a compliance with this Agreement, the parties
+shall amend this Agreement to the minimum extent necessary to render such provision legal and
+enforceable to require the exemption and/or payment of Host Municipality Fee or Preliminary
+Payment to Groton hereunder as initially intended. In the event an amendment described in
+the preceding sentence is not executed within thirty (30) days of such judgment or effective date
+of such law, whichever is earlier, the party that would benefit from the amendment, at its
+election, may terminate this Agreement by written notice to the other party.
+18. No Third-Party Beneficiaries
+Nothing in this agreement is intended to confer any right on any Person other than the
+Parties and their respective successors and permitted assigns; nor is anything in this
+Agreement intended to modify or discharge the obligation or liability of any third party to
+any Party or give any third party any right of subrogation or action over or against any Party.
+19. Heading for Convenience
+The headings in this Agreement are for convenience and reference only and in no way
+define or limit the scope or content of this Agreement or in any way affect its provisions.
+
+=====PAGE 19=====
+19
+{!02157109.DOCX; v.}17
+20. Confidentiality
+(i) For purposes of this Section 20, “Confidential Information” means all data and
+information heretofore or hereafter disclosed, directly or indirectly, by or on
+behalf of Gotspace, any affiliate or predecessor of any of the foregoing persons,
+any tenant or lessee of Gotspace, any licensor of technology to be used in
+connection with a Qualified Data Center or any contractor or subcontractor
+engaged directly or indirectly by any of the foregoing persons (the “Disclosing
+Party”), including patented and unpatented inventions, trade secrets, know-how,
+techniques, data, specifications, as-built drawings, blueprints, flow sheets,
+designs, engineering information, construction information, economic
+information, customers, suppliers, operation criteria, and other information
+related to the design, development, construction, improvement, maintenance,
+rehabilitation, renovation, repair, operation, leasing and/or ownership of a
+Qualified Data Center; provided, however, Confidential Information does not
+include information which (a) has become generally available to the public other
+than as a result of a discloser by Groton or any of its representatives or agents;
+(b) was available to Groton or any of its representatives or agents on a non-
+confidential basis prior to its discloser Groton or any of its representatives or
+agents; or (c) has become available to Groton or any of its representatives or
+agents on a non-confidential basis from a source other than Gotspace or its
+representatives if such source is not known by Groton or any of its
+representatives or agents after due inquiry by any of them of such source as to
+whether it is bound by a confidentiality agreement with Gotspace or its
+representatives or is otherwise prohibited from transmitting the information to
+Groton or its representatives or agents by a contractual, legal or fiduciary
+obligation.
+(ii) Prior to the disclosure of the Confidential Information by Gotspace, Groton or its
+representatives or agents under this Agreement or Applicable Law, Gotspace
+may require Groton and its representatives and agents, as the case may be, to
+execute and deliver to Gotspace a reasonable confidentiality agreement that will
+require the signatory to: (a) treat as confidential all Confidential Information
+which may be made available to Groton or any agent or representative of
+Groton; (b) maintain in a secure place all Confidential Information made
+available to it and limit access to the Confidential information to those agents or
+representatives of Groton to whom it is necessary to disclose the Confidential
+Information in furtherance of Groton obligations under this Agreement ; (c)
+prevent disclosure of any Confidential Information by any agent or
+representative of Groton to unauthorized parties and assumes liability on the
+part of Groton and the signatory for any breach of this Agreement and/or such
+confidentiality agreement, or for any unauthorized disclosure or use of
+
+=====PAGE 20=====
+20
+{!02157109.DOCX; v.}18
+Confidential Information by Groton or any of its agents or representatives; and
+(d) not use any Confidential Information other than in furtherance of its
+obligations under this Agreement.
+(iii) If Groton receives a request for a disclosure of any Confidential Information
+under the Connecticut Freedom of Information Act (‘FOIA’) Groton shall, before
+complying with such request, provide written notice of the request, and the
+opportunity to review and discuss it, to Gotspace. If Gotspace asserts in good
+faith that all or part of the requested information is exempt from disclosure
+under FIOA or other applicable law, Groton shall not disclose such information
+(the “Exempt Information”) and shall assert the exemptions claimed by
+Gotspace. If a complaint is thereafter filed with the Connecticut Freedom of
+Information Commission (“FOIC”), Groton shall give Gotspace prompt notice of
+such complaint to allow Gotspace to file a motion to intervene in the FOIC
+proceeding and shall not oppose such motion or disclose the Exempt
+Information during the pendency of such proceeding. If the FOIC proposes to
+issue or issues an order requiring disclosure of all or part of the Exempt
+Information, Gotspace shall within fourteen (14) days give written notice thereof
+to Groton. In such case Groton shall not disclose the Exempt Information for a
+period of five (5) business days after the date of issuance of such order to allow
+Gotspace to file a motion for a stay of the order and an appeal, and further shall
+not disclose the Exempt Information while the motion for stay is pending. If the
+stay is granted, Groton shall not disclose the Exemption Information until there
+is a final unappealable order requiring disclosure. If the stay is not granted,
+Groton may comply with the terms of an FOIC order requiring disclosure.
+Gotspace shall indemnify and hold Groton harmless from any costs, damages,
+fines, penalties, liability and expenses (including attorneys fees and costs)
+resulting from its compliance with the provisions of this section 20.
+(iv) If Groton receives any other requests or demand for disclosure of any
+Confidential Information (whether in the form of a subpoena, an investigative
+inquiry by a governmental agency, discovery demands in litigation, or
+otherwise), Groton agrees to give prompt notice to Gotspace of such request or
+demand and to allow Gotspace an opportunity to seek judicial protection for the
+Confidential Information, unless Groton is expressly prohibited by court order
+from so disclosing the demand.
+The provisions of this Section 20 and any confidentiality agreement executed
+Pursuant to Section 20 shall survive the termination or expiration of this
+Agreement.
+21. No additional municipal tax benefits. Gotspace agrees that it will not pursue from
+Groton any additional tax incentives, tax exemptions or tax abatements or any
+subsequent adjustment to its taxes or payments to Groton that are the subject of this
+
+=====PAGE 21=====
+21
+{!02157109.DOCX; v.}19
+Agreement unless permitted herein. Nothing in this Section shall prohibit Gotspace
+from seeking additional tax relief and rebates from the State of Connecticut, federal
+authorities, or authorities other than Groton, provided that no such relief shall reduce
+the amounts payable by Gotspace to Groton under this Agreement.
+22. Late Payments. If Gotspace fails to make a Host Municipality Fee or Preliminary
+Payment to Groton required hereunder within thirty (30) days following the due date
+provided for payment, interest at the rate set forth in CGS §12-146 shall accrue on any
+unpaid portion of such Host Municipality Fee or Preliminary Payment from the date
+such payment was due until paid, and Groton shall retain all rights and remedies it may
+have under law if any such payment remains unpaid. Without limitation of the
+generality of the foregoing, in the event Gotspace fails to make a Host Municipality Fee
+payment or Preliminary Payment, as applicable, within the time afforded by this
+section, such payments shall for an intents and purposes of this Agreement be deemed
+the equivalent of tax payment subject to the same precedence, collection and
+enforcement, including all lien rights, as afforded by Connecticut General Statutes § 12-
+172, as amended.
+23. Commencing on the expiration or termination of the term of this Agreement, all
+property, real and personal, previously exempted by this Agreement shall be assessed in
+the manner required by applicable law and taxes shall be calculated and be due and
+payable as provided by applicable law.
+24. During the term of this Agreement, Gotspace shall not apply to the Board of Assessment
+Appeals to seek any full or partial exemption from municipal property taxation, nor
+appeal any assessed values for Facilities to said Board of Assessment Appeals or any
+court having jurisdiction.
+25. In the event of any clerical error or typographical error is discovered within this
+Agreement that results in language that neither party intended upon the Execution
+Date of this Agreement, the parties shall promptly execute an amendment to this
+Agreement to correct such error upon the discovery thereof prior to the Effective Date.
+
+=====PAGE 22=====
+22
+{!02157109.DOCX; v.}20
+[Signature Page Follows]
+IN WITNESS WHEROF, the Parties have executed the Agreement as of the Effective Date.
+Groton, Connecticut
+Town of Groton
+By: John Burt Witnessed:
+Town Manager
+(SEAL)
+Gotspace Data Partners LLC
+By: Witnessed:
+Its Managing Director or CEO
+
+=====PAGE 23=====
+23
+TOWN OF GROTON
+PUBLIC INFORMATION
+Groton Data Center Host Municipality Fee Agreement
+Background
+Public Act No. 21-1 was recently signed by the Governor provides tax benefits for
+qualified data centers. The Act provides exemptions to Qualified Data Centers for
+property taxes (both real and personal), sales taxes, and use taxes for periods of either
+20 or 30 years terms based on the size and location of the data center investment.
+The Act requires certain approvals by the State of Connecticut as well as a requirement
+to enter into Host Municipality Fee Agreement prior to data center facility construction,
+rehabilitation, renovation, or repair. The Act also requires certain criteria to be included
+in these agreements.
+GotSpace Data Center Proposal
+The Town has been approached by GotSpace Data Partners, LLC (GotSpace) to enter
+into a fee agreement in relation to locations within the Town of Groton (see map further
+below).
+This agreement does not guarantee a data center(s) will locate in Groton, but it does
+allow for that possibility on certain properties located in two areas and still requiring all
+required permits to be obtained.
+Proposed Municipal Host Fee Agreement Highlights
+You can go to the Town’s website atwww.groton-ct.gov under News & Announcements
+to view Act 21-1; a summary of Act 21-1; and the proposed fee agreement.
+Much of the agreement terms are required by Act 21-1 (Act).
+Highlights:
+ Term (terms are required by the Act
+o 20 year term if the investment is more than $200 million and less than
+$400 million.
+o 30 year term with an investment of at least $400 million
+ GotSpace will have 5 years to make full investment following commencement
+of construction. This is also required by the Act.
+ GotSpace will have thirty-six months to make an application for a building
+permit to construct a building on each parcel involved.
+
+
+=====PAGE 24=====
+24
+ Payments
+o Upon the earlier of acquiring the properties to be used for any data
+centers or when application is approved by the DECD Commissioner,
+GotSpace will make preliminary payments in the amount of last year’s
+property taxes until a building permit is issued.
+o Upon issuance of the building permit GotSpace will make preliminary
+payments in the amount of 150% of last year’s property taxes until a
+certificate of occupancy is received at which time the host municipality
+fee begins.
+o The host municipality fee for each building, subject to annual
+increases, is based on its designated data storage plus all other
+electricity utilized in connection with operation of the building,
+collectively called ‘capacity’.
+ For each building within the qualified data center with a capacity
+of less than 16 MW, the host municipality fee will be $500,000
+annually.
+ For each building within the qualified data center with a capacity
+from 16 MW up to and including 32 MW, the host municipality
+fee will be $1,000,000 annually.
+ For each building within the qualified data center with a capacity
+greater than 32 MW, the host municipality fee shall be
+$1,500,000.
+ There is an escalation clause that increased the annual
+payments by the Northeast Region, All Urban Consumers
+published by the Bureau of Labor Statistics of the United States
+Department of Labor (“CPI Index”) with the increasing being the
+greater of 2% over the preceding year’s host municipality fee
+payment and is capped at 3%. So the annual increase will be
+between 2% and 3%.
+ The agreement additionally includes all the language typical of agreements
+including items like what would constitute a default by either party and the
+process for termination of the agreement.
+ Should the operation of any building(s) in a qualified data center, the property
+(ies) will go back on to the Town Tax Rolls with the assessment of facilities
+included.
+ GotSpace is also required to enter into a power purchase agreement with the
+utility provider.
+Next Steps
+ The Town Council will review the agreement at their March 30, 2021
+Committee of the Whole meeting.
+ The Town Council will discuss a resolution to approve the agreement at their
+April 6, 2021 regular meeting.
+
+=====PAGE 25=====
+25
+Approximate locations of
+potential data center locations
+Town of Groton, CT
+Potential data
+center locations
+Date: March 26, 2021
+
+
+=====PAGE 26=====
+26
+ 
+ 
+ 
+House Bill No. 6514 
+ 
+Public Act No. 21-1 
+ 
+ 
+AN ACT CONCERNING IN CENTIVES FOR QUALIFI ED DATA 
+CENTERS TO LOCATE IN THE STATE. 
+Be it enacted by the Senate and House of Representatives in General 
+Assembly convened: 
+ 
+Section 1. (NEW) (Effective July 1, 2021) (a) As used in this section: 
+(1) "Colocation tenant" means a person that contracts with the owner 
+or operator of a qualified data center to use or occupy all or part of a 
+qualified data center for a period of at least two years; 
+(2) "Eligible qualified data center costs" means expenditures made on 
+or after July 1, 2021, for the development, acquisition, construction, 
+rehabilitation, renovation, repair or operation of a facility to be used as 
+a qualified data center, including the cos t of land, buildings, site 
+improvements, modular data centers, lease payments, site 
+characterization and assessment, engineering services, design services 
+and data center equipment acquisition and permitting related to such 
+data center equipment acquisitions. "Eligible qualified data center costs" 
+does not include expenditures made in connection with real or personal 
+property that is located outside the boundaries of the facility to be used 
+as a qualified data center; 
+(3) "Enterprise information technology equipment" means: 
+
+=====PAGE 27=====
+27
+House Bill No. 6514 
+ 
+Public Act No. 21-1 2 of 12 
+ 
+(A) Hardware that support computing, networking or data storage 
+functions, including servers and routers; 
+(B) Networking systems equipment that support computing, 
+networking or data storage functions and have an industry designation 
+as eq uipment within the enterprise class or data center class of 
+networking systems; and 
+(C) Generators and other equipment used to ensure an uninterrupted 
+power supply for the hardware and networking systems equipment 
+under subparagraph (A) or (B) of this subdivision; 
+(4) "Facility" means one or more contiguous tracts of land in the state 
+and any structure and personal property contained on such land; 
+(5) "Operator" means a person that contracts with the owner of a 
+qualified data center to operate such qualified data center; 
+(6) "Owner" means a person that holds a leasehold estate in excess of 
+fifty years or a fee title to a facility; 
+(7) "Person" means an individual, an estate, a trust, a receiver, a 
+cooperative association, a corporation, a company, a firm, a partnership, 
+a limited partnership, a limited liability company, a limited liability 
+partnership or a joint venture; 
+(8) "Qualified data center" means a facility that is developed, 
+acquired, constructed, rehabilitated, renovated, repaired or operated, to 
+house a group of networked computer servers in one physical location 
+or multiple contiguous locations to centralize the storage, management 
+and dissemination of data and information pertaining to a particular 
+business or classification or body of knowledge; 
+(9) "Qualified data center equipment" means computer equipment, 
+software and hardware purchased or leased for the processing, storage, 
+
+=====PAGE 28=====
+28
+House Bill No. 6514 
+ 
+Public Act No. 21-1 3 of 12 
+ 
+retrieval or communication of data, including: 
+(A) Computer servers, routers, connections, chassis, networking 
+equipment, switches, racks, fiber optic and copper cables, trays, 
+conduits and other enabling machinery, equipment and hardware, 
+regardless of whether such personal property is affixed to or 
+incorporated into real property; 
+(B) Equipment used in the operati on of computer equipment or 
+software for the benefit of a qualified data center, including component 
+parts, replacement parts and upgrades, regardless of whether the 
+personal property is affixed to or incorporated into real property; 
+(C) Equipment necessar y for the transformation, generation, 
+distribution or management of electricity that is required to operate 
+computer servers and related equipment, including substations, 
+generators, uninterruptible energy equipment, supplies, conduits, fuel 
+piping and sto rage, cabling, duct banks, switches, switchboards, 
+batteries and testing equipment; 
+(D) Equipment necessary to cool and maintain a controlled 
+environment for the operation of computer servers and other equipment 
+of a qualified data center, including chille rs, mechanical equipment, 
+refrigerant piping, fuel piping and storage, adiabatic and free cooling 
+systems, cooling towers, water softeners, air handling units, indoor 
+direct exchange units, fans, ducting and filters; 
+(E) Water conservation systems, includi ng equipment designed to 
+collect, conserve and reuse water; 
+(F) Conduit, ducting and fiber optic and copper cables located 
+outside the qualified data center, that are directly related to connecting 
+one or more qualified data center locations; 
+(G) Monitoring equipment and security systems; 
+
+=====PAGE 29=====
+29
+House Bill No. 6514 
+ 
+Public Act No. 21-1 4 of 12 
+ 
+(H) Modular data centers and preassembled components of any item 
+described in this subsection, including components used in the 
+manufacturing of modular data centers; and 
+(I) Any other personal property, exclusive of motor  vehicles, that is 
+essential to the operations of a qualified data center or that is acquired 
+for incorporation into or used or consumed in the operation of the 
+qualified data center; and 
+(10) "Qualified investment" means the aggregate, nonduplicative 
+eligible qualified data center costs expended by an owner, operator and 
+colocation tenant of a qualified data center. 
+(b) Any person that anticipates it will own, operate or be a colocation 
+tenant in a qualified data center in this state may apply to the 
+Commissioner of Economic and Community Development to enter into 
+an agreement in accordance with the provisions of subsection (c) of this 
+section, for exemption from the taxes imposed under chapters 203 and 
+219 of the general statutes as set forth in subsection s (d) and (e) of this 
+section. 
+(c) (1) Any person described in subsection (b) of this section that seeks 
+an exemption under subsection (b) of this section shall submit an 
+application to the Commissioner of Economic and Community 
+Development, in a manner and form prescribed by the commissioner. If 
+the commissioner approves such application, the commissioner shall 
+enter into an agreement with such person, provided such person 
+demonstrates to the satisfaction of the commissioner that: 
+(A) The facility to be developed, acquired, constructed, rehabilitated, 
+renovated, repaired or operated will be used as a qualified data center; 
+and 
+(B) The qualified data center will make, on or before the fifth 
+anniversary of the date an agreement entered into pursuant to this 
+
+=====PAGE 30=====
+30
+House Bill No. 6514 
+ 
+Public Act No. 21-1 5 of 12 
+ 
+section becomes effective,  a qualified investment of at least (i) fifty 
+million dollars if such qualified data center is located in an enterprise 
+zone designated pursuant to section 32 -70 of the general statutes or a 
+federal qualified opportunity zone designated pursuant to the Tax Cuts 
+and Jobs Act of 2017, P.L. 115 -97, as amended from time to time, or (ii) 
+two hundred million dollars if such qualified data center is not located 
+in an enterprise zone or a federal qualified opportunity zone. 
+(2) Any agreement entered into pursuant to this subsection shall: 
+(A) Be for a period of twenty years, unless extended under the 
+provisions of subdivision (3) of this subsection, from the date an 
+agreement entered into pursuant to this section becomes effective, 
+which may  be in the year in which the construction, rehabilitation, 
+renovation or repair of a qualified data center commences; 
+(B) Include a five-year qualifying period, from the date an agreement 
+entered into pursuant to this section becomes effective, for the 
+applicable qualified investment amount set forth in subparagraph (B) of 
+subdivision (1) of this subsection to be reached; 
+(C) Include the payment of an annual fee by the qualified data center, 
+to be determined annually by the commissioner and not to exceed fi fty 
+thousand dollars, for the administrative and operational costs of the 
+Office of Data Infrastructure Administration and Security established 
+under subdivision (5) of this subsection. Such fee shall be paid by the 
+qualified data center to the commissione r during each year of such 
+qualifying period or until the applicable qualified investment amount 
+set forth in subparagraph (B) of subdivision (1) of this subsection is 
+reached, whichever is sooner; 
+(D) Include a detailed description of the capital project that is the 
+subject of the agreement; 
+(E) Provide that the provisions of the agreement shall be applicable, 
+
+=====PAGE 31=====
+31
+House Bill No. 6514 
+ 
+Public Act No. 21-1 6 of 12 
+ 
+within the time period such agreement is effective and for the remaining 
+duration of such time period, to any (i) subsequent owner of the 
+qualified data center, (ii) operator or affiliate of the operator of the 
+qualified data center, or (iii) colocation tenant, provided the facility 
+continues to be used as a qualified data center; and 
+(F) Include provisions for the assessment and payment of the taxes 
+exempted pursuant to such agreement and the rates or amounts of 
+penalties and interest to be imposed thereon, if the commissioner 
+determines that the requirements of the agreement or of a qualified data 
+center are not being met or have not been met. 
+(3) If a qualified data center makes a qualified investment of at least 
+(A) two hundred million dollars if such qualified data center is located 
+in an enterprise zone designated pursuant to section 32-70 of the general 
+statutes or a federal qualified opportunity zone designated pursuant to 
+the Tax Cuts and Jobs Act of 2017, P.L. 115-97, as amended from time to 
+time, or (B) four hundred million dollars if such qualified data center is 
+not located in an enterprise zone or a federal qualified opportunity zone, 
+the commissioner shall extend to thirty years the period for which an 
+agreement entered into pursuant to this section is effective. 
+(4) Any qualified data center that enters into an agreement pursuant 
+to this section and makes the applicable qualified investmen t amount 
+set forth in subdivision (3) of this subsection, and any operator or 
+affiliate of and colocation tenant of such qualified data center, shall be 
+exempt from any financial transactions tax or fee that may be imposed 
+by the state on trades of stocks,  bonds, derivatives and other financial 
+products. The exemption under this subdivision shall be effective for a 
+period of thirty years from the date the construction, rehabilitation, 
+renovation or repair of a facility is completed, as determined by the 
+commissioner. The commissioner may incorporate the provisions of this 
+subdivision into the agreement entered into pursuant to this section or 
+amend an existing agreement with a qualified data center to incorporate 
+
+=====PAGE 32=====
+32
+House Bill No. 6514 
+ 
+Public Act No. 21-1 7 of 12 
+ 
+the provisions of this subdivision. 
+(5) There is established an Office of Data Infrastructure 
+Administration and Security within the Department of Economic and 
+Community Development. The office shall (A) serve as the liaison 
+between applicants and qualified data centers and other state agencies, 
+(B) provide assistance to applicants and qualified data centers from the 
+preapplication phase to the post -operational stage, and (C) seek to 
+ensure coordinated, efficient and timely responses to applicants and 
+qualified data centers. 
+(d) (1) With respect to th e exemption from the taxes imposed under 
+chapter 219 of the general statutes, the Commissioner of Economic and 
+Community Development shall notify the Commissioner of Revenue 
+Services of any person that has entered into an agreement pursuant to 
+this section . The Commissioner of Revenue Services shall provide to 
+such person a certificate that exempts such person, and any contractor 
+or subcontractor of such person, from such taxes for (A) the sale of and 
+the storage, use or other consumption in this state of q ualified data 
+center equipment acquired for incorporation into or used and consumed 
+in the development, acquisition, construction, rehabilitation, 
+renovation, repair or operation of a facility that is used or to be used as 
+a qualified data center, (B) the sale of and the acceptance, use or other 
+consumption in this state of any service described under subdivision 
+(37) of subsection (a) of section 12-407 of the general statutes, that is used 
+and consumed in the development, acquisition, construction, 
+rehabilitation, renovation, repair or operation of a facility that is used or 
+to be used as a qualified data center, and (C) all electricity used by a 
+qualified data center. Such person, and any contractor or subcontractor 
+of such person, may use such certificate for the purchase, storage, use or 
+other consumption in this state of qualified data center equipment, 
+services and electricity as set forth in this subsection and each seller of 
+such equipment, services or electricity may rely on such certificate. 
+
+=====PAGE 33=====
+33
+House Bill No. 6514 
+ 
+Public Act No. 21-1 8 of 12 
+ 
+(2) The certificate provided pursuant to subdivision (1) of this 
+subsection shall apply, during the time period the agreement is 
+effective, to: 
+(A) Any additional building or structure at a qualified data center to 
+be developed, acquired, constructed, rehabilitated, renovated, repaired 
+or operat ed, to house a group of networked computer servers, 
+regardless of whether such development, acquisition, construction, 
+rehabilitation, renovation, repair or operation was contemplated at the 
+time of entering into the agreement; and 
+(B) Any additional qualified data center equipment, services and 
+electricity acquired or used by such qualified data center after the date 
+the agreement was entered into. 
+(e) (1) With respect to the exemption from the tax imposed under 
+chapter 203 of the general statutes, such exemption shall apply to (A) 
+real property, buildings or structures, located within or at a qualified 
+data center, and (B) enterprise information technology equipment used 
+by a qualified data center. 
+(2) The exemption under this subsection shall apply, during the time 
+period the agreement entered into pursuant to subsection (c) of this 
+section is effective, to: 
+(A) Any additional building or structure at a qualified data center 
+that is developed, acquired, constructed, reha bilitated, renovated, 
+repaired or operated, to house a group of networked computer servers, 
+regardless of whether any such development, acquisition, construction, 
+rehabilitation, renovation, repair or operation was contemplated at the 
+time of entering into the agreement; 
+(B) Any additional enterprise information technology equipment 
+used by a qualified data center that is acquired after the date the 
+agreement was entered into; and 
+
+=====PAGE 34=====
+34
+House Bill No. 6514 
+ 
+Public Act No. 21-1 9 of 12 
+ 
+(C) Any additional facility acquired by the owner of a qualified data 
+center for the development, construction, rehabilitation, renovation, 
+repair or operation of a qualified data center, after the date the 
+agreement was entered into, provided such owner enters into a 
+negotiated host municipality fee agreement as required under 
+subdivision (4) of this subsection for each such additional facility. 
+(3) The Commissioner of Economic and Community Development 
+shall notify each municipality in which such facility is located of any 
+agreement entered into pursuant to this section and shall provide the 
+identity of the person with which the commissioner has entered into 
+such agreement, the date such agreement is effective and the terms of 
+the agreement with respect to the exemption from the tax imposed 
+under chapter 203 of the general statutes. 
+(4) (A) No developer or owner shall commence construction, 
+rehabilitation, renovation or repair of a facility that will be a qualified 
+data center unless such owner has entered into a negotiated host 
+municipality fee agreement with the municipality in which such facility 
+is located. Such owner shall enter into a negotiated host municipality fee 
+agreement for each additional facility that will be a qualified data center 
+that such owner acquires. If a facility is located in contiguous 
+municipalities, such owner shall enter into a negotiated host 
+municipality fee agreement with each such municipality. 
+(B) Each negotiated host municipality fee agreement shall include 
+provisions for the assessment and payment of the tax under chapter 203 
+of the general statutes exempted pursuant to the agreement entered into 
+pursuant to subsection (c) of this section, and the rates or amounts of 
+penalties and interest to be imposed thereon, if the legislative body of 
+the municipality in which the qualified data center is located determines 
+that the requirements of the negotiated host municipality fee agreement 
+are not being met or have not been met. 
+
+=====PAGE 35=====
+35
+House Bill No. 6514 
+ 
+Public Act No. 21-1 10 of 12 
+ 
+(5) The chief elected official of the municipality in which a qualified 
+data center is located shall notify the qu alified data center if the 
+legislative body of such municipality determines the requirements of a 
+negotiated host municipality fee agreement entered into pursuant to 
+subdivision (4) of this subsection are not being met or have not been 
+met. The qualified d ata center shall cure such noncompliance not later 
+than one hundred eighty days after the date of such notification. If the 
+legislative body of such municipality determines the noncompliance has 
+not been cured, the negotiated host municipality fee agreement shall be 
+terminated.  
+(6) Upon the termination of a negotiated host municipality fee 
+agreement pursuant to subdivision (5) of this subsection or subdivision 
+(2) of subsection (f) of this section, the qualified data center, the owner 
+of the property on wh ich such qualified data center is located or such 
+owner's successors or assigns shall be subject to the tax imposed under 
+chapter 203 of the general statutes and shall be liable for payment of 
+such taxes on the property that was exempted from such tax, fro m the 
+date of noncompliance under subdivision (5) of this subsection or the 
+date of termination under subdivision (2) of subsection (f) of this section, 
+as applicable. Such liability shall attach to the property as a charge 
+thereon. Such tax and any relate d penalty and interest shall be due, 
+payable and collectible as other municipal taxes and subject to the same 
+liens and processes of collection. 
+(f) (1) If the Commissioner of Economic and Community 
+Development terminates an agreement entered into pursuant  to 
+subsection (c) of this section due to the commissioner's determination 
+that the requirements of such agreement or of a qualified data center are 
+not being met or have not been met, the commissioner shall notify the 
+Commissioner of Revenue Services and the chief elected official of the 
+municipality in which the applicable qualified data center is located of 
+such termination. 
+
+=====PAGE 36=====
+36
+House Bill No. 6514 
+ 
+Public Act No. 21-1 11 of 12 
+ 
+(2) Any negotiated host municipality fee agreement entered into 
+pursuant to subdivision (4) of subsection (e) of this section by su ch 
+qualified data center shall be terminated as of the date the agreement 
+entered into pursuant to subsection (c) of this section is terminated. The 
+municipality in which such qualified data center is located may use any 
+remedy authorized by the general statutes to secure the interests of such 
+municipality and recover the amount of any fee, tax, penalty and 
+interest that become due and owing to such municipality due to such 
+termination. 
+(3) The amount of any taxes under chapter 219 of the general statutes, 
+penalty or interest that become due and owing pursuant to the 
+termination by the Commissioner of Economic and Community 
+Development of an agreement entered into pursuant to subsection (c) of 
+this section may be collected by the Commissioner of Revenue Serv ices 
+under the provisions of section 12 -35 of the general statutes. The 
+warrant provided under section 12 -35 of the general statutes shall be 
+signed by the Commissioner of Revenue Services or the commissioner's 
+authorized agent. The amount of any such tax,  penalty or interest shall 
+be a lien on the real estate of the qualified data center from the last day 
+of the month next preceding the due date of such tax until such tax is 
+paid. The Commissioner of Revenue Services may record such lien in 
+the records of any municipality in which the real estate of such qualified 
+data center is located but no such lien shall be enforceable against a bona 
+fide purchaser or qualified encumbrancer of such real estate. When any 
+tax with respect to which a lien has been recorded under the provisions 
+of this subsection has been satisfied, the commissioner shall, upon 
+request of any interested party, issue a certificate discharging such lien, 
+which certificate shall be recorded in the same office in which the lien 
+was recorded. An y action for the foreclosure of such lien shall be 
+brought by the Attorney General in the name of the state in the superior 
+court for the judicial district in which the real estate subject to such lien 
+is located, or, if such property is located in two or more judicial districts, 
+
+=====PAGE 37=====
+37
+House Bill No. 6514 
+ 
+Public Act No. 21-1 12 of 12 
+ 
+in the superior court for any one such judicial district, and the court may 
+limit the time for redemption or order the sale of such real estate or make 
+such other or further decree as it judges equitable. 
+Approved March 4, 2021 
+
+=====PAGE 38=====
+38
+ 
+Researcher: HP Page 1 2/24/21 
+ 
+ 
+ 
+ 
+OLR Bill Analysis 
+HB 6514 
+Emergency Certification  
+ 
+AN ACT CONCERNING INCENTIVES FOR QUALIFIED DATA 
+CENTERS TO LOCATE IN THE STATE.  
+ 
+SUMMARY 
+This bill authorizes the Department of Economic and Community 
+Development (DECD) to enter into agreements to provide tax 
+incentives to “qualified data centers” that locate within the state and 
+make a minimum investment. Specifically, the bill provides for (1) 
+sales and use tax exe mptions for certain goods and services purchased 
+or used by the data center and (2) property tax exemptions for certain 
+real property and equipment used by the data center. It also provides 
+an exemption for financial transactions taxes that the state may i mpose 
+in the future. 
+Under the bill, DECD may enter into tax incentive agreements with 
+qualified data centers for 20 - or 30-year terms, depending on the size 
+and location of the data center investment. In order to be eligible, a 
+data center must agree to m ake a “qualified investment” of at least (1) 
+$50 million if the data center is located in an enterprise zone or a 
+federal opportunity zone (see BACKGROUND) or (2) $200 million if it 
+is located elsewhere. The bill also specifies the other provisions that 
+DECD’s agreements with data centers must include (e.g., duration and 
+annual fee). 
+The bill requires owners and developers of qualified data centers to 
+enter into host municipality fee agreements with the municipalities in 
+which the data center is located bef ore beginning the capital project. It 
+also requires that DECD agreements with data centers and host 
+municipality fee agreements include provisions to recoup the taxes 
+exempted under the bill if the data center does not meet the 
+
+=====PAGE 39=====
+39
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 2 2/24/21 
+ 
+agreement’s terms.  
+The bill  also establishes an Office of Data Infrastructure 
+Administration and Security within DECD  to, among other things, 
+oversee the application process and assist applicants. The office is 
+funded by annual payments from qualified data centers. 
+EFFECTIVE DATE:  July 1, 2021 
+QUALIFIED DATA CENTER  
+Under the bill, a “q ualified data center" is a “facility” that is 
+developed, acquired, constructed, rehabilitated, renovated, repaired , 
+or operat ed, to house a group of networked computer servers in one 
+physical location  or multiple contiguous locations to centralize the 
+storage, management , and dissemination of data and information 
+pertaining to a particular business or classification or body of 
+knowledge. A “facility” is one or more contiguous tracts of land in the 
+state and any structure and personal property contained on that land. 
+TAX INCENTIVE APPLICATION AND AGREEMENTS 
+Under the bill, any “person” who anticipates it will own, operate, or 
+be a colocation tenant in a qualified data center may apply to DECD, in 
+a form and manner the commissioner prescribes, and enter into an 
+agreement for the tax exemptions authorized under the bill.  
+Under the bill, “person” means an individual, estate, trust, receiver, 
+cooperative association, corporation, company, firm, partnership, 
+limited partnership, limited liability company,  limited liability 
+partnership, or joint venture. 
+An “owner” is a person that holds a leasehold estate in excess of 50 
+years or a fee title to a facility . An “operator” is a person that contracts 
+with a qualified data center owner to operate the data center . And a 
+“colocation tenant” is a person that contracts with a qualified data 
+center’s owner or operator  to use or occupy all or part of a qualified 
+data center for at least two years. 
+Applicant Eligibility  
+
+=====PAGE 40=====
+40
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 3 2/24/21 
+ 
+The applicant must demonstrate to the DECD commissioner’s 
+satisfaction that (1) the facility that will be developed, acquired, 
+constructed, rehabilitated, renovated, repaired, or operated will be 
+used as a qualified data  center and (2) the data center will make  the 
+required qualified investment  by the fifth anniversary of the date an 
+agreement is effective. 
+Qualified Investment. The minimum qualified investment is (1) $50 
+million if the data center is in an enterprise zon e or a federal 
+opportunity zone or (2) $200 million if it is located elsewhere. 
+“Qualified investment” means the aggregate, nonduplicative “eligible 
+qualified data center costs” expended by a qualified data center’s 
+owner, operator, and colocation tenant. Larger qualified investments 
+may be eligible for a longer agreement duration (see below). 
+“Eligible qualified data center costs” means expenditures made on 
+or after July 1, 2021, for the development, acquisition, construction, 
+rehabilitation, renovation, repair, or operation of a facility to be used as 
+a qualified data center . It specifically includes  the cost of land, 
+buildings, site improvements, modular data centers, lease payments, 
+site characterization and assessment, engineering services, design 
+services, and data center equipment acquisition and related 
+permitting. It does not include expenditures made in connection with 
+real or personal property located outside the boundaries of the facility 
+to be used as a qualified data center. 
+Agreement Provisions 
+If the applicant meets the bill’s eligibility requirements and the 
+DECD commissioner approves the application, the commissioner must 
+enter into an agreement, which must include terms the bill prescribes, 
+as described below. 
+Agreement’s Duration. The agreement generally must be for a 20 -
+year term from the agreement’s effective date, which may be the year 
+in which the qualified data center construction, rehabilitation, 
+renovation, or repair begins. However, the commissioner must extend 
+the term to 30 years i f the data center makes a qualified investment of 
+
+=====PAGE 41=====
+41
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 4 2/24/21 
+ 
+at least (1) $200 million and the data center is in an enterprise zone or 
+federal opportunity zone or (2) $400 million and it is located 
+elsewhere. 
+Qualifying Period.  The agreement must include a five -year 
+qualifying period, starting on the agreement’s effective date, for the 
+applicant to reach the applicable qualified investment. 
+Annual Fee. The agreement must require the data center to pay an 
+annual fee to cover the administrative and operating costs of th e Office 
+of Data Infrastructure Administration and Security, which the bill 
+establishes (see below). The fee is set by the commissioner but cannot 
+be more than $50,000. The fee must be paid during each year of the 
+qualifying period or until the qualified i nvestment is reached, 
+whichever is earlier. 
+Capital Project Description. The agreement must include a 
+detailed description of the capital projects that are the subject of the 
+agreement. 
+Application of Terms. The agreement must also apply for the 
+agreement’s duration to any (1) subsequent owner of the data center, 
+(2) operator of that data center or the operator’s affiliate, or (3) 
+colocation tenant, as long as the facility continues to be used as a 
+qualified data center. 
+Clawback Provisions. The agreement must include provisions for 
+the assessment and payment of taxes exempted under the agreement, 
+as well as the rates and interest and penalty amounts, if the DECD 
+commissioner determines that the agreement’s or qualified data 
+center’s requirements are not being met or have not been met. 
+OFFICE OF DATA INFRA STRUCTURE ADMINISTRA TION AND 
+SECURITY 
+The bill establishes an Office of Data Infrastructure Administration 
+and Security within DECD. The office must (1) serve as the liaison 
+between applicants and qualified data centers and other state agencies ; 
+(2) assist applicants and qualified data centers from the preapplication 
+
+=====PAGE 42=====
+42
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 5 2/24/21 
+ 
+phase to the post-operational stage; and (3) seek to ensure coordinated, 
+efficient, and timely responses to applicants and qualified data centers. 
+FINANCIAL TRANSACTION TAX EXEMPTION 
+The bill exempts qualified data centers from any financial 
+transaction tax or fee that Connecticut may impose on trades of stock, 
+bonds, derivatives, and other financial products. (Currently, 
+Connecticut does not impose such a tax or fee.) The exemption applies 
+to data centers who enter into agreements with DECD and make the 
+required investments, as well as data center operators, affiliates, or 
+colocation tenants.  
+This exemption applies for a 3 0-year period starting on the date the 
+construction, rehabilitation, renovation, or repair of a facility is 
+completed. The DECD commissioner may incorporate the bill’s 
+financial transaction tax exemption into any agreement it enters under 
+the bill or amend an existing agreement with a qualified data center to 
+include the exemption. 
+SALES AND USE TAX EXEMPTIONS 
+The bill authorizes certain sales and use tax exemptions for those 
+that enter into an agreement with DECD. DECD must notify the 
+Department of Revenue  Services (DRS) commissioner of any person 
+that has entered into an agreement, and DRS must provide the person 
+with a certificate that exempts the person and any of their contractors 
+or subcontractors from sales and use tax for certain specified sales and 
+uses. It specifically authorizes them to use the certificate for eligible 
+sales and uses and allows the seller to rely on the certificate. 
+Eligible Sales and Uses 
+The exemption the bill authorizes applies to: 
+1. the sale of and the storage, use , or other consumption in the 
+state of “qualified data center equipment” (a) acquired for 
+incorporation into a facility used or to be used as a qualified 
+data center or (b) used and consumed in developing, acquiring, 
+constructing, rehabilitating, renovating , repairing, or operating 
+
+=====PAGE 43=====
+43
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 6 2/24/21 
+ 
+such a facility; 
+2. the sale of and the acceptance, use, or consumption in the state 
+of any taxable service that is used and consumed in developing, 
+acquiring, constructing, rehabilitating, renovating, repairing, or 
+operating such a facility; and 
+3. all electricity used by the qualified data center. 
+Qualified Data Center Equipment.  “Qualified data center 
+equipment” means  computer equipment, software , and hardware 
+purchased or leased for data processing, storage, retrieval , or 
+communication, including: 
+1. computer servers, routers, connections, chassis, networking 
+equipment, switches, racks, fiber optic and copper cables, trays, 
+conduits, and other enabling machinery, equipment and 
+hardware, regardless of whether they are  affixed to or 
+incorporated into real property; 
+2. equipment used in computer equipment or software  operation 
+for a qualified data center ’s benefit, including component parts, 
+replacement parts, and upgrades, regardless of whether they are 
+affixed to or incorporated into real property; 
+3. equipment necessary for electricity transformation, generation, 
+distribution, or management that is required to operate 
+computer servers and related equipment, including substations, 
+generators, uninterruptible energy equipment, supplies, 
+conduits, fuel piping and storage, cabling, duct banks, switches, 
+switchboards, batteries, and testing equipment; 
+4. equipment necessary to cool and maintain a controlled 
+environment for operating computer servers and other qualified 
+data center equipment, including chillers, mechanical 
+equipment, refrigerant piping, fuel piping and storage, 
+adiabatic and free cooling systems, cooling towers, water 
+softeners, air handling units, indoor direct exchange units, fans, 
+
+=====PAGE 44=====
+44
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 7 2/24/21 
+ 
+ducting, and filters; 
+5. water conservation systems, incl uding equipment designed to 
+collect, conserve, and reuse water; 
+6. conduit, ducting , and fiber optic and copper cables located 
+outside the qualified data center, that are directly related to 
+connecting one or more qualified data center locations; 
+7. monitoring equipment and security systems; 
+8. modular data centers and preassembled components of any 
+items described above, including components used in the 
+manufacturing of modular data centers; and 
+9. any other personal property , not including motor vehicles,  that 
+is essential to qualified data center operations or that is acquired 
+for incorporation into or used or consumed in the operation of 
+the qualified data center. 
+Duration and Application of Certificate 
+ The certificate applies for the duration of the agreement to: 
+1. any additional building or structure at a qualified data center to 
+be developed, acquired, constructed, rehabilitated, renovated, 
+repaired, or operated to house a group of networked computer 
+servers, regardless of whether it was contemplated at the time 
+of entering the agreement and  
+2. any additional qualified data center equipment, services, and 
+electricity acquired or used by the data center after the date the 
+agreement was entered into.  
+Recourse if Agreement Terms are not Met 
+If the DECD commissioner term inates an agreement entered into 
+under the bill because he determines that the requirements of the 
+agreement or of a qualified data center are not being met or have not 
+been met, the commissioner must notify the DRS commissioner. 
+
+=====PAGE 45=====
+45
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 8 2/24/21 
+ 
+DRS may then collect the s ales and use tax provisions that become 
+due and owing as a result of the agreement’s termination by taking 
+any action that he can currently take to collect money owed to the 
+state. He (or another authorized agent) can levy on the property or 
+sign a warrant to seize data center property. Additionally, the attorney 
+general may start civil proceedings to collect the tax. 
+From the last day of the month next preceding  the tax’s due date 
+until the tax is paid, the tax plus the interest and penalty act as a lien 
+against any real estate of the qualified data center. A lien certificate, 
+signed by the commissioner, may be recorded on the land record in the 
+town where the property is located. However, the lien is not effective 
+against a bona fide purchaser or the inter est of any qualified 
+encumbrancer. And if any interested party asks, the commissioner 
+must file a certificate discharging the lien on the same land record. 
+Under the bill, the attorney general can foreclose the lien by 
+bringing an action in the Superior Co urt of the judicial district where 
+the property is located. If located in two or more districts, the attorney 
+general may file suit in either one. At the conclusion of the action, the 
+court can limit the redemption period, order the property sold, or issue 
+any other equitable decree. 
+PROPERTY TAX EXEMPTIONS 
+The bill also provides property tax exemptions for those that enter 
+into an agreement with DECD under the bill. The DECD commissioner 
+must notify each municipality in which a facility subject to an 
+agreement is located and identify the person with which the 
+commissioner has entered into an agreement as well as the 
+agreement’s effective date and property tax-related terms.  
+Exempt Property 
+The property tax exemption applies to (1) real property, buildings , 
+or structures  within or at a qualified data center and ( 2) “enterprise 
+information technology equipment ” used by the data center . 
+“Enterprise information technology equipment” means: 
+
+=====PAGE 46=====
+46
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 9 2/24/21 
+ 
+1. hardware that support computing, networking , or data storage 
+functions, including servers and routers; 
+2. networking systems equipment that support computing, 
+networking, or data storage functions and have an industry 
+designation as equipment within the enterprise class or data 
+center class of networking systems; and 
+3. generators and other equipment used to ensure an 
+uninterrupted power supply for the se hardware and 
+networking systems.  
+Duration and Application of Exemption 
+The exemption applies for the duration of the agreement to: 
+1. any additional building or structure at a qualified data center to 
+be developed, acquired, constructed, rehabilitated, renovated, 
+repaired, or operat ed to house a group of networked computer 
+servers, regardless of whether it was contemplated at the time 
+of entering the agreement;  
+2. any additional enterprise information technology equipment 
+the data center acquires and uses after the agreement was 
+entered into; and 
+3. any additional facility acquired by the owner of a qualified data 
+center for the development, construction, rehabilit ation, 
+renovation, repair, or operation of a qualified data center after 
+the agreement was entered into, as long as the owner enters into 
+a negotiated host municipality fee agreement (see below) for 
+each additional facility. 
+Host Municipality Fee Agreement 
+The bill prohibits developers and owners from beginning data 
+center facility construction, rehabilitation, renovation, or repair until 
+the owner enters into a negotiated host municipality fee agreement 
+with the municipality in which the facility is locate d (i.e., the host 
+municipality). (It is unclear what this fee is for or what the agreement 
+
+=====PAGE 47=====
+47
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 10 2/24/21 
+ 
+must contain.) The owner must also enter into such an agreement for 
+each additional facility that will become a qualified data center that it 
+acquires. If a facility  is in contiguous municipalities, the owner must 
+enter into an agreement with each host municipality. 
+Recourse if Fee Agreement Terms Not Met.  Each fee agreement 
+must include provisions for the assessment and payment of property 
+taxes exempted under the DE CD agreement if the host municipality’s 
+legislative body determines that the fee agreement terms are not being 
+met or have not been met. The provisions must include rates or 
+amounts of penalties and interest to be imposed. 
+If the host municipality’s legisl ative body determines the fee 
+agreement’s terms are not being met or have not been met, the host 
+municipality’s chief elected official must notify the qualified data 
+center. The data center must cure the noncompliance within 180 days 
+after the notice. If t he legislative body determines that the 
+noncompliance has not been cured, the fee agreement is terminated.  
+Upon the fee agreement’s termination, the qualified data center, the 
+owner of the property on which the data center is located, or the 
+owner’s successors or assigns are subject to property tax and liable for 
+taxes on any property that was exempted under the DECD agreement 
+from the date of noncompliance or the date the fee agreement is 
+terminated, as applicable. The liability is attached to the propert y as a 
+charge thereon, and the tax and any related penalty and interest is due, 
+payable, and collectible as other municipal taxes and subject to the 
+same liens and collection processes. 
+Termination in Event of DECD Agreement Termination.  If the 
+DECD commis sioner determines that the requirements of the 
+agreement of a qualified data center are not being met or have not 
+been met and terminates the agreement, the commissioner must notify 
+the host municipality’s chief elected official. Under the bill, when 
+DECD terminates its agreement, the host municipality fee agreement is 
+also terminated. The host municipality may then use any remedy 
+authorized by state statutes to secure its interests and recover the 
+
+=====PAGE 48=====
+48
+2021HB-06514-R00-BA.docx 
+ 
+Researcher: HP Page 11 2/24/21 
+ 
+amount of any fee, tax, penalty, and interest that become d ue to the 
+host municipality because of the agreement’s termination (see above). 
+BACKGROUND 
+Federal Opportunity Zone Program  
+The federal Opportunity Zone program, created as part of the 2017 
+federal Tax Cuts and Jobs Act (P.L. 115 -97), is designed to spur 
+economic development and job creation in distressed communities by 
+providing federal tax benefits for private investments in the zones. The 
+program’s tax benefits are available to investors that reinvest gains 
+earned on prior investments in a qualified opp ortunity zone fund that 
+invests in zone businesses. Investors may receive additional tax 
+benefits if they hold their investments in the fund for at least five, 
+seven, or 10 years.  
+Connecticut has 72 opportunity zones in 27 municipalities that were 
+approved by the U.S. Treasury Department in 2018. 
+Enterprise Zones 
+The enterprise zone program offers various tax incentives and other 
+benefits to businesses that start up in or improve real property in areas 
+designated as enterprise zones. There are 18 enterprise zones currently 
+designated, and one (Wallingford) which has been authorized by the 
+legislature but not yet designated by DECD. The designated enterprise 
+zones are in the following towns: Bridgeport, Bristol, East Hartford, 
+Groton, Hamden, Hartford, Merid en, Middletown, New Britain, New 
+Haven, New London, Norwalk, Norwich, Southington, Stamford, 
+Thomaston, Waterbury, and Windham. 
+ 

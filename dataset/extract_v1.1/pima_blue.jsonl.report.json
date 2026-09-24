@@ -1,0 +1,48 @@
+{
+  "project_id": "pima_blue",
+  "rows": 40,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.405,
+  "uncovered_obligation_sentences": 0,
+  "uncovered_examples": [],
+  "roles": {
+    "R8_governance": 9,
+    "R9_definitions_scope": 5,
+    "R1_physical_mitigation": 2,
+    "R2_performance_limit": 2,
+    "R5_information_verification": 1,
+    "R7_contingent_adaptation": 6,
+    "R3_community_investment": 5,
+    "R6_security_remedy": 10
+  },
+  "deontic": {
+    "shall": 26,
+    "none": 4,
+    "reasonable_efforts": 2,
+    "shall_not": 4,
+    "may": 4
+  },
+  "obligor_type": {
+    "developer": 24,
+    "third_party": 2,
+    "both": 13,
+    "city": 1
+  },
+  "verification": {
+    "none_stated": 38,
+    "city_inspection": 1,
+    "third_party": 1
+  },
+  "quantity_status": {
+    "absent": 35,
+    "stated": 4,
+    "cross_ref": 1
+  },
+  "ledger": {
+    "sections_listed": 37,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

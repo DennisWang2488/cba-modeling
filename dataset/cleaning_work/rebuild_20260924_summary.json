@@ -1,0 +1,23 @@
+{
+  "changes_by_field": {
+    "alternative_of": 1,
+    "codebook_version": 1,
+    "control_locus": 1,
+    "decision_variable_membership": 1,
+    "payment_subclass": 1,
+    "review": 2,
+    "uncertainty_flag": 1
+  },
+  "rows": 2450,
+  "control_locus": {
+    "negotiated": 2087,
+    "fixed_external": 177,
+    "city": 103,
+    "developer": 83
+  },
+  "payment_subclass": {
+    "null": 1977,
+    "transfer": 469,
+    "in_lieu": 4
+  }
+}

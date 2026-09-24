@@ -1,0 +1,29 @@
+{
+  "sections": [
+    {"locator": "WHEREAS (Minimum Improvements)", "title": "Minimum Improvements / Project Phases scope and threshold", "rows": ["cedar_qts-001","cedar_qts-002"]},
+    {"locator": "WHEREAS (Community Betterment Payments)", "title": "Community Betterment Payments", "rows": ["cedar_qts-003"]},
+    {"locator": "WHEREAS (Tax Increment Rebate)", "title": "Tax increment rebate payments", "rows": ["cedar_qts-004","cedar_qts-005","cedar_qts-006"]},
+    {"locator": "WHEREAS (Franchise Fee Rebate)", "title": "Franchise fee rebate payments", "rows": ["cedar_qts-007","cedar_qts-008"]},
+    {"locator": "WHEREAS (Public Improvements)", "title": "Public Improvements (76th Avenue)", "rows": ["cedar_qts-009"]},
+    {"locator": "Section 2", "title": "Public purpose / economic development finding", "rows": ["cedar_qts-010"]},
+    {"locator": "Section 3", "title": "Public gains and benefits finding", "rows": ["cedar_qts-011"]},
+    {"locator": "Section 4", "title": "Approval of Agreement form and authorization to execute", "rows": ["cedar_qts-012"]},
+    {"locator": "Section 5", "title": "Authorization to execute ancillary documents and record", "rows": ["cedar_qts-013","cedar_qts-014"]}
+  ],
+  "skipped": [
+    {"locator": "header/routing block", "reason": "boilerplate"},
+    {"locator": "title (RESOLUTION NO. 1409-12-25)", "reason": "boilerplate"},
+    {"locator": "WHEREAS-1 (urban renewal area designation, Resolutions 1584/1585-11-24)", "reason": "recital"},
+    {"locator": "WHEREAS-2 (Jan 28 2025 development agreement authorization)", "reason": "recital"},
+    {"locator": "WHEREAS-3 (Dec 2 2025 Amendment No. 1 renaming Big Cedar East)", "reason": "recital"},
+    {"locator": "WHEREAS-4 (Dec 2 2025 adoption of Big Cedar East #2-#4 urban renewal plans)", "reason": "recital"},
+    {"locator": "WHEREAS-5 (Economic Development designation under Chapter 403)", "reason": "recital"},
+    {"locator": "WHEREAS-6 (Chapter 15A/Urban Renewal Law grant of authority)", "reason": "recital"},
+    {"locator": "WHEREAS-7 (parties' desire to amend and restate the Development Agreement)", "reason": "recital"},
+    {"locator": "WHEREAS-10 (Council determination that amending is in the best interests of the City)", "reason": "duplicate_of:cedar_qts-010"},
+    {"locator": "WHEREAS-11 (Agreement ready for execution)", "reason": "recital"},
+    {"locator": "Section 1", "reason": "recital"},
+    {"locator": "voting/adoption block", "reason": "boilerplate"},
+    {"locator": "attest/certification block (page 4)", "reason": "boilerplate"}
+  ]
+}

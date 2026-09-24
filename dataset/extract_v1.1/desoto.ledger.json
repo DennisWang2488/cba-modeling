@@ -1,0 +1,1194 @@
+{
+ "sections": [
+  {
+   "locator": "2.1",
+   "title": "Development of the Project Site (preamble)",
+   "rows": [
+    "desoto-001",
+    "desoto-002"
+   ]
+  },
+  {
+   "locator": "2.1(b)",
+   "title": "Parking improvements",
+   "rows": [
+    "desoto-003"
+   ]
+  },
+  {
+   "locator": "2.1(c)",
+   "title": "Compliance with Plans and Specifications",
+   "rows": [
+    "desoto-004"
+   ]
+  },
+  {
+   "locator": "2.1(a)",
+   "title": "Minimum Investment",
+   "rows": [
+    "desoto-005",
+    "desoto-006"
+   ]
+  },
+  {
+   "locator": "2.1(d)",
+   "title": "Amendment of Project description",
+   "rows": [
+    "desoto-007"
+   ]
+  },
+  {
+   "locator": "2.2",
+   "title": "Phasing of the Project",
+   "rows": [
+    "desoto-008"
+   ]
+  },
+  {
+   "locator": "3.2(a)",
+   "title": "Abatements and PILOT",
+   "rows": [
+    "desoto-009",
+    "desoto-010",
+    "desoto-011",
+    "desoto-012"
+   ]
+  },
+  {
+   "locator": "3.2(b)",
+   "title": "Approval of IRBs",
+   "rows": [
+    "desoto-013",
+    "desoto-014",
+    "desoto-156",
+    "desoto-157"
+   ]
+  },
+  {
+   "locator": "3.2(c)",
+   "title": "Sales Tax Exemption Certificates",
+   "rows": [
+    "desoto-015",
+    "desoto-016",
+    "desoto-017"
+   ]
+  },
+  {
+   "locator": "3.2(d)",
+   "title": "IRB Costs of Issuance and Other City Fees",
+   "rows": [
+    "desoto-018"
+   ]
+  },
+  {
+   "locator": "3.3",
+   "title": "Franchise Fees",
+   "rows": [
+    "desoto-019",
+    "desoto-020",
+    "desoto-021",
+    "desoto-022",
+    "desoto-144"
+   ]
+  },
+  {
+   "locator": "4.1",
+   "title": "Water Service",
+   "rows": [
+    "desoto-023",
+    "desoto-024"
+   ]
+  },
+  {
+   "locator": "4.2",
+   "title": "Sewer Service",
+   "rows": [
+    "desoto-025",
+    "desoto-026"
+   ]
+  },
+  {
+   "locator": "4.3",
+   "title": "Developer Funding Process",
+   "rows": [
+    "desoto-027",
+    "desoto-028"
+   ]
+  },
+  {
+   "locator": "4.3(a)",
+   "title": "Developer and City Cooperation",
+   "rows": [
+    "desoto-029",
+    "desoto-030",
+    "desoto-145"
+   ]
+  },
+  {
+   "locator": "4.3(b)",
+   "title": "Developer Funding Schedule",
+   "rows": [
+    "desoto-031",
+    "desoto-032"
+   ]
+  },
+  {
+   "locator": "4.3(c)",
+   "title": "Developer Notice to Proceed",
+   "rows": [
+    "desoto-033"
+   ]
+  },
+  {
+   "locator": "4.3(d)",
+   "title": "Post Notice to Proceed",
+   "rows": [
+    "desoto-034",
+    "desoto-035",
+    "desoto-036"
+   ]
+  },
+  {
+   "locator": "5.1",
+   "title": "Zoning, Planning, and Platting",
+   "rows": [
+    "desoto-037"
+   ]
+  },
+  {
+   "locator": "5.2",
+   "title": "Architect",
+   "rows": [
+    "desoto-038",
+    "desoto-039"
+   ]
+  },
+  {
+   "locator": "5.3",
+   "title": "Design and Plans and Specifications",
+   "rows": [
+    "desoto-040",
+    "desoto-041",
+    "desoto-042"
+   ]
+  },
+  {
+   "locator": "5.4",
+   "title": "General Contractor and Construction Documents",
+   "rows": [
+    "desoto-043"
+   ]
+  },
+  {
+   "locator": "5.5",
+   "title": "Responsibility for Design and Construction",
+   "rows": [
+    "desoto-044",
+    "desoto-146"
+   ]
+  },
+  {
+   "locator": "5.6",
+   "title": "Payment and Performance Bonds",
+   "rows": [
+    "desoto-045",
+    "desoto-147"
+   ]
+  },
+  {
+   "locator": "5.7(a)",
+   "title": "Permits and Reviews",
+   "rows": [
+    "desoto-046"
+   ]
+  },
+  {
+   "locator": "5.7(c)",
+   "title": "Permits and Reviews - cost responsibility",
+   "rows": [
+    "desoto-047"
+   ]
+  },
+  {
+   "locator": "5.8",
+   "title": "Periodic Meetings with Developer",
+   "rows": [
+    "desoto-048"
+   ]
+  },
+  {
+   "locator": "5.9",
+   "title": "Changes in Applicable Rules",
+   "rows": [
+    "desoto-049",
+    "desoto-050",
+    "desoto-051",
+    "desoto-052",
+    "desoto-053"
+   ]
+  },
+  {
+   "locator": "6.1",
+   "title": "Term",
+   "rows": [
+    "desoto-054"
+   ]
+  },
+  {
+   "locator": "6.2(a)",
+   "title": "Use and Operation - permitted use",
+   "rows": [
+    "desoto-055"
+   ]
+  },
+  {
+   "locator": "6.2(b)",
+   "title": "Use and Operation - business conduct",
+   "rows": [
+    "desoto-056"
+   ]
+  },
+  {
+   "locator": "6.3",
+   "title": "Development Plan compliance",
+   "rows": [
+    "desoto-057"
+   ]
+  },
+  {
+   "locator": "6.4",
+   "title": "Maintenance and Use",
+   "rows": [
+    "desoto-058",
+    "desoto-059"
+   ]
+  },
+  {
+   "locator": "6.5",
+   "title": "Compliance",
+   "rows": [
+    "desoto-060",
+    "desoto-061",
+    "desoto-148"
+   ]
+  },
+  {
+   "locator": "6.6(a)",
+   "title": "Periodic Reporting - Annual Report",
+   "rows": [
+    "desoto-062",
+    "desoto-063",
+    "desoto-064"
+   ]
+  },
+  {
+   "locator": "6.6(b)",
+   "title": "Periodic Reporting - HB2304",
+   "rows": [
+    "desoto-065",
+    "desoto-066",
+    "desoto-067"
+   ]
+  },
+  {
+   "locator": "6.7",
+   "title": "Payment of Taxes and Other Charges",
+   "rows": [
+    "desoto-068",
+    "desoto-069",
+    "desoto-070",
+    "desoto-071",
+    "desoto-149"
+   ]
+  },
+  {
+   "locator": "6.8",
+   "title": "Payment of Obligations",
+   "rows": [
+    "desoto-072"
+   ]
+  },
+  {
+   "locator": "6.9",
+   "title": "Liens and Encumbrances",
+   "rows": [
+    "desoto-073",
+    "desoto-150"
+   ]
+  },
+  {
+   "locator": "6.10",
+   "title": "Licenses and Permits",
+   "rows": [
+    "desoto-074"
+   ]
+  },
+  {
+   "locator": "6.11",
+   "title": "Insurance",
+   "rows": [
+    "desoto-075",
+    "desoto-076"
+   ]
+  },
+  {
+   "locator": "6.12(a)",
+   "title": "Damage, Destruction or Condemnation - repair",
+   "rows": [
+    "desoto-077"
+   ]
+  },
+  {
+   "locator": "6.12(b)",
+   "title": "Damage, Destruction or Condemnation - condemnation",
+   "rows": [
+    "desoto-078",
+    "desoto-079"
+   ]
+  },
+  {
+   "locator": "6.12(c)",
+   "title": "Damage, Destruction or Condemnation - cooperation",
+   "rows": [
+    "desoto-080"
+   ]
+  },
+  {
+   "locator": "6.13",
+   "title": "Indemnity",
+   "rows": [
+    "desoto-081",
+    "desoto-082",
+    "desoto-083",
+    "desoto-084",
+    "desoto-151"
+   ]
+  },
+  {
+   "locator": "6.14",
+   "title": "Prohibition on Sales, Etc.",
+   "rows": [
+    "desoto-085",
+    "desoto-086",
+    "desoto-087",
+    "desoto-088",
+    "desoto-089"
+   ]
+  },
+  {
+   "locator": "6.15",
+   "title": "Access",
+   "rows": [
+    "desoto-090",
+    "desoto-091",
+    "desoto-092",
+    "desoto-152",
+    "desoto-153"
+   ]
+  },
+  {
+   "locator": "6.16",
+   "title": "Environmental Matters",
+   "rows": [
+    "desoto-093",
+    "desoto-094",
+    "desoto-095",
+    "desoto-154"
+   ]
+  },
+  {
+   "locator": "7.1(a)",
+   "title": "Chamber/EDC membership and dues",
+   "rows": [
+    "desoto-096",
+    "desoto-097",
+    "desoto-098"
+   ]
+  },
+  {
+   "locator": "7.1(b)",
+   "title": "Local labor efforts",
+   "rows": [
+    "desoto-099",
+    "desoto-100"
+   ]
+  },
+  {
+   "locator": "7.1(c)",
+   "title": "Non-discrimination",
+   "rows": [
+    "desoto-101"
+   ]
+  },
+  {
+   "locator": "8.1(a)",
+   "title": "Default - payment failure",
+   "rows": [
+    "desoto-102"
+   ]
+  },
+  {
+   "locator": "8.1(b)",
+   "title": "Default - covenant failure",
+   "rows": [
+    "desoto-103",
+    "desoto-104"
+   ]
+  },
+  {
+   "locator": "8.1(c)",
+   "title": "Default - bankruptcy",
+   "rows": [
+    "desoto-105"
+   ]
+  },
+  {
+   "locator": "8.1(d)",
+   "title": "Default - breach of reps/warranties",
+   "rows": [
+    "desoto-106"
+   ]
+  },
+  {
+   "locator": "8.1(e)",
+   "title": "Default - failure to make Minimum Investment",
+   "rows": [
+    "desoto-107"
+   ]
+  },
+  {
+   "locator": "8.1",
+   "title": "Default - enforcement cost indemnity",
+   "rows": [
+    "desoto-108"
+   ]
+  },
+  {
+   "locator": "8.2(a)",
+   "title": "Rights and Remedies - City options",
+   "rows": [
+    "desoto-109"
+   ]
+  },
+  {
+   "locator": "8.2(b)",
+   "title": "Rights and Remedies - legal/equitable remedy",
+   "rows": [
+    "desoto-110"
+   ]
+  },
+  {
+   "locator": "8.2(d)",
+   "title": "Rights and Remedies - specific performance",
+   "rows": [
+    "desoto-111"
+   ]
+  },
+  {
+   "locator": "8.2(e)",
+   "title": "Rights and Remedies - interest and damages limits",
+   "rows": [
+    "desoto-112"
+   ]
+  },
+  {
+   "locator": "8.2",
+   "title": "Rights and Remedies - damages/remedy limitations",
+   "rows": [
+    "desoto-113"
+   ]
+  },
+  {
+   "locator": "8.3",
+   "title": "Default by the City",
+   "rows": [
+    "desoto-114",
+    "desoto-115",
+    "desoto-116",
+    "desoto-117",
+    "desoto-118",
+    "desoto-119",
+    "desoto-120",
+    "desoto-155"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "Cap on City Fees",
+   "rows": [
+    "desoto-121",
+    "desoto-122",
+    "desoto-123",
+    "desoto-124",
+    "desoto-125"
+   ]
+  },
+  {
+   "locator": "9.2",
+   "title": "Waiver of Breach",
+   "rows": [
+    "desoto-126"
+   ]
+  },
+  {
+   "locator": "9.3",
+   "title": "Force Majeure",
+   "rows": [
+    "desoto-127",
+    "desoto-128",
+    "desoto-129"
+   ]
+  },
+  {
+   "locator": "9.4(a)(ii)",
+   "title": "Rep - Organization / legal existence covenant",
+   "rows": [
+    "desoto-130"
+   ]
+  },
+  {
+   "locator": "9.5",
+   "title": "Amendments",
+   "rows": [
+    "desoto-131"
+   ]
+  },
+  {
+   "locator": "9.6",
+   "title": "Estoppel",
+   "rows": [
+    "desoto-132"
+   ]
+  },
+  {
+   "locator": "9.11",
+   "title": "Time",
+   "rows": [
+    "desoto-133"
+   ]
+  },
+  {
+   "locator": "9.12",
+   "title": "Consents and Approvals",
+   "rows": [
+    "desoto-134",
+    "desoto-135"
+   ]
+  },
+  {
+   "locator": "9.13",
+   "title": "Confidential Information",
+   "rows": [
+    "desoto-136",
+    "desoto-137"
+   ]
+  },
+  {
+   "locator": "9.16",
+   "title": "Run with the Land",
+   "rows": [
+    "desoto-138",
+    "desoto-139",
+    "desoto-140"
+   ]
+  },
+  {
+   "locator": "3.1",
+   "title": "Financing; Source of Funds",
+   "rows": [
+    "desoto-141",
+    "desoto-142"
+   ]
+  },
+  {
+   "locator": "3.2(a) n.1",
+   "title": "Footnote - school district capital outlay levy",
+   "rows": [
+    "desoto-143"
+   ]
+  },
+  {
+   "locator": "Exhibit C",
+   "title": "Total Project Budget",
+   "rows": [
+    "desoto-201"
+   ]
+  },
+  {
+   "locator": "Exhibit D(1)",
+   "title": "Insurance - Worker's Compensation",
+   "rows": [
+    "desoto-202",
+    "desoto-203",
+    "desoto-204"
+   ]
+  },
+  {
+   "locator": "Exhibit D(2)",
+   "title": "Insurance - Comprehensive General Liability",
+   "rows": [
+    "desoto-205"
+   ]
+  },
+  {
+   "locator": "Exhibit D(3)",
+   "title": "Insurance - Automobile Liability",
+   "rows": [
+    "desoto-206"
+   ]
+  },
+  {
+   "locator": "Exhibit D(4)",
+   "title": "Insurance - Excess Liability",
+   "rows": [
+    "desoto-207"
+   ]
+  },
+  {
+   "locator": "Exhibit D(5)",
+   "title": "Insurance - Special Perils Form Property Insurance",
+   "rows": [
+    "desoto-208",
+    "desoto-282"
+   ]
+  },
+  {
+   "locator": "Exhibit E",
+   "title": "Prohibited Uses",
+   "rows": [
+    "desoto-209"
+   ]
+  },
+  {
+   "locator": "Exhibit F",
+   "title": "Form of Annual Report",
+   "rows": [
+    "desoto-210",
+    "desoto-211",
+    "desoto-212",
+    "desoto-213"
+   ]
+  },
+  {
+   "locator": "Exhibit G",
+   "title": "PILOT Schedule",
+   "rows": [
+    "desoto-214",
+    "desoto-215",
+    "desoto-216",
+    "desoto-217"
+   ]
+  },
+  {
+   "locator": "Exhibit H.A",
+   "title": "Water and Sewer Service - Interconnection",
+   "rows": [
+    "desoto-218",
+    "desoto-219",
+    "desoto-220"
+   ]
+  },
+  {
+   "locator": "Exhibit H.B",
+   "title": "Water and Sewer Representations - Infrastructure funding paragraphs",
+   "rows": [
+    "desoto-283",
+    "desoto-284",
+    "desoto-285",
+    "desoto-286"
+   ]
+  },
+  {
+   "locator": "Exhibit H.B(1)(i)",
+   "title": "Water and Sewer Representations - Water System capacity",
+   "rows": [
+    "desoto-221",
+    "desoto-222",
+    "desoto-287",
+    "desoto-288"
+   ]
+  },
+  {
+   "locator": "Exhibit H.B(1)(ii)",
+   "title": "Water and Sewer Representations - Sewer System capacity",
+   "rows": [
+    "desoto-223",
+    "desoto-289",
+    "desoto-290"
+   ]
+  },
+  {
+   "locator": "Exhibit H.B(2)",
+   "title": "Excess Capacity Allocation",
+   "rows": [
+    "desoto-224"
+   ]
+  },
+  {
+   "locator": "Exhibit H.B(3)",
+   "title": "Current Operations",
+   "rows": [
+    "desoto-225"
+   ]
+  },
+  {
+   "locator": "Exhibit H.C",
+   "title": "No Obligation",
+   "rows": [
+    "desoto-226",
+    "desoto-227"
+   ]
+  },
+  {
+   "locator": "Exhibit H.D(1)",
+   "title": "Alternative Water Services - Water Wells and Rainwater",
+   "rows": [
+    "desoto-228"
+   ]
+  },
+  {
+   "locator": "Exhibit H.D(2)",
+   "title": "Alternative Water Services - On-Site Wastewater Treatment",
+   "rows": [
+    "desoto-229"
+   ]
+  },
+  {
+   "locator": "Exhibit H.E(1)",
+   "title": "Continued Operation During Shortages - Water and Sewer Service Shortages",
+   "rows": [
+    "desoto-230",
+    "desoto-231",
+    "desoto-232",
+    "desoto-233",
+    "desoto-291"
+   ]
+  },
+  {
+   "locator": "Exhibit H.E(2)",
+   "title": "Continued Operation During Shortages - Service Interruption",
+   "rows": [
+    "desoto-234",
+    "desoto-235",
+    "desoto-236",
+    "desoto-237",
+    "desoto-238",
+    "desoto-239",
+    "desoto-240"
+   ]
+  },
+  {
+   "locator": "Exhibit H.F(1)",
+   "title": "Future System Operations - Future Permitted Capacity",
+   "rows": [
+    "desoto-241"
+   ]
+  },
+  {
+   "locator": "Exhibit H.F(2)",
+   "title": "Future System Operations - Future Operations",
+   "rows": [
+    "desoto-242",
+    "desoto-243",
+    "desoto-244"
+   ]
+  },
+  {
+   "locator": "Exhibit H.G",
+   "title": "Fees and Rates for Connection and Service",
+   "rows": [
+    "desoto-245",
+    "desoto-246",
+    "desoto-247",
+    "desoto-248",
+    "desoto-249",
+    "desoto-250",
+    "desoto-251",
+    "desoto-292"
+   ]
+  },
+  {
+   "locator": "Exhibit H.H",
+   "title": "Future Utility Infrastructure",
+   "rows": [
+    "desoto-252",
+    "desoto-253",
+    "desoto-254"
+   ]
+  },
+  {
+   "locator": "Exhibit H.I",
+   "title": "Future Connection to Infrastructure",
+   "rows": [
+    "desoto-255",
+    "desoto-256",
+    "desoto-257",
+    "desoto-258",
+    "desoto-259",
+    "desoto-294",
+    "desoto-295"
+   ]
+  },
+  {
+   "locator": "Exhibit H.J",
+   "title": "Protection of Confidential Information",
+   "rows": [
+    "desoto-260"
+   ]
+  },
+  {
+   "locator": "Appendix 1",
+   "title": "Phasing, Milestone Activities & Completion Deadlines - intro",
+   "rows": [
+    "desoto-261",
+    "desoto-262",
+    "desoto-263"
+   ]
+  },
+  {
+   "locator": "Appendix 2",
+   "title": "Phasing Outline for Water Infrastructure and Wastewater Infrastructure - intro",
+   "rows": [
+    "desoto-264"
+   ]
+  },
+  {
+   "locator": "Appendix 5.A",
+   "title": "Form of Supplement - The Water Project and the Sewer Project",
+   "rows": [
+    "desoto-265",
+    "desoto-266"
+   ]
+  },
+  {
+   "locator": "Appendix 5.B",
+   "title": "Form of Supplement - Infrastructure Improvements Funding",
+   "rows": [
+    "desoto-267"
+   ]
+  },
+  {
+   "locator": "Appendix 5.C",
+   "title": "Form of Supplement - Construction Guidelines",
+   "rows": [
+    "desoto-268",
+    "desoto-269"
+   ]
+  },
+  {
+   "locator": "Appendix 5.D",
+   "title": "Form of Supplement - Communication, Coordination and Scheduling; Time",
+   "rows": [
+    "desoto-270",
+    "desoto-281",
+    "desoto-271",
+    "desoto-272"
+   ]
+  },
+  {
+   "locator": "Appendix 5.E",
+   "title": "Form of Supplement - Remedies for Failure to Make Timely Progress",
+   "rows": [
+    "desoto-273",
+    "desoto-274"
+   ]
+  },
+  {
+   "locator": "Appendix 5.F",
+   "title": "Form of Supplement - Miscellaneous",
+   "rows": [
+    "desoto-275",
+    "desoto-296"
+   ]
+  },
+  {
+   "locator": "Exhibit I.2",
+   "title": "Assignment and Assumption Agreement - Consent to Assignment",
+   "rows": [
+    "desoto-276"
+   ]
+  },
+  {
+   "locator": "Exhibit I.3",
+   "title": "Assignment and Assumption Agreement - Assignment and Assumption",
+   "rows": [
+    "desoto-277"
+   ]
+  },
+  {
+   "locator": "Exhibit I.4",
+   "title": "Assignment and Assumption Agreement - Successors and Assigns; Memorandum",
+   "rows": [
+    "desoto-278",
+    "desoto-279"
+   ]
+  },
+  {
+   "locator": "Exhibit I Recital C",
+   "title": "Assignment form recital - assignment right under Section 6.14",
+   "rows": [
+    "desoto-297"
+   ]
+  },
+  {
+   "locator": "Exhibit I Recital D",
+   "title": "Assignment form recital - City assignment of IRB Resolution interest",
+   "rows": [
+    "desoto-298"
+   ]
+  },
+  {
+   "locator": "Memorandum.1",
+   "title": "Memorandum of Assignment - Purpose",
+   "rows": [
+    "desoto-280"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Recitals A-G",
+   "reason": "recital"
+  },
+  {
+   "locator": "1.1",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "1.2",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.3",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "3.1 (remainder)",
+   "reason": "other: descriptive statements that the Total Project Budget is illustrative and will evolve, and that Project costs will generally be funded by private equity and debt; no independent shall/must obligation beyond rows coded for this locator"
+  },
+  {
+   "locator": "3.2(e)",
+   "reason": "other: constitutive acknowledgement that incentive administration is subject to listed laws/policies; no shall/must obligation stated"
+  },
+  {
+   "locator": "4.1 (remainder)",
+   "reason": "other: descriptive background on City/RWD#7 cooperative analysis of the service plan; no independent obligation beyond rows coded for 4.1"
+  },
+  {
+   "locator": "4.2 (remainder)",
+   "reason": "other: descriptive reference to wastewater service levels in Exhibit H; no independent obligation beyond rows coded for 4.2"
+  },
+  {
+   "locator": "5.3 (remainder)",
+   "reason": "other: acknowledgement that Plans and Specifications will be presented for government approval, restating the approval process already coded under 5.3"
+  },
+  {
+   "locator": "5.4 (remainder)",
+   "reason": "other: representation describing the content of Construction Documents, restating obligations already coded under 5.4/2.1(c)"
+  },
+  {
+   "locator": "6.9 (Permitted Mortgage definition)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "6.12(b) (remainder)",
+   "reason": "duplicate_of:desoto-079"
+  },
+  {
+   "locator": "6.17",
+   "reason": "other: constitutive statement that the Agreement does not diminish the City's inherent police powers and does not relieve Developer of compliance; no operative obligor obligation beyond what is already coded elsewhere"
+  },
+  {
+   "locator": "8.1(preamble)",
+   "reason": "duplicate_of:desoto-102"
+  },
+  {
+   "locator": "8.2(preamble)",
+   "reason": "duplicate_of:desoto-109"
+  },
+  {
+   "locator": "8.2(c)",
+   "reason": "duplicate_of:desoto-108"
+  },
+  {
+   "locator": "8.3 (remainder)",
+   "reason": "other: restates 'City not liable for remote or consequential damages' already covered by the 8.3 damages-limitation row"
+  },
+  {
+   "locator": "9.4(a)(i)",
+   "reason": "other: representation regarding rental-rate competitiveness, not an operative shall obligation"
+  },
+  {
+   "locator": "9.4(a)(iii)",
+   "reason": "other: standard authority representation"
+  },
+  {
+   "locator": "9.4(a)(iv)",
+   "reason": "other: standard no-conflicts representation"
+  },
+  {
+   "locator": "9.4(a)(v)",
+   "reason": "other: standard no-consents-required representation"
+  },
+  {
+   "locator": "9.4(a)(vi)",
+   "reason": "other: standard valid-and-binding-obligation representation"
+  },
+  {
+   "locator": "9.4(a)(vii)",
+   "reason": "other: standard no-false-statements representation"
+  },
+  {
+   "locator": "9.4(b)(i)-(iv)",
+   "reason": "other: standard City representations and warranties (authority, no conflicts, no consents, valid and binding)"
+  },
+  {
+   "locator": "9.7",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.8",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.9",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.10",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.14",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.15",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Signature block / notary",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Annex 1 (Definitions)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Index of Exhibits",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A-1 (Legal Description)",
+   "reason": "other: metes-and-bounds legal description, no obligations"
+  },
+  {
+   "locator": "Exhibit A-2 (Map)",
+   "reason": "other: map exhibit, no text obligations"
+  },
+  {
+   "locator": "Exhibit B (Preliminary Concept Plan)",
+   "reason": "other: placeholder concept plan page ('interconnection points to be provided separately'), no text obligations"
+  },
+  {
+   "locator": "Exhibit F table headers",
+   "reason": "other: form template table headers (Facility Description, Address, etc.) with no data, no obligation content"
+  },
+  {
+   "locator": "Exhibit F signature block",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Appendix 1 table (F1-F8, I-IV)",
+   "reason": "other: phase milestone table cells are blank/redacted in source, no data to code"
+  },
+  {
+   "locator": "Appendix 1 footnotes 5-6",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Appendix 2 bullet lists (Water Supply/Treatment/Distribution/Wastewater Infrastructure)",
+   "reason": "other: descriptive, optional infrastructure scope using non-binding 'may' language, no stated obligation"
+  },
+  {
+   "locator": "Appendix 2 phasing table",
+   "reason": "other: table cells blank, no data to code"
+  },
+  {
+   "locator": "Appendix 3",
+   "reason": "other: table content blank/redacted in source, no data to code"
+  },
+  {
+   "locator": "Appendix 3 footnote",
+   "reason": "other: caveat that dates/Notices to Proceed are preliminary and subject to change; no independent obligation"
+  },
+  {
+   "locator": "Appendix 4",
+   "reason": "other: table content blank/redacted in source, no data to code"
+  },
+  {
+   "locator": "Appendix 5 recitals",
+   "reason": "recital"
+  },
+  {
+   "locator": "Appendix 5.F capitalized terms sentence",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Appendix 5 signature/notary pages",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibits H-1 and H-2 to Supplement table",
+   "reason": "other: table cells blank/redacted in source, no data to code"
+  },
+  {
+   "locator": "Exhibit I recitals A, B, E, F",
+   "reason": "recital"
+  },
+  {
+   "locator": "Exhibit I Recital A definitional sentence",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Exhibit I.1",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit I.5",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit I.6",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit I signature/notary pages",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A to Exhibit I (legal description)",
+   "reason": "other: placeholder '[ATTACHED]', no content present in source"
+  },
+  {
+   "locator": "Exhibit B to Exhibit I (memorandum form)",
+   "reason": "other: placeholder '[ATTACHED]', no content present in source"
+  },
+  {
+   "locator": "Memorandum recitals A-C",
+   "reason": "recital"
+  },
+  {
+   "locator": "Memorandum Recital A definitional sentence",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Memorandum.2",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Memorandum signature/notary pages",
+   "reason": "boilerplate"
+  }
+ ]
+}

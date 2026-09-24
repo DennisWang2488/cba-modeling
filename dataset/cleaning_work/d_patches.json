@@ -1,0 +1,2778 @@
+[
+  {
+    "stmt_id": "dekalb_vector-011",
+    "field": "page",
+    "old": 9,
+    "new": 10,
+    "reason": "Section 5.1 begins after the PAGE 10 marker of dekalb_vector.txt; recorded page 9 is incorrect.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-072",
+    "field": "uncertainty_flag",
+    "old": null,
+    "new": "shares quote with cedar_google-060",
+    "reason": "same compliance wording supports separate exemption and rebate conditions",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-002",
+    "field": "uncertainty_flag",
+    "old": "obligation on Tenant arises via Developer's duty to 'cause' Tenant to pay; same source sentence as liberty-001",
+    "new": "obligation on Tenant arises via Developer's duty to 'cause' Tenant to pay; same source sentence as liberty-001; shares quote with liberty-001",
+    "reason": "same sentence gives developer and tenant separate annual payment obligations",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-007",
+    "field": "uncertainty_flag",
+    "old": "quote is the raw table row shared by developer and tenant year-1 figures",
+    "new": "quote is the raw table row shared by developer and tenant year-1 figures; shares quote with liberty-006",
+    "reason": "same Year 1 table line gives separate developer and tenant amounts",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-009",
+    "field": "uncertainty_flag",
+    "old": "quote is the raw table row shared by developer and tenant years 2-10 figures",
+    "new": "quote is the raw table row shared by developer and tenant years 2-10 figures; shares quote with liberty-008",
+    "reason": "same Years 2-10 table line gives separate developer and tenant amounts",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-011",
+    "field": "uncertainty_flag",
+    "old": "quote is the raw table row shared by developer and tenant years 11-25 figures",
+    "new": "quote is the raw table row shared by developer and tenant years 11-25 figures; shares quote with liberty-010",
+    "reason": "same Years 11-25 table line gives separate developer and tenant amounts",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-103",
+    "field": "uncertainty_flag",
+    "old": "permit condition; single sentence split, same span as stlouis-102",
+    "new": "permit condition; single sentence split, same span as stlouis-102; shares quote with stlouis-102",
+    "reason": "same sentence gives e-waste disposal and annual proof obligations",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-126",
+    "field": "uncertainty_flag",
+    "old": "permit condition; single sentence split, same span as stlouis-125",
+    "new": "permit condition; single sentence split, same span as stlouis-125; shares quote with stlouis-125",
+    "reason": "same sentence gives PUE standard and annual reporting obligations",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-001",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-004",
+    "reason": "Internal reference '2(b), 2(c)' matches '2(b)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-009",
+    "reason": "Internal reference \"Section 2(c) (cited in source as 'Section 2(o)')\" matches '2(c)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-023",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-039",
+    "reason": "Internal reference 'Section 4' matches '4' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-201",
+    "reason": "Internal reference 'Exhibit G' matches 'Exhibit G' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-215",
+    "reason": "Internal reference 'Exhibit G-1' matches 'Exhibit G-1' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-039",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-040",
+    "reason": "Internal reference '4(a)-4(d)' matches '4(a)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-065",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-222",
+    "reason": "Internal reference 'Exhibit I' matches 'Exhibit I' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-110",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-099",
+    "reason": "Internal reference 'Section 12(a)' matches '12(a)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-207",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-034",
+    "reason": "Internal reference 'Section 3(d); Exhibit H' matches '3(d)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-216",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-042",
+    "reason": "Internal reference 'Section 4(b) of the Development Agreement' matches '4(b)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-221",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-034",
+    "reason": "Internal reference 'Section 3(d); Exhibit H' matches '3(d)' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "beaverdam-241",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "beaverdam-062",
+    "reason": "Internal reference 'Section 5' matches '5' in beaverdam; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-001",
+    "reason": "Internal reference '1.1(r); Exhibit 3.1' matches '1.1(r)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-015",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-232",
+    "reason": "Internal reference 'Exhibit 3.4' matches 'Exhibit 3.4' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-023",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-019",
+    "reason": "Internal reference '3.7' matches '3.7' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-035",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-011",
+    "reason": "Internal reference 'Section 3.3(a)' matches '3.3(a)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-047",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-233",
+    "reason": "Internal reference 'Exhibit 5.5' matches 'Exhibit 5.5' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-058",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-001",
+    "reason": "Internal reference '1.1(r)' matches '1.1(r)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-063",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-085",
+    "reason": "Internal reference 'Section 6.7' matches '6.7' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-064",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-074",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-085",
+    "reason": "Internal reference 'Section 6.7' matches '6.7' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-081",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-085",
+    "reason": "Internal reference 'Section 6.7' matches '6.7' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-085",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-086",
+    "reason": "Internal reference '6.7(a)-(d)' matches '6.7(a)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-086",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-088",
+    "reason": "Internal reference '6.7(b)' matches '6.7(b)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-089",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-086",
+    "reason": "Internal reference '6.7(a); 6.7(b)' matches '6.7(a)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-093",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-094",
+    "reason": "Internal reference '6.8(a)-(d)' matches '6.8(a)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-109",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-044",
+    "reason": "Internal reference 'Section 5.4' matches '5.4' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-136",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-134",
+    "reason": "Internal reference 'Section 9.1' matches '9.1' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-140",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-141",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-142",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-143",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-144",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-145",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-157",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-146",
+    "reason": "Internal reference 'Section 10.2' matches '10.2' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-161",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-011",
+    "reason": "Internal reference '3.3(a)' matches '3.3(a)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-164",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-039",
+    "reason": "Internal reference '5.2(b)' matches '5.2(b)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-166",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-052",
+    "reason": "Internal reference 'Section 6.1(b)' matches '6.1(b)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-167",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-080",
+    "reason": "Internal reference 'Section 6.5(c)' matches '6.5(c)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-168",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-092",
+    "reason": "Internal reference 'Section 6.8' matches '6.8' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-225",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-222",
+    "reason": "Internal reference 'Section 11.17(b)' matches '11.17(b)' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "cedar_google-237",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "cedar_google-212",
+    "reason": "Internal reference 'Section 11.10' matches '11.10' in cedar_google; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-012",
+    "reason": "Internal reference 'Section 3' matches '3' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-023",
+    "reason": "Internal reference '5(D)' matches '5(D)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-025",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-023",
+    "reason": "Internal reference '5(D)' matches '5(D)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-082",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-027",
+    "reason": "Internal reference '5(E), 5(J), 5(N), 5(O), 5(P), 5(R)' matches '5(E)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-099",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-032",
+    "reason": "Internal reference '5(H), 5(I)' matches '5(H)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-107",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-012",
+    "reason": "Internal reference 'Section 3' matches '3' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-108",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-006",
+    "reason": "Internal reference '2(A), 2(B)' matches '2(A)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "deforest-110",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "deforest-020",
+    "reason": "Internal reference '5(A)-5(X)' matches '5(A)' in deforest; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-008",
+    "reason": "Internal reference '4.5' matches '4.5' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-026",
+    "reason": "Internal reference '5.5(a)' matches '5.5(a)' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-026",
+    "reason": "Internal reference '5.5(a)' matches '5.5(a)' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-030",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-026",
+    "reason": "Internal reference '5.5(a)' matches '5.5(a)' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-067",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-008",
+    "reason": "Internal reference '4.5' matches '4.5' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "dekalb_vector-340",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "dekalb_vector-339",
+    "reason": "Internal reference 'Exhibit C Standard 13' matches 'Exhibit C Standard 13' in dekalb_vector; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-004",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-040",
+    "reason": "Internal reference '5.3' matches '5.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-201",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-006",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-008",
+    "reason": "Internal reference '2.2' matches '2.2' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-214",
+    "reason": "Internal reference 'Exhibit G' matches 'Exhibit G' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-214",
+    "reason": "Internal reference 'Exhibit G' matches 'Exhibit G' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-013",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-014",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-016",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-015",
+    "reason": "Internal reference '3.2(c)' matches '3.2(c)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-015",
+    "reason": "Internal reference '3.2(c)' matches '3.2(c)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-019",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-019",
+    "reason": "Internal reference '3.3' matches '3.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-020",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-019",
+    "reason": "Internal reference '3.3' matches '3.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-019",
+    "reason": "Internal reference '3.3' matches '3.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-019",
+    "reason": "Internal reference '3.3' matches '3.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-023",
+    "reason": "Internal reference '4.1' matches '4.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-026",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-025",
+    "reason": "Internal reference '4.2' matches '4.2' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-029",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-027",
+    "reason": "Internal reference '4.3' matches '4.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-030",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Exhibit H Appendix 1' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-033",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-027",
+    "reason": "Internal reference '4.3' matches '4.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-034",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-033",
+    "reason": "Internal reference '4.3(c)' matches '4.3(c)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-036",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-046",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-047",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-055",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-209",
+    "reason": "Internal reference 'Exhibit E' matches 'Exhibit E' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-061",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-062",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-210",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-063",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-062",
+    "reason": "Internal reference '6.6(a)' matches '6.6(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-080",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-077",
+    "reason": "Internal reference '6.12(a)-(b)' matches '6.12(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-103",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-141",
+    "reason": "Internal reference '3.1, 6.6' matches '3.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-107",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-119",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-139",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-072",
+    "reason": "Internal reference '6.8, 6.13' matches '6.8' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-141",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-142",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a), Exhibit C' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-143",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-144",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-019",
+    "reason": "Internal reference '3.3' matches '3.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-145",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-027",
+    "reason": "Internal reference '4.3' matches '4.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-156",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-157",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-013",
+    "reason": "Internal reference '3.2(b)' matches '3.2(b)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-201",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-141",
+    "reason": "Internal reference '3.1' matches '3.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-212",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-214",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-009",
+    "reason": "Internal reference '3.2(a)' matches '3.2(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-218",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Appendix 1' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-221",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Appendix 1, 2, 3' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-226",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-005",
+    "reason": "Internal reference '2.1(a)' matches '2.1(a)' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-231",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Appendix 1' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-246",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Appendix 1' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-261",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-027",
+    "reason": "Internal reference '4.3, Appendix 1' matches '4.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-267",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-027",
+    "reason": "Internal reference '4.3' matches '4.3' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-279",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-201",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-283",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-284",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-121",
+    "reason": "Internal reference '9.1' matches '9.1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-286",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-255",
+    "reason": "Internal reference 'Exhibit H.I' matches 'Exhibit H.I' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "desoto-287",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "desoto-261",
+    "reason": "Internal reference 'Appendix 1, Appendix 2, Exhibit H-1' matches 'Appendix 1' in desoto; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-001",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-057",
+    "reason": "Internal reference '4.7, 6.1' matches '4.7' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-006",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-257",
+    "reason": "Internal reference '9.4' matches '9.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-257",
+    "reason": "Internal reference '9.4' matches '9.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-016",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference '8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-030",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-034",
+    "reason": "Internal reference 'Exhibit C-1, 4.5.B' matches '4.5.B' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-034",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-030",
+    "reason": "Internal reference '4.4' matches '4.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-054",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-021",
+    "reason": "Internal reference 'Exhibit C-5, 3.2.B.7' matches '3.2.B.7' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-058",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-069",
+    "reason": "Internal reference '6.1, 1.1.N' matches '6.1' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-098",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-030",
+    "reason": "Internal reference '4.4, 4.5' matches '4.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-206",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-074",
+    "reason": "Internal reference 'Section 6.3.A' matches '6.3.A' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-209",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference 'Section 8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-217",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference 'Section 8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-235",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-257",
+    "reason": "Internal reference 'Sections 3.1, 6.2-6.5, 9.1, 9.4' matches '9.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-239",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-235",
+    "reason": "Internal reference 'Section 8.2' matches '8.2' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-241",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-235",
+    "reason": "Internal reference 'Section 8.2' matches '8.2' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-243",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-235",
+    "reason": "Internal reference 'Section 8.2' matches '8.2' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-247",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-250",
+    "reason": "Internal reference 'Section 8.5' matches '8.5' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-253",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference 'Section 8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-268",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-239",
+    "reason": "Internal reference 'Section 8.3' matches '8.3' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-271",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-057",
+    "reason": "Internal reference 'Sections 3.1B, 3.2B, 4.7, 6.2, 6.3, 6.4, 9.1, 9.4, 9.5' matches '4.7' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frederick-284",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frederick-030",
+    "reason": "Internal reference 'Section 4.4, 4.5, Article 4' matches '4.4' in frederick; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frye-004",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frye-007",
+    "reason": "Internal reference '2.2' matches '2.2' in frye; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frye-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frye-002",
+    "reason": "Internal reference '2.1' matches '2.1' in frye; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "frye-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "frye-020",
+    "reason": "Internal reference 'Section 5' matches '5' in frye; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-002",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-201",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-062",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-061",
+    "reason": "Internal reference '4.10; 4.11' matches '4.10' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-077",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-061",
+    "reason": "Internal reference '4.10' matches '4.10' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-081",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-120",
+    "reason": "Internal reference '9.4' matches '9.4' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-083",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-082",
+    "reason": "Internal reference '4.18(a)' matches '4.18(a)' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-086",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-124",
+    "reason": "Internal reference '9.5' matches '9.5' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-088",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-138",
+    "reason": "Internal reference '9.14' matches '9.14' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-101",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-098",
+    "reason": "Internal reference '8.1(a)' matches '8.1(a)' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-111",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-067",
+    "reason": "Internal reference '4.12' matches '4.12' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-128",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-091",
+    "reason": "Internal reference '6.2' matches '6.2' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-156",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-026",
+    "reason": "Internal reference '3.2' matches '3.2' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-208",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-201",
+    "reason": "Internal reference 'Building Permit fee (Exhibit B)' matches 'Exhibit B' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-212",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-211",
+    "reason": "Internal reference 'Park fee (Exhibit C)' matches 'Exhibit C' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-218",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-201",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "hermantown-238",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "hermantown-037",
+    "reason": "Internal reference 'Section 3.6' matches '3.6' in hermantown; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-002",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-013",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-014",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-008",
+    "reason": "Internal reference '3.1.2' matches '3.1.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-015",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-030",
+    "reason": "Internal reference '3.3.5, 8.3' matches '3.3.5' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-008",
+    "reason": "Internal reference '3.1.2' matches '3.1.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-019",
+    "reason": "Internal reference '3.2' matches '3.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-025",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-024",
+    "reason": "Internal reference '3.3.1' matches '3.3.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-026",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-030",
+    "reason": "Internal reference '3.3.5' matches '3.3.5' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-030",
+    "reason": "Internal reference '3.3.5' matches '3.3.5' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-028",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-030",
+    "reason": "Internal reference '3.3.5' matches '3.3.5' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-029",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-030",
+    "reason": "Internal reference '3.3.5' matches '3.3.5' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-030",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-025",
+    "reason": "Internal reference '3.3.2, 3.3.3, 3.3.4' matches '3.3.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-031",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-025",
+    "reason": "Internal reference '3.3.2' matches '3.3.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-032",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-026",
+    "reason": "Internal reference '3.3.3' matches '3.3.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-033",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-028",
+    "reason": "Internal reference '3.3.4' matches '3.3.4' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-034",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-025",
+    "reason": "Internal reference '3.3.2, 3.3.3, 3.3.4' matches '3.3.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-035",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-024",
+    "reason": "Internal reference '3.3.1, Article 9' matches '3.3.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-036",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-024",
+    "reason": "Internal reference '3.3.1, 3.3.2, 3.3.3, 3.3.4' matches '3.3.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-048",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-047",
+    "reason": "Internal reference '4.2.2' matches '4.2.2' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-055",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-054",
+    "reason": "Internal reference '4.4' matches '4.4' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-057",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-037",
+    "reason": "Internal reference '3.4' matches '3.4' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-058",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-001",
+    "reason": "Internal reference '3.1.1' matches '3.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-067",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-066",
+    "reason": "Internal reference '5.1.1' matches '5.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-082",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-081",
+    "reason": "Internal reference '6.2.3' matches '6.2.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-084",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-024",
+    "reason": "Internal reference '3.3.1, 3.3.2, 3.3.3, 3.3.4' matches '3.3.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-085",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-024",
+    "reason": "Internal reference '3.3.1, 3.3.2, 3.3.3, 3.3.4' matches '3.3.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-086",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.1.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-087",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.1.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-088",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.1.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-089",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.1.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-094",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-093",
+    "reason": "Internal reference '8.1.3(c)' matches '8.1.3(c)' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-095",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.2.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-096",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.2.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-097",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.2.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-098",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-102",
+    "reason": "Internal reference '8.2.3, 8.3' matches '8.3' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-101",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-100",
+    "reason": "Internal reference '8.2.3(b)' matches '8.2.3(b)' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-202",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-201",
+    "reason": "Internal reference 'Section 9.2.1' matches '9.2.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-204",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-201",
+    "reason": "Internal reference 'Section 9.2.1; Section 3.3; Article 8' matches '9.2.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-217",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-216",
+    "reason": "Internal reference 'Section 10.1' matches '10.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-219",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-218",
+    "reason": "Internal reference 'Section 10.2.1; Section 8.1.3(b)' matches '10.2.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "lancaster-221",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "lancaster-220",
+    "reason": "Internal reference 'Section 11.1.1' matches '11.1.1' in lancaster; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-001",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-002",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-006",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3 schedule table' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-016",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-017",
+    "reason": "Internal reference 'Section 4(b)' matches '4(b)' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-019",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-001",
+    "reason": "Internal reference 'Section 3, Section 4(d)' matches '3' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "liberty-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "liberty-019",
+    "reason": "Internal reference 'Section 4(d)' matches '4(d)' in liberty; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-024",
+    "reason": "Internal reference 'Proffer III.A.c' matches 'III.A.c' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-036",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-038",
+    "reason": "Internal reference 'Proffer III.C.b' matches 'III.C.b' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-041",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-038",
+    "reason": "Internal reference 'Proffer III.C.b' matches 'III.C.b' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-047",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-045",
+    "reason": "Internal reference 'Proffer III.E' matches 'III.E' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-048",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-045",
+    "reason": "Internal reference 'Proffer III.E' matches 'III.E' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-079",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-066",
+    "reason": "Internal reference 'Proffer V.A' matches 'V.A' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "loudoun_crossmill-129",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "loudoun_crossmill-063",
+    "reason": "Internal reference 'Proffer IV.D' matches 'IV.D' in loudoun_crossmill; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-001",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-027",
+    "reason": "Internal reference 'Paragraph 11 (covenant on the Property)' matches 'Paragraph 11' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-003",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-004",
+    "reason": "Internal reference 'Paragraph 2(A)-(D) purposes; incremental payment schedule' matches 'Paragraph 2(A)' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-004",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-006",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-009",
+    "reason": "Internal reference 'Paragraph 2(a)-(f) triggering events' matches 'Paragraph 2(a)' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-013",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-014",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-008",
+    "reason": "Internal reference 'Paragraph 2 (middlesex-008)' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-015",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-016",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'middlesex-003; middlesex-016' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-018",
+    "reason": "Internal reference 'Paragraph 4; Preamble approvals; Recital A/B/C' matches 'Paragraph 4' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-019",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-020",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2; Paragraph 4' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-003",
+    "reason": "Internal reference 'Paragraph 2' matches 'Paragraph 2' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-021",
+    "reason": "Internal reference 'Paragraph 5' matches 'Paragraph 5' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "middlesex-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "middlesex-001",
+    "reason": "Internal reference 'Recital A (Property)' matches 'Recital A' in middlesex; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-009",
+    "reason": "Internal reference '3(b); 3(c)' matches '3(b)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-008",
+    "reason": "Internal reference '3(a)' matches '3(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-008",
+    "reason": "Internal reference '3(a)' matches '3(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-008",
+    "reason": "Internal reference '3(a); 3(c)' matches '3(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-013",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-008",
+    "reason": "Internal reference '3(a); 3(b)' matches '3(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-014",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a); 4(b); 4(c)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-015",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-032",
+    "reason": "Internal reference '6(c)' matches '6(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-016",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-020",
+    "reason": "Internal reference '4(b); 4(c)' matches '4(b)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-019",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-020",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-020",
+    "reason": "Internal reference '4(b)' matches '4(b)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-020",
+    "reason": "Internal reference '4(b)' matches '4(b)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-023",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-015",
+    "reason": "Internal reference '4(a)' matches '4(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-023",
+    "reason": "Internal reference '4(c)' matches '4(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-025",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-023",
+    "reason": "Internal reference '4(c)' matches '4(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-026",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-023",
+    "reason": "Internal reference '4(c)' matches '4(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-023",
+    "reason": "Internal reference '4(c)' matches '4(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-028",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-023",
+    "reason": "Internal reference '4(c)' matches '4(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-032",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-032",
+    "reason": "Internal reference '6(c)' matches '6(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-034",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-008",
+    "reason": "Internal reference '3(a); 3(b); 3(c)' matches '3(a)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "pima_blue-039",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "pima_blue-032",
+    "reason": "Internal reference '6(c)' matches '6(c)' in pima_blue; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-012",
+    "reason": "Internal reference '4.3(A)(i)-(iii)' matches '4.3(A)(i)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-012",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-013",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-014",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-015",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-020",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-023",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-026",
+    "reason": "Internal reference '4.3(B)' matches '4.3(B)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-025",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-026",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-027",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-026",
+    "reason": "Internal reference '4.3(B)' matches '4.3(B)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-028",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-026",
+    "reason": "Internal reference '4.3(B)' matches '4.3(B)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-031",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-030",
+    "reason": "Internal reference '4.4' matches '4.4' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-032",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-030",
+    "reason": "Internal reference '4.4' matches '4.4' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-033",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-030",
+    "reason": "Internal reference '4.4' matches '4.4' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-034",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-139",
+    "reason": "Internal reference '10.1' matches '10.1' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-035",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-030",
+    "reason": "Internal reference '4.4' matches '4.4' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-037",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-036",
+    "reason": "Internal reference '4.5' matches '4.5' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-038",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-173",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-040",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-155",
+    "reason": "Internal reference '11.5' matches '11.5' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-046",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-173",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-047",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-173",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-052",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-049",
+    "reason": "Internal reference '5.5' matches '5.5' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-059",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-010",
+    "reason": "Internal reference '4.2; 4.3' matches '4.2' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-069",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-174",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-070",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-174",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-077",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-174",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-082",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-174",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-098",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-178",
+    "reason": "Internal reference 'Exhibit D' matches 'Exhibit D' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-105",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-132",
+    "reason": "Internal reference '8.2' matches '8.2' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-110",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-174",
+    "reason": "Internal reference 'Exhibit C' matches 'Exhibit C' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-155",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-001",
+    "reason": "Internal reference '2.1; 2.2' matches '2.1' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-156",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-001",
+    "reason": "Internal reference '2.1; 2.2; 5.1; 5.8; 11.4' matches '2.1' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-178",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-083",
+    "reason": "Internal reference '6.2(d)' matches '6.2(d)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-179",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-083",
+    "reason": "Internal reference '6.2(d)' matches '6.2(d)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-180",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-038",
+    "reason": "Internal reference '5.1; 5.2; 6.2; 5.4' matches '5.1' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-182",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-011",
+    "reason": "Internal reference '4.3(A)' matches '4.3(A)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-183",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-173",
+    "reason": "Internal reference 'Exhibit B' matches 'Exhibit B' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-199",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-057",
+    "reason": "Internal reference '5.8' matches '5.8' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-205",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-163",
+    "reason": "Internal reference '11.17' matches '11.17' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "piqua-208",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "piqua-083",
+    "reason": "Internal reference '6.2(d)' matches '6.2(d)' in piqua; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-003",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-004",
+    "reason": "Internal reference 'stlouis-004' matches 'Tax Revenue & Job Requirements' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-005",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-006",
+    "reason": "Internal reference 'stlouis-006' matches 'Tax Revenue & Job Requirements' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-008",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-009",
+    "reason": "Internal reference 'stlouis-009' matches 'Other Community Benefits (Financial)' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-009",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-008",
+    "reason": "Internal reference 'stlouis-008' matches 'Other Community Benefits (Financial)' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-011",
+    "reason": "Internal reference 'stlouis-011' matches 'Utilities and Environment' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-102",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-103",
+    "reason": "Internal reference 'stlouis-103' matches 'Waste Management and Recycling' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-117",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-119",
+    "reason": "Internal reference 'stlouis-119' matches 'Water Responsibility' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-125",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-126",
+    "reason": "Internal reference 'stlouis-126' matches 'Energy, Efficiency & Infrastructure Standards' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-130",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-131",
+    "reason": "Internal reference 'stlouis-131' matches 'Energy, Efficiency & Infrastructure Standards' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis-133",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis-134",
+    "reason": "Internal reference 'stlouis-134' matches 'Further Commitments and Community Benefits' in stlouis; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-007",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference '7.21, Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-010",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-011",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-017",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-018",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-019",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-020",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-021",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-022",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-023",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-016",
+    "reason": "Internal reference 'Exhibit F' matches 'Exhibit F' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-024",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-024",
+    "reason": "Internal reference 'Exhibit H' matches 'Exhibit H' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-025",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-024",
+    "reason": "Internal reference 'Exhibit H' matches 'Exhibit H' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "stlouis_ord-026",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "stlouis_ord-024",
+    "reason": "Internal reference 'Exhibit H' matches 'Exhibit H' in stlouis_ord; first matching row in source order.",
+    "agent": "D"
+  },
+  {
+    "stmt_id": "warrenton-003",
+    "field": "cross_reference_stmt_id",
+    "old": null,
+    "new": "warrenton-001",
+    "reason": "Internal reference 'IV.G' matches 'IV.G' in warrenton; first matching row in source order.",
+    "agent": "D"
+  }
+]

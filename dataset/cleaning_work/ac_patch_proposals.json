@@ -1,0 +1,482 @@
+[
+  {
+    "stmt_id": "beaverdam-013",
+    "field": "time.frequency",
+    "old": null,
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "beaverdam-078",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "feet",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-011",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-055",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_year",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-057",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_year",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-097",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-108",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_google-119",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_building",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_qts-001",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "count",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "cedar_qts-007",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_building",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "dekalb_vector-066",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-019",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-022",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "months",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-022",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-048",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "count",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-053",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "feet",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-054",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-062",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "count",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-125",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-143",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "mills",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-235",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "hours",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-247",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "inches",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-250",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-270",
+    "field": "quantity.status",
+    "old": "stated",
+    "new": "absent",
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-270",
+    "field": "quantity.value",
+    "old": "1",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-270",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-270",
+    "field": "quantity.denominator",
+    "old": "per_event",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-270",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": null,
+    "reason": "Quoted span stops before the monthly cadence on the continuation row",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-281",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "months",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "desoto-281",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "festus-058",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "months",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "festus-058",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "total",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "festus-059",
+    "field": "quantity.unit",
+    "old": "other",
+    "new": "count",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "festus-059",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "festus-120",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-066",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "total",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-082",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "quarterly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-202",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "quarterly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-223",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-249",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-262",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "frederick-285",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-029",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "hours",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-063",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-063",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-090",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": "years",
+    "reason": "Unit explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-214",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_sqft",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-219",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_event",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "hermantown-221",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "lancaster-058",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "lancaster-222",
+    "field": "quantity.denominator",
+    "old": "per_property",
+    "new": "other",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-025",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_sqft",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-091",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "total",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-111",
+    "field": "time.frequency",
+    "old": "annual",
+    "new": "monthly",
+    "reason": "Cadence explicitly stated in statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-111",
+    "field": "quantity.status",
+    "old": "stated",
+    "new": "absent",
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-111",
+    "field": "quantity.value",
+    "old": "1",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-111",
+    "field": "quantity.unit",
+    "old": "days",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "piqua-111",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": null,
+    "reason": "Quoted text gives no numeric quantity; cadence belongs in time.frequency when quoted",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "stlouis_ord-024",
+    "field": "quantity.denominator",
+    "old": "per_contract",
+    "new": "other",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  },
+  {
+    "stmt_id": "warrenton-007",
+    "field": "quantity.denominator",
+    "old": "other",
+    "new": "per_year",
+    "reason": "Denominator explicitly supported by statement_text",
+    "agent": "AC"
+  }
+]

@@ -1,0 +1,67 @@
+{
+  "project_id": "desoto",
+  "rows": 254,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.527,
+  "uncovered_obligation_sentences": 48,
+  "uncovered_examples": [
+    "the parties acknowledge that until the time that developer closes its purchase of the project site from flint (the \"closing\") this agreement shall not be binding upon the project site.",
+    "upon closing, this agreement shall become binding upon the project site and, within ninety (90) days of closing, flint and the city will finalize an amendment to the original agreement reducing the sc",
+    "(g) \"hereunder\", \"hereof\", \"hereto\" and words of similar import shall be deemed references to this agreement as a whole and not to any particular article, section or other provision thereof;",
+    "all capitalized terms used in this agreement shall have the meanings ascribed to them in annex 1 attached hereto and made a part hereof, or as otherwise provided herein.",
+    "the parties agree that the total project budget will evolve and be modified as the project progresses and one or more specific tenants come to the project.",
+    "the costs of the project will generally be funded by private equity and debt.",
+    "the parties recognize that the city and rural water district #7 (rwd #7) are currently cooperatively analyzing the best service plan for the project and that the service to the project may be provided",
+    "the levels of wastewater service that developer will require initially and at full build out, as well as an estimate for the date for the initial service level are provided in the attached exhibit h (",
+    "the supplement(s) will identify how the parties will design, construct and fund the 7 improvements required consistent with the provisions set forth below.",
+    "developer acknowledges that each set of plans and specifications will be presented to and subject to the reasonable approval by the appropriate government authorities having authority over such plans ",
+    "developer represents that its construction documents relative to the project (or such portion thereof) (the \"construction documents\") will require and provide for the design, development, construction",
+    "for purposes hereof, the term \"permitted mortgage\" shall mean any security interest placed on the project or project site or any part thereof by developer, successor owners, tenants, users or other oc",
+    "for purposes of this section, \"substantially all of the portion of the project owned by developer, or other improvements constituting such portion of the project\" shall be deemed to have been taken if",
+    "notwithstanding anything set forth herein to the contrary, no provision contained herein shall in any manner diminish or usurp the inherent rights and powers of the city to act in its capacity as a pu",
+    "further, nothing herein shall relieve developer from complying, in all material respects, with the applicable rules and all applicable laws and requirements."
+  ],
+  "roles": {
+    "R8_governance": 51,
+    "R2_performance_limit": 7,
+    "R5_information_verification": 34,
+    "R4_fiscal_cost_sharing": 55,
+    "R7_contingent_adaptation": 40,
+    "R6_security_remedy": 45,
+    "R1_physical_mitigation": 11,
+    "R3_community_investment": 5,
+    "R9_definitions_scope": 6
+  },
+  "deontic": {
+    "shall": 162,
+    "may": 27,
+    "shall_not": 32,
+    "reasonable_efforts": 17,
+    "none": 16
+  },
+  "obligor_type": {
+    "developer": 127,
+    "city": 83,
+    "both": 33,
+    "third_party": 3,
+    "none": 8
+  },
+  "verification": {
+    "none_stated": 228,
+    "third_party": 5,
+    "self_report": 17,
+    "city_inspection": 4
+  },
+  "quantity_status": {
+    "absent": 182,
+    "stated": 45,
+    "cross_ref": 27
+  },
+  "ledger": {
+    "sections_listed": 176,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

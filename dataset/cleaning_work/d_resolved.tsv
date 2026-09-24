@@ -1,0 +1,340 @@
+stmt_id	cross_reference	target	target_locator
+beaverdam-001	2(b), 2(c)	beaverdam-004	2(b)
+beaverdam-008	Section 2(c) (cited in source as 'Section 2(o)')	beaverdam-009	2(c)
+beaverdam-023	Section 4	beaverdam-039	4
+beaverdam-024	Exhibit G	beaverdam-201	Exhibit G
+beaverdam-027	Exhibit G-1	beaverdam-215	Exhibit G-1
+beaverdam-039	4(a)-4(d)	beaverdam-040	4(a)
+beaverdam-065	Exhibit I	beaverdam-222	Exhibit I
+beaverdam-110	Section 12(a)	beaverdam-099	12(a)
+beaverdam-207	Section 3(d); Exhibit H	beaverdam-034	3(d)
+beaverdam-216	Section 4(b) of the Development Agreement	beaverdam-042	4(b)
+beaverdam-221	Section 3(d); Exhibit H	beaverdam-034	3(d)
+beaverdam-241	Section 5	beaverdam-062	5
+cedar_google-005	1.1(r); Exhibit 3.1	cedar_google-001	1.1(r)
+cedar_google-015	Exhibit 3.4	cedar_google-232	Exhibit 3.4
+cedar_google-023	3.7	cedar_google-019	3.7
+cedar_google-035	Section 3.3(a)	cedar_google-011	3.3(a)
+cedar_google-047	Exhibit 5.5	cedar_google-233	Exhibit 5.5
+cedar_google-058	1.1(r)	cedar_google-001	1.1(r)
+cedar_google-063	Section 6.7	cedar_google-085	6.7
+cedar_google-064	Section 10.2	cedar_google-146	10.2
+cedar_google-074	Section 6.7	cedar_google-085	6.7
+cedar_google-081	Section 6.7	cedar_google-085	6.7
+cedar_google-085	6.7(a)-(d)	cedar_google-086	6.7(a)
+cedar_google-086	6.7(b)	cedar_google-088	6.7(b)
+cedar_google-089	6.7(a); 6.7(b)	cedar_google-086	6.7(a)
+cedar_google-093	6.8(a)-(d)	cedar_google-094	6.8(a)
+cedar_google-109	Section 5.4	cedar_google-044	5.4
+cedar_google-136	Section 9.1	cedar_google-134	9.1
+cedar_google-140	Section 10.2	cedar_google-146	10.2
+cedar_google-141	Section 10.2	cedar_google-146	10.2
+cedar_google-142	Section 10.2	cedar_google-146	10.2
+cedar_google-143	Section 10.2	cedar_google-146	10.2
+cedar_google-144	Section 10.2	cedar_google-146	10.2
+cedar_google-145	Section 10.2	cedar_google-146	10.2
+cedar_google-157	Section 10.2	cedar_google-146	10.2
+cedar_google-161	3.3(a)	cedar_google-011	3.3(a)
+cedar_google-164	5.2(b)	cedar_google-039	5.2(b)
+cedar_google-166	Section 6.1(b)	cedar_google-052	6.1(b)
+cedar_google-167	Section 6.5(c)	cedar_google-080	6.5(c)
+cedar_google-168	Section 6.8	cedar_google-092	6.8
+cedar_google-225	Section 11.17(b)	cedar_google-222	11.17(b)
+cedar_google-237	Section 11.10	cedar_google-212	11.10
+deforest-005	Section 3	deforest-012	3
+deforest-024	5(D)	deforest-023	5(D)
+deforest-025	5(D)	deforest-023	5(D)
+deforest-082	5(E), 5(J), 5(N), 5(O), 5(P), 5(R)	deforest-027	5(E)
+deforest-099	5(H), 5(I)	deforest-032	5(H)
+deforest-107	Section 3	deforest-012	3
+deforest-108	2(A), 2(B)	deforest-006	2(A)
+deforest-110	5(A)-5(X)	deforest-020	5(A)
+dekalb_vector-009	4.5	dekalb_vector-008	4.5
+dekalb_vector-010	5.5(a)	dekalb_vector-026	5.5(a)
+dekalb_vector-027	5.5(a)	dekalb_vector-026	5.5(a)
+dekalb_vector-030	5.5(a)	dekalb_vector-026	5.5(a)
+dekalb_vector-067	4.5	dekalb_vector-008	4.5
+dekalb_vector-340	Exhibit C Standard 13	dekalb_vector-339	Exhibit C Standard 13
+desoto-004	5.3	desoto-040	5.3
+desoto-005	Exhibit C	desoto-201	Exhibit C
+desoto-006	2.1(a)	desoto-005	2.1(a)
+desoto-007	2.2	desoto-008	2.2
+desoto-008	2.1(a)	desoto-005	2.1(a)
+desoto-009	Exhibit G	desoto-214	Exhibit G
+desoto-010	Exhibit G	desoto-214	Exhibit G
+desoto-011	9.1	desoto-121	9.1
+desoto-012	3.2(a)	desoto-009	3.2(a)
+desoto-013	3.2(a)	desoto-009	3.2(a)
+desoto-014	3.2(a)	desoto-009	3.2(a)
+desoto-016	3.2(c)	desoto-015	3.2(c)
+desoto-017	3.2(c)	desoto-015	3.2(c)
+desoto-018	9.1	desoto-121	9.1
+desoto-019	3.3	desoto-019	3.3
+desoto-020	3.3	desoto-019	3.3
+desoto-021	3.3	desoto-019	3.3
+desoto-022	3.3	desoto-019	3.3
+desoto-024	4.1	desoto-023	4.1
+desoto-026	4.2	desoto-025	4.2
+desoto-029	4.3	desoto-027	4.3
+desoto-030	Exhibit H Appendix 1	desoto-261	Appendix 1
+desoto-033	4.3	desoto-027	4.3
+desoto-034	4.3(c)	desoto-033	4.3(c)
+desoto-036	9.1	desoto-121	9.1
+desoto-046	9.1	desoto-121	9.1
+desoto-047	9.1	desoto-121	9.1
+desoto-055	Exhibit E	desoto-209	Exhibit E
+desoto-061	9.1	desoto-121	9.1
+desoto-062	Exhibit F	desoto-210	Exhibit F
+desoto-063	6.6(a)	desoto-062	6.6(a)
+desoto-080	6.12(a)-(b)	desoto-077	6.12(a)
+desoto-103	3.1, 6.6	desoto-141	3.1
+desoto-107	2.1(a)	desoto-005	2.1(a)
+desoto-119	3.2(a)	desoto-009	3.2(a)
+desoto-139	6.8, 6.13	desoto-072	6.8
+desoto-141	2.1(a)	desoto-005	2.1(a)
+desoto-142	2.1(a), Exhibit C	desoto-005	2.1(a)
+desoto-143	3.2(a)	desoto-009	3.2(a)
+desoto-144	3.3	desoto-019	3.3
+desoto-145	4.3	desoto-027	4.3
+desoto-156	3.2(a)	desoto-009	3.2(a)
+desoto-157	3.2(b)	desoto-013	3.2(b)
+desoto-201	3.1	desoto-141	3.1
+desoto-212	2.1(a)	desoto-005	2.1(a)
+desoto-214	3.2(a)	desoto-009	3.2(a)
+desoto-218	Appendix 1	desoto-261	Appendix 1
+desoto-221	Appendix 1, 2, 3	desoto-261	Appendix 1
+desoto-226	2.1(a)	desoto-005	2.1(a)
+desoto-231	Appendix 1	desoto-261	Appendix 1
+desoto-246	Appendix 1	desoto-261	Appendix 1
+desoto-261	4.3, Appendix 1	desoto-027	4.3
+desoto-267	4.3	desoto-027	4.3
+desoto-279	Exhibit C	desoto-201	Exhibit C
+desoto-283	9.1	desoto-121	9.1
+desoto-284	9.1	desoto-121	9.1
+desoto-286	Exhibit H.I	desoto-255	Exhibit H.I
+desoto-287	Appendix 1, Appendix 2, Exhibit H-1	desoto-261	Appendix 1
+frederick-001	4.7, 6.1	frederick-057	4.7
+frederick-005	8.3	frederick-239	8.3
+frederick-006	9.4	frederick-257	9.4
+frederick-007	9.4	frederick-257	9.4
+frederick-008	8.3	frederick-239	8.3
+frederick-009	8.3	frederick-239	8.3
+frederick-011	8.3	frederick-239	8.3
+frederick-016	8.3	frederick-239	8.3
+frederick-018	8.3	frederick-239	8.3
+frederick-030	Exhibit C-1, 4.5.B	frederick-034	4.5.B
+frederick-034	4.4	frederick-030	4.4
+frederick-054	Exhibit C-5, 3.2.B.7	frederick-021	3.2.B.7
+frederick-058	6.1, 1.1.N	frederick-069	6.1
+frederick-098	4.4, 4.5	frederick-030	4.4
+frederick-206	Section 6.3.A	frederick-074	6.3.A
+frederick-209	Section 8.3	frederick-239	8.3
+frederick-217	Section 8.3	frederick-239	8.3
+frederick-235	Sections 3.1, 6.2-6.5, 9.1, 9.4	frederick-257	9.4
+frederick-239	Section 8.2	frederick-235	8.2
+frederick-241	Section 8.2	frederick-235	8.2
+frederick-243	Section 8.2	frederick-235	8.2
+frederick-247	Section 8.5	frederick-250	8.5
+frederick-253	Section 8.3	frederick-239	8.3
+frederick-268	Section 8.3	frederick-239	8.3
+frederick-271	Sections 3.1B, 3.2B, 4.7, 6.2, 6.3, 6.4, 9.1, 9.4, 9.5	frederick-057	4.7
+frederick-284	Section 4.4, 4.5, Article 4	frederick-030	4.4
+frye-004	2.2	frye-007	2.2
+frye-005	2.1	frye-002	2.1
+frye-010	Section 5	frye-020	5
+hermantown-002	Exhibit B	hermantown-201	Exhibit B
+hermantown-062	4.10; 4.11	hermantown-061	4.10
+hermantown-077	4.10	hermantown-061	4.10
+hermantown-081	9.4	hermantown-120	9.4
+hermantown-083	4.18(a)	hermantown-082	4.18(a)
+hermantown-086	9.5	hermantown-124	9.5
+hermantown-088	9.14	hermantown-138	9.14
+hermantown-101	8.1(a)	hermantown-098	8.1(a)
+hermantown-111	4.12	hermantown-067	4.12
+hermantown-128	6.2	hermantown-091	6.2
+hermantown-156	3.2	hermantown-026	3.2
+hermantown-208	Building Permit fee (Exhibit B)	hermantown-201	Exhibit B
+hermantown-212	Park fee (Exhibit C)	hermantown-211	Exhibit C
+hermantown-218	Exhibit B	hermantown-201	Exhibit B
+hermantown-238	Section 3.6	hermantown-037	3.6
+lancaster-002	3.1.1	lancaster-001	3.1.1
+lancaster-007	3.1.1	lancaster-001	3.1.1
+lancaster-009	3.1.1	lancaster-001	3.1.1
+lancaster-010	3.1.1	lancaster-001	3.1.1
+lancaster-011	3.1.1	lancaster-001	3.1.1
+lancaster-012	3.1.1	lancaster-001	3.1.1
+lancaster-013	3.1.1	lancaster-001	3.1.1
+lancaster-014	3.1.2	lancaster-008	3.1.2
+lancaster-015	3.3.5, 8.3	lancaster-030	3.3.5
+lancaster-017	3.1.1	lancaster-001	3.1.1
+lancaster-018	3.1.2	lancaster-008	3.1.2
+lancaster-022	3.2	lancaster-019	3.2
+lancaster-025	3.3.1	lancaster-024	3.3.1
+lancaster-026	3.3.5	lancaster-030	3.3.5
+lancaster-027	3.3.5	lancaster-030	3.3.5
+lancaster-028	3.3.5	lancaster-030	3.3.5
+lancaster-029	3.3.5	lancaster-030	3.3.5
+lancaster-030	3.3.2, 3.3.3, 3.3.4	lancaster-025	3.3.2
+lancaster-031	3.3.2	lancaster-025	3.3.2
+lancaster-032	3.3.3	lancaster-026	3.3.3
+lancaster-033	3.3.4	lancaster-028	3.3.4
+lancaster-034	3.3.2, 3.3.3, 3.3.4	lancaster-025	3.3.2
+lancaster-035	3.3.1, Article 9	lancaster-024	3.3.1
+lancaster-036	3.3.1, 3.3.2, 3.3.3, 3.3.4	lancaster-024	3.3.1
+lancaster-048	4.2.2	lancaster-047	4.2.2
+lancaster-055	4.4	lancaster-054	4.4
+lancaster-057	3.4	lancaster-037	3.4
+lancaster-058	3.1.1	lancaster-001	3.1.1
+lancaster-067	5.1.1	lancaster-066	5.1.1
+lancaster-082	6.2.3	lancaster-081	6.2.3
+lancaster-084	3.3.1, 3.3.2, 3.3.3, 3.3.4	lancaster-024	3.3.1
+lancaster-085	3.3.1, 3.3.2, 3.3.3, 3.3.4	lancaster-024	3.3.1
+lancaster-086	8.1.3, 8.3	lancaster-102	8.3
+lancaster-087	8.1.3, 8.3	lancaster-102	8.3
+lancaster-088	8.1.3, 8.3	lancaster-102	8.3
+lancaster-089	8.1.3, 8.3	lancaster-102	8.3
+lancaster-094	8.1.3(c)	lancaster-093	8.1.3(c)
+lancaster-095	8.2.3, 8.3	lancaster-102	8.3
+lancaster-096	8.2.3, 8.3	lancaster-102	8.3
+lancaster-097	8.2.3, 8.3	lancaster-102	8.3
+lancaster-098	8.2.3, 8.3	lancaster-102	8.3
+lancaster-101	8.2.3(b)	lancaster-100	8.2.3(b)
+lancaster-202	Section 9.2.1	lancaster-201	9.2.1
+lancaster-204	Section 9.2.1; Section 3.3; Article 8	lancaster-201	9.2.1
+lancaster-217	Section 10.1	lancaster-216	10.1
+lancaster-219	Section 10.2.1; Section 8.1.3(b)	lancaster-218	10.2.1
+lancaster-221	Section 11.1.1	lancaster-220	11.1.1
+liberty-001	Section 3 schedule table	liberty-001	3
+liberty-002	Section 3 schedule table	liberty-001	3
+liberty-006	Section 3 schedule table	liberty-001	3
+liberty-007	Section 3 schedule table	liberty-001	3
+liberty-008	Section 3 schedule table	liberty-001	3
+liberty-009	Section 3 schedule table	liberty-001	3
+liberty-010	Section 3 schedule table	liberty-001	3
+liberty-011	Section 3 schedule table	liberty-001	3
+liberty-012	Section 3 schedule table	liberty-001	3
+liberty-016	Section 4(b)	liberty-017	4(b)
+liberty-019	Section 3	liberty-001	3
+liberty-021	Section 3, Section 4(d)	liberty-001	3
+liberty-022	Section 4(d)	liberty-019	4(d)
+loudoun_crossmill-017	Proffer III.A.c	loudoun_crossmill-024	III.A.c
+loudoun_crossmill-036	Proffer III.C.b	loudoun_crossmill-038	III.C.b
+loudoun_crossmill-041	Proffer III.C.b	loudoun_crossmill-038	III.C.b
+loudoun_crossmill-047	Proffer III.E	loudoun_crossmill-045	III.E
+loudoun_crossmill-048	Proffer III.E	loudoun_crossmill-045	III.E
+loudoun_crossmill-079	Proffer V.A	loudoun_crossmill-066	V.A
+loudoun_crossmill-129	Proffer IV.D	loudoun_crossmill-063	IV.D
+middlesex-001	Paragraph 11 (covenant on the Property)	middlesex-027	Paragraph 11
+middlesex-003	Paragraph 2(A)-(D) purposes; incremental payment schedule	middlesex-004	Paragraph 2(A)
+middlesex-004	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-005	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-006	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-007	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-008	Paragraph 2(a)-(f) triggering events	middlesex-009	Paragraph 2(a)
+middlesex-009	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-010	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-011	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-012	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-013	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-014	Paragraph 2 (middlesex-008)	middlesex-008	Paragraph 2
+middlesex-015	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-016	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-017	middlesex-003; middlesex-016	middlesex-003	Paragraph 2
+middlesex-018	Paragraph 4; Preamble approvals; Recital A/B/C	middlesex-018	Paragraph 4
+middlesex-019	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-020	Paragraph 2; Paragraph 4	middlesex-003	Paragraph 2
+middlesex-021	Paragraph 2	middlesex-003	Paragraph 2
+middlesex-022	Paragraph 5	middlesex-021	Paragraph 5
+middlesex-027	Recital A (Property)	middlesex-001	Recital A
+pima_blue-008	3(b); 3(c)	pima_blue-009	3(b)
+pima_blue-009	3(a)	pima_blue-008	3(a)
+pima_blue-011	3(a)	pima_blue-008	3(a)
+pima_blue-012	3(a); 3(c)	pima_blue-008	3(a)
+pima_blue-013	3(a); 3(b)	pima_blue-008	3(a)
+pima_blue-014	4(a); 4(b); 4(c)	pima_blue-015	4(a)
+pima_blue-015	6(c)	pima_blue-032	6(c)
+pima_blue-016	4(a)	pima_blue-015	4(a)
+pima_blue-017	4(a)	pima_blue-015	4(a)
+pima_blue-018	4(b); 4(c)	pima_blue-020	4(b)
+pima_blue-019	4(a)	pima_blue-015	4(a)
+pima_blue-020	4(a)	pima_blue-015	4(a)
+pima_blue-021	4(b)	pima_blue-020	4(b)
+pima_blue-022	4(b)	pima_blue-020	4(b)
+pima_blue-023	4(a)	pima_blue-015	4(a)
+pima_blue-024	4(c)	pima_blue-023	4(c)
+pima_blue-025	4(c)	pima_blue-023	4(c)
+pima_blue-026	4(c)	pima_blue-023	4(c)
+pima_blue-027	4(c)	pima_blue-023	4(c)
+pima_blue-028	4(c)	pima_blue-023	4(c)
+pima_blue-032	6(c)	pima_blue-032	6(c)
+pima_blue-034	3(a); 3(b); 3(c)	pima_blue-008	3(a)
+pima_blue-039	6(c)	pima_blue-032	6(c)
+piqua-011	4.3(A)(i)-(iii)	piqua-012	4.3(A)(i)
+piqua-012	4.3(A)	piqua-011	4.3(A)
+piqua-013	4.3(A)	piqua-011	4.3(A)
+piqua-014	4.3(A)	piqua-011	4.3(A)
+piqua-015	4.3(A)	piqua-011	4.3(A)
+piqua-017	4.3(A)	piqua-011	4.3(A)
+piqua-018	4.3(A)	piqua-011	4.3(A)
+piqua-020	4.3(A)	piqua-011	4.3(A)
+piqua-021	4.3(A)	piqua-011	4.3(A)
+piqua-022	4.3(A)	piqua-011	4.3(A)
+piqua-023	4.3(A)	piqua-011	4.3(A)
+piqua-024	4.3(B)	piqua-026	4.3(B)
+piqua-025	4.3(A)	piqua-011	4.3(A)
+piqua-026	4.3(A)	piqua-011	4.3(A)
+piqua-027	4.3(B)	piqua-026	4.3(B)
+piqua-028	4.3(B)	piqua-026	4.3(B)
+piqua-031	4.4	piqua-030	4.4
+piqua-032	4.4	piqua-030	4.4
+piqua-033	4.4	piqua-030	4.4
+piqua-034	10.1	piqua-139	10.1
+piqua-035	4.4	piqua-030	4.4
+piqua-037	4.5	piqua-036	4.5
+piqua-038	Exhibit B	piqua-173	Exhibit B
+piqua-040	11.5	piqua-155	11.5
+piqua-046	Exhibit B	piqua-173	Exhibit B
+piqua-047	Exhibit B	piqua-173	Exhibit B
+piqua-052	5.5	piqua-049	5.5
+piqua-059	4.2; 4.3	piqua-010	4.2
+piqua-069	Exhibit C	piqua-174	Exhibit C
+piqua-070	Exhibit C	piqua-174	Exhibit C
+piqua-077	Exhibit C	piqua-174	Exhibit C
+piqua-082	Exhibit C	piqua-174	Exhibit C
+piqua-098	Exhibit D	piqua-178	Exhibit D
+piqua-105	8.2	piqua-132	8.2
+piqua-110	Exhibit C	piqua-174	Exhibit C
+piqua-155	2.1; 2.2	piqua-001	2.1
+piqua-156	2.1; 2.2; 5.1; 5.8; 11.4	piqua-001	2.1
+piqua-178	6.2(d)	piqua-083	6.2(d)
+piqua-179	6.2(d)	piqua-083	6.2(d)
+piqua-180	5.1; 5.2; 6.2; 5.4	piqua-038	5.1
+piqua-182	4.3(A)	piqua-011	4.3(A)
+piqua-183	Exhibit B	piqua-173	Exhibit B
+piqua-199	5.8	piqua-057	5.8
+piqua-205	11.17	piqua-163	11.17
+piqua-208	6.2(d)	piqua-083	6.2(d)
+stlouis-003	stlouis-004	stlouis-004	Tax Revenue & Job Requirements
+stlouis-005	stlouis-006	stlouis-006	Tax Revenue & Job Requirements
+stlouis-008	stlouis-009	stlouis-009	Other Community Benefits (Financial)
+stlouis-009	stlouis-008	stlouis-008	Other Community Benefits (Financial)
+stlouis-010	stlouis-011	stlouis-011	Utilities and Environment
+stlouis-102	stlouis-103	stlouis-103	Waste Management and Recycling
+stlouis-117	stlouis-119	stlouis-119	Water Responsibility
+stlouis-125	stlouis-126	stlouis-126	Energy, Efficiency & Infrastructure Standards
+stlouis-130	stlouis-131	stlouis-131	Energy, Efficiency & Infrastructure Standards
+stlouis-133	stlouis-134	stlouis-134	Further Commitments and Community Benefits
+stlouis_ord-007	7.21, Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-010	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-011	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-017	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-018	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-019	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-020	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-021	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-022	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-023	Exhibit F	stlouis_ord-016	Exhibit F
+stlouis_ord-024	Exhibit H	stlouis_ord-024	Exhibit H
+stlouis_ord-025	Exhibit H	stlouis_ord-024	Exhibit H
+stlouis_ord-026	Exhibit H	stlouis_ord-024	Exhibit H
+warrenton-003	IV.G	warrenton-001	IV.G

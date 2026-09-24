@@ -1,0 +1,203 @@
+{
+  "sections": [
+    {
+      "locator": "1",
+      "title": "Recitals materiality clause",
+      "rows": [
+        "frye-001"
+      ]
+    },
+    {
+      "locator": "2.1",
+      "title": "Water-Based Cooling Systems prohibition/removal/CO gating",
+      "rows": [
+        "frye-002",
+        "frye-003",
+        "frye-004",
+        "frye-005",
+        "frye-006"
+      ]
+    },
+    {
+      "locator": "2.2",
+      "title": "City inspection access",
+      "rows": [
+        "frye-007",
+        "frye-008",
+        "frye-009"
+      ]
+    },
+    {
+      "locator": "2.3",
+      "title": "Sound Requirements violation = Agreement default",
+      "rows": [
+        "frye-010"
+      ]
+    },
+    {
+      "locator": "2.4",
+      "title": "Updated Baseline Study",
+      "rows": [
+        "frye-011",
+        "frye-012",
+        "frye-013",
+        "frye-014"
+      ]
+    },
+    {
+      "locator": "2.5",
+      "title": "Subsequent-year baseline adjustment",
+      "rows": [
+        "frye-015",
+        "frye-016"
+      ]
+    },
+    {
+      "locator": "2.6",
+      "title": "Effectiveness condition (rezoning approval)",
+      "rows": [
+        "frye-017"
+      ]
+    },
+    {
+      "locator": "3",
+      "title": "Term",
+      "rows": [
+        "frye-018",
+        "frye-019"
+      ]
+    },
+    {
+      "locator": "5",
+      "title": "Events of Default",
+      "rows": [
+        "frye-020",
+        "frye-021",
+        "frye-022",
+        "frye-023"
+      ]
+    },
+    {
+      "locator": "6",
+      "title": "Assignment",
+      "rows": [
+        "frye-024",
+        "frye-025",
+        "frye-026",
+        "frye-027",
+        "frye-028"
+      ]
+    },
+    {
+      "locator": "7",
+      "title": "Recordation",
+      "rows": [
+        "frye-029",
+        "frye-030",
+        "frye-031",
+        "frye-032"
+      ]
+    },
+    {
+      "locator": "8.1",
+      "title": "Governing Law (venue)",
+      "rows": [
+        "frye-033"
+      ]
+    },
+    {
+      "locator": "8.3",
+      "title": "Entire Agreement, Amendment, Execution",
+      "rows": [
+        "frye-034"
+      ]
+    },
+    {
+      "locator": "8.4",
+      "title": "No Partnership",
+      "rows": [
+        "frye-035",
+        "frye-036"
+      ]
+    },
+    {
+      "locator": "8.5",
+      "title": "Authorization",
+      "rows": [
+        "frye-037"
+      ]
+    },
+    {
+      "locator": "8.6",
+      "title": "Estoppel",
+      "rows": [
+        "frye-038"
+      ]
+    },
+    {
+      "locator": "8.7",
+      "title": "Mortgagee Protections",
+      "rows": [
+        "frye-039",
+        "frye-040",
+        "frye-041",
+        "frye-042",
+        "frye-043"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "1.1",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.2",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.3",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.4",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.5",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.6",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.7",
+      "reason": "recital"
+    },
+    {
+      "locator": "1.8",
+      "reason": "recital"
+    },
+    {
+      "locator": "4",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "8.2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "9",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "9.1",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "9.2",
+      "reason": "definition_without_threshold"
+    }
+  ]
+}

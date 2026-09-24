@@ -1,0 +1,60 @@
+{
+  "project_id": "lancaster",
+  "rows": 144,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.657,
+  "uncovered_obligation_sentences": 9,
+  "uncovered_examples": [
+    "1 community benefits agreement this community benefits agreement (this \"agreement\"), is made on and shall become effective this ___ day of november, 2025 (the \"effective date\") by and among lpe 01 pro",
+    "the owners intend to develop the \"lancaster ai hub\", an innovation hub that will host computer infrastructure dedicated to the latest artificial intelligence applications used every day by businesses,",
+    "it is anticipated that the development of lancaster ai hub east and lancaster ai hub west will occur in phases.",
+    "the owners expect that the project will employ approximately one hundred fifty (150) people at each campus to operate the secure facilities and the equipment hosted inside.",
+    "noise mitigation plan: a plan satisfactory to the city provided by an owner for each of the properties, including noise studies for the properties, addressing the amount of noise to be created by each",
+    "the plan must be prepared and certified by professional acoustical engineer retained by the owner(s), and is subject to review and comment by the city.",
+    "party or parties: shall mean the signatories to this agreement, as defined in the preamble above.",
+    "employers must pay social security, medical and unemployment taxes and withhold their employee's income tax, social security and medicare taxes.",
+    "the facsimile of a signature will have the same legal effect as an originally drawn signature, the parties hereby specifically authorize the use of electronic signatures to execute this agreement."
+  ],
+  "roles": {
+    "R2_performance_limit": 6,
+    "R9_definitions_scope": 14,
+    "R1_physical_mitigation": 30,
+    "R5_information_verification": 32,
+    "R7_contingent_adaptation": 12,
+    "R6_security_remedy": 21,
+    "R8_governance": 13,
+    "R4_fiscal_cost_sharing": 7,
+    "R3_community_investment": 9
+  },
+  "deontic": {
+    "shall_not": 17,
+    "shall": 107,
+    "may": 7,
+    "none": 9,
+    "reasonable_efforts": 4
+  },
+  "obligor_type": {
+    "developer": 105,
+    "city": 15,
+    "both": 23,
+    "third_party": 1
+  },
+  "verification": {
+    "third_party": 10,
+    "none_stated": 115,
+    "city_inspection": 7,
+    "self_report": 12
+  },
+  "quantity_status": {
+    "stated": 37,
+    "absent": 103,
+    "cross_ref": 4
+  },
+  "ledger": {
+    "sections_listed": 119,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

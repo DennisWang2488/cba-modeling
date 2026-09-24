@@ -1,0 +1,66 @@
+{
+  "project_id": "hermantown",
+  "rows": 201,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.599,
+  "uncovered_obligation_sentences": 16,
+  "uncovered_examples": [
+    "stormwater $8.57 per equivalent rate unit * water and sewer availability charges will not be imposed because the company is paying for the public improvements described herein.",
+    "describe how storm water runoff will be collected and treated on-site.",
+    "describe how existing vegetation will be preserved or removed: e.",
+    "describe the quantity, type, and schedule of traffic that will be generated: 4.",
+    "will the proposed project require new or expanded public utility connections including water and sewer? yes ☐ or no ☐ b.",
+    "will the proposed project require a street extension or new drive-way access? yes ☐ or no ☐ c.",
+    "will the proposed project require a building permit? yes ☐ or no ☐ d.",
+    "will the proposed project include new signage? yes ☐ or no ☐ e.",
+    "will the proposed project require another land use approval from the city of hermantown including, but not limited to a special use permit, zoning amendment, platting, or a variance? yes ☐ or no ☐ wor",
+    "the scale that is used must be sufficient to show the project's necessary details.",
+    "show how runoff from the site will be collected and treated i.",
+    "if the property is within a shoreland overlay zone, will filling and grading occur within the zone? yes ☐ or no ☐ b.",
+    "will there be wetland impacts? yes ☐ or no ☐ d.",
+    "will the project result in the creation, addition, or replacement of 5,000 square feet or more of impervious surface? yes ☐ or no ☐ f.",
+    "all capitalized terms when used herein shall have the meaning given them in the development agreement."
+  ],
+  "roles": {
+    "R9_definitions_scope": 18,
+    "R8_governance": 41,
+    "R4_fiscal_cost_sharing": 34,
+    "R5_information_verification": 38,
+    "R1_physical_mitigation": 16,
+    "R2_performance_limit": 10,
+    "R7_contingent_adaptation": 20,
+    "R6_security_remedy": 24
+  },
+  "deontic": {
+    "shall": 84,
+    "shall_not": 18,
+    "reasonable_efforts": 14,
+    "may": 22,
+    "none": 63
+  },
+  "obligor_type": {
+    "both": 38,
+    "city": 62,
+    "developer": 98,
+    "none": 2,
+    "third_party": 1
+  },
+  "verification": {
+    "none_stated": 177,
+    "third_party": 6,
+    "city_inspection": 4,
+    "self_report": 14
+  },
+  "quantity_status": {
+    "absent": 163,
+    "stated": 37,
+    "cross_ref": 1
+  },
+  "ledger": {
+    "sections_listed": 122,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

@@ -1,0 +1,182 @@
+{
+ "sections": [
+  {
+   "locator": "No Local Incentives",
+   "title": "No Local Incentives",
+   "rows": [
+    "stlouis-001",
+    "stlouis-002"
+   ]
+  },
+  {
+   "locator": "Tax Revenue & Job Requirements",
+   "title": "Tax Revenue & Job Requirements",
+   "rows": [
+    "stlouis-003",
+    "stlouis-004",
+    "stlouis-005",
+    "stlouis-006",
+    "stlouis-007"
+   ]
+  },
+  {
+   "locator": "Other Community Benefits (Financial)",
+   "title": "Other Community Benefits (Financial)",
+   "rows": [
+    "stlouis-008",
+    "stlouis-009"
+   ]
+  },
+  {
+   "locator": "Utilities and Environment",
+   "title": "Utilities and Environment",
+   "rows": [
+    "stlouis-010",
+    "stlouis-011",
+    "stlouis-012",
+    "stlouis-013"
+   ]
+  },
+  {
+   "locator": "Equal Opportunity & Non-Discrimination",
+   "title": "Equal Opportunity & Non-Discrimination",
+   "rows": [
+    "stlouis-014",
+    "stlouis-015"
+   ]
+  },
+  {
+   "locator": "Project Construction & Design",
+   "title": "Project Construction & Design",
+   "rows": [
+    "stlouis-016",
+    "stlouis-017",
+    "stlouis-018",
+    "stlouis-019"
+   ]
+  },
+  {
+   "locator": "Miscellaneous Restrictions",
+   "title": "Miscellaneous Restrictions",
+   "rows": [
+    "stlouis-020",
+    "stlouis-021",
+    "stlouis-022"
+   ]
+  },
+  {
+   "locator": "Waste Management and Recycling",
+   "title": "Waste Management and Recycling",
+   "rows": [
+    "stlouis-101",
+    "stlouis-102",
+    "stlouis-103"
+   ]
+  },
+  {
+   "locator": "Signage",
+   "title": "Signage",
+   "rows": [
+    "stlouis-104",
+    "stlouis-105"
+   ]
+  },
+  {
+   "locator": "Safety",
+   "title": "Safety",
+   "rows": [
+    "stlouis-106",
+    "stlouis-107"
+   ]
+  },
+  {
+   "locator": "Noise and Vibration Controls, Reporting",
+   "title": "Noise and Vibration Controls, Reporting",
+   "rows": [
+    "stlouis-108",
+    "stlouis-109"
+   ]
+  },
+  {
+   "locator": "Building Design & Equipment Screening",
+   "title": "Building Design & Equipment Screening",
+   "rows": [
+    "stlouis-110",
+    "stlouis-111",
+    "stlouis-112",
+    "stlouis-113",
+    "stlouis-114",
+    "stlouis-115"
+   ]
+  },
+  {
+   "locator": "Water Responsibility",
+   "title": "Water Responsibility",
+   "rows": [
+    "stlouis-116",
+    "stlouis-117",
+    "stlouis-118",
+    "stlouis-119"
+   ]
+  },
+  {
+   "locator": "Backup Generators",
+   "title": "Backup Generators",
+   "rows": [
+    "stlouis-120",
+    "stlouis-121",
+    "stlouis-122",
+    "stlouis-123",
+    "stlouis-124"
+   ]
+  },
+  {
+   "locator": "Energy, Efficiency & Infrastructure Standards",
+   "title": "Energy, Efficiency & Infrastructure Standards",
+   "rows": [
+    "stlouis-125",
+    "stlouis-126",
+    "stlouis-127",
+    "stlouis-128",
+    "stlouis-129",
+    "stlouis-130",
+    "stlouis-131",
+    "stlouis-132"
+   ]
+  },
+  {
+   "locator": "Further Commitments and Community Benefits",
+   "title": "Further Commitments and Community Benefits",
+   "rows": [
+    "stlouis-133",
+    "stlouis-134"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "title/intro",
+   "reason": "recital"
+  },
+  {
+   "locator": "table header row (Provision Category / Key Terms / Importance)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Importance/rationale narrative column (all categories)",
+   "reason": "other:descriptive rationale/importance text explaining purpose, not itself an obligation"
+  },
+  {
+   "locator": "title/intro",
+   "reason": "recital"
+  },
+  {
+   "locator": "table header row (Conditional Use Category / Key Provisions / Importance)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Importance and Rationale narrative column (all categories)",
+   "reason": "other:descriptive rationale/importance text explaining purpose, not itself an obligation"
+  }
+ ]
+}

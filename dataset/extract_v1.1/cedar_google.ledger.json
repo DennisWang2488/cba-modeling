@@ -1,0 +1,1253 @@
+{
+ "sections": [
+  {
+   "locator": "1.1(r)",
+   "title": "1.1(r)",
+   "rows": [
+    "cedar_google-001"
+   ]
+  },
+  {
+   "locator": "2.1(c)",
+   "title": "2.1(c)",
+   "rows": [
+    "cedar_google-002"
+   ]
+  },
+  {
+   "locator": "2.2(g)",
+   "title": "2.2(g)",
+   "rows": [
+    "cedar_google-003",
+    "cedar_google-004"
+   ]
+  },
+  {
+   "locator": "3.1",
+   "title": "3.1",
+   "rows": [
+    "cedar_google-005"
+   ]
+  },
+  {
+   "locator": "3.2(a)",
+   "title": "3.2(a)",
+   "rows": [
+    "cedar_google-006",
+    "cedar_google-007",
+    "cedar_google-008",
+    "cedar_google-009"
+   ]
+  },
+  {
+   "locator": "3.2(b)",
+   "title": "3.2(b)",
+   "rows": [
+    "cedar_google-010"
+   ]
+  },
+  {
+   "locator": "3.3(a)",
+   "title": "3.3(a)",
+   "rows": [
+    "cedar_google-011",
+    "cedar_google-012"
+   ]
+  },
+  {
+   "locator": "3.3(c)",
+   "title": "3.3(c)",
+   "rows": [
+    "cedar_google-013",
+    "cedar_google-014"
+   ]
+  },
+  {
+   "locator": "3.4(a)",
+   "title": "3.4(a)",
+   "rows": [
+    "cedar_google-015"
+   ]
+  },
+  {
+   "locator": "3.4(b)",
+   "title": "3.4(b)",
+   "rows": [
+    "cedar_google-016"
+   ]
+  },
+  {
+   "locator": "3.5",
+   "title": "3.5",
+   "rows": [
+    "cedar_google-017"
+   ]
+  },
+  {
+   "locator": "3.6",
+   "title": "3.6",
+   "rows": [
+    "cedar_google-018"
+   ]
+  },
+  {
+   "locator": "3.7",
+   "title": "3.7",
+   "rows": [
+    "cedar_google-019",
+    "cedar_google-020",
+    "cedar_google-162",
+    "cedar_google-163"
+   ]
+  },
+  {
+   "locator": "5.1(a)",
+   "title": "5.1(a)",
+   "rows": [
+    "cedar_google-021"
+   ]
+  },
+  {
+   "locator": "5.1(b)",
+   "title": "5.1(b)",
+   "rows": [
+    "cedar_google-022"
+   ]
+  },
+  {
+   "locator": "5.1(c)",
+   "title": "5.1(c)",
+   "rows": [
+    "cedar_google-023"
+   ]
+  },
+  {
+   "locator": "5.1(d)",
+   "title": "5.1(d)",
+   "rows": [
+    "cedar_google-024",
+    "cedar_google-025"
+   ]
+  },
+  {
+   "locator": "5.1(e)",
+   "title": "5.1(e)",
+   "rows": [
+    "cedar_google-026",
+    "cedar_google-027"
+   ]
+  },
+  {
+   "locator": "5.1(f)",
+   "title": "5.1(f)",
+   "rows": [
+    "cedar_google-028",
+    "cedar_google-029"
+   ]
+  },
+  {
+   "locator": "5.1(g)",
+   "title": "5.1(g)",
+   "rows": [
+    "cedar_google-030",
+    "cedar_google-031"
+   ]
+  },
+  {
+   "locator": "5.1(h)",
+   "title": "5.1(h)",
+   "rows": [
+    "cedar_google-032"
+   ]
+  },
+  {
+   "locator": "5.1(i)",
+   "title": "5.1(i)",
+   "rows": [
+    "cedar_google-033",
+    "cedar_google-034",
+    "cedar_google-035",
+    "cedar_google-036"
+   ]
+  },
+  {
+   "locator": "5.2(a)",
+   "title": "5.2(a)",
+   "rows": [
+    "cedar_google-037",
+    "cedar_google-038"
+   ]
+  },
+  {
+   "locator": "5.2(b)",
+   "title": "5.2(b)",
+   "rows": [
+    "cedar_google-039",
+    "cedar_google-164",
+    "cedar_google-165"
+   ]
+  },
+  {
+   "locator": "5.2(c)",
+   "title": "5.2(c)",
+   "rows": [
+    "cedar_google-040"
+   ]
+  },
+  {
+   "locator": "5.3(a)",
+   "title": "5.3(a)",
+   "rows": [
+    "cedar_google-041"
+   ]
+  },
+  {
+   "locator": "5.3(b)",
+   "title": "5.3(b)",
+   "rows": [
+    "cedar_google-042"
+   ]
+  },
+  {
+   "locator": "5.3(c)",
+   "title": "5.3(c)",
+   "rows": [
+    "cedar_google-043"
+   ]
+  },
+  {
+   "locator": "5.4",
+   "title": "5.4",
+   "rows": [
+    "cedar_google-044",
+    "cedar_google-045",
+    "cedar_google-046"
+   ]
+  },
+  {
+   "locator": "5.5",
+   "title": "5.5",
+   "rows": [
+    "cedar_google-047",
+    "cedar_google-048"
+   ]
+  },
+  {
+   "locator": "5.6",
+   "title": "5.6",
+   "rows": [
+    "cedar_google-049",
+    "cedar_google-050"
+   ]
+  },
+  {
+   "locator": "6.1(a)",
+   "title": "6.1(a)",
+   "rows": [
+    "cedar_google-051"
+   ]
+  },
+  {
+   "locator": "6.1(b)",
+   "title": "6.1(b)",
+   "rows": [
+    "cedar_google-052",
+    "cedar_google-053",
+    "cedar_google-054",
+    "cedar_google-166"
+   ]
+  },
+  {
+   "locator": "6.1(c)",
+   "title": "6.1(c)",
+   "rows": [
+    "cedar_google-055"
+   ]
+  },
+  {
+   "locator": "6.1(d)",
+   "title": "6.1(d)",
+   "rows": [
+    "cedar_google-056",
+    "cedar_google-057"
+   ]
+  },
+  {
+   "locator": "6.2(a)",
+   "title": "6.2(a)",
+   "rows": [
+    "cedar_google-058"
+   ]
+  },
+  {
+   "locator": "6.2(b)",
+   "title": "6.2(b)",
+   "rows": [
+    "cedar_google-059"
+   ]
+  },
+  {
+   "locator": "6.2(c)",
+   "title": "6.2(c)",
+   "rows": [
+    "cedar_google-060"
+   ]
+  },
+  {
+   "locator": "6.2(d)",
+   "title": "6.2(d)",
+   "rows": [
+    "cedar_google-061"
+   ]
+  },
+  {
+   "locator": "6.2(e)",
+   "title": "6.2(e)",
+   "rows": [
+    "cedar_google-062"
+   ]
+  },
+  {
+   "locator": "6.2(f)",
+   "title": "6.2(f)",
+   "rows": [
+    "cedar_google-063"
+   ]
+  },
+  {
+   "locator": "6.3(a)",
+   "title": "6.3(a)",
+   "rows": [
+    "cedar_google-064"
+   ]
+  },
+  {
+   "locator": "6.3(b)",
+   "title": "6.3(b)",
+   "rows": [
+    "cedar_google-065",
+    "cedar_google-066"
+   ]
+  },
+  {
+   "locator": "6.4(a)",
+   "title": "6.4(a)",
+   "rows": [
+    "cedar_google-067",
+    "cedar_google-068"
+   ]
+  },
+  {
+   "locator": "6.4(b)",
+   "title": "6.4(b)",
+   "rows": [
+    "cedar_google-069"
+   ]
+  },
+  {
+   "locator": "6.4(c)",
+   "title": "6.4(c)",
+   "rows": [
+    "cedar_google-070"
+   ]
+  },
+  {
+   "locator": "6.4(d)",
+   "title": "6.4(d)",
+   "rows": [
+    "cedar_google-071"
+   ]
+  },
+  {
+   "locator": "6.4(d)(ii)",
+   "title": "6.4(d)(ii)",
+   "rows": [
+    "cedar_google-072"
+   ]
+  },
+  {
+   "locator": "6.4(d)(iii)",
+   "title": "6.4(d)(iii)",
+   "rows": [
+    "cedar_google-073"
+   ]
+  },
+  {
+   "locator": "6.4(d)(iv)",
+   "title": "6.4(d)(iv)",
+   "rows": [
+    "cedar_google-074"
+   ]
+  },
+  {
+   "locator": "6.5(a)",
+   "title": "6.5(a)",
+   "rows": [
+    "cedar_google-075",
+    "cedar_google-076",
+    "cedar_google-077"
+   ]
+  },
+  {
+   "locator": "6.5(b)",
+   "title": "6.5(b)",
+   "rows": [
+    "cedar_google-078",
+    "cedar_google-079"
+   ]
+  },
+  {
+   "locator": "6.5(c)",
+   "title": "6.5(c)",
+   "rows": [
+    "cedar_google-080",
+    "cedar_google-167"
+   ]
+  },
+  {
+   "locator": "6.5(d)",
+   "title": "6.5(d)",
+   "rows": [
+    "cedar_google-081"
+   ]
+  },
+  {
+   "locator": "6.6(a)",
+   "title": "6.6(a)",
+   "rows": [
+    "cedar_google-082"
+   ]
+  },
+  {
+   "locator": "6.6(b)",
+   "title": "6.6(b)",
+   "rows": [
+    "cedar_google-083",
+    "cedar_google-084"
+   ]
+  },
+  {
+   "locator": "6.7",
+   "title": "6.7",
+   "rows": [
+    "cedar_google-085"
+   ]
+  },
+  {
+   "locator": "6.7(a)",
+   "title": "6.7(a)",
+   "rows": [
+    "cedar_google-086",
+    "cedar_google-087"
+   ]
+  },
+  {
+   "locator": "6.7(b)",
+   "title": "6.7(b)",
+   "rows": [
+    "cedar_google-088"
+   ]
+  },
+  {
+   "locator": "6.7(c)",
+   "title": "6.7(c)",
+   "rows": [
+    "cedar_google-089"
+   ]
+  },
+  {
+   "locator": "6.7(d)",
+   "title": "6.7(d)",
+   "rows": [
+    "cedar_google-090",
+    "cedar_google-091"
+   ]
+  },
+  {
+   "locator": "6.8",
+   "title": "6.8",
+   "rows": [
+    "cedar_google-092",
+    "cedar_google-093",
+    "cedar_google-168"
+   ]
+  },
+  {
+   "locator": "6.8(a)",
+   "title": "6.8(a)",
+   "rows": [
+    "cedar_google-094",
+    "cedar_google-095"
+   ]
+  },
+  {
+   "locator": "6.8(b)",
+   "title": "6.8(b)",
+   "rows": [
+    "cedar_google-096",
+    "cedar_google-097",
+    "cedar_google-098"
+   ]
+  },
+  {
+   "locator": "6.8(c)",
+   "title": "6.8(c)",
+   "rows": [
+    "cedar_google-099",
+    "cedar_google-100"
+   ]
+  },
+  {
+   "locator": "6.8(d)",
+   "title": "6.8(d)",
+   "rows": [
+    "cedar_google-101",
+    "cedar_google-102",
+    "cedar_google-103"
+   ]
+  },
+  {
+   "locator": "7.1",
+   "title": "7.1",
+   "rows": [
+    "cedar_google-104"
+   ]
+  },
+  {
+   "locator": "7.2",
+   "title": "7.2",
+   "rows": [
+    "cedar_google-105"
+   ]
+  },
+  {
+   "locator": "7.3",
+   "title": "7.3",
+   "rows": [
+    "cedar_google-106",
+    "cedar_google-107"
+   ]
+  },
+  {
+   "locator": "7.4(a)",
+   "title": "7.4(a)",
+   "rows": [
+    "cedar_google-108",
+    "cedar_google-109",
+    "cedar_google-110",
+    "cedar_google-111",
+    "cedar_google-112"
+   ]
+  },
+  {
+   "locator": "7.4(b)",
+   "title": "7.4(b)",
+   "rows": [
+    "cedar_google-113",
+    "cedar_google-114",
+    "cedar_google-115",
+    "cedar_google-169"
+   ]
+  },
+  {
+   "locator": "7.4(c)",
+   "title": "7.4(c)",
+   "rows": [
+    "cedar_google-116"
+   ]
+  },
+  {
+   "locator": "7.5(a)",
+   "title": "7.5(a)",
+   "rows": [
+    "cedar_google-117",
+    "cedar_google-118"
+   ]
+  },
+  {
+   "locator": "7.5(b)",
+   "title": "7.5(b)",
+   "rows": [
+    "cedar_google-119"
+   ]
+  },
+  {
+   "locator": "7.6(a)",
+   "title": "7.6(a)",
+   "rows": [
+    "cedar_google-120"
+   ]
+  },
+  {
+   "locator": "7.6(b)",
+   "title": "7.6(b)",
+   "rows": [
+    "cedar_google-121",
+    "cedar_google-122"
+   ]
+  },
+  {
+   "locator": "7.6(c)",
+   "title": "7.6(c)",
+   "rows": [
+    "cedar_google-123"
+   ]
+  },
+  {
+   "locator": "7.7(a)",
+   "title": "7.7(a)",
+   "rows": [
+    "cedar_google-124"
+   ]
+  },
+  {
+   "locator": "7.7(a)(i)",
+   "title": "7.7(a)(i)",
+   "rows": [
+    "cedar_google-125",
+    "cedar_google-126"
+   ]
+  },
+  {
+   "locator": "7.7(a)(ii)",
+   "title": "7.7(a)(ii)",
+   "rows": [
+    "cedar_google-127"
+   ]
+  },
+  {
+   "locator": "7.7(a)(iii)",
+   "title": "7.7(a)(iii)",
+   "rows": [
+    "cedar_google-128"
+   ]
+  },
+  {
+   "locator": "8.1(a)",
+   "title": "8.1(a)",
+   "rows": [
+    "cedar_google-129"
+   ]
+  },
+  {
+   "locator": "8.1(b)",
+   "title": "8.1(b)",
+   "rows": [
+    "cedar_google-130"
+   ]
+  },
+  {
+   "locator": "8.1(c)",
+   "title": "8.1(c)",
+   "rows": [
+    "cedar_google-131"
+   ]
+  },
+  {
+   "locator": "8.1(d)",
+   "title": "8.1(d)",
+   "rows": [
+    "cedar_google-132"
+   ]
+  },
+  {
+   "locator": "8.1(e)",
+   "title": "8.1(e)",
+   "rows": [
+    "cedar_google-133"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "9.1",
+   "rows": [
+    "cedar_google-134",
+    "cedar_google-135"
+   ]
+  },
+  {
+   "locator": "9.2",
+   "title": "9.2",
+   "rows": [
+    "cedar_google-136"
+   ]
+  },
+  {
+   "locator": "9.3",
+   "title": "9.3",
+   "rows": [
+    "cedar_google-137",
+    "cedar_google-138",
+    "cedar_google-139"
+   ]
+  },
+  {
+   "locator": "10.1(a)",
+   "title": "10.1(a)",
+   "rows": [
+    "cedar_google-140"
+   ]
+  },
+  {
+   "locator": "10.1(b)",
+   "title": "10.1(b)",
+   "rows": [
+    "cedar_google-141"
+   ]
+  },
+  {
+   "locator": "10.1(c)",
+   "title": "10.1(c)",
+   "rows": [
+    "cedar_google-142"
+   ]
+  },
+  {
+   "locator": "10.1(d)",
+   "title": "10.1(d)",
+   "rows": [
+    "cedar_google-143"
+   ]
+  },
+  {
+   "locator": "10.1(f)",
+   "title": "10.1(f)",
+   "rows": [
+    "cedar_google-144"
+   ]
+  },
+  {
+   "locator": "10.1(e)",
+   "title": "10.1(e)",
+   "rows": [
+    "cedar_google-145"
+   ]
+  },
+  {
+   "locator": "10.2",
+   "title": "10.2",
+   "rows": [
+    "cedar_google-146"
+   ]
+  },
+  {
+   "locator": "10.2(a)",
+   "title": "10.2(a)",
+   "rows": [
+    "cedar_google-147"
+   ]
+  },
+  {
+   "locator": "10.2(b)",
+   "title": "10.2(b)",
+   "rows": [
+    "cedar_google-148"
+   ]
+  },
+  {
+   "locator": "10.2(c)",
+   "title": "10.2(c)",
+   "rows": [
+    "cedar_google-149"
+   ]
+  },
+  {
+   "locator": "10.2(d)",
+   "title": "10.2(d)",
+   "rows": [
+    "cedar_google-150"
+   ]
+  },
+  {
+   "locator": "10.2(e)",
+   "title": "10.2(e)",
+   "rows": [
+    "cedar_google-151"
+   ]
+  },
+  {
+   "locator": "10.2(f)",
+   "title": "10.2(f)",
+   "rows": [
+    "cedar_google-152"
+   ]
+  },
+  {
+   "locator": "10.2(g)",
+   "title": "10.2(g)",
+   "rows": [
+    "cedar_google-153"
+   ]
+  },
+  {
+   "locator": "10.3",
+   "title": "10.3",
+   "rows": [
+    "cedar_google-154"
+   ]
+  },
+  {
+   "locator": "10.4",
+   "title": "10.4",
+   "rows": [
+    "cedar_google-155"
+   ]
+  },
+  {
+   "locator": "10.5",
+   "title": "10.5",
+   "rows": [
+    "cedar_google-156"
+   ]
+  },
+  {
+   "locator": "10.6(a)",
+   "title": "10.6(a)",
+   "rows": [
+    "cedar_google-157"
+   ]
+  },
+  {
+   "locator": "10.6(b)",
+   "title": "10.6(b)",
+   "rows": [
+    "cedar_google-158"
+   ]
+  },
+  {
+   "locator": "3.2(c)",
+   "title": "3.2(c)",
+   "rows": [
+    "cedar_google-159"
+   ]
+  },
+  {
+   "locator": "3.2(e)",
+   "title": "3.2(e)",
+   "rows": [
+    "cedar_google-160"
+   ]
+  },
+  {
+   "locator": "3.3(b)",
+   "title": "3.3(b)",
+   "rows": [
+    "cedar_google-161"
+   ]
+  },
+  {
+   "locator": "10.7",
+   "title": "Effect of Termination",
+   "rows": [
+    "cedar_google-238",
+    "cedar_google-201",
+    "cedar_google-202",
+    "cedar_google-203",
+    "cedar_google-204",
+    "cedar_google-205"
+   ]
+  },
+  {
+   "locator": "11.1",
+   "title": "Conflict of Interest",
+   "rows": [
+    "cedar_google-206"
+   ]
+  },
+  {
+   "locator": "11.3",
+   "title": "Memorandum of Agreement",
+   "rows": [
+    "cedar_google-207",
+    "cedar_google-208"
+   ]
+  },
+  {
+   "locator": "11.7",
+   "title": "Entire Agreement",
+   "rows": [
+    "cedar_google-209"
+   ]
+  },
+  {
+   "locator": "11.8",
+   "title": "Successors and Assigns",
+   "rows": [
+    "cedar_google-210"
+   ]
+  },
+  {
+   "locator": "11.9",
+   "title": "Survival",
+   "rows": [
+    "cedar_google-211"
+   ]
+  },
+  {
+   "locator": "11.10",
+   "title": "Termination Date",
+   "rows": [
+    "cedar_google-212"
+   ]
+  },
+  {
+   "locator": "11.12",
+   "title": "Amendment; Waiver",
+   "rows": [
+    "cedar_google-213",
+    "cedar_google-214",
+    "cedar_google-215"
+   ]
+  },
+  {
+   "locator": "11.13",
+   "title": "Performance by City",
+   "rows": [
+    "cedar_google-216"
+   ]
+  },
+  {
+   "locator": "11.14",
+   "title": "No Third Party Beneficiaries",
+   "rows": [
+    "cedar_google-217"
+   ]
+  },
+  {
+   "locator": "11.16",
+   "title": "Consequential Damages",
+   "rows": [
+    "cedar_google-218",
+    "cedar_google-219"
+   ]
+  },
+  {
+   "locator": "11.17(a)",
+   "title": "Confidentiality (a)",
+   "rows": [
+    "cedar_google-220",
+    "cedar_google-221"
+   ]
+  },
+  {
+   "locator": "11.17(b)",
+   "title": "Confidentiality (b)",
+   "rows": [
+    "cedar_google-222",
+    "cedar_google-223",
+    "cedar_google-224",
+    "cedar_google-225",
+    "cedar_google-226",
+    "cedar_google-227"
+   ]
+  },
+  {
+   "locator": "11.18",
+   "title": "Good Faith Obligation",
+   "rows": [
+    "cedar_google-228"
+   ]
+  },
+  {
+   "locator": "Exhibit 3.1",
+   "title": "Description of Project",
+   "rows": [
+    "cedar_google-229",
+    "cedar_google-230",
+    "cedar_google-231"
+   ]
+  },
+  {
+   "locator": "Exhibit 3.4",
+   "title": "Form of Certificate of Completion",
+   "rows": [
+    "cedar_google-232",
+    "cedar_google-239"
+   ]
+  },
+  {
+   "locator": "Exhibit 5.5",
+   "title": "Form of URA Consent",
+   "rows": [
+    "cedar_google-233"
+   ]
+  },
+  {
+   "locator": "Exhibit 5.5 para.2",
+   "title": "Form of URA Consent, para. 2",
+   "rows": [
+    "cedar_google-240"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 para.1",
+   "title": "Memorandum of Agreement form, para. 1",
+   "rows": [
+    "cedar_google-234"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 para.2",
+   "title": "Memorandum of Agreement form, para. 2",
+   "rows": [
+    "cedar_google-235"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 para.3",
+   "title": "Memorandum of Agreement form, para. 3",
+   "rows": [
+    "cedar_google-236"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 recital",
+   "title": "Memorandum of Agreement form, term recital",
+   "rows": [
+    "cedar_google-237"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Cover Page",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Table of Contents",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Preamble",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recitals (WHEREAS clauses)",
+   "reason": "recital"
+  },
+  {
+   "locator": "1.1(a)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(b)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(c)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(d)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(e)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(f)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(g)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(h)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(i)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(j)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(k)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(l)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(m)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(n)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(o)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(p)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(q)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(s)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(t)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(u)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(v)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(w)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(x)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(y)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(z)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "2.1(a)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.1(b)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(a)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(b)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(c)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(d)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(e)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(f)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(h)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(i)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(j)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "3.2(c)",
+   "reason": "other:clarifying_no_new_obligation"
+  },
+  {
+   "locator": "3.2(d)",
+   "reason": "other:clarifying_no_new_obligation"
+  },
+  {
+   "locator": "3.2(e)",
+   "reason": "other:clarifying_no_new_obligation"
+  },
+  {
+   "locator": "3.3(b)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article IV (Reserved)",
+   "reason": "other:reserved_no_content"
+  },
+  {
+   "locator": "5.1 (intro)",
+   "reason": "other:lead_in_covered_by_subparts"
+  },
+  {
+   "locator": "11.2",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.4",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.5",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.6",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.11",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.15",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "signature/notary pages (pp.26-27)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit 1.1",
+   "reason": "other:pure legal metes-and-bounds land description, no obligation content"
+  },
+  {
+   "locator": "Exhibit 3.4 recitals/signature/notary (pp.31-33)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit 5.5 para.1",
+   "reason": "other:constitutive recital restating Property Owner's authority to consent, no independent obligation"
+  },
+  {
+   "locator": "Exhibit 5.5 recitals/signature/notary (pp.34-35)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A to URA Consent",
+   "reason": "other:map exhibit, no extractable text"
+  },
+  {
+   "locator": "Exhibit B to URA Consent",
+   "reason": "other:pure legal metes-and-bounds land description, no obligation content"
+  },
+  {
+   "locator": "Exhibit 11.3 legal description/signature/notary (pp.39-42)",
+   "reason": "boilerplate"
+  }
+ ]
+}

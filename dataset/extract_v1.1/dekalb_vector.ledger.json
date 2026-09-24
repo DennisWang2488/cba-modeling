@@ -1,0 +1,947 @@
+{
+ "sections": [
+  {
+   "locator": "Article II",
+   "title": "City Procedures and Actions",
+   "rows": [
+    "dekalb_vector-001"
+   ]
+  },
+  {
+   "locator": "3.1",
+   "title": "Right to Oppose",
+   "rows": [
+    "dekalb_vector-002"
+   ]
+  },
+  {
+   "locator": "3.2",
+   "title": "New Taxes",
+   "rows": [
+    "dekalb_vector-003"
+   ]
+  },
+  {
+   "locator": "3.3",
+   "title": "Fee Waiver",
+   "rows": [
+    "dekalb_vector-004",
+    "dekalb_vector-005"
+   ]
+  },
+  {
+   "locator": "4.3",
+   "title": "Agreement to Annex Property",
+   "rows": [
+    "dekalb_vector-006"
+   ]
+  },
+  {
+   "locator": "4.4",
+   "title": "Conditions Precedent to Effective Date of Annexation Ordinance",
+   "rows": [
+    "dekalb_vector-007"
+   ]
+  },
+  {
+   "locator": "4.5",
+   "title": "Right to Disconnect",
+   "rows": [
+    "dekalb_vector-008",
+    "dekalb_vector-009"
+   ]
+  },
+  {
+   "locator": "4.5(b)",
+   "title": "Right to Disconnect - utility tax exemption condition",
+   "rows": [
+    "dekalb_vector-010"
+   ]
+  },
+  {
+   "locator": "5.1",
+   "title": "Entitlements Needed to Develop",
+   "rows": [
+    "dekalb_vector-011",
+    "dekalb_vector-012",
+    "dekalb_vector-013",
+    "dekalb_vector-014"
+   ]
+  },
+  {
+   "locator": "5.2",
+   "title": "Adoption of Project Approval Ordinances",
+   "rows": [
+    "dekalb_vector-015"
+   ]
+  },
+  {
+   "locator": "5.3",
+   "title": "Content and Effect of Zoning Approval Ordinance",
+   "rows": [
+    "dekalb_vector-091"
+   ]
+  },
+  {
+   "locator": "5.3(a)",
+   "title": "Rezoning",
+   "rows": [
+    "dekalb_vector-092"
+   ]
+  },
+  {
+   "locator": "5.3(b)",
+   "title": "Planned Development",
+   "rows": [
+    "dekalb_vector-016",
+    "dekalb_vector-017",
+    "dekalb_vector-093"
+   ]
+  },
+  {
+   "locator": "5.3(c)",
+   "title": "Subdivision",
+   "rows": [
+    "dekalb_vector-018",
+    "dekalb_vector-094",
+    "dekalb_vector-095"
+   ]
+  },
+  {
+   "locator": "5.3(d)",
+   "title": "Acknowledgment of Compliance",
+   "rows": []
+  },
+  {
+   "locator": "5.3(e)",
+   "title": "Minor Modifications",
+   "rows": [
+    "dekalb_vector-019",
+    "dekalb_vector-020",
+    "dekalb_vector-021",
+    "dekalb_vector-096",
+    "dekalb_vector-097"
+   ]
+  },
+  {
+   "locator": "5.4",
+   "title": "Changes in the Code and Zoning Ordinance",
+   "rows": [
+    "dekalb_vector-022",
+    "dekalb_vector-023",
+    "dekalb_vector-024",
+    "dekalb_vector-025"
+   ]
+  },
+  {
+   "locator": "5.5(a)",
+   "title": "Electricity Tax",
+   "rows": [
+    "dekalb_vector-026",
+    "dekalb_vector-027",
+    "dekalb_vector-028",
+    "dekalb_vector-029",
+    "dekalb_vector-030"
+   ]
+  },
+  {
+   "locator": "5.5(b)",
+   "title": "Alternative Energy",
+   "rows": [
+    "dekalb_vector-031",
+    "dekalb_vector-098"
+   ]
+  },
+  {
+   "locator": "5.5(c)",
+   "title": "Bridging Power and Emergency Electrical Back-Up",
+   "rows": []
+  },
+  {
+   "locator": "5.5(d)",
+   "title": "New ComEd Substation",
+   "rows": [
+    "dekalb_vector-032",
+    "dekalb_vector-099"
+   ]
+  },
+  {
+   "locator": "5.5(e)",
+   "title": "Future ComEd Subdivision(s)",
+   "rows": [
+    "dekalb_vector-033",
+    "dekalb_vector-034",
+    "dekalb_vector-100"
+   ]
+  },
+  {
+   "locator": "5.6",
+   "title": "Moratoria or Interim Control Ordinances",
+   "rows": [
+    "dekalb_vector-035"
+   ]
+  },
+  {
+   "locator": "5.7",
+   "title": "Timeframes and Staffing for Processing and Review",
+   "rows": [
+    "dekalb_vector-036",
+    "dekalb_vector-037"
+   ]
+  },
+  {
+   "locator": "5.8",
+   "title": "Third-party and other governmental approvals",
+   "rows": [
+    "dekalb_vector-038",
+    "dekalb_vector-039"
+   ]
+  },
+  {
+   "locator": "5.9",
+   "title": "Timing and Rate of Development",
+   "rows": [
+    "dekalb_vector-040",
+    "dekalb_vector-101"
+   ]
+  },
+  {
+   "locator": "5.10",
+   "title": "Additional Property",
+   "rows": [
+    "dekalb_vector-041"
+   ]
+  },
+  {
+   "locator": "5.11",
+   "title": "Conservation Area",
+   "rows": [
+    "dekalb_vector-042",
+    "dekalb_vector-043"
+   ]
+  },
+  {
+   "locator": "6.1",
+   "title": "Data Center Buildings and Accessory Structures",
+   "rows": [
+    "dekalb_vector-044",
+    "dekalb_vector-045"
+   ]
+  },
+  {
+   "locator": "6.2",
+   "title": "Building Permits; Certificates of Occupancy",
+   "rows": [
+    "dekalb_vector-046",
+    "dekalb_vector-047",
+    "dekalb_vector-048",
+    "dekalb_vector-049",
+    "dekalb_vector-102"
+   ]
+  },
+  {
+   "locator": "6.3(a)",
+   "title": "Approval of Improvements",
+   "rows": [
+    "dekalb_vector-050",
+    "dekalb_vector-103"
+   ]
+  },
+  {
+   "locator": "6.3(b)",
+   "title": "Construction of Improvements",
+   "rows": [
+    "dekalb_vector-051"
+   ]
+  },
+  {
+   "locator": "6.4",
+   "title": "Dedication of Public Improvements",
+   "rows": [
+    "dekalb_vector-052",
+    "dekalb_vector-053",
+    "dekalb_vector-054",
+    "dekalb_vector-055",
+    "dekalb_vector-056"
+   ]
+  },
+  {
+   "locator": "6.5",
+   "title": "Dedication of Land Under Gurler Road, Keslinger Road and Crego Road",
+   "rows": [
+    "dekalb_vector-057",
+    "dekalb_vector-058"
+   ]
+  },
+  {
+   "locator": "7.1",
+   "title": "Mortgages",
+   "rows": [
+    "dekalb_vector-059",
+    "dekalb_vector-060",
+    "dekalb_vector-061"
+   ]
+  },
+  {
+   "locator": "7.2",
+   "title": "Mortgagee Not Obligated",
+   "rows": [
+    "dekalb_vector-062"
+   ]
+  },
+  {
+   "locator": "7.3",
+   "title": "Mortgagee Notice and Cure Rights",
+   "rows": [
+    "dekalb_vector-063",
+    "dekalb_vector-064"
+   ]
+  },
+  {
+   "locator": "7.4",
+   "title": "Disaffirmation",
+   "rows": [
+    "dekalb_vector-065"
+   ]
+  },
+  {
+   "locator": "Article VIII",
+   "title": "Term",
+   "rows": [
+    "dekalb_vector-066",
+    "dekalb_vector-067",
+    "dekalb_vector-068"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "Estoppel Certificate",
+   "rows": [
+    "dekalb_vector-069"
+   ]
+  },
+  {
+   "locator": "9.2",
+   "title": "No Third-Party Beneficiaries",
+   "rows": [
+    "dekalb_vector-070"
+   ]
+  },
+  {
+   "locator": "10.1",
+   "title": "Generally (Default)",
+   "rows": [
+    "dekalb_vector-071",
+    "dekalb_vector-072",
+    "dekalb_vector-073"
+   ]
+  },
+  {
+   "locator": "10.2",
+   "title": "Mutual Waiver of Consequential Damages",
+   "rows": [
+    "dekalb_vector-074"
+   ]
+  },
+  {
+   "locator": "11.1",
+   "title": "Force Majeure",
+   "rows": [
+    "dekalb_vector-075",
+    "dekalb_vector-076",
+    "dekalb_vector-077"
+   ]
+  },
+  {
+   "locator": "11.3",
+   "title": "Notice",
+   "rows": [
+    "dekalb_vector-078"
+   ]
+  },
+  {
+   "locator": "11.4",
+   "title": "Assignment",
+   "rows": [
+    "dekalb_vector-079"
+   ]
+  },
+  {
+   "locator": "11.5",
+   "title": "Run with the Land",
+   "rows": [
+    "dekalb_vector-080"
+   ]
+  },
+  {
+   "locator": "11.6",
+   "title": "Entire Agreement",
+   "rows": [
+    "dekalb_vector-081",
+    "dekalb_vector-082",
+    "dekalb_vector-104"
+   ]
+  },
+  {
+   "locator": "11.7",
+   "title": "Waivers",
+   "rows": [
+    "dekalb_vector-083"
+   ]
+  },
+  {
+   "locator": "11.11",
+   "title": "Business Days",
+   "rows": [
+    "dekalb_vector-084"
+   ]
+  },
+  {
+   "locator": "11.13",
+   "title": "Confidential Information",
+   "rows": [
+    "dekalb_vector-085",
+    "dekalb_vector-086",
+    "dekalb_vector-087",
+    "dekalb_vector-088",
+    "dekalb_vector-105",
+    "dekalb_vector-106"
+   ]
+  },
+  {
+   "locator": "11.14",
+   "title": "Attorneys' Fees",
+   "rows": [
+    "dekalb_vector-089",
+    "dekalb_vector-107"
+   ]
+  },
+  {
+   "locator": "11.15",
+   "title": "Further Assurances",
+   "rows": [
+    "dekalb_vector-090"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 2",
+   "title": "Zoning Petition Granted",
+   "rows": [
+    "dekalb_vector-301"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 3",
+   "title": "Rezoning Approved",
+   "rows": [
+    "dekalb_vector-302"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 4(A)",
+   "title": "Approval of Plans",
+   "rows": [
+    "dekalb_vector-303"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 4(B)",
+   "title": "Approval of Development Standards",
+   "rows": [
+    "dekalb_vector-304"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 5",
+   "title": "Plat of Subdivision Approved",
+   "rows": [
+    "dekalb_vector-305"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 6",
+   "title": "Recording Directed",
+   "rows": [
+    "dekalb_vector-306"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 7",
+   "title": "Home Rule",
+   "rows": [
+    "dekalb_vector-307"
+   ]
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 8",
+   "title": "Effect of Approvals",
+   "rows": [
+    "dekalb_vector-308"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 1",
+   "title": "Construction of Additional Buildings and Improvements",
+   "rows": [
+    "dekalb_vector-309",
+    "dekalb_vector-310",
+    "dekalb_vector-311",
+    "dekalb_vector-312"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 2",
+   "title": "Permitted Uses",
+   "rows": [
+    "dekalb_vector-313"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 3",
+   "title": "Minimum Building Setbacks",
+   "rows": [
+    "dekalb_vector-314",
+    "dekalb_vector-315"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 4",
+   "title": "Minimum Parking Setbacks",
+   "rows": [
+    "dekalb_vector-316",
+    "dekalb_vector-317"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 5",
+   "title": "Maximum Site Coverage",
+   "rows": [
+    "dekalb_vector-318"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 6",
+   "title": "Maximum Building Height",
+   "rows": [
+    "dekalb_vector-319"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 7",
+   "title": "Landscaping",
+   "rows": [
+    "dekalb_vector-320",
+    "dekalb_vector-321",
+    "dekalb_vector-322"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 8",
+   "title": "Lighting",
+   "rows": [
+    "dekalb_vector-323"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 9",
+   "title": "Parking",
+   "rows": [
+    "dekalb_vector-324",
+    "dekalb_vector-325"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 10",
+   "title": "Screen Walls, Parapet Walls, and Roofing Equipment Screens",
+   "rows": [
+    "dekalb_vector-326",
+    "dekalb_vector-327",
+    "dekalb_vector-328",
+    "dekalb_vector-329",
+    "dekalb_vector-330"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 11",
+   "title": "Fencing",
+   "rows": [
+    "dekalb_vector-331",
+    "dekalb_vector-332",
+    "dekalb_vector-333",
+    "dekalb_vector-334",
+    "dekalb_vector-335"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 12",
+   "title": "Signage",
+   "rows": [
+    "dekalb_vector-336",
+    "dekalb_vector-337",
+    "dekalb_vector-338"
+   ]
+  },
+  {
+   "locator": "Exhibit C Standard 13",
+   "title": "Conservation Area",
+   "rows": [
+    "dekalb_vector-339",
+    "dekalb_vector-340"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Ordinance Section 1",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance Section 2",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance Section 3",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance Section 4",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance signature block",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Recital A",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital B",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital C",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital D",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital E",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital F",
+   "reason": "recital"
+  },
+  {
+   "locator": "Recital G",
+   "reason": "recital"
+  },
+  {
+   "locator": "1.1",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.2",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.3",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.4",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.5",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.6",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.7",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.8",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.9",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.10",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.11",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.12",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.13",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.14",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.15",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.16",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.17",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.18",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.19",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.20",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.21",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.22",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.23",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.24",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.25",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.26",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.27",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.28",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.29",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.30",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.31",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.32",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.33",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.34",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.35",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "4.1",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "4.2",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "4.4(a)",
+   "reason": "duplicate_of:dekalb_vector-007"
+  },
+  {
+   "locator": "4.4(b)",
+   "reason": "duplicate_of:dekalb_vector-007"
+  },
+  {
+   "locator": "4.4(c)",
+   "reason": "duplicate_of:dekalb_vector-007"
+  },
+  {
+   "locator": "4.5(a)",
+   "reason": "duplicate_of:dekalb_vector-008"
+  },
+  {
+   "locator": "4.5(c)",
+   "reason": "duplicate_of:dekalb_vector-008"
+  },
+  {
+   "locator": "4.5(d)",
+   "reason": "duplicate_of:dekalb_vector-008"
+  },
+  {
+   "locator": "Article V heading",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Article VI heading",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.2",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.8",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.9",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.10",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.12",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.16",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.17",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.18",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Agreement signature block",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A (pages 24-33)",
+   "reason": "legal_description"
+  },
+  {
+   "locator": "Exhibit A-1 (page 34)",
+   "reason": "legal_description"
+  },
+  {
+   "locator": "Exhibit B site data table (pages 36-38)",
+   "reason": "ocr_unreadable"
+  },
+  {
+   "locator": "Exhibit C plat pages 40-43",
+   "reason": "ocr_unreadable"
+  },
+  {
+   "locator": "pages 44-45 (Region II Plat of Subdivision sheet 4/4, city/county/sanitary district/IDOT certificates, surveyor recording-authorization letter)",
+   "reason": "other: recorded plat certificate/signature pages, not operative contract text"
+  },
+  {
+   "locator": "pages 46-50 (Chicago West Business Center Region III Plat of Subdivision: survey sheets, lot area table, surveyor's certificate, owner/trust certificate, notary certificate, school district statement, easement-grant boilerplate, IDOT/sanitary district certificates)",
+   "reason": "ocr_unreadable"
+  },
+  {
+   "locator": "Exhibit D to Ord 2025-050 title page (p.51, 'ZONING APPROVAL ORDINANCE')",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 2025-052 title/caption (p.52)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 2025-052 Recitals / WHEREAS clauses (pp.52-53)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Ordinance 2025-052 Findings of Fact 1-5 (Rezoning findings) (pp.53-54)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 1 (Recitals adopted)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Ordinance 2025-052 Section 9 (Effective Date)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Ordinance 2025-052 passage/roll-call vote and signature block (p.55)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A - Legal Description of the Property, Region II & III, Tracts/Parcels 1-7 with exception parcels (pp.56-64)",
+   "reason": "other: metes-and-bounds legal description"
+  },
+  {
+   "locator": "Exhibit B title page (p.65, 'Final Plans')",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit B Site Plan, Legend, and Site Data Table (p.66)",
+   "reason": "other: site-plan graphic/lot-area table, no textual obligations beyond what is separately coded in Exhibit C"
+  },
+  {
+   "locator": "Exhibit B Preliminary Design Elevations and Renderings (pp.67-68)",
+   "reason": "other: architectural rendering/elevation graphic, no textual obligations"
+  },
+  {
+   "locator": "CWBC - Exterior Signage Standard Exhibit graphic (pp.72-73)",
+   "reason": "other: signage design graphic/spec sheet (dimensions, fonts, color codes); incorporation obligation already coded at dekalb_vector-336 (Standard 12)"
+  },
+  {
+   "locator": "Group Exhibit D title page (p.74, 'Plat of Subdivision')",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "pages 75-79 (Chicago West Business Center Region II Plat of Subdivision, re-recorded: survey sheets, lot area table, surveyor's/owner's/notary certificates, school district statement, city/county/sanitary district/IDOT certificates)",
+   "reason": "ocr_unreadable"
+  },
+  {
+   "locator": "pages 80-85 (Chicago West Business Center Region III Plat of Subdivision, re-recorded: survey sheets, lot area table, surveyor's/owner's/notary certificates, school district statement, public utility easement provisions, Kishwaukee Water Reclamation District easement provisions, city/county/sanitary district/IDOT certificates)",
+   "reason": "ocr_unreadable"
+  },
+  {
+   "locator": "page 86 (Recorder's Certification for Reproduction of Ordinance 2025-050)",
+   "reason": "boilerplate"
+  }
+ ]
+}

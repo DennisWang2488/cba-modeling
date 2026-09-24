@@ -1,0 +1,50 @@
+[
+  {
+    "stmt_id": "cedar_google-093",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "1.30",
+    "statement_text": "the City shall provide the Company a credit equivalent to $1.30 per ccf of Gray Wastewater Discharge produced by the Data Center that month (the per unit credit shall escalate at 2.5% annually provided that the credit shall never exceed 57% of the applicable per unit sewer discharge rate), said credit to be shown on that month’s statement from the City for th e Data Center (the “Gray Wastewater Discharge Credit”):"
+  },
+  {
+    "stmt_id": "festus-116",
+    "issue": "uncertainty_flag claims monthly cadence, but quoted fragment does not contain the cadence",
+    "value": "annual",
+    "statement_text": "Statement'), together with copies of applicable third-party invoices and such other supporting documentation as is reasonably sufficient for Developer to verify the nature, date, amount, and Project nexus of the applicable Charges."
+  },
+  {
+    "stmt_id": "hermantown-220",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "10.20 / 10.72 / 11.78 tiered by usage band",
+    "statement_text": "Water Rate $10.20 (up to 20,000 gallons) $10.72 (between 20,001-50,000 gallons) $11.78 (over 50,001 gallons) Commercial rates per 1,000 gallons."
+  },
+  {
+    "stmt_id": "hermantown-221",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "11.09",
+    "statement_text": "Sewer Rate $11.09 + $3.54 monthly service charge Commercial rate per 1,000 gallons."
+  },
+  {
+    "stmt_id": "hermantown-222",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "8.57",
+    "statement_text": "Stormwater $8.57 Per Equivalent Rate Unit"
+  },
+  {
+    "stmt_id": "middlesex-016",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "difference between real estate tax due on the Current Assessed Value at the original millage rate and at the reduced millage rate",
+    "statement_text": "If the Township utilizes the Community Benefits Payment in such a manner that reduces the Township’s real estate tax millage rate below the Township real estate tax millage rate existing as of the date of this Agreement,  then CDP and its successors and assigns in title agree to contribute the difference in the amount of real estate tax that would have been due based on the assessed value of the Property as of the date of this Agreement  (“Current Assessed Value”) and the real estate tax due based the Current Assessed Value under the reduced Township millage rate in the form of a “payment in lieu of taxes” or “PILOT” to the Township during the time period in which the Incremental Payments are being made to the Township and terminating on the date that the last Incremental Payment is made."
+  },
+  {
+    "stmt_id": "stlouis-004",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "15000",
+    "statement_text": "pay $15,000 in liquidated damages for every $100,000 below the projected annual tax revenues if not met by 2029."
+  },
+  {
+    "stmt_id": "stlouis-006",
+    "issue": "USD denominator has a natural unit outside permitted enum or cannot be inferred",
+    "value": "2000",
+    "statement_text": "pay $2,000 in liquidated damages for each job short of the required total."
+  }
+]

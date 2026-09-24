@@ -1,0 +1,1781 @@
+
+=====PAGE 1=====
+OPERA TIONSRESEARCH
+V ol. 59, No. 1, January–February 2011, pp. 17–31
+issn 0030-364X/barSCeissn 1526-5463/barSC11/barSC5901/barSC0017
+informs ®
+doi 10.1287/opre.1100.0865
+© 2011 INFORMS
+The Price of Fairness
+Dimitris Bertsimas, Vivek F . Farias, Nikolaos Trichakis
+Operations Research Center, Massachusetts Institute of Technology,
+Cambridge, Massachusetts 02139 {dbertsim@mit.edu, vivekf@mit.edu, nitric@mit.edu}
+In this paper we study resource allocation problems that involve multiple self-interested parties or players and a central
+decision maker. We introduce and study the price of fairness, which is the relative system efﬁciency loss under a “fair”
+allocation assuming that a fully efﬁcient allocation is one that maximizes the sum of player utilities. We focus on two
+well-accepted, axiomatically justiﬁed notions of fairness, viz., proportional fairness and max-min fairness. For these notions
+we provide a tight characterization of the price of fairness for a broad family of problems.
+Subject classiﬁcations : analysis of algorithms; games/group decisions: bargaining; programming: multiple criteria,
+nonlinear, applications, algorithms.
+Area of review : Optimization.
+History: Received July 2009; revision received December 2009; accepted March 2010. Published online in Articles in
+Advance February 8, 2011.
+1. Introduction
+In this paper we study the problem faced by a central deci-
+sion maker of allocating a set of scarce resources among
+multiple self-interested parties or players. A solution that
+maximizes the sum of utilities of all the players might not
+be implementable, because some of the parties might con-
+sider it “unfair” in the sense that such a solution is achieved
+at the expense of some players. In many environments fair-
+ness might be more important than optimality. The overall
+objective of the paper is to study what we call “the price of
+fairness,” that is, the relative system efﬁciency loss under
+a “fair” allocation compared to the one that maximizes the
+sum of player utilities.
+To concretely motivate the need for our study, let us con-
+sider the U.S. Federal Aviation Administration (FAA). The
+FAA is responsible for an important scheduling problem:
+it must generate precise schedules that determine not just
+when a particular ﬂight might take off and land, but also
+what regions of U.S. airspace it might occupy over any
+given interval during its duration. The FAA must produce
+such a schedule for all ﬂights and must dynamically adjust
+this schedule over the course of a given day to respond
+to unpredictable events, e.g., inclement weather. Such a
+schedule allocates scarce resources, such as take-off and
+landing “slots” at airports, in a manner that respects ﬂight
+plans. When a schedule must be recomputed due to an
+unforeseen event, this translates to ground and air-holding
+delays for ﬂights. Because the estimated cost of such delays
+is very high (in the 12-month period ending September
+2008, 138 million system delay minutes drove an estimated
+$10 billion in direct operating costs for scheduled U.S. pas-
+senger airlines; see Air Transport Association 2008), the
+importance of arriving at an effective schedule is apparent.
+What do we mean by an effective schedule? Because
+delays (either on the ground or in the air) have well-
+accepted dollar values, one natural notion of “effective” is
+a schedule that minimizes the total cost of delay to the air-
+line industry. In fact, there is an extant body of research
+devoted to formulating and solving precisely this prob-
+lem (see Odoni and Bianco 1987; Bertsimas and Stock-
+Patterson 1998, 2000; Lulli and Odoni 2007). While this
+work points at the possibility of dramatically reducing
+delay costs to the airline industry vis-à-vis current prac-
+tice, the vast majority of these proposals remain unim-
+plemented. The ostensible reason for this is fairness: the
+notion of equity is absent from consideration in the afore-
+mentioned proposals, and while some of the stakeholders
+(namely, some airlines) clearly stand to gain from an imple-
+mentation of these proposals, other airlines might actu-
+ally lose relative to the status quo. This apparent impasse,
+wherein a socially efﬁcient solution—i.e., one that maxi-
+mizes the sum of utilities of individual players—is difﬁcult
+to implement because it might be perceived as unfair to
+some of the stake-holders involved, is hardly unique to the
+air-trafﬁc scheduling problem above. Indeed, issues of this
+sort arise in diverse scenarios ranging from the allocation of
+bandwidth in a communication network (see Bertsekas and
+Gallager 1987) to the allocation of transaction costs among
+portfolios when a ﬁrm executes a large trade on behalf of
+multiple interested parties (see Fabozzi et al. 2007). A great
+deal of thought has been invested in understanding, and
+axiomatically characterizing, what might constitute a “fair”
+allocation of resources. However, beyond qualitative eco-
+nomic analysis and with the exception of a handful of very
+special problems, there has been little work to quantita-
+tively characterizing the trade-offs inherent in employing
+these notions.
+17
+
+=====PAGE 2=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+18 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+This paper considers two axiomatically justiﬁed and
+well-accepted notions of fairness in the context of general
+resource allocation problems whose solutions impact mul-
+tiple players. We formulate the qualitative question on the
+price of fairness , alluded to thus far, quantitatively: We
+take as our notion of socially optimal or efﬁcient an allo-
+cation that maximizes the natural utilitarian criterion (the
+sum of the utilities of individual players). We then deﬁne
+the price of fairness as the performance loss incurred rela-
+tive to this criterion, in making allocations under either of
+the following fairness criteria: max-min fairness and pro-
+portional fairness. We make the following contributions in
+regard to characterizing the price of fairness for general
+resource allocation problems:
+1. We present bounds on the price of fairness for both
+max-min and proportional fairness that depend on a single
+parameter—the number of players. Our bounds are oth-
+erwise uniform over a broad class of resource allocation
+problems, namely, problems where the set of utilities indi-
+vidual players can simultaneously achieve is convex and
+compact.
+2. Our bounds illustrate that (a) the price of fairness as
+a function of the number of players is substantially smaller
+than a crude analysis might suggest, especially when the
+number of players is small; and (b) the price of proportional
+fairness is substantially smaller than the price of max-min
+fairness, especially when the number of players is large.
+3. We show that our bounds on the price of fairness are
+tight; we do so by evaluating the price of fairness for exam-
+ples of a well-studied bandwidth allocation problem that
+arises in communication networks. These examples are by
+no means pathological. Furthermore, we show that the class
+of resource allocation problems addressed by our bounds
+is, in a certain sense, the broadest class of problems we
+may hope to consider; the price of fairness for problems
+outside this class can be arbitrarily large.
+To the best of our knowledge, the analysis undertaken
+here is the ﬁrst of its kind. Our hope is that this anal-
+ysis contributes to elucidating the precise trade-offs one
+must make in allocating resources according to egalitarian
+criteria.
+1.1. Relevant Literature
+Applications. The importance of fairness issues in
+resource allocation problems has been recognized and well
+studied in a variety of settings. These range from engineer-
+ing applications in communication networks (Bertsekas and
+Gallager 1987; Kelly et al. 1997; Luo et al. 2004; Luss
+1999; Ogryczak et al. 2005; Radunovic and Le Boudec
+2002, 2004), the Air Trafﬁc Flow Management problem
+(Bertsimas and Gupta 2011, Bertsimas et al. 2009a, Rios
+and Ross 2007, Soomer and Koole 2009, V ossen et al.
+2003), to ﬁnancial applications and the multiaccount opti-
+mization problem (Bertsimas et al. 2009b, Khodadadi et al.
+2006, O’Cinneide et al. 2006). In the communication net-
+work setting, where one must allocate bandwidth to ﬂows
+in a network, a scheme that chooses to maximize through-
+put without regard to treating individual ﬂows equitably is
+regarded as fully “efﬁcient,” and several studies address the
+efﬁciency loss due to the incorporation of fairness consid-
+erations. These studies are typically numerical and focus
+on providing qualitative insights via studies of speciﬁc
+network topologies. Bonald and Massoulié (2001) intro-
+duce a number of network conﬁgurations where it is possi-
+ble to derive performance results for proportional fairness,
+yet use simulation to assess max-min fairness. Radunovic
+and Le Boudec (2004) show that max-min fairness results
+in severe inefﬁciency for wireless networks in a limit-
+ing regime, and they use numerical studies to validate
+that observation for practical situations. The impact of the
+fairness criteria utilized on the price of fairness has also
+received some attention: Mo and Walrand (2000) deal with
+this issue by studying a one-parameter family of objectives
+that include both max-min fairness and proportional fair-
+ness as special cases. Our results imply a tight theoretical
+analysis of the loss in efﬁciency inherent in fair allocations
+of bandwidth in a communication network.
+Worst-Case Analysis and Approximation Algorithms.
+In recent work, Chakrabarty et al. (2009) seek to charac-
+terize what we refer to as the price of fairness for a spe-
+ciﬁc class of resource allocation problems. In particular,
+that work shows that when the set of achievable “utilities”
+is a polymatroid, all Pareto resource allocations are efﬁ-
+cient. This is, unfortunately, a somewhat restrictive condi-
+tion, and a general class of resource allocation problems
+that satisfy this condition is not known. In a similar vein,
+Butler and Williams (2002) show that the price of fair-
+ness is zero for a specialized facility location problem.
+Several pieces of work in the approximation algorithms
+literature have considered computing “approximately” fair
+solutions. Such work is motivated either by problems where
+fair solutions are difﬁcult to compute, or else by the desire
+to simultaneously optimize several different objectives. For
+instance, Kleinberg et al. (1999) focus on the problem of
+approximating the max-min fair solution for routing and
+load balancing problems where the exact fair solution is
+hard to calculate. On the simultaneous optimization front,
+Kumar and Kleinberg (2000) discuss the existence of global
+c-approximation vectors (which are coordinate wise within
+a multiplicative factor of c of every other allocation) for
+bandwidth allocation, scheduling and facility location prob-
+lems; the relevant value of c in each case is a function
+of problem primitives. The results of Goel et al. (2000)
+and Goel and Meyerson (2006) establish the existence of
+resource allocations that are simultaneously within a mul-
+tiplicative factor of /SLalphafor essentially all “fair” allocation
+criteria for general resource allocation problems of the type
+studied here; the authors show that /SLalphais logarithmic in the
+price of max-min fairness.
+Commonly used notions of fairness, such as max-min
+fairness and proportional fairness, arise from an appeal-
+ing (and long-standing) axiomatic characterization of what
+
+=====PAGE 3=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 19
+it means to be fair, and an analogous characterization for
+“approximately” fair solutions is not available. It is thus dif-
+ﬁcult to judge what fairness properties (if any) such approx-
+imately fair solutions inherit. As an example, it is easily
+shown that by averaging the proportional fairness, max-min
+fairness, and utilitarian solutions to a resource allocation
+problem, one arrives at an allocation that is simultaneously
+within a multiplicative factor of 3 of the optimal solution
+for each of those criteria for the class of resource allocation
+problems we consider; such a solution would be considered
+approximately fair in the aforementioned work but might
+not be Pareto. Seen in this light, our work studies the trade-
+offs inherent in choosing a fair allocation as opposed to an
+approximation thereof.
+Price of Anarchy. While in this work we assume that
+the utilities of the players are known and study the inef-
+ﬁciency that fairness constraints result in, another source
+of inefﬁciency could be the selﬁsh behavior of players
+who do not truthfully reveal their utilities. The effect of
+selﬁsh behavior has been studied as the price of anarchy
+in the literature. See Johari and Tsitsiklis (2004), Kout-
+soupias and Papadimitriou (1999), Papadimitriou (2001),
+Perakis (2007), and Roughgarden and Tardos (2002) for
+more details.
+Economic Theory. While we defer a thorough review
+of the literature in this area to §3, we mention for now
+that the question of what it means to be fair has been
+addressed extensively in the economics literature over the
+last century. In particular, see Y oung (1995) and Sen and
+Foster (1997) for a thorough overview of this work. Fair-
+ness also plays a critical role in the selection of an appro-
+priate social welfare function in welfare economics (see
+Mas-Colell et al. 1995). The notions of fairness we focus
+on in this work are perhaps among the most prominently
+studied notions of fairness in the economics literature;
+for fundamental axiomatic characterizations of proportional
+and max-min fairness see Nash (1950) and Kalai and
+Smorodinsky (1975), respectively.
+The structure of this paper is as follows. In §2, we intro-
+duce notation, focus on the socially optimal (taken as the
+sum of the utilities) and the fair allocations, and deﬁne the
+price of fairness. A general discussion on fairness schemes
+is included in §3. The main results of the paper are pre-
+sented in §4, with illustrative examples given in §5. We
+conclude and point out interesting directions of future work
+in §6.
+2. Problem Formulation
+Consider a resource allocation problem involving n players
+and a central decision maker (CDM). There are some scarce
+resources that need to be allocated among the players by
+the CDM. According to her own preferences, each player
+derives a utility that depends on the allocation picked by
+the CDM. The preferences of each player are described by
+a utility function , which maps a feasible allocation into a
+utility level. We focus on problems where the CDM has
+complete knowledge of the preferences and possible con-
+straints of the players, and has absolute control of the allo-
+cation decision.
+To ﬁx some notation, let X ⊂ Rm be the resource set ,
+i.e., the set of all feasible allocations of resources. An
+element x ∈X speciﬁes a feasible allocation of resources
+among the players (e.g., x might be the concatenation of
+nk -dimensional vectors that describe the quantities of k
+different resources allocated to each of n players; in this
+case m=nk). Note that the resource set also incorporates
+all constraints on allocations such as resource capacity con-
+straints, individual limitations of the players or the CDM,
+etc. With the jth player, we associate a utility function
+fj/colonoriX→ R+, for every j = 1/commaori/periodori/periodori/periodori/commaorin. If the CDM picks allo-
+cation x, the jth player derives a utility of fj/lparenorix/rparenori. Finally, let
+U be the utility set , that is the set of all achievable utility
+allocations, or distributions:
+U =/lbraceoriu∈ Rn
++ /barSC∃x∈X/colonori fj/lparenorix/rparenori=uj/commaori∀j = 1/commaori/periodori/periodori/periodori/commaorin/rbraceori/periodori
+Example 1. As a concrete example, consider two re-
+sources, denoted by A and B, being allocated between two
+players, denoted by 1 and 2 (i.e., in this case n= 2). Let
+xA1 and xA2 be the fractions of the available resource A
+allocated to players 1 and 2, respectively; xB1 and xB2 are
+deﬁned similarly. The resource set is then
+X=
+{
+/lbracketorixA1xB1xA2xB2/rbracketoriT ∈ R4
++
+⏐⏐xA1+xA2 ⩽ 1/commaorixB1+xB2 ⩽ 1
+}
+/commaori
+with m= 4. Assume that the utility derived by each player
+is equal to the square-root of the sum of the fractions of
+each resource allocated to him (i.e., fj/lparenorix/rparenori= √xAj +xBj for
+j = 1/commaori2). The utility set in this case is thus
+U =
+{[√
+xA1 +xB1
+√
+xA2 +xB2
+]T ⏐⏐x∈X
+}
+=
+{
+/lbracketoriu1u2/rbracketoriT ∈ R2
++ /barSCu2
+1 +u2
+2 ⩽ 2
+}
+/periodori
+Returning to our general formulation, the CDM’s prob-
+lem is to decide on a utility allocation among the players,
+u ∈ U . A good bit of research, notably in welfare eco-
+nomics, has dealt with the identiﬁcation of the appropriate
+criteria that the CDM needs to take into account in order
+to make a decision (see Mas-Colell et al. 1995). We next
+discuss the utilitarian criterion and fair criteria for such
+allocations.
+2.1. Utilitarian Solution
+Under the classical utilitarian principle, the central decision
+maker picks an allocation that maximizes the sum of the
+utilities of the players. That is, the CDM decides on the
+allocation by solving the problem
+maximize eT u/commaori
+subject to u∈U/commaori
+
+=====PAGE 4=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+20 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+with variable u ∈ Rn, where e is the vector of all
+ones. We denote the optimal value of this problem with
+SYSTEM/lparenoriU/rparenori, i.e.,
+SYSTEM/lparenoriU/rparenori= sup/lbraceorieT u/barSCu∈U/rbraceori/periodori
+The resulting allocation is then the utilitarian solution .
+It is referred to also as the Bentham-Edgeworth solution
+in welfare economics, as the system optimum solution in
+engineering applications and as the best effort solution in
+telecommunications.
+The utilitarian solution is a natural choice in applica-
+tions where the sum of the utilities corresponds to some
+measure of system efﬁciency. For example, consider a com-
+munications network where a service provider controls the
+transmission rates allocated to clients, subject to capac-
+ity constraints. The service provider plays the role of the
+CDM, and the clients are the players in our setting. In case
+the utility that each player derives is equal to his transmis-
+sion rate, the sum of the utilities corresponds to the total
+throughput of the network.
+On the other hand, the sum of utilities is neutral toward
+potential inequalites in the utility distribution among the
+players. It is therefore possible that the utilitarian solution
+is achieved at the expense of some players.
+2.2. Fair Solutions
+Alternatively to classical utilitarianism, the central decision
+maker might decide on the utility allocation incorporat-
+ing fairness considerations. Depending on the nature of the
+problem and her own perception about fairness, the CDM
+picks a fairness scheme of her preference, that is, a set of
+rules or properties (e.g., total equity, under which every
+player derives exactly the same utility). The selected alloca-
+tion then needs to be compatible with the fairness scheme.
+To make this more precise, we model a fairness
+scheme as a set of rules and a corresponding set function
+𝒮/colonori2R
+n
++ → Rn
++, which takes a utility set as an input and
+maps it into an element of the utility set. Given a utility set
+U , 𝒮/lparenoriU/rparenori∈U is then an allocation that abides to the set of
+rules of the fairness scheme in consideration.
+By imposing a speciﬁc fairness scheme and deciding on
+a fair allocation, the sum of utilities in the system might,
+and in most cases will, decrease compared to the utilitar-
+ian solution. In case the sum of utilities corresponds to
+an efﬁciency measure of the system, fairness constraints
+might then impose a performance or efﬁciency loss. Let
+FAIR/lparenoriU/semicolonori𝒮/rparenoridenote the sum of utilities under the fair allo-
+cation imposed by a fairness scheme 𝒮 , i.e.,
+FAIR/lparenoriU/semicolonori𝒮/rparenori=eT 𝒮/lparenoriU/rparenori/periodori
+We deﬁne the price of fairness , denoted by POF /lparenoriU/semicolonori𝒮/rparenori,
+for the problem involving the utility set U and the fairness
+scheme 𝒮 , to be the relative reduction in the sum of utilities
+under the fair solution 𝒮/lparenoriU/rparenori, compared to the utilitarian
+solution, i.e.,
+POF/lparenoriU/semicolonori𝒮/rparenori= SYSTEM/lparenoriU/rparenori− FAIR/lparenoriU/semicolonori𝒮/rparenori
+SYSTEM/lparenoriU/rparenori/periodori
+Note that the price of fairness is a number between 0 and 1,
+because the sum of utilities under the utilitarian solution
+attains its maximum value. When the sum of utilities is an
+efﬁciency measure, values closer to 0 are preferable for the
+price of fairness because the CDM can then combine high
+system efﬁciency and fairness.
+The scope of this work is to quantify the price of fairness
+for a large family of problems. We ﬁrst discuss fairness
+schemes in the next section, review the two most promi-
+nent schemes, proportional and max-min fairness, and then
+present our main results.
+3. Fairness Schemes
+Fairness in allocation problems has been extensively stud-
+ied through the years in many areas, notably in social sci-
+ences, welfare economics, and engineering. A plethora of
+fairness criteria have been proposed. Due to multiple (sub-
+jective) interpretations of the concepts of fairness, and the
+different characteristics of allocation problems, there is no
+single principle that is universally accepted. Nevertheless,
+there are general theories of justice and equity that ﬁg-
+ure prominently in the literature, on which most fairness
+schemes are based. Moreover, there has been a body of
+literature that deals with axiomatic foundations of the con-
+cepts of fairness. In this section, we brieﬂy review the most
+important theories and axioms, and then focus on propor-
+tional and max-min fairness, the two criteria that emerge
+from the axiomatic foundations and are also widely used in
+practice. For more details, see Y oung (1995) and Sen and
+Foster (1997).
+Among the most prominent, the oldest theory of jus-
+tice is Aristotle’s equity principle, according to which
+resources should be allocated in proportion to some pre-
+existing claims, or rights to the resources that each player
+has. Another theory, widely considered in economics in the
+19th century, is classical utilitarianism, which dictates an
+allocation of resources that maximizes the sum of utili-
+ties (see §2.1). A third approach is due to Rawls (1971).
+The key idea of Rawlsian justice is to give priority to the
+players that are the least well off, so as to guarantee the
+highest minimum utility level that every player derives.
+Finally, Nash introduced the Nash standard of comparison,
+which is the percentage change in a player’s utility when
+he receives a small additional amount of the resources.
+A transfer of resources between two players is then justi-
+ﬁed if the gainer’s utility increases by a larger percentage
+than the loser’s utility decreases.
+Aristotle’s equity principle is used in the majority of
+cases where players have speciﬁc pre-existing claims or
+rights to the resources (for example, split of proﬁts among
+
+=====PAGE 5=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 21
+shareholders). In this work, we do not deal with such
+cases; hence, the Aristotelian principle does not apply. The
+utilitarian principle has been criticized (see Y oung 1995)
+because it is not clear that it is ethically sound: in maximiz-
+ing the sum of utilities, the utility of some players might be
+greatly reduced in order to confer a beneﬁt to the system.
+Finally, the two schemes we will focus on are based on the
+Rawlsian justice and the Nash standard, which are in line
+with the common perception of equity and fairness.
+In addition to using theories of justice and common per-
+ception, researchers have also established sets of axioms
+that a fairness scheme should ideally satisfy. The main
+work in this area is within the literature of fair bargains
+in economics (see Y oung 1995 and references therein). We
+now brieﬂy present the most well-studied set of axioms in
+the case of a two-player problem ( n= 2). In the axioms that
+follow, we denote the utility set U and deﬁne the maximum
+achievable utility of the jth player, u⋆
+j , according to
+u⋆
+j = sup/lbraceoriuj /barSCu∈U/rbraceori/periodori
+We utilize the notation a /greaterorequalslantb for a, b∈ Rn to denote ai /greaterorequalslant
+bi, i= 1/commaori/periodori/periodori/periodori/commaorin. Furthermore, if g/colonoriRn → Rn is an operator
+and A⊂ Rn is a set, then g/lparenoriA/rparenori=/lbraceorig/lparenorix/rparenori/barSCx∈A/rbraceori⊂ Rn.
+Axiom 1 (Pareto Optimality). The fair solution 𝒮/lparenoriU/rparenori
+is Pareto optimal, that is, there does not exist an allocation
+u∈U , such that u /greaterorequalslant𝒮/lparenoriU/rparenoriand u⁄= 𝒮/lparenoriU/rparenori.
+Axiom 2 (Symmetry). If ℐ/colonoriR2 → R2 is a permutation
+operator deﬁned by ℐ/lparenori/lparenoriu1/commaoriu2/rparenori/rparenori= /lparenoriu2/commaoriu1/rparenori, then the fair
+allocation under the permuted system, 𝒮/lparenoriℐ/lparenoriU/rparenori/rparenori, is equal
+to the permutation of the fair allocation under the original
+system, ℐ/lparenori𝒮/lparenoriU/rparenori/rparenori. That is, 𝒮/lparenoriℐ/lparenoriU/rparenori/rparenori= ℐ/lparenori𝒮/lparenoriU/rparenori/rparenori.
+Axiom 3 (Afﬁne Invariance). IfA/colonoriR2 → R2 is an afﬁne
+operator deﬁned by A/lparenoriu1/commaoriu2/rparenori= /lparenoriA1/lparenoriu1/rparenori/commaoriA2/lparenoriu2/rparenori/rparenori, with
+Ai/lparenoriu/rparenori=ciu+di and ci > 0, then the fair allocation under
+the afﬁnely transformed system, 𝒮/lparenoriA/lparenoriU/rparenori/rparenori, is equal to the
+afﬁne transformation of the fair allocation under the orig-
+inal system, A/lparenori𝒮/lparenoriU/rparenori/rparenori. That is, 𝒮/lparenoriA/lparenoriU/rparenori/rparenori=A/lparenori𝒮/lparenoriU/rparenori/rparenori.
+Axiom 4 (Independence of Irrelevant Alternatives).
+If U and W are two utility sets such that U ⊂ W , and
+𝒮/lparenoriW/rparenori∈U , then 𝒮/lparenoriU/rparenori= 𝒮/lparenoriW/rparenori.
+Axiom 5 (Monotonicity). Let U and W be two util-
+ity sets, under which the maximum achievable utility of
+player 1 is equal, i.e., u⋆
+1 = w⋆
+1. If for every utility level
+that player 1 may demand, the maximum achievable utility
+that player 2 can derive simultaneously, is bigger or equal
+under W , then the utility level of player 2 under the fair
+allocation should also be bigger or equal under W , i.e.,
+𝒮/lparenoriU/rparenori2 ⩽ 𝒮/lparenoriW/rparenori2.
+Pareto optimality ensures that there is no wastage. By
+symmetry, the central decision maker does not differentiate
+the players by their names. The afﬁne invariance require-
+ment means that the scheme is invariant to a choice of
+numeraire. According to the independence of irrelevant
+alternatives, preferring option A over option B is inde-
+pendent of other available options. Finally, by monotonic-
+ity, if for every utility level that player 1 may demand,
+the maximum utility level that player 2 can simultane-
+ously derive is increased, then the utility level assigned to
+player 2 under the fair scheme should also be increased.
+For a more detailed discussion about monotonicity, see
+Kalai and Smorodinsky (1975).
+The main result in this area is that, under mild assump-
+tions on the utility set, there does not exist a scheme
+that satisﬁes all axioms; see Nash (1950) and Kalai and
+Smorodinsky (1975) for more details. Moreover, the unique
+scheme that satisﬁes Axioms 1–4 is the Nash solution ;
+the unique scheme that satisﬁes Axioms 1–3 and 5 is
+the Kalai-Smorodinsky solution. Proportional and max-min
+fairness are direct generalizations of those schemes and are
+studied next.
+3.1. Proportional Fairness
+Proportional fairness (PF) is the generalization of the Nash
+solution for a two-player problem. The Nash solution is the
+unique scheme that satisﬁes Axioms 1–4 and is based on
+the Nash standard of comparison. Under the Nash standard,
+a transfer of resources between two players is favorable and
+fair if the percentage increase in the utility of one player
+is larger than the percentage decrease in utility of the other
+player. Proportional fairness is the generalized Nash solu-
+tion for multiple players. In that setting, the fair allocation
+should be such that, if compared to any other feasible allo-
+cation of utilities, the aggregate proportional change is less
+than or equal to 0. In mathematical terms,
+n∑
+j=1
+uj − 𝒮 PF/lparenoriU/rparenorij
+𝒮 PF/lparenoriU/rparenorij
+⩽ 0/commaori∀u∈U/periodori
+In case U is convex, the fair allocation under proportional
+fairness 𝒮 PF/lparenoriU/rparenorican be obtained as the (unique) optimal
+solution of the problem
+maximize
+n∑
+j=1
+loguj/commaori
+subject to u∈U/commaori
+because the necessary and sufﬁcient ﬁrst-order optimality
+condition for this problem is exactly the Nash standard of
+comparison principle for n players. Moreover, note that the
+proportionally fair allocation 𝒮 PF/lparenoriU/rparenorican also be obtained
+by (equivalently) maximizing the product of the utilities
+over U . This suggests that proportional fairness yields a
+Pareto optimal allocation and is also scale-invariant. In par-
+ticular, we use the notation /UPSigma= diag/lparenori/SLsigma1/commaori/periodori/periodori/periodori/commaori/SLsigman/rparenorito denote
+a diagonal matrix with entries /SLsigma1/commaori/periodori/periodori/periodori/commaori/SLsigman in the diagonal.
+We deﬁne the scaled utility set /UPSigmaU, with /SLsigmaj > 0 for all
+j = 1/commaori/periodori/periodori/periodori/commaorin,a s
+/UPSigmaU=/lbraceori/UPSigmau/barSCu∈U/rbraceori/periodori
+
+=====PAGE 6=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+22 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+Then,
+𝒮 PF/lparenori/UPSigmaU/rparenori=/UPSigma𝒮 PF/lparenoriU/rparenori/commaori (1)
+that is, the fair allocation under the scaled utility set,
+𝒮 PF/lparenori/UPSigmaU/rparenori, is equal to the scaled fair allocation under the
+original utility set, /UPSigma𝒮 PF/lparenoriU/rparenori.
+Proportional fairness has been extensively studied and
+used in the areas of telecommunications and networks,
+especially after the paper of Kelly et al. (1997).
+3.2. Max-Min Fairness
+Max-min fairness (MMF) is a generalization of the
+Rawlsian justice and the Kalai-Smorodinsky (KS) solution
+in the two-player problem. The KS solution is the unique
+solution that satisﬁes Axioms 1–3 and 5. In settings where
+the maximum achievable utility levels of the two players
+are equal, the KS solution corresponds to maximizing the
+minimum utility the players derive simultaneously. Other-
+wise, the central decision maker decides on the allocation in
+the same way, but by considering a scaled, normalized sys-
+tem, under which the players have equal maximum achiev-
+able utility levels. In other words, under the KS solution
+the players simultaneously derive the largest possible equal
+fraction of their respective maximum achievable utilities.
+For simplicity, for the rest of this section we deal with nor-
+malized problems where the players have equal maximum
+achievable utilities.
+In a setting that involves more than two players, such
+an allocation may not be Pareto optimal, thus indicating a
+waste of resources. That can happen, for instance, in case
+there exist players that can derive higher utility levels with-
+out affecting the others, and their allocated resources are
+not optimized. Max-min fairness generalizes the above cri-
+teria to account for this potential loss of efﬁciency and
+always yields Pareto optimal allocations.
+Under max-min fairness, the CDM tries at the ﬁrst step
+to maximize the lowest utility level among all the players.
+After ensuring that all players derive (at least) that level, the
+second lowest utility level among the players is maximized,
+and so on. The resulting allocation yields a distribution
+of utility levels among the players that has the following
+property: the distribution of the utility levels of any other
+allocation that achieves a strictly higher utility for a speciﬁc
+level is such that there exists a lower level of utility that has
+been strictly decreased. In other words, any other allocation
+can only beneﬁt the rich at the expense of the poor (in
+terms of utility).
+Intuitively, max-min fairness maximizes the minimum
+utility that all players derive. In situations where an efﬁcient
+allocation exists that results in equal utility for all play-
+ers, MMF converges to this equitable allocation. In cases
+where some players can achieve higher utility levels, with-
+out depriving others of the minimum utility performance,
+MMF equitably and efﬁciently allows them to increase their
+utility in a similar fashion by maximizing a new minimum
+utility level that all improving players derive.
+In mathematical terms, let T/colonoriRn → Rn be the sorting
+operator, that is,
+T/lparenoriy/rparenori=/lparenoriy/lparenori1/rparenori/commaori/periodori/periodori/periodori/commaoriy/lparenorin/rparenori/rparenori/commaori y/lparenori1/rparenori⩽··· ⩽y/lparenorin/rparenori/commaori
+where y/lparenorii/rparenoriis the ith smallest element of y. We say that
+a ∈ Rn is lexicographically larger than b ∈ Rn and write
+symbolically a≻lex b if there exists an index k ⩽n, such
+that ai =bi/commaori∀i<k , and ak >bk. Also, we write a≽lex b if
+a≻lex b or a=b. The max-min fairness scheme then corre-
+sponds to lexicographically maximizing T/lparenoriu/rparenoriover U , that
+is, ﬁnding an allocation uMMF ∈ U such that its resulting
+sorted utility distribution is lexicographically largest among
+all sorted feasible utility distributions. We then have
+T/lparenoriuMMF/rparenori≽lex T/lparenoriu/rparenori/commaori∀u∈U/periodori
+The existence of a max-min fair allocation is guaran-
+teed under mild conditions (e.g., if U is compact), and the
+Pareto optimality of the allocation follows by its construc-
+tion; see Radunovic and Le Boudec (2002) for more details.
+Efﬁcient algorithms for computing an MMF allocation have
+also been developed and studied in the literature. The com-
+putations involve a sequential optimization procedure that
+identiﬁes the corresponding utility levels at each step. For
+more details, see Ogryczak et al. (2005).
+Because the max-min fairness scheme deals with nor-
+malized utilities, it is also scale-invariant. Hence if /UPSigma=
+diag/lparenori/SLsigma1/commaori/periodori/periodori/periodori/commaori/SLsigman/rparenori, with /SLsigmaj > 0 for all j = 1/commaori/periodori/periodori/periodori/commaorin, then
+𝒮 MMF/lparenori/UPSigmaU/rparenori=/UPSigma𝒮 MMF/lparenoriU/rparenori/commaori(2)
+that is, the fair allocation under the scaled system,
+𝒮 MMF/lparenori/UPSigmaU/rparenori, is equal to the scaled fair allocation under the
+original system, /UPSigma𝒮 MMF/lparenoriU/rparenori.
+Max-min fairness was ﬁrst implemented in networking
+and telecommunications applications and has also initiated
+a lot of research in this area (see Bertsekas and Gallager
+1987, Bonald and Massoulié 2001, Luss 1999). It has many
+applications in bandwidth allocation, routing and load bal-
+ancing problems and, in general, resource allocation or
+multiobjective optimization problems.
+4. The Price of Fairness
+In this section we present the main results of this paper,
+namely upper bounds for the price of fairness under the
+proportional and the max-min fairness schemes, which
+depend only on the number of players, and their maximum
+achievable utilities (in case they are not equal).
+Consider a resource allocation problem faced by a central
+decision maker as described in §2. We make the following
+assumption:
+Assumption 1. The utility set is compact and convex.
+
+=====PAGE 7=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 23
+Assumption 1 is very common in the literature of fair
+bargains. Compactness follows from bounded and continu-
+ous utility functions and a compact resource set. Convexity
+arises in cases of a randomization mechanism that might be
+employed, especially if the resources are indivisible, with
+the utility levels then corresponding to the expected utilities
+levels derived (see Y oung 1995). Furthermore, convexity
+also follows in many cases where the utility functions are
+concave and nondecreasing. The following proposition sug-
+gests a rich family of problems that ﬁts into this framework.
+Proposition 1. Let the resource set X ⊂ Rm
++ be compact,
+convex, and monotone (a set A⊂ Rm
++ is called monotone
+if /lbraceorib∈ Rm /barSC0 ⩽ b ⩽ a/rbraceori⊂ A, ∀a ∈ A). Suppose the util-
+ity function of the jth player is such that fj/lparenorix/rparenori= ¯fj/lparenorixj/rparenori,
+for all x ∈X, with ¯fj/colonoriRmj → R, and xT =/lbracketorixT
+1 xT
+2 ··· xT
+n /rbracketori,
+where m1 +···+ mn =m. Moreover , ¯fj is nondecreasing in
+each argument, concave, bounded, and continuous over X,
+and ¯fj/lparenori0/rparenori= 0. Then, the resulting utility set U is compact,
+convex, and monotone.
+Proof. Let f/colonori X→ Rn
++ be the vector of utility func-
+tions, i.e.,
+f/lparenorix/rparenori=
+[¯f1/lparenorix1/rparenori¯f2/lparenorix2/rparenori··· ¯fn/lparenorixn/rparenori
+]T
+/commaori∀x∈X/periodori
+Because X is compact, f is continuous and bounded over
+X, it follows that U is compact.
+To show monotonicity, letu∈U . Then, ∃x∈X, such that
+f/lparenorix/rparenori=u. Consider now an allocation u′, such that 0 ⩽u′
+⩽u. For any j, let gj/lparenori/SLlambda/rparenori= ¯fj/lparenori/SLlambdaxj/rparenori, for 0 ⩽/SLlambda⩽ 1. Because
+¯fj is continuous and nondecreasing, so is gj . Given also that
+gj/lparenori0/rparenori= 0, gj/lparenori1/rparenori=uj and that 0 ⩽u′
+j ⩽uj , it follows that
+∃/SLlambdaj ∈ /lbracketori0/commaori1/rbracketori, such that gj/lparenori/SLlambdaj/rparenori= ¯fj/lparenori/SLlambdajxj/rparenori= u′
+j . Note that
+by monotonicity of X, z=/lbracketori/SLlambda1xT
+1 /SLlambda2xT
+2 ··· /SLlambdanxT
+n /rbracketoriT ∈X. But,
+f/lparenoriz/rparenori=u′, which shows that u′∈U and U is monotone.
+To show convexity, let ˜u ∈ U ; then, ∃˜x ∈ X, such
+that f/lparenori˜x/rparenori=˜u. Let /SLtheta∈ /lbracketori0/commaori1/rbracketori. By convexity of X,
+/SLthetax+/lparenori1−/SLtheta/rparenori˜x∈X. By concavity of ¯fj ,
+f/lparenori/SLthetax+/lparenori1−/SLtheta/rparenori˜x/rparenori/greaterorequalslant/SLthetaf/lparenorix/rparenori+/lparenori1−/SLtheta/rparenorif/lparenori˜x/rparenori=/SLthetau+/lparenori1−/SLtheta/rparenori˜u /greaterorequalslant0/periodori
+Because U is monotone, it follows that /SLthetau+/lparenori1−/SLtheta/rparenori˜u∈U ,
+and U is convex. □
+Note that, although not exhaustive, Proposition 1 shows
+that a general class of problems satisfy Assumption 1. The
+compactness and convexity requirements on the resource
+set X are common and support a broad family of prob-
+lems. The monotonicity requirement is satisﬁed in case of
+freely disposable physical resources, i.e., when an allotted
+resource can be reduced or nulliﬁed, without necessarily
+affecting the rest of the allocation. Finally, the requirements
+on the utility function depending only on the allocation
+of each player, being concave and nondecreasing, are also
+well studied in the literature (see Mas-Colell et al. 1995,
+Y oung 1995).
+Examples in the next section indicate that in the absence
+of the convexity assumption, the worst-case price of fair-
+ness can get arbitrarily close to 1, even for a two-player
+problem.
+We now provide the main results of this paper for the
+case where the maximum achievable utilities of the players
+are equal and for the case in which they are not.
+4.1. Equal Maximum Achievable Utilities
+The following theorem provides upper bounds for the price
+of fairness, in case of equal maximum achievable utilities.
+Theorem 1. Consider a resource allocation problem with
+n players, with n /greaterorequalslant2. Let the utility set, denoted by
+U ⊂ Rn
++, satisfy Assumption 1. If all players have equal
+maximum achievable utilities, which are greater than 0,
+(a) the price of proportional fairness is bounded by
+POF/lparenoriU/semicolonori𝒮 PF/rparenori⩽ 1− 2√n− 1
+n /commaori
+(b) the price of max-min fairness is bounded by
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori⩽ 1− 4n
+/lparenorin+ 1/rparenori2 /periodori
+Moreover , the bound under proportional fairness is tight if√n∈ N, and the bound under max-min fairness is tight for
+all n.
+Proof. By assumption, the players have equal maximum
+achievable utilities. We assume further that they are equal
+to 1, i.e.,
+u⋆
+j = max/lbraceoriuj /barSCu∈U/rbraceori= 1/commaori∀j = 1/commaori/periodori/periodori/periodori/commaorin/periodori(3)
+This is without loss of generality and can be achieved sim-
+ply by scaling. As a result,
+0 ⩽u ⩽e/commaori∀u∈U/periodori (4)
+Without loss of generality, we assume that U is mono-
+tone. This is because all schemes we consider, namely
+utilitarian, proportional, and max-min fairness yield Pareto
+optimal allocations. In particular, suppose there exist allo-
+cations a ∈ U and b /notinU , with allocation a dominating
+allocation b, i.e., 0 ⩽b ⩽a. Note that allocation b can thus
+not be Pareto optimal. Then, we can equivalently assume
+that b ∈ U because b cannot be selected by any of the
+schemes.
+Note that the monotonicity assumption and (3) also
+imply that 0 ∈ U and ej ∈ U for all j = 1/commaori/periodori/periodori/periodori/commaorin.B y
+Assumption 1, we also have /lparenori1/n/rparenorie∈U (by convexity).
+(a) Proportional fairness . Let uPF ∈U be the utility dis-
+tribution under the proportionally fair solution. By deﬁni-
+tion, we have
+FAIR/lparenoriU/semicolonori𝒮 PF/rparenori=eT 𝒮 PF/lparenoriU/rparenori=eT uPF/periodori (5)
+
+=====PAGE 8=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+24 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+By the ﬁrst-order optimality condition (see §3.1), we have
+n∑
+j=1
+uj −uPF
+j
+uPF
+j
+⩽ 0/commaori∀u∈U/periodori
+Equivalently,
+/lparenori/SLgammaPF/rparenoriT u ⩽ 1/commaori∀u∈U/commaori (6)
+where
+/SLgammaPF
+j = 1
+nuPF
+j
+/periodori (7)
+This deﬁnes a hyperplane that supports U at uPF. Figure 1
+illustrates uPF and the hyperplane in the case of a two-
+dimensional example.
+Because uPF ∈ U , using (4) we have that uPF
+j ⩽ 1 ⇒
+/SLgammaPF
+j /greaterorequalslant1/n, for all j. Moreover, because ej ∈ U for all j,
+using (6) we have /lparenori/SLgammaPF/rparenoriT ej ⩽ 1 ⇒ /SLgammaPF
+j ⩽ 1. Without loss
+of generality, we also assume that the elements of /SLgammaPF are
+ordered. To summarize, we have
+1
+n ⩽/SLgammaPF
+1 ⩽··· ⩽/SLgammaPF
+n ⩽ 1/periodori (8)
+The supporting hyperplane we identiﬁed can now be
+used to bound the sum of utilities under the utilitarian solu-
+tion. In particular, using (4) and (6) we get that
+SYSTEM/lparenoriU/rparenori= max/lbraceorieT u/barSCu∈U/rbraceori
+⩽ max/lbraceorieT u/barSC0 ⩽u ⩽e/commaori/lparenori/SLgammaPF/rparenoriT u ⩽ 1/rbraceori/commaori(9)
+where the right-hand side is the optimal value of the linear
+relaxation of the well-studied knapsack problem, a version
+of which we review next.
+Figure 1. An example of a two-dimensional utility set,
+with the points of interest and the associated
+supporting hyperplanes used in the proof of
+Theorem 1.
+0
+0
+0.5
+0.5
+1.0
+1.0
+1.5
+1.5
+u1
+u2
+U
+uPF
+(/SLgammaPF)T u ≤ 1
+/SLphie
+(/SLgammaMMF)T u ≤ /SLphi
+Let w ∈ Rn and B ∈ R be such that 0 ⩽ w1 ⩽ ··· ⩽
+wn ⩽B, eT w /greaterorequalslant1, 1/n ⩽B ⩽ 1. Then, one can show (see
+Bertsimas and Tsitsiklis 1997) that the linear program
+maximize eT y/commaori
+subject to wT y ⩽B
+0 ⩽y ⩽e
+(10)
+has an optimal value equal to l/lparenoriw/commaori B/rparenori+/SLdelta/lparenoriw/commaori B/rparenori, where
+l/lparenoriw/commaoriB/rparenori= max
+{
+i
+⏐⏐⏐⏐
+i∑
+j=1
+wj ⩽B/commaori i⩽n−1
+}
+∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin−1/rbraceori (11)
+/SLdelta/lparenoriw/commaoriB/rparenori=B−∑ l/lparenoriw/commaoriB/rparenori
+j=1 wj
+wl/lparenoriw/commaoriB/rparenori+1
+∈/lbracketori0/commaori1/rbracketori/periodori(12)
+Using this observation, we can rewrite (9) as
+SYSTEM/lparenoriU/rparenori⩽l/lparenori/SLgammaPF/commaori1/rparenori+/SLdelta/lparenori/SLgammaPF/commaori1/rparenori/periodori(13)
+We can now provide an upper bound to the price of
+fairness:
+POF/lparenoriU/semicolonori𝒮 PF/rparenori= SYSTEM/lparenoriU/rparenori−FAIR/lparenoriU/semicolonori𝒮 PF/rparenori
+SYSTEM/lparenoriU/rparenori
+= 1− FAIR/lparenoriU/semicolonori𝒮 PF/rparenori
+SYSTEM/lparenoriU/rparenori
+= 1−
+∑ n
+j=1U PF
+j
+SYSTEM/lparenoriU/rparenori(from (5))
+= 1−
+∑ n
+j=1/lparenori1//lparenorin/SLgammaPF
+j /rparenori/rparenori
+SYSTEM/lparenoriU/rparenori(from (7))
+⩽ 1−
+∑ n
+j=1/lparenori1//lparenorin/SLgammaPF
+j /rparenori/rparenori
+l/lparenori/SLgammaPF/commaori1/rparenori+/SLdelta/lparenori/SLgammaPF/commaori1/rparenori/periodori(from (13))
+Let g/colonoriRn → R be deﬁned as
+g/lparenori/SLgamma/rparenori=
+∑ n
+j=1/lparenori1//lparenorin/SLgammaj/rparenori/rparenori
+l/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori/periodori
+Using this deﬁnition and (8), the bound can now be
+rewritten as
+POF/lparenoriU/semicolonori𝒮 PF/rparenori⩽ 1−g/lparenori/SLgammaPF/rparenori⩽ 1− inf
+1/n⩽/SLgamma1 ⩽··· ⩽/SLgamman ⩽1
+g/lparenori/SLgamma/rparenori/commaori
+and it sufﬁces to show that
+F1 = inf
+1/n⩽/SLgamma1⩽··· ⩽/SLgamman ⩽1
+g/lparenori/SLgamma/rparenori/greaterorequalslant2√n− 1
+n /periodori
+Let p/colonoriR2 → R be deﬁned as
+p/lparenoriy/rparenori= /lparenoriy1/y2/rparenori+n−y1
+ny1
+/commaori
+
+=====PAGE 9=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 25
+and
+F2 = inf
+y1y2 ⩽1
+1⩽y1 ⩽n
+1/n⩽y2 ⩽1
+p/lparenoriy/rparenori/periodori
+We ﬁrst show that F1 /greaterorequalslantF2. To do that, it is sufﬁcient to
+show that for any /SLgammasuch that 1 /n ⩽ /SLgamma1 ⩽ ··· ⩽ /SLgamman ⩽ 1,
+there exists a y∈ R2, such that y1y2 ⩽ 1, 1 ⩽y1 ⩽n,1 /n ⩽
+y2 ⩽ 1, and g/lparenori/SLgamma/rparenori/greaterorequalslantp/lparenoriy/rparenori. Let y1 =l/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori. By the
+ranges of l/lparenori/SLgamma/commaori1/rparenoriand /SLdelta/lparenori/SLgamma/commaori1/rparenori, it follows that 1 ⩽ y1 ⩽ n.
+Moreover, let
+y2 = y1
+/lparenori1//SLgamma1/rparenori+···+ /lparenori1//SLgammal/lparenori/SLgamma/commaori1/rparenori/rparenori+/lparenori/SLdelta/lparenori/SLgamma/commaori1/rparenori//SLgammal/lparenori/SLgamma/commaori1/rparenori+1/rparenori/periodori
+Because /SLgammaj /greaterorequalslant1/n,w eg e t
+y2 = y1
+/lparenori1//SLgamma1/rparenori+···+ /lparenori1//SLgammal/lparenori/SLgamma/commaori1/rparenori/rparenori+/lparenori/SLdelta/lparenori/SLgamma/commaori1/rparenori//SLgammal/lparenori/SLgamma/commaori1/rparenori+1/rparenori
+/greaterorequalslanty1
+n/lparenoril/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori/rparenori= 1
+n/periodori
+A similar argument utilizing that /SLgammaj ⩽ 1 shows that y2 ⩽ 1.
+To show that y1y2 ⩽ 1, consider the following convex opti-
+mization problem:
+minimize 1
+v1
++···+ 1
+vl/lparenori/SLgamma/commaori1/rparenori
++ /SLdelta/lparenori/SLgamma/commaori1/rparenori
+vl/lparenori/SLgamma/commaori1/rparenori+1
+/commaori
+subject to v1 +···+ vl/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenorivl/lparenori/SLgamma/commaori1/rparenori+1 = 1
+v /greaterorequalslant0/commaori
+with variable v∈ Rl/lparenori/SLgamma/commaori1/rparenori+1. Note that /SLgammais feasible for this
+problem, since by (12) we have
+/SLgamma1 +···+ /SLgammal/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori/SLgammal/lparenori/SLgamma/commaori1/rparenori+1 = 1/periodori
+We show that
+¯v= 1
+l/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenorie
+is an optimal solution. Feasibility is immediate, and
+the necessary and sufﬁcient ﬁrst-order optimality condi-
+tions are also satisﬁed: Noting that ¯v1 =¯vj for all j =
+1/commaori/periodori/periodori/periodori/commaoril/lparenori/SLgamma/commaori1/rparenori+ 1, we have that for any v /greaterorequalslant0, with v1 +
+···+ vl/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenorivl/lparenori/SLgamma/commaori1/rparenori+1 = 1,
+l/lparenori/SLgamma/commaori1/rparenori∑
+j=1
+/lparenori¯vj −vj/rparenori
+¯v2
+j
++ /SLdelta/lparenori/SLgamma/commaori1/rparenori/lparenori¯vl/lparenori/SLgamma/commaori1/rparenori+1 −vl/lparenori/SLgamma/commaori1/rparenori+1/rparenori
+¯v2
+l/lparenori/SLgamma/commaori1/rparenori+1
+= 1
+¯v2
+1
+/lparenori/lparenori¯v1 +···+¯ vl/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori¯vl/lparenori/SLgamma/commaori1/rparenori+1/rparenori
+−/lparenoriv1 +···+ vl/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenorivl/lparenori/SLgamma/commaori1/rparenori+1/rparenori/rparenori= 0/periodori
+Because /SLgammais feasible and ¯v optimal, it follows that
+y1
+y2
+= 1
+/SLgamma1
++···+ 1
+/SLgammal/lparenori/SLgamma/commaori1/rparenori
++ /SLdelta/lparenori/SLgamma/commaori1/rparenori
+/SLgammal/lparenori/SLgamma/commaori1/rparenori+1
+/greaterorequalslant1
+¯v1
++···+ 1
+¯vl/lparenori/SLgamma/commaori1/rparenori
++ /SLdelta/lparenori/SLgamma/commaori1/rparenori
+¯vl/lparenori/SLgamma/commaori1/rparenori+1
+=l/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori
+¯v1
+=/lparenoril/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori/rparenori2 =y2
+1/periodori
+Finally,
+g/lparenori/SLgamma/rparenori=
+∑ n
+j=1/lparenori1/n/SLgammaj/rparenori
+l/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori
+=/lparenori/lparenori1//SLgamma1/rparenori+···+ /lparenori1//SLgammal/lparenori/SLgamma/commaori1/rparenori/rparenori+/lparenori/SLdelta/lparenori/SLgamma/commaori1/rparenori//SLgammal/lparenori/SLgamma/commaori1/rparenori+1/rparenori
++/lparenori1−/SLdelta/lparenori/SLgamma/commaori1/rparenori//SLgammal/lparenori/SLgamma/commaori1/rparenori+1/rparenori+/lparenori1//SLgammal/lparenori/SLgamma/commaori1/rparenori+2/rparenori
++···+ /lparenori1//SLgamman/rparenori/rparenori·/lparenorin/lparenoril/lparenori/SLgamma/commaori1/rparenori+/SLdelta/lparenori/SLgamma/commaori1/rparenori/rparenori/rparenori−1
+=/lparenori/lparenoriy1/y2/rparenori+/lparenori1−/SLdelta/lparenori/SLgamma/commaori1/rparenori//SLgammal/lparenori/SLgamma/commaori1/rparenori+1/rparenori+/lparenori1//SLgammal/lparenori/SLgamma/commaori1/rparenori+2/rparenori
++···+ /lparenori1//SLgamman/rparenori/rparenori·/lparenoriny1/rparenori−1
+/greaterorequalslant/lparenoriy1/y2/rparenori+n−l/lparenori/SLgamma/commaori1/rparenori−/SLdelta/lparenori/SLgamma/commaori1/rparenori
+ny1
+(from (8))
+/greaterorequalslant/lparenoriy1/y2/rparenori+n−y1
+ny1
+=p/lparenoriy/rparenori/periodori
+We now evaluate F2:
+F2 = inf
+y1y2 ⩽1
+1⩽y1 ⩽n
+1/n⩽y2 ⩽1
+/lparenoriy1/y2/rparenori+n−y1
+ny1
+= inf
+y1y2 ⩽1
+1⩽y1 ⩽n
+1/n⩽y2 ⩽1
+( 1
+ny2
++ 1
+y1
+− 1
+n
+)
+/periodori
+Clearly, the inﬁmum is attained, and at the optimum
+y1y2 = 1, i.e., 1 /y2 =y1, and
+F2 = inf
+1⩽y1⩽n
+(y1
+n + 1
+y1
+− 1
+n
+)
+= 2√n− 1
+n /periodori
+The proof is complete by noting that F1 /greaterorequalslantF2. Section 5
+includes examples that show that the bound is tight in case√n∈ N.
+(b) Max-min fairness . Consider the ray re, r /greaterorequalslant0.
+Because 0 ∈U and 1/ne∈U , by convexity of U we have
+that re∈U , for 0 ⩽r ⩽ 1/n. Because U ⊂/lbracketori0/commaori1/rbracketorin is com-
+pact, there exists a /SLphi∈/lbracketori1/n/commaori1/rbracketorisuch that /SLphie∈ bd/lparenoriU/rparenori, the
+boundary of the set U . Note that /SLphicorresponds to the max-
+imum minimum achievable utility level that all players can
+derive simultaneously. Under max-min fairness, the utility
+derived by all players is at least /SLphi, as discussed in §3.2,
+that is,
+𝒮 MMF/lparenoriU/rparenori/greaterorequalslant/SLphie/periodori (14)
+We can thus use /SLphito bound the sum of utilities under the
+max-min fair allocation
+FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori=eT 𝒮 MMF/lparenoriU/rparenori/greaterorequalslanteT /lparenori/SLphie/rparenori=n/SLphi/periodori(15)
+
+=====PAGE 10=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+26 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+Similarly to the derivation for proportional fairness, we
+will identify a hyperplane that supports U at /SLphie. In partic-
+ular, because U is convex and /SLphie∈ bd/lparenoriU/rparenori, by the support-
+ing hyperplane theorem, ∃/SLgammaMMF ∈ Rn \/lbraceori0/rbraceorisuch that
+/lparenori/SLgammaMMF/rparenoriT u ⩽/lparenori/SLgammaMMF/rparenoriT /lparenori/SLphie/rparenori/commaori∀u∈U/periodori (16)
+Applying the above equation to 0 ∈U ,
+0∈U ⇒ /lparenori/SLgammaMMF/rparenoriT 0 ⩽/lparenori/SLgammaMMF/rparenoriT /lparenori/SLphie/rparenori⇒ eT /SLgammaMMF /greaterorequalslant0/periodori
+Suppose that eT /SLgammaMMF = 0. Combining this fact with (16)
+for every ej ∈U ,w eg e t
+ej ∈U ⇒ /lparenori/SLgammaMMF/rparenoriT ej ⩽/lparenori/SLgammaMMF/rparenoriT /lparenori/SLphie/rparenori⇒ /SLgammaMMF
+j ⩽ 0/periodori
+Together with the assumption eT /SLgammaMMF = 0, that leads to
+/SLgammaMMF = 0, a contradiction. Hence, eT /SLgammaMMF > 0, and we can
+assume without loss that
+eT /SLgammaMMF = 1/periodori
+The equation that deﬁnes the supporting hyperplane to U ,
+(16), can now be rewritten as
+/lparenori/SLgammaMMF/rparenoriT u ⩽/SLphi/commaori∀u∈U/periodori (17)
+Figure 1 again illustrates the point /SLphieand the supporting
+hyperplane in the case of a two-dimensional example.
+We now show that /SLgammaMMF /greaterorequalslant0. Suppose that /SLgammaMMF
+j < 0,
+and let y=/SLphie−/SLphi/2ej . Since 0 ⩽y ⩽/SLphie,w eh a v ey∈U ,
+by monotonicity of U . But,
+/lparenori/SLgammaMMF/rparenoriT y=/lparenori/SLgammaMMF/rparenoriT
+(
+/SLphie− /SLphi
+2ej
+)
+=/SLphi− /SLphi
+2/SLgammaMMF
+j >/SLphi/commaori
+a contradiction to (17) because y∈U . Hence, /SLgammaMMF /greaterorequalslant0.
+Furthermore, because ej ∈ U for all j, using (17) we
+have
+/lparenori/SLgammaMMF/rparenoriT ej ⩽/SLphi⇒ /SLgammaMMF
+j ⩽/SLphi/periodori
+Without loss, we can assume similarly to the proportional
+fairness case that the elements of /SLgammaMMF are ordered. To
+summarize, if we let
+C =
+{
+/lparenoriy/commaoriB/rparenori∈ Rn × R
+⏐⏐0 ⩽y1 ⩽··· ⩽yn ⩽B/commaori
+eT y= 1/commaori1
+n ⩽B ⩽ 1
+}
+/commaori
+then /lparenori/SLgammaMMF/commaori/SLphi/rparenori∈C.
+Similar to the analysis for the case of proportional fair-
+ness, using (4), (17), and the analysis of (10), we get
+SYSTEM/lparenoriU/rparenori⩽ max/lbraceorieT u/barSC0 ⩽u ⩽e/commaori/lparenori/SLgammaMMF/rparenoriT u ⩽/SLphi/rbraceori
+=l/lparenori/SLgammaMMF/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgammaMMF/commaori/SLphi/rparenori/periodori(18)
+It follows that
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori
+= 1− FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori
+SYSTEM/lparenoriU/rparenori
+⩽ 1− n/SLphi
+SYSTEM/lparenoriU/rparenori (from (15))
+⩽ 1− n/SLphi
+l/lparenori/SLgammaMMF/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgammaMMF/commaori/SLphi/rparenori(from (18))
+⩽ 1− inf
+/lparenori/SLgamma/commaori/SLphi/rparenori∈C
+n/SLphi
+l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/periodori
+We show that
+l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori⩽n+ 1− 1
+/SLphi/commaori∀/lparenori/SLgamma/commaori/SLphi/rparenori∈C/periodori
+That implies that for any such /SLgammaand /SLphi,
+n/SLphi
+l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/greaterorequalslantn/SLphi
+n+ 1−/lparenori1//SLphi/rparenori/greaterorequalslant4n
+/lparenorin+ 1/rparenori2 /commaori
+and the proof will be complete. Note that the last inequality
+follows by simply minimizing over /SLphi∈/lbracketori1/n/commaori1/rbracketori. Moreover,
+that also demonstrates that
+FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori
+SYSTEM/lparenoriU/rparenori/greaterorequalslantn/SLphi
+SYSTEM/lparenoriU/rparenori/greaterorequalslant4n
+/lparenorin+ 1/rparenori2 /periodori(19)
+Fix any /lparenori/SLgamma/commaori/SLphi/rparenori∈C.I f l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori<n, let
+y= /lparenori1−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/rparenori/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+1 +/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+2 +···+ /SLgamman
+n−l/lparenori/SLgamma/commaori/SLphi/rparenori−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/periodori
+Note that because /SLgammaj ⩽/SLphi,w eg e t y ⩽/SLphi. Then,
+1=eT /SLgamma
+=/SLgamma1 +···+ /SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+1
++/lparenori1−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/rparenori/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+1 +/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+2 +···+ /SLgamman
+=/SLphi+/lparenori1−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/rparenori/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+1 +/SLgammal/lparenori/SLgamma/commaori/SLphi/rparenori+2 +···+ /SLgamman
+=/SLphi+/lparenorin−l/lparenori/SLgamma/commaori/SLphi/rparenori−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/rparenoriy
+⩽/SLphi+/lparenorin−l/lparenori/SLgamma/commaori/SLphi/rparenori−/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori/rparenori/SLphi/commaori
+which demonstrates that l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori⩽n+ 1−/lparenori1//SLphi/rparenori.
+If l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori=n, we get 1 =eT /SLgamma=/SLphi, and hence
+l/lparenori/SLgamma/commaori/SLphi/rparenori+/SLdelta/lparenori/SLgamma/commaori/SLphi/rparenori= n = n+ 1−/lparenori1//SLphi/rparenori, and the proof is
+complete.
+Section 5 includes examples that show that the bound is
+tight for all n /greaterorequalslant2. □
+At this point, it serves us to pause and remark on the
+result we have established.
+
+=====PAGE 11=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 27
+• The bounds we have established depend only on the
+number of players involved in the resource allocation; they
+are independent of the shape of the utility set, as long as it
+is compact and convex, and the players have equal maxi-
+mum achievable utilities. Note that the assumption of equal
+maximum achievable utilities is not overly restrictive: the
+utility levels of the players are commonly normalized in a
+variety of settings so that the comparison between them is
+meaningful. Under normalization, the maximum achievable
+utility of each player typically is equal to 1.
+• Our results show that for a small number of players,
+the price of fairness stays relatively low. In particular, these
+results establish that for Nash’s original two-player bargain-
+ing game (i.e., n= 2), the price of fairness is at most 8 /periodori6%
+for proportional fairness and 11 /periodori1% for max-min fairness!
+For n = 5, these numbers are 30 /periodori6% and 44 /periodori4%, respec-
+tively. This suggests that in cases with a relatively small
+number of players, the central decision maker can achieve
+fair allocations without incurring a high reduction in the
+sum of utilities. For illustration, Table 1 lists the values for
+the worst-case bounds under the two schemes for a small
+number of players.
+• Figure 2 depicts the bounds as a function of the
+number of players. Note that the worst-case price of fair-
+ness strictly increases with the number of players under
+both schemes and approaches 1 asymptotically. How-
+ever, proportional fairness bears a signiﬁcantly lower price
+compared to max-min fairness in the worst case; this is
+especially so for large numbers of players. Those observa-
+tions are in line with intuition and provide a sound theo-
+retical basis to prior empirical work in the literature (see
+Radunovic and Le Boudec 2004, Tang et al. 2004).
+4.2. Unequal Maximum Achievable Utilities
+We now generalize the result of the previous section for the
+case where the players potentially have unequal maximum
+achievable utilities. The following theorem provides upper
+bounds for the price of fairness. Recall that the maximum
+achievable utility of the jth player is deﬁned as
+u⋆
+j = sup/lbraceoriuj /barSCu∈U/rbraceori/periodori
+Table 1. Bounds on the price of fairness, under Assump-
+tion 1 and equal maximum achievable utilities
+for all players, for the proportional and max-
+min fairness schemes, for a small number of
+players n.
+Proportional Max-min
+fairness fairness
+n= 20 /periodori086 0 /periodori111
+n= 30 /periodori179 0 /periodori250
+n= 40 /periodori250 0 /periodori360
+n= 50 /periodori306 0 /periodori444
+Figure 2. Bounds on the price of fairness, under As-
+sumption 1 and equal maximum achievable
+utilities for all players, for the proportional
+(PF) and max-min fairness (MMF) schemes,
+against the number of players.
+1.0
+0.8
+0.6
+0.4
+0.2
+0
+0 5 10 15 20
+n
+Bound on the price of fairness
+PF
+MMF
+Theorem 2. Consider a resource allocation problem with
+n players; n /greaterorequalslant2. Let the utility set, denoted by U ⊂ Rn
++,
+satisfy Assumption 1. If all players have maximum achiev-
+able utilities greater than 0, then
+(a) the price of proportional fairness is bounded by
+POF/lparenoriU/semicolonori𝒮 PF/rparenori⩽ 1− 2√n− 1
+n
+minj∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceoriu⋆
+j
+maxj∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceoriu⋆
+j
+− 1
+n +
+minj∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceoriu⋆
+j
+∑ n
+j=1 u⋆
+j
+/semicolonori
+(b) the price of max-min fairness is bounded by
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori⩽ 1− 4n
+/lparenorin+ 1/rparenori2
+1/n ∑ n
+j=1 u⋆
+j
+maxj∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceoriu⋆
+j
+/periodori
+Proof. To ease notation, deﬁne
+u⋆
+max = max
+j∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceori
+u⋆
+j/commaoriu⋆
+min = min
+j∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceori
+u⋆
+j/periodori
+Let
+/UPSigma= diag/lparenoriu⋆
+1/commaori/periodori/periodori/periodori/commaoriu⋆
+n/rparenori
+be a diagonal scaling matrix. Consider the normalized prob-
+lem, with utility set
+/m2sy177U =/UPSigma−1U/periodori
+Note that /m2sy177U satisﬁes Assumption 1 and has also the prop-
+erty that the maximum achievable utilities for all players
+are equal to 1.
+
+=====PAGE 12=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+28 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+For all u∈U and the corresponding ¯u=/UPSigma−1u∈ /m2sy177U ,w e
+have
+eT u=eT /UPSigma¯u ⩽u⋆
+maxeT ¯u ⩽u⋆
+maxSYSTEM/lparenori/m2sy177U/rparenori/periodori
+As a result,
+SYSTEM/lparenoriU/rparenori⩽u⋆
+maxSYSTEM/lparenori/m2sy177U/rparenori/periodori(20)
+Moreover,
+SYSTEM/lparenoriU/rparenori⩽
+n∑
+j=1
+u⋆
+j =eT /UPSigmae/periodori (21)
+(a) Proportional fairness . Using Theorem 1,
+FAIR/lparenori/m2sy176U/semicolonori𝒮 PF/rparenori
+SYSTEM/lparenori/m2sy177U/rparenori= eT 𝒮 PF/lparenori/m2sy177U/rparenori
+SYSTEM/lparenori/m2sy177U/rparenori/greaterorequalslant2√n− 1
+n /periodori(22)
+Moreover, by (7) and (8), we have that 𝒮 PF/lparenori/m2sy177U/rparenori/greaterorequalslant1/ne.
+Hence,
+𝒮 PF/lparenori/m2sy177U/rparenori= 1
+ne+q/commaori (23)
+for some q /greaterorequalslant0. By utilizing this expression and (22),
+we get
+eT 𝒮 PF/lparenori/m2sy177U/rparenori
+SYSTEM/lparenori/m2sy177U/rparenori= 1+eT q
+SYSTEM/lparenori/m2sy177U/rparenori/greaterorequalslant2√n− 1
+n /periodori (24)
+We can now bound the sum of utilities under the propor-
+tionally fair allocation for the problem involving U :
+FAIR/lparenoriU/semicolonori𝒮 PF/rparenori=eT 𝒮 PF/lparenoriU/rparenori
+=eT 𝒮 PF/lparenori/UPSigma/m2sy177U/rparenori
+=eT /UPSigma𝒮 PF/lparenori/m2sy177U/rparenori(from (1))
+=eT /UPSigma
+( 1
+ne+q
+)
+(from (23))
+= 1
+neT /UPSigmae+eT /UPSigmaq
+/greaterorequalslant1
+neT /UPSigmae+u⋆
+mineT q/periodori(since q /greaterorequalslant0)/periodori(25)
+We then have
+FAIR/lparenoriU/semicolonori𝒮 PF/rparenori
+SYSTEM/lparenoriU/rparenori
+/greaterorequalslant/lparenori1/n/rparenorieT /UPSigmae+u⋆
+mineT q
+SYSTEM/lparenoriU/rparenori (from (25))
+= /lparenori1/n/rparenorieT /UPSigmae−u⋆
+min
+SYSTEM/lparenoriU/rparenori+ u⋆
+min/lparenori1+eT q/rparenori
+SYSTEM/lparenoriU/rparenori
+/greaterorequalslant/lparenori1/n/rparenorieT /UPSigmae−u⋆
+min
+SYSTEM/lparenoriU/rparenori+ u⋆
+min/lparenori1+eT q/rparenori
+u⋆
+maxSYSTEM/lparenori/m2sy177U/rparenori(from (20))
+/greaterorequalslant/lparenori1/n/rparenorieT /UPSigmae−u⋆
+min
+eT /UPSigmae+ u⋆
+min/lparenori1+eT q/rparenori
+u⋆
+maxSYSTEM/lparenori/m2sy177U/rparenori(from (21))
+/greaterorequalslant1
+n − u⋆
+min∑ n
+j=1 u⋆
+j
++ 2√n− 1
+n
+u⋆
+min
+u⋆
+max
+/periodori (from (24))
+(b) Max-min fairness . We apply Theorem 1 for the nor-
+malized problem that involves /m2sy177U . Let /SLphibe the maximum
+minimum utility for /m2sy177U . Then,
+FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori=eT 𝒮 MMF/lparenoriU/rparenori
+=eT 𝒮 MMF/lparenori/UPSigma/m2sy177U/rparenori
+=eT /UPSigma𝒮 MMF/lparenori/m2sy177U/rparenori (from (2))
+/greaterorequalslanteT /UPSigma/lparenori/SLphie/rparenori(from (14))
+=
+( 1
+n
+n∑
+j=1
+u⋆
+j
+)
+n/SLphi/periodori (26)
+We therefore have
+FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori
+SYSTEM/lparenoriU/rparenori
+/greaterorequalslant
+/lparenori/lparenori1/n/rparenori∑ n
+j=1 u⋆
+j/rparenorin/SLphi
+SYSTEM/lparenoriU/rparenori (from (26))
+/greaterorequalslant
+/lparenori1/n/rparenori∑ n
+j=1 u⋆
+j
+u⋆
+max
+n/SLphi
+SYSTEM/lparenori/m2sy177U/rparenori (from (20))
+/greaterorequalslant
+/lparenori1/n/rparenori∑ n
+j=1 u⋆
+j
+u⋆
+max
+4n
+/lparenorin+ 1/rparenori2 /periodori (from (19)) □
+Theorem 2 extends the results of Theorem 1 in case of a
+problem in which players have unequal maximum achiev-
+able utilities. In general, asymmetric maximum achievable
+utilities might result (although not necessarily) in a higher
+price of fairness. Theorem 2 characterizes the way in which
+the worst-case bounds are affected. In the next section we
+address a natural question that arises in response to the
+results of our theorems, namely, how loose are our bounds?
+The surprising answer is that our bounds are in fact tight;
+they are achieved by several realistic examples.
+5. Examples
+This section addresses two natural questions that arise in
+the context of our analysis of the price of fairness. The
+ﬁrst concerns the tightness of our bounds. To that end we
+will study a problem of bandwidth allocation for a com-
+munication network wherein our bounds on the price of
+fairness are, in fact, achieved. The next question one might
+ask regards our assumptions on the structure of the utility
+set, namely Assumption 1. Here we show via an example
+that if Assumption 1 is violated, the price of fairness can
+be arbitrarily large, even for a small number of players.
+5.1. A Communication Network
+We illustrate the tightness of our bounds for a problem
+of bandwidth allocation on a communication network. The
+network consists of hubs (nodes) that are connected via
+capacitated links (edges). Clients, or ﬂows, wish to estab-
+lish transmission from one hub to another over the network
+via a prespeciﬁed, ﬁxed route. The network administrator
+
+=====PAGE 13=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 29
+needs to decide on the transmission rate assigned to each
+ﬂow, subject to capacity constraints. The resources to be
+allocated in this case are the available capacities of the
+links, the players are the ﬂows, and the central decision
+maker is the network administrator. We now ﬁx some nota-
+tion and specify the problem data more precisely.
+We have a network with k links of unit capacity. There
+are in total n= 2k− 1 ﬂows in the network, each of which
+is associated with a ﬁxed route, i.e., some subset of the k
+links. The network is assumed to be a line-graph with k
+links. The routes of the ﬁrst k ﬂows are disjoint and they all
+occupy a single (distinct) link. The remaining k− 1ﬂ o w s
+have routes that utilize all k links. The described network
+topology is shown in Figure 3, for k= 3. Each ﬂow has a
+nonnegative rate, which we denote x1/commaori/periodori/periodori/periodori/commaorixn. The ﬁrst k
+ﬂows derive M units of utility for every unit rate they are
+assigned (i.e., fj/lparenorix/rparenori=Mxj , for j = 1/commaori/periodori/periodori/periodori/commaorik), with M /greaterorequalslant1.
+The remaining k− 1 ﬂows derive utility equal to their rates
+(i.e., fj/lparenorix/rparenori=xj , for j =k+ 1/commaori/periodori/periodori/periodori/commaorin).
+The routing matrix R∈ Rk×n, deﬁned as
+Rij =
+{
+1ﬂ o w j’s route passes over link i/commaori
+0 otherwise,
+is then such that its ith row is of the form /lbracketorieT
+i eT /rbracketori, where ei
+is the unit vector in Rk with the ith component equal to 1.
+The resource set can be expressed as
+X =/lbraceorix∈ Rn /barSCRx ⩽e/commaori x/greaterorequalslant0/rbraceori/periodori
+For the case of k= 3 (depicted in Figure 3), we have
+X =
+⎧
+⎪⎨
+⎪⎩
+x∈ R5
+⏐⏐⏐⏐⏐⏐
+⎡
+⎣
+10011
+01011
+00111
+⎤
+⎦
+⎡
+⎢⎣
+x1
+/periodori/periodori/periodori
+x5
+⎤
+⎥⎦ ⩽e/commaori x/greaterorequalslant0
+⎫
+⎪⎬
+⎪⎭
+/periodori
+Accordingly, the utility set is
+U =
+{
+/lbracketoriMx1 ··· Mxk xk+1 ··· xn/rbracketoriT ∈ Rn /barSCRx ⩽e/commaori x/greaterorequalslant0
+}
+/periodori
+Note that the utility set is convex and compact. In particu-
+lar, Assumption 1 is satisﬁed.
+Furthermore, because all links have unit capacity, all
+ﬂows can be assigned a maximum rate of 1. As a result, the
+maximum achievable utility for each of the ﬁrst k ﬂows is
+Figure 3. The network ﬂow topology in case of k= 3,
+for the example in §5.1.
+u⋆
+j =M, j = 1/commaori/periodori/periodori/periodori/commaorik, and for each of the remaining ﬂows
+is u⋆
+j = 1, j =k+ 1/commaori/periodori/periodori/periodori/commaorin. Theorem 1 then applies only in
+case of M = 1. If we apply Theorem 2, we get
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori⩽ 1− 4n
+/lparenorin+ 1/rparenori2
+1/n ∑ n
+j=1 u⋆
+j
+maxj∈/lbraceori1/commaori/periodori/periodori/periodori/commaorin/rbraceoriu⋆
+j
+= 1
+− 4
+/lparenorin+ 1/rparenori2
+kM +k− 1
+M /periodori
+For the utilitarian solution, the central decision maker
+assigns unit rate to the ﬁrst k ﬂows and achieves a through-
+put of kM , i.e.,
+SYSTEM/lparenoriU/rparenori=kM/periodori
+Under the max-min fairness allocation, a rate of 1 /k is
+assigned to each ﬂow; hence,
+FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori= kM +k− 1
+k /periodori
+Thus, by substituting for the above expressions and for k=
+/lparenorin+ 1/2/rparenori,
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori= 1− FAIR/lparenoriU/semicolonori𝒮 MMF/rparenori
+SYSTEM/lparenoriU/rparenori
+= 1− kM +k− 1
+Mk2
+= 1− 1
+/lparenorin+ 1/2/rparenori2
+kM +k− 1
+M
+= 1− 4
+/lparenorin+ 1/rparenori2
+kM +k− 1
+M /commaori
+which is exactly the upper bound we derived from Theo-
+rem 2. In case M = 1, we get
+POF/lparenoriU/semicolonori𝒮 MMF/rparenori= 1− 4n
+/lparenorin+ 1/rparenori2 /commaori
+which is the upper bound from Theorem 1.
+This example illustrates the tightness of our bounds for
+the max-min fairness scheme for an odd number of players.
+Similar tight bounds can be derived for an even number of
+players by studying the utility set
+W =
+{
+u∈ Rn
++
+⏐⏐⏐⏐
+1
+nu1 +···+ 1
+nun/2 +un/2+1
++···+ un ⩽ 1/commaoriu⩽e
+}
+/periodori
+To obtain a tight upper bound for the case of proportional
+fairness, we study a similar setup but with additional long
+ﬂows. In particular, let the number of long ﬂows be equal
+to k2 −k (instead of k− 1). Thus, there are now n = k2
+ﬂows. Let also M = 1.
+The utilitarian solution remains unchanged in this case,
+with the CDM allocating unit rate to the ﬁrst k ﬂows.
+
+=====PAGE 14=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+30 Operations Research 59(1), pp. 17–31, © 2011 INFORMS
+Under proportional fairness, we have uPF
+j = xPF
+j = 1/k
+for j = 1/commaori/periodori/periodori/periodori/commaorik, and uPF
+j = xPF
+j = 1/k2 for the remaining
+long ﬂows j =k+ 1/commaori/periodori/periodori/periodori/commaorin, because this point satisﬁes the
+ﬁrst-order optimality condition (see §3.1). In particular, for
+any u∈U ,
+n∑
+j=1
+uj −uPF
+j
+uPF
+j
+=
+k∑
+j=1
+uj − 1/k
+1/k +
+n∑
+j=k+1
+uj − 1/k2
+1/k2
+=k
+k∑
+j=1
+uj +k2
+n∑
+j=k+1
+uj −k2
+=k/lparenorieT Ru−k/rparenori
+⩽k/lparenorieT e−k/rparenori= 0/periodori
+Thus,
+FAIR/lparenoriU/semicolonori𝒮 PF/rparenori=k 1
+k +/lparenorik2 −k/rparenori1
+k2 = 2− 1
+k/commaori
+and
+POF/lparenoriU/semicolonori𝒮 PF/rparenori= 1− 2− 1/k
+k = 1− 2√n− 1
+n /commaori
+which is again exactly the upper bound from Theorem 1.
+We are unable to establish that our bound on the price of
+proportional fairness is tight in the event that maximum
+achievable utilities are unequal (i.e., M> 1 for the com-
+munication network example).
+5.2. Nonconvex Utility Set
+Here we consider what happens if one were to relax the
+requirements of Assumption 1. Consider a setup with two
+players (i.e., n = 2), in which the central decision maker
+has the option of allocating all resources to one of the play-
+ers or splitting them equally among them. In the case where
+one player receives all resources, she derives a utility of 1
+while the other player derives a utility of 0. If the resources
+are split, both players derive a utility of /SLepsilon. The utility set
+is thus
+U =/lbraceorie1/commaorie2/commaori/SLepsilone/rbraceori/periodori
+Note that U is discrete, in particular, nonconvex. As a
+result, Assumption 1 is violated.
+It is easy to check that for /SLepsilon≪ 1, the utilitarian solution
+corresponds to one player receiving all resources, and the
+corresponding sum of utilities is equal to 1. Under the max-
+min fairness scheme, the CDM splits the resources among
+the players, thus resulting in aggregate utility of 2 /SLepsilonand
+price of fairness of 1 − 2/SLepsilon. We can thus see that for non-
+convex utility sets, the price of max-min fairness can get
+arbitrarily close to 1, even for two players.
+Note that in this case there does not exist a feasible allo-
+cation that satisﬁes the Nash standard (see §3.1). If we
+allow the PF allocation to be the one that maximizes the
+sum of logarithms of the utilities (see §3.1), then the CDM
+again splits the resources among the players, and similar
+obervations to MMF apply for PF.
+A practical situation under which we might obtain non-
+convex utility sets is the power control problem in a wire-
+less cellular system under severe interference effects (see
+Goldsmith 2005).
+6. Conclusions
+This paper has attempted to quantify the “price” one has
+to pay in demanding that an allocation of resources is
+fair. In particular, we presented results on the relative efﬁ-
+ciency loss incurred in using either of two widely accepted
+and axiomatically justiﬁed notions of fairness—max-min
+fairness and proportional fairness. It is our belief that the
+“price” of fairness is effectively inescapable if the allo-
+cations prescribed by a given scheme are to be ethically
+acceptable and implementable. Our analysis has yielded
+two primary insights. First, it has given us an understand-
+ing of when this “price” is likely to be small; this will be
+the case when the number of players is small. Second, we
+have presented a quantitative distinction between max-min
+fairness and proportional fairness, showing that the latter is
+a substantially cheaper notion than the former, especially
+when the number of players is large. Our analysis is tight
+and addresses a vast swath of resource allocation problems.
+Moving forward, we believe that one fruitful direction
+for future research is identifying specialized families of
+utility sets (within the family considered here) that admit
+smaller prices of fairness. Good work in this direction
+will yield a succinct characterization of resource allocation
+problems for which fair allocations are close to efﬁcient.
+It is, of course, important that the classes of problems so
+identiﬁed be relevant; for instance, a condition that guaran-
+teed that all Pareto solutions are equally efﬁcient (which is
+true if the utility set is a polymatroid) while interesting is
+perhaps too narrow to be relevant to practice.
+On the practical front, there are a number of important
+(and real) resource allocation problems wherein it is highly
+desirable that allocations are fair; for example, the air trafﬁc
+ﬂow management problem alluded to in the introduction.
+We are currently evaluating the performance of “fair” allo-
+cation schemes for real world instances of such problems
+(see Bertsimas et al. 2009a).
+Acknowledgments
+Research was partially supported by NSF grants DMI-
+0556106 and EFRI-0735905.
+References
+Air Transport Association. 2008. http://www.airlines.org/Economics
+Data-Analysis/Pages/costofdelays/aspx.
+Bertsekas, D., R. Gallager. 1987. Data Networks . Prentice-Hall, Engle-
+wood Cliffs, NJ.
+Bertsimas, D., S. Gupta. 2011. A two-stage model for network air traf-
+ﬁc ﬂow management incorporating fairness and airline collaboration.
+Oper . Res. Forthcoming.
+
+=====PAGE 15=====
+Bertsimas, Farias, and Trichakis: The Price of Fairness
+Operations Research 59(1), pp. 17–31, © 2011 INFORMS 31
+Bertsimas, D., S. Stock-Patterson. 1998. The air trafﬁc ﬂow management
+problem with enroute capacities. Oper . Res. 46(3) 406–422.
+Bertsimas, D., S. Stock-Patterson. 2000. The trafﬁc ﬂow management
+rerouting problem in air trafﬁc control: A dynamic network ﬂow
+approach. Transportation Sci. 34(3) 239–255.
+Bertsimas, D., J. N. Tsitsiklis. 1997. Introduction to Linear Optimization .
+Athena Scientiﬁc, Nashua, NH.
+Bertsimas, D., V . F. Farias, N. Trichakis. 2009a. Designing equitable oper-
+ational objectives: A theory of tradeoffs and a case study. Working
+paper, Massachusetts Institute of Technology, Cambridge, MA.
+Bertsimas, D., D. A. Iancu, N. Trichakis. 2009b. The multi-account port-
+folio optimization problem under fairness constraints. Working paper,
+Massachusetts Institute of Technology, Cambridge, MA.
+Bonald, T., L. Massoulié. 2001. Impact of fairness on Internet perfor-
+mance. SIGMETRICS Perform. Eval. Rev. 29(1) 82–91.
+Butler, M., H. P . Williams. 2002. Fairness versus efﬁciency in charging for
+the use of common facilities. J. Oper . Res. Soc. 53(12) 1324–1329.
+Chakrabarty, D., G. Goel, V . V . V azirani, L. Wang, C. Y u. 2009. Some
+computational and game-theoretic issues in Nash and nonsymmetric
+bargaining games. Working paper, Georgia Institute of Technology,
+Atlanta.
+Fabozzi, F., P . Kolm, D. Pachamanova, S. Focardi. 2007. Robust Portfolio
+Optimization and Management . Wiley, Hoboken, NJ.
+Goel, A., A. Meyerson. 2006. Simultaneous optimization via approximate
+majorization for concave proﬁts or convex costs. Algorithmica 44(4)
+301–323.
+Goel, A., A. Meyerson, S. Plotkin. 2000. Combining fairness with
+throughput: Online routing with multiple objectives. Proc. 32nd
+Annual ACM Sympos. Theory Comput. ACM, New Y ork, 670–679.
+Goldsmith, A. 2005. Wireless Communications . Cambridge University
+Press, New Y ork.
+Johari, R., J. N. Tsitsiklis. 2004. Efﬁciency loss in a network resource
+allocation game. Math. Oper . Res. 29(3) 407–435.
+Kalai, E., M. Smorodinsky. 1975. Other solutions to Nash’s bargaining
+problem. Econometrica 43(3) 513–518.
+Kelly, F. P ., A. Maulloo, D. Tan. 1997. Rate control for communication
+networks: Shadow prices, proportional fairness and stability. J. Oper .
+Res. Soc. 49(3) 237–252.
+Khodadadi, A., R. Tütüncü, P . Zangari. 2006. Optimisation and quantita-
+tive investment management. J. Asset Management 7(2) 83–92.
+Kleinberg, J., Y . Rabani, E. Tardos. 1999. Fairness in routing and load bal-
+ancing. Proc. 40th Annual Sympos. F oundations Comput. Sci. ,N e w
+Y ork, 568–578.
+Koutsoupias, E., C. Papadimitriou. 1999. Worst-case equilibria. C. Meinel,
+S. Tison, eds. STACS99. Lecture Notes in Computer Science.
+Springer, Berlin, 404–413.
+Kumar, A., J. Kleinberg. 2000. Fairness measures for resource alloca-
+tion. Proc. 41st Annual. Sympos. F oundations Comput. Sci. IEEE,
+Piscataway, NJ, 75–85.
+Lulli, G., A. R. Odoni. 2007. The European air trafﬁc ﬂow management
+problem. Transportation Sci. 41(4) 431–443.
+Luo, H., S. Lu, V . Bharghavan, J. Cheng, G. Zhong. 2004. A packet
+scheduling approach to QoS support in multihop wireless networks.
+Mobile Networks Appl. 9(3) 193–206.
+Luss, H. 1999. On equitable resource allocation problems: A lexicographic
+minimax approach. Oper . Res. 47(3) 361–378.
+Mas-Colell, A., M. D. Whinston, J. R. Green. 1995. Microeconomic The-
+ory. Oxford University Press, Oxford, UK.
+Mo, J., J. Walrand. 2000. Fair end-to-end window-based congestion con-
+trol. IEEE/ACM Trans. Networking 8(5) 556–567.
+Nash, J. 1950. The bargaining problem. Econometrica 18(2) 155–162.
+O’Cinneide, C., B. Scherer, X. Xu. 2006. Pooling trades in a quantitative
+investment process. J. Portfolio Management 32(4) 33–43.
+Odoni, A. R., L. Bianco. 1987. The ﬂow management problem in air
+trafﬁc control. A. R. Odoni, L. Bianco, G. Szego, eds. Flow Control
+of Congested Networks . Springer-V erlag, Berlin.
+Ogryczak, W., M. Pióro, A. Tomaszewski. 2005. Telecommunications
+network design and max-min optimization problem. J. Telecomm.
+Inform. Tech. (3) 43–56.
+Papadimitriou, C. 2001. Algorithms, games, and the Internet. STOC ’01:
+Proc. Thirty-Third Annual ACM Sympos. Theory Comput. ACM, New
+Y ork, 749–753.
+Perakis, G. 2007. The “price of anarchy” under nonlinear and asymmetric
+costs. Math. Oper . Res. 32(3) 614–628.
+Radunovic, B., J.-Y . Le Boudec. 2002. A uniﬁed framework for max-min
+and min-max fairness with applications. Proc. Annual Allerton Conf.
+Comm. Control Comput. 40(2) 1061–1070.
+Radunovic, B., J.-Y . Le Boudec. 2004. Rate performace objectives of mul-
+tihop wireless networks. IEEE Trans. Mobile Comput. 3(4) 334–349.
+Rawls, J. 1971. A Theory of Justice . Harvard University Press, Cambridge,
+MA.
+Rios, J., K. Ross. 2007. Delay optimization for airspace capacity man-
+agement with runtime and equity considerations. AIAA Guidance,
+Navigation and Control Conf. Exhibit, Hilton Head, SC.
+Roughgarden, T., E. Tardos. 2002. How bad is selﬁsh routing? J. ACM
+49(2) 236–259.
+Sen, A., J. E. Foster. 1997. On Economic Inequality . Oxford University
+Press, Oxford, UK.
+Soomer, M. J., G. M. Koole. 2009. Fairness in the aircraft landing prob-
+lem. Working paper, VU University, Amsterdam.
+Tang, A., J. Wang, S. H. Low. 2004. Is fair allocation always inefﬁcient.
+Proc. IEEE Infocom, Hong Kong .
+V ossen, T., M. O. Ball, R. Hoffman. 2003. A general approach to equity
+in trafﬁc ﬂow management and its application to mitigating exemp-
+tion bias in ground delay programs. Air Trafﬁc Control Quart. 11(4)
+277–292.
+Y oung, H. P . 1995. Equity: In Theory and Practice . Princeton University
+Press, Princeton, NJ.

@@ -1,0 +1,97 @@
+{
+  "version": "v1.1 (2026-09-22)",
+  "changes_from_v1": [
+    "Modeling-judgment fields (control_locus, model_role, top_level) REMOVED from extraction. They are assigned afterwards by a deterministic rule pass (map_pass.py) so that all documents are treated identically.",
+    "Completeness ledger added: the extractor must account for EVERY numbered section/paragraph, either with >=1 row or with a 'skipped' ledger entry giving the reason.",
+    "Quantity: value may be a formula string; a second figure goes in value2 with value2_meaning. Time: deadline split into deadline_start and deadline_complete.",
+    "Statement text limit raised to 1200 characters; if a clause is longer, split it into two rows with the same locator and a note in uncertainty_flag.",
+    "New field obligor_type (developer | city | tenant | third_party | both | none) so obligor can be aggregated without string matching.",
+    "New field legal_basis: the statute/ordinance/permit cited inside the statement, else null (used by the rule pass to detect fixed-by-law terms)."
+  ],
+  "unit_of_analysis": "One atomic institutional statement: exactly one Aim (action or outcome) by one obligor. A sentence with two obligations becomes two rows. A nested 'or else' (remedy) becomes its own row (role R6) linked via parent_stmt_id. Recitals, definitions and boilerplate (notices, governing law, counterparts, severability, signature blocks) are coded ONLY if they change an obligation; otherwise they appear in the ledger as skipped.",
+  "hard_rules": [
+    "statement_text MUST be a verbatim contiguous quote from the source text (whitespace may differ). It is checked by program; a non-matching quote invalidates the row.",
+    "COMPLETENESS: every numbered section, subsection, or lettered paragraph of the operative text must appear either as the locator of >=1 row or as a ledger entry {locator, reason}. Reasons allowed: boilerplate | recital | definition_without_threshold | duplicate_of:<stmt_id> | other:<text>. Do not skip a paragraph because it is long: split it.",
+    "Every sentence containing shall / must / will / agrees to / shall not / may not that imposes, limits or conditions an obligation must be inside some row's statement_text, unless it is boilerplate listed in the ledger.",
+    "Nothing not written is zero. If an amount, date, or condition is not stated, use status 'absent'. Never infer costs, probabilities, or intent.",
+    "Deontic strength exactly as written: shall/must/will/commits/agrees to -> 'shall'; 'shall not'/'may not'/'will not' -> 'shall_not'; 'reasonable efforts', 'commercially reasonable', 'good faith', 'endeavor', 'shall consider' -> 'reasonable_efforts'; 'may', 'at its discretion', 'shall have the right' -> 'may'; 'intends to', constitutive statements -> 'none'.",
+    "Record payer and beneficiary separately from obligor when they differ.",
+    "Every stated quantity carries unit AND denominator.",
+    "Cross-references go in cross_reference; still code what is visible.",
+    "Alternative compliance paths are separate rows with role R7 / adaptation_subtype alternative_path and alternative_of = the base row's stmt_id."
+  ],
+  "fields": {
+    "stmt_id": "string: <project_id>-<3-digit running number>",
+    "project_id": "string, given",
+    "parent_stmt_id": "stmt_id of the obligation this remedy/exception/alternative attaches to, else null",
+    "alternative_of": "stmt_id when this row is an alternative compliance path, else null",
+    "page": "integer from the =====PAGE N===== markers",
+    "locator": "section / article / paragraph label as printed, e.g. '4(a)', 'Article 8', '6(c)(ii)'",
+    "statement_text": "verbatim quote, contiguous, <= 1200 characters",
+    "ig_type": "regulative | constitutive",
+    "obligor": "party bound, as named in the text",
+    "obligor_type": "developer | city | tenant | third_party | both | none",
+    "deontic": "shall | shall_not | reasonable_efforts | may | none",
+    "aim": "short paraphrase of the action/outcome, English, <= 15 words",
+    "object_direct": "what the action acts on",
+    "beneficiary": "who receives the benefit; 'unstated' if none",
+    "payer": "who pays, if money; else null",
+    "activation_condition": "trigger event / condition; 'none stated' if unconditional",
+    "execution_constraint": "how/limits on performance; null if none",
+    "exception": "carve-outs; null if none",
+    "quantity": {"status": "stated | absent | ambiguous | cross_ref", "value": "number, or formula string as printed", "unit": "USD | gallons/day | dB | percent | jobs | acres | days | ...", "denominator": "total | per_year | per_phase | per_building | per_sqft | per_MW | per_event | other", "cap": "stated maximum, else null", "value2": "second figure if the clause has two (e.g., 30 days to start, 120 to complete), else null", "value2_meaning": "what value2 is, else null"},
+    "time": {"start_event": "event that starts the clock", "deadline_start": "as printed or null", "deadline_complete": "as printed or null", "duration": "as printed or null", "frequency": "annual | one_time | per_event | null"},
+    "verification": "self_report | third_party | city_inspection | none_stated",
+    "enforcer": "who can enforce; null if unstated",
+    "remedy": "what happens on breach as stated here or in the linked R6 row; 'none stated' if silent",
+    "legal_basis": "statute / ordinance / permit / code section cited in the statement, else null",
+    "role_L1": "R1_physical_mitigation | R2_performance_limit | R3_community_investment | R4_fiscal_cost_sharing | R5_information_verification | R6_security_remedy | R7_contingent_adaptation | R8_governance | R9_definitions_scope",
+    "adaptation_subtype": "only for R7: alternative_path | suspension | substitution | force_majeure | shortage_priority | escrow_or_holdback | other; else null",
+    "cross_reference": "sections referenced, else null",
+    "uncertainty_flag": "free text on ambiguity, or null"
+  },
+  "ledger_format": "A separate JSON file <project_id>.ledger.json: {\"sections\": [{\"locator\": \"1\", \"title\": \"...\", \"rows\": [\"pid-001\", ...]} ...], \"skipped\": [{\"locator\": \"6(b)\", \"reason\": \"boilerplate\"}]}. Every operative locator must appear in exactly one of the two lists.",
+  "role_definitions": {
+    "R1_physical_mitigation": "a technology, design or action input the developer must adopt (closed-loop cooling, noise wall, buffer, removal of water-cooled systems)",
+    "R2_performance_limit": "a measured outcome threshold (gallons/day cap, dB limit, % renewable, min assessed value)",
+    "R3_community_investment": "money, in-kind goods, hiring/training or services flowing to residents, community funds, or the municipality for community purposes",
+    "R4_fiscal_cost_sharing": "taxes, PILOT, abatements, fee schedules, infrastructure reimbursement, utility-cost reimbursement, revenue sharing between governments",
+    "R5_information_verification": "reporting, metering, audits, inspections, third-party verification, disclosure, proof of payment",
+    "R6_security_remedy": "letters of credit, bonds, escrow as security, cure periods, liquidated damages, termination, fee shifting, limitations on remedies, injunctive relief, standing to sue",
+    "R7_contingent_adaptation": "rules that change an obligation on a trigger: alternative compliance paths, suspension, substitution, force majeure, shortage priority, litigation holdback, baseline reset",
+    "R8_governance": "committees, consultation, discretion over allocation, amendment/assignment/successor rules, term/perpetuity, recording, covenant running with land, vesting",
+    "R9_definitions_scope": "constitutive statements defining terms, parties, property, phases, or what counts toward a commitment"
+  },
+  "examples": [
+    {
+      "stmt_id": "pima_blue-001", "project_id": "pima_blue", "parent_stmt_id": null, "alternative_of": null, "page": 4, "locator": "4(a)",
+      "statement_text": "Beale commits to providing a total of $15 million community donation over the life of the Project, with payments occurring commensurate with each phase of the Project.",
+      "ig_type": "regulative", "obligor": "Beale", "obligor_type": "developer", "deontic": "shall", "aim": "provide community donations totaling $15M over project life", "object_direct": "community donation", "beneficiary": "residents of the County", "payer": "Beale",
+      "activation_condition": "phase-by-phase, commensurate with each phase", "execution_constraint": null, "exception": null,
+      "quantity": {"status": "stated", "value": "15000000", "unit": "USD", "denominator": "total", "cap": "15000000", "value2": null, "value2_meaning": null},
+      "time": {"start_event": "each phase of the Project", "deadline_start": null, "deadline_complete": null, "duration": "life of the Project", "frequency": "per_event"},
+      "verification": "none_stated", "enforcer": null, "remedy": "see 6(c): meet-and-confer, corrective action plan, non-binding mediation; no damages", "legal_basis": null,
+      "role_L1": "R3_community_investment", "adaptation_subtype": null, "cross_reference": "6(c)", "uncertainty_flag": null
+    },
+    {
+      "stmt_id": "pima_blue-002", "project_id": "pima_blue", "parent_stmt_id": "pima_blue-001", "alternative_of": null, "page": 4, "locator": "4(a)",
+      "statement_text": "Beale will make payments for a phase of the Project after it obtains certificates of occupancy for such phase.",
+      "ig_type": "regulative", "obligor": "Beale", "obligor_type": "developer", "deontic": "shall", "aim": "pay phase donation after certificate of occupancy", "object_direct": "phase payment", "beneficiary": "residents of the County", "payer": "Beale",
+      "activation_condition": "certificates of occupancy obtained for the phase", "execution_constraint": null, "exception": null,
+      "quantity": {"status": "cross_ref", "value": null, "unit": "USD", "denominator": "per_phase", "cap": null, "value2": null, "value2_meaning": null},
+      "time": {"start_event": "certificate of occupancy for phase", "deadline_start": null, "deadline_complete": null, "duration": null, "frequency": "per_event"},
+      "verification": "none_stated", "enforcer": null, "remedy": "none stated", "legal_basis": null,
+      "role_L1": "R7_contingent_adaptation", "adaptation_subtype": "other", "cross_reference": "4(a)", "uncertainty_flag": "phase amounts given in 4(b)-(c)"
+    },
+    {
+      "stmt_id": "frye-EX1", "project_id": "frye", "parent_stmt_id": null, "alternative_of": null, "page": 5, "locator": "5",
+      "statement_text": "The party who so fails or delays must immediately commence to cure, correct, or remedy such failure or delay, and shall complete such cure, correction or remedy with reasonable diligence, but in no event later than 120 days after receipt of the notice.",
+      "ig_type": "regulative", "obligor": "defaulting party", "obligor_type": "both", "deontic": "shall", "aim": "commence cure immediately and complete within 120 days of notice", "object_direct": "cure of default", "beneficiary": "non-defaulting party", "payer": null,
+      "activation_condition": "notice of failure or delay received", "execution_constraint": "reasonable diligence", "exception": null,
+      "quantity": {"status": "stated", "value": "immediately", "unit": "days", "denominator": "per_event", "cap": null, "value2": "120", "value2_meaning": "days to complete cure"},
+      "time": {"start_event": "receipt of notice", "deadline_start": "immediately", "deadline_complete": "120 days after receipt of the notice", "duration": null, "frequency": "per_event"},
+      "verification": "none_stated", "enforcer": "non-defaulting party", "remedy": "see remedies clause", "legal_basis": null,
+      "role_L1": "R6_security_remedy", "adaptation_subtype": null, "cross_reference": null, "uncertainty_flag": "illustrative example; wording paraphrased from a similar clause"
+    }
+  ]
+}

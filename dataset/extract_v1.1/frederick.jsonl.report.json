@@ -1,0 +1,63 @@
+{
+  "project_id": "frederick",
+  "rows": 186,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.569,
+  "uncovered_obligation_sentences": 12,
+  "uncovered_examples": [
+    "pursuant to bill 25-09, in order to establish a new critical digital infrastructure use after november 1, 2025, the property must be included within the newly established critical digital infrastructu",
+    "26-01 (a copy of which is attached hereto as exhibit f), and ii) legally establish the terms and conditions upon which the frederick digital campus will develop over the next eight (8) years, as the s",
+    "owner has agreed that in consideration for the county's commitment to freeze the county zoning laws and to allow development of the frederick digital campus at the density set forth herein to proceed ",
+    "the following words, when used in this agreement, shall have the following meanings: 5 a.",
+    "this agreement shall become legally effective on the effective date.",
+    "\"enhanced public benefits\" shall have the meaning set forth in the county drra ordinance, as more specifically defined in section 4 of this agreement .",
+    "owner shall provide funding to the county to be used for the following public improvements: a.",
+    "except as otherwise provided in this agreement, the county zoning laws, shall be the county zoning laws in force on the effective date.",
+    "the county acknowledges that, but for its commitment to \"freeze\" county zoning laws and to set forth in this agreement the binding terms and conditions upon which the county will permit owner's develo",
+    "the county further acknowledges that owner has already made substantial capital investments in developing the frederick digital campus for cdi uses, including the campus -wide fiber network, the water",
+    "the owner hereby warrants and represents to the county (l) that it is the fee simple, record owner of the property, (2) that it has the right, power and authority to enter into this agreement and to a",
+    "33 consent the undersigned beneficiary does hereby agree and consent to this development rights and responsibilities agreement and the petition therefore (collectively the \"development rights and resp"
+  ],
+  "roles": {
+    "R7_contingent_adaptation": 41,
+    "R8_governance": 54,
+    "R2_performance_limit": 8,
+    "R3_community_investment": 14,
+    "R1_physical_mitigation": 18,
+    "R5_information_verification": 10,
+    "R4_fiscal_cost_sharing": 12,
+    "R9_definitions_scope": 3,
+    "R6_security_remedy": 26
+  },
+  "deontic": {
+    "none": 34,
+    "shall": 91,
+    "shall_not": 30,
+    "reasonable_efforts": 7,
+    "may": 24
+  },
+  "obligor_type": {
+    "developer": 87,
+    "city": 60,
+    "both": 36,
+    "third_party": 3
+  },
+  "verification": {
+    "none_stated": 182,
+    "third_party": 2,
+    "self_report": 2
+  },
+  "quantity_status": {
+    "absent": 131,
+    "stated": 42,
+    "cross_ref": 10,
+    "ambiguous": 3
+  },
+  "ledger": {
+    "sections_listed": 167,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

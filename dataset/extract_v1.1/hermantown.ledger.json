@@ -1,0 +1,875 @@
+{
+ "sections": [
+  {
+   "locator": "1.2",
+   "title": "Incorporation of Recitals",
+   "rows": [
+    "hermantown-001"
+   ]
+  },
+  {
+   "locator": "2.2",
+   "title": "Project Approval Timeframes",
+   "rows": [
+    "hermantown-002"
+   ]
+  },
+  {
+   "locator": "2.3",
+   "title": "Project Zoning",
+   "rows": [
+    "hermantown-003",
+    "hermantown-004",
+    "hermantown-153"
+   ]
+  },
+  {
+   "locator": "2.4(a)",
+   "title": "Lot Reconfiguration - Plat",
+   "rows": [
+    "hermantown-005",
+    "hermantown-006",
+    "hermantown-146",
+    "hermantown-007",
+    "hermantown-008"
+   ]
+  },
+  {
+   "locator": "2.4(b)",
+   "title": "Lot Reconfiguration - Wetlands",
+   "rows": [
+    "hermantown-009",
+    "hermantown-010",
+    "hermantown-011",
+    "hermantown-012",
+    "hermantown-013",
+    "hermantown-014",
+    "hermantown-015"
+   ]
+  },
+  {
+   "locator": "2.5",
+   "title": "Project",
+   "rows": [
+    "hermantown-016"
+   ]
+  },
+  {
+   "locator": "2.6",
+   "title": "City Process and Review",
+   "rows": [
+    "hermantown-017",
+    "hermantown-018",
+    "hermantown-019",
+    "hermantown-020"
+   ]
+  },
+  {
+   "locator": "2.7",
+   "title": "City Fees",
+   "rows": [
+    "hermantown-021",
+    "hermantown-022",
+    "hermantown-147"
+   ]
+  },
+  {
+   "locator": "3.1",
+   "title": "Timing and Rate for Development",
+   "rows": [
+    "hermantown-023",
+    "hermantown-024",
+    "hermantown-025",
+    "hermantown-154",
+    "hermantown-155"
+   ]
+  },
+  {
+   "locator": "3.2",
+   "title": "Infrastructure Requirements",
+   "rows": [
+    "hermantown-026",
+    "hermantown-027",
+    "hermantown-156"
+   ]
+  },
+  {
+   "locator": "3.3(a)",
+   "title": "Rights of Access",
+   "rows": [
+    "hermantown-028",
+    "hermantown-029",
+    "hermantown-030",
+    "hermantown-031",
+    "hermantown-032"
+   ]
+  },
+  {
+   "locator": "3.3(b)",
+   "title": "Grant of Property Rights",
+   "rows": [
+    "hermantown-033"
+   ]
+  },
+  {
+   "locator": "3.4",
+   "title": "Removal of Easements",
+   "rows": [
+    "hermantown-034",
+    "hermantown-148",
+    "hermantown-035"
+   ]
+  },
+  {
+   "locator": "3.5",
+   "title": "Public Services",
+   "rows": [
+    "hermantown-036"
+   ]
+  },
+  {
+   "locator": "3.6",
+   "title": "Stormwater",
+   "rows": [
+    "hermantown-037",
+    "hermantown-038",
+    "hermantown-039"
+   ]
+  },
+  {
+   "locator": "4.1",
+   "title": "Extension of Utility Lines and Road Improvements",
+   "rows": [
+    "hermantown-040",
+    "hermantown-041",
+    "hermantown-042"
+   ]
+  },
+  {
+   "locator": "4.2",
+   "title": "Costs",
+   "rows": [
+    "hermantown-043",
+    "hermantown-044",
+    "hermantown-045",
+    "hermantown-046",
+    "hermantown-047"
+   ]
+  },
+  {
+   "locator": "4.3",
+   "title": "Reasonable Cooperation",
+   "rows": [
+    "hermantown-048"
+   ]
+  },
+  {
+   "locator": "4.4",
+   "title": "Plans",
+   "rows": [
+    "hermantown-049",
+    "hermantown-050",
+    "hermantown-149"
+   ]
+  },
+  {
+   "locator": "4.5",
+   "title": "Permitting",
+   "rows": [
+    "hermantown-051"
+   ]
+  },
+  {
+   "locator": "4.6",
+   "title": "Right-of-Way and Easement Acquisition",
+   "rows": [
+    "hermantown-052",
+    "hermantown-053",
+    "hermantown-054"
+   ]
+  },
+  {
+   "locator": "4.7",
+   "title": "Review of Public Improvement Engineering Submission",
+   "rows": [
+    "hermantown-055",
+    "hermantown-056",
+    "hermantown-057",
+    "hermantown-058"
+   ]
+  },
+  {
+   "locator": "4.8",
+   "title": "Communication",
+   "rows": [
+    "hermantown-059"
+   ]
+  },
+  {
+   "locator": "4.9",
+   "title": "Construction",
+   "rows": [
+    "hermantown-060"
+   ]
+  },
+  {
+   "locator": "4.10",
+   "title": "Security",
+   "rows": [
+    "hermantown-061",
+    "hermantown-062",
+    "hermantown-063"
+   ]
+  },
+  {
+   "locator": "4.11",
+   "title": "Certificates of Completion",
+   "rows": [
+    "hermantown-064",
+    "hermantown-150",
+    "hermantown-065",
+    "hermantown-066"
+   ]
+  },
+  {
+   "locator": "4.12",
+   "title": "Transfer of Public Improvements to City",
+   "rows": [
+    "hermantown-067",
+    "hermantown-068"
+   ]
+  },
+  {
+   "locator": "4.13",
+   "title": "Plans and Specifications",
+   "rows": [
+    "hermantown-069",
+    "hermantown-070"
+   ]
+  },
+  {
+   "locator": "4.14",
+   "title": "Testing, Inspection",
+   "rows": [
+    "hermantown-071",
+    "hermantown-072",
+    "hermantown-073",
+    "hermantown-074",
+    "hermantown-075"
+   ]
+  },
+  {
+   "locator": "4.15",
+   "title": "�As Built� Plans",
+   "rows": [
+    "hermantown-076",
+    "hermantown-077"
+   ]
+  },
+  {
+   "locator": "4.16",
+   "title": "Interpretation of Plans",
+   "rows": [
+    "hermantown-078"
+   ]
+  },
+  {
+   "locator": "4.17",
+   "title": "Alternative Water and Sewer Sources",
+   "rows": [
+    "hermantown-079",
+    "hermantown-080"
+   ]
+  },
+  {
+   "locator": "4.18",
+   "title": "Water and Sewer Service Availability - intro",
+   "rows": [
+    "hermantown-081"
+   ]
+  },
+  {
+   "locator": "4.18(a)",
+   "title": "Water and Sewer Service Shortages",
+   "rows": [
+    "hermantown-082",
+    "hermantown-083"
+   ]
+  },
+  {
+   "locator": "4.18(b)",
+   "title": "Service Interruption",
+   "rows": [
+    "hermantown-084",
+    "hermantown-085"
+   ]
+  },
+  {
+   "locator": "4.19",
+   "title": "Future System Operations",
+   "rows": [
+    "hermantown-086",
+    "hermantown-157"
+   ]
+  },
+  {
+   "locator": "4.20",
+   "title": "Protection of Confidential Information",
+   "rows": [
+    "hermantown-087",
+    "hermantown-088"
+   ]
+  },
+  {
+   "locator": "5.1",
+   "title": "Tax Abatement",
+   "rows": [
+    "hermantown-089"
+   ]
+  },
+  {
+   "locator": "6.1",
+   "title": "Term",
+   "rows": [
+    "hermantown-090"
+   ]
+  },
+  {
+   "locator": "6.2",
+   "title": "Conditions on Obligation",
+   "rows": [
+    "hermantown-091",
+    "hermantown-092"
+   ]
+  },
+  {
+   "locator": "7.1",
+   "title": "Estoppel Certificates",
+   "rows": [
+    "hermantown-093",
+    "hermantown-094"
+   ]
+  },
+  {
+   "locator": "7.2",
+   "title": "No Third Party Beneficiaries",
+   "rows": [
+    "hermantown-095"
+   ]
+  },
+  {
+   "locator": "7.3",
+   "title": "Encumbrances on the Property",
+   "rows": [
+    "hermantown-096",
+    "hermantown-097"
+   ]
+  },
+  {
+   "locator": "8.1(a)",
+   "title": "Default - Party failure to perform",
+   "rows": [
+    "hermantown-098",
+    "hermantown-099",
+    "hermantown-100"
+   ]
+  },
+  {
+   "locator": "8.1(b)",
+   "title": "Default - other agreements",
+   "rows": [
+    "hermantown-101"
+   ]
+  },
+  {
+   "locator": "8.2",
+   "title": "Remedies",
+   "rows": [
+    "hermantown-102"
+   ]
+  },
+  {
+   "locator": "8.2(a)",
+   "title": "Enforcement",
+   "rows": [
+    "hermantown-103",
+    "hermantown-104",
+    "hermantown-105",
+    "hermantown-106",
+    "hermantown-107"
+   ]
+  },
+  {
+   "locator": "8.2(b)",
+   "title": "Termination",
+   "rows": [
+    "hermantown-108"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "General Representations of City",
+   "rows": [
+    "hermantown-109",
+    "hermantown-110",
+    "hermantown-151",
+    "hermantown-111"
+   ]
+  },
+  {
+   "locator": "9.2",
+   "title": "General Representations and Warranties of Company",
+   "rows": [
+    "hermantown-112",
+    "hermantown-113",
+    "hermantown-114",
+    "hermantown-115",
+    "hermantown-116"
+   ]
+  },
+  {
+   "locator": "9.3",
+   "title": "Conflicts of Interest",
+   "rows": [
+    "hermantown-117",
+    "hermantown-118",
+    "hermantown-119"
+   ]
+  },
+  {
+   "locator": "9.4",
+   "title": "Force Majeure",
+   "rows": [
+    "hermantown-120",
+    "hermantown-121",
+    "hermantown-122",
+    "hermantown-123",
+    "hermantown-152"
+   ]
+  },
+  {
+   "locator": "9.5",
+   "title": "Amendment",
+   "rows": [
+    "hermantown-124"
+   ]
+  },
+  {
+   "locator": "9.6",
+   "title": "Severability",
+   "rows": [
+    "hermantown-125",
+    "hermantown-126"
+   ]
+  },
+  {
+   "locator": "9.8(a)",
+   "title": "Assignment - Company consent",
+   "rows": [
+    "hermantown-127"
+   ]
+  },
+  {
+   "locator": "9.8(b)",
+   "title": "Assignment - construction period restriction",
+   "rows": [
+    "hermantown-128",
+    "hermantown-129"
+   ]
+  },
+  {
+   "locator": "9.8(c)",
+   "title": "Assignment - City",
+   "rows": [
+    "hermantown-130"
+   ]
+  },
+  {
+   "locator": "9.9",
+   "title": "Recording of Memorandum",
+   "rows": [
+    "hermantown-131",
+    "hermantown-132"
+   ]
+  },
+  {
+   "locator": "9.10",
+   "title": "Entire Agreement",
+   "rows": [
+    "hermantown-133",
+    "hermantown-134"
+   ]
+  },
+  {
+   "locator": "9.12",
+   "title": "Effect on Other Vested Rights",
+   "rows": [
+    "hermantown-135",
+    "hermantown-136"
+   ]
+  },
+  {
+   "locator": "9.13",
+   "title": "Agreement Construction",
+   "rows": [
+    "hermantown-137"
+   ]
+  },
+  {
+   "locator": "9.14",
+   "title": "Confidential Information",
+   "rows": [
+    "hermantown-138",
+    "hermantown-139",
+    "hermantown-140"
+   ]
+  },
+  {
+   "locator": "9.15",
+   "title": "Further Assurances",
+   "rows": [
+    "hermantown-141"
+   ]
+  },
+  {
+   "locator": "9.16",
+   "title": "Choice of Law",
+   "rows": [
+    "hermantown-142"
+   ]
+  },
+  {
+   "locator": "9.17",
+   "title": "Mandatory Choice of Forum",
+   "rows": [
+    "hermantown-143"
+   ]
+  },
+  {
+   "locator": "9.19",
+   "title": "No Personal Liability",
+   "rows": [
+    "hermantown-144"
+   ]
+  },
+  {
+   "locator": "9.20",
+   "title": "Waiver of Consequential Damages",
+   "rows": [
+    "hermantown-145"
+   ]
+  },
+  {
+   "locator": "Exhibit B",
+   "title": "Exhibit B - Project Approvals (permit review timelines and fees)",
+   "rows": [
+    "hermantown-201",
+    "hermantown-202",
+    "hermantown-203",
+    "hermantown-204",
+    "hermantown-205",
+    "hermantown-206",
+    "hermantown-207",
+    "hermantown-208",
+    "hermantown-209",
+    "hermantown-210"
+   ]
+  },
+  {
+   "locator": "Exhibit C",
+   "title": "Exhibit C - City Development Fees",
+   "rows": [
+    "hermantown-211",
+    "hermantown-212",
+    "hermantown-213",
+    "hermantown-214",
+    "hermantown-215",
+    "hermantown-216",
+    "hermantown-217",
+    "hermantown-218",
+    "hermantown-219",
+    "hermantown-220",
+    "hermantown-221",
+    "hermantown-222",
+    "hermantown-223"
+   ]
+  },
+  {
+   "locator": "Exhibit D - City Use Only",
+   "title": "Exhibit D - Special Use Permit Application, City Use Only (public hearing notice)",
+   "rows": [
+    "hermantown-224"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Substantial Completion) 1",
+   "title": "Exhibit H - Certificate of Substantial Completion, para 1",
+   "rows": [
+    "hermantown-225"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Substantial Completion) - City Engineer",
+   "title": "Exhibit H - Certificate of Substantial Completion, City Engineer certification",
+   "rows": [
+    "hermantown-226"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.1",
+   "title": "Exhibit H - Certificate of Final Completion 3.1",
+   "rows": [
+    "hermantown-227"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.2",
+   "title": "Exhibit H - Certificate of Final Completion 3.2",
+   "rows": [
+    "hermantown-228"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.3",
+   "title": "Exhibit H - Certificate of Final Completion 3.3",
+   "rows": [
+    "hermantown-229"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.4",
+   "title": "Exhibit H - Certificate of Final Completion 3.4",
+   "rows": [
+    "hermantown-230"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.5",
+   "title": "Exhibit H - Certificate of Final Completion 3.5",
+   "rows": [
+    "hermantown-231"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.6",
+   "title": "Exhibit H - Certificate of Final Completion 3.6",
+   "rows": [
+    "hermantown-232"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.7",
+   "title": "Exhibit H - Certificate of Final Completion 3.7",
+   "rows": [
+    "hermantown-233"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.8a",
+   "title": "Exhibit H - Certificate of Final Completion 3.8 (record drawings)",
+   "rows": [
+    "hermantown-234"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.8b",
+   "title": "Exhibit H - Certificate of Final Completion 3.8 (recorded plat copy)",
+   "rows": [
+    "hermantown-235"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.9",
+   "title": "Exhibit H - Certificate of Final Completion 3.9",
+   "rows": [
+    "hermantown-236"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.10",
+   "title": "Exhibit H - Certificate of Final Completion 3.10",
+   "rows": [
+    "hermantown-237"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3.11",
+   "title": "Exhibit H - Certificate of Final Completion 3.11",
+   "rows": [
+    "hermantown-238"
+   ]
+  },
+  {
+   "locator": "Exhibit H (Final Completion) - City Engineer",
+   "title": "Exhibit H - Certificate of Final Completion, City Engineer certification",
+   "rows": [
+    "hermantown-239"
+   ]
+  },
+  {
+   "locator": "Exhibit J 1a",
+   "title": "Exhibit J - Declaration of Wetland Restrictions, para 1 (markers)",
+   "rows": [
+    "hermantown-240"
+   ]
+  },
+  {
+   "locator": "Exhibit J 1b",
+   "title": "Exhibit J - Declaration of Wetland Restrictions, para 1 (wetland areas)",
+   "rows": [
+    "hermantown-241"
+   ]
+  },
+  {
+   "locator": "Exhibit J 2",
+   "title": "Exhibit J - Declaration of Wetland Restrictions, para 2 (SWCD access)",
+   "rows": [
+    "hermantown-242"
+   ]
+  },
+  {
+   "locator": "Exhibit J 3",
+   "title": "Exhibit J - Declaration of Wetland Restrictions, para 3 (City remedy)",
+   "rows": [
+    "hermantown-243"
+   ]
+  },
+  {
+   "locator": "Exhibit J 4",
+   "title": "Exhibit J - Declaration of Wetland Restrictions, para 4 (runs with land)",
+   "rows": [
+    "hermantown-244"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Preamble/Recitals",
+   "reason": "recital"
+  },
+  {
+   "locator": "2.1",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "9.7",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.11",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "9.18",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A - Property Description",
+   "reason": "other:metes-and-bounds legal description, no obligation content"
+  },
+  {
+   "locator": "Exhibit D - Header",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit D 1",
+   "reason": "other: blank applicant-information form fields, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 2",
+   "reason": "other: blank property-information form fields, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 3",
+   "reason": "other: blank project-description narrative prompts, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 4",
+   "reason": "other: blank yes/no checklist of application-scope questions, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 5",
+   "reason": "other: blank site-plan submittal checklist, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 6",
+   "reason": "other: blank environmental-information yes/no checklist, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D 7",
+   "reason": "other: blank zoning-dimensions table with no filled values, no stated obligation"
+  },
+  {
+   "locator": "Exhibit D - Fees",
+   "reason": "other: fee amounts duplicate Exhibit B Special Use Permit fee ($400/$350) already coded as hermantown-205; renewal amount not separately actionable"
+  },
+  {
+   "locator": "Exhibit D - City Use Only (remaining items)",
+   "reason": "other: blank internal-review checkboxes (application complete, fee paid, modifications, SUP eligibility, signature line), no stated obligation beyond the notice item coded as hermantown-224"
+  },
+  {
+   "locator": "Exhibit E",
+   "reason": "other: exhibit consists solely of an attached easement exhibit/drawing not reproduced as text in the source"
+  },
+  {
+   "locator": "Exhibit F",
+   "reason": "other: exhibit consists solely of an attached stormwater system drawing not reproduced as text in the source"
+  },
+  {
+   "locator": "Exhibit G",
+   "reason": "other: exhibit consists solely of an attached road improvements drawing not reproduced as text in the source"
+  },
+  {
+   "locator": "Exhibit H (Substantial Completion) - Date/Signature",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit H (Substantial Completion) 2",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Exhibit H (Substantial Completion) - Signature blocks",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit H (Final Completion) - Recitals",
+   "reason": "recital"
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 1",
+   "reason": "duplicate_of:hermantown-227"
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 2",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Exhibit H (Final Completion) 3 (intro)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit H (Final Completion) - Signature blocks",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit I",
+   "reason": "other: exhibit consists solely of attached utility requirements/infrastructure materials not reproduced as text in the source"
+  },
+  {
+   "locator": "Exhibit J - Header/Recital",
+   "reason": "recital"
+  },
+  {
+   "locator": "Exhibit J - Signature block",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit J - Notary acknowledgment",
+   "reason": "boilerplate"
+  }
+ ]
+}

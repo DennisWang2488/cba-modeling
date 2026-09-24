@@ -1,0 +1,1136 @@
+[
+  {
+    "project_id": "pima_blue",
+    "rows": 40,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.405,
+    "uncovered_obligation_sentences": 0,
+    "uncovered_examples": [],
+    "roles": {
+      "R8_governance": 9,
+      "R9_definitions_scope": 5,
+      "R1_physical_mitigation": 2,
+      "R2_performance_limit": 2,
+      "R5_information_verification": 1,
+      "R7_contingent_adaptation": 6,
+      "R3_community_investment": 5,
+      "R6_security_remedy": 10
+    },
+    "deontic": {
+      "shall": 26,
+      "none": 4,
+      "reasonable_efforts": 2,
+      "shall_not": 4,
+      "may": 4
+    },
+    "obligor_type": {
+      "developer": 24,
+      "third_party": 2,
+      "both": 13,
+      "city": 1
+    },
+    "verification": {
+      "none_stated": 38,
+      "city_inspection": 1,
+      "third_party": 1
+    },
+    "quantity_status": {
+      "absent": 35,
+      "stated": 4,
+      "cross_ref": 1
+    },
+    "ledger": {
+      "sections_listed": 37,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "middlesex",
+    "rows": 27,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.694,
+    "uncovered_obligation_sentences": 1,
+    "uncovered_examples": [
+      "the remaining phases 1b, 1c, 2 and 3, will continue to be processed and considered by the township staff, consultants, planning commission and board."
+    ],
+    "roles": {
+      "R9_definitions_scope": 7,
+      "R3_community_investment": 1,
+      "R7_contingent_adaptation": 8,
+      "R8_governance": 6,
+      "R4_fiscal_cost_sharing": 2,
+      "R5_information_verification": 1,
+      "R6_security_remedy": 2
+    },
+    "deontic": {
+      "none": 14,
+      "shall": 11,
+      "may": 2
+    },
+    "obligor_type": {
+      "developer": 15,
+      "both": 4,
+      "city": 8
+    },
+    "verification": {
+      "none_stated": 26,
+      "self_report": 1
+    },
+    "quantity_status": {
+      "stated": 5,
+      "absent": 15,
+      "cross_ref": 7
+    },
+    "ledger": {
+      "sections_listed": 31,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "frye",
+    "rows": 43,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.565,
+    "uncovered_obligation_sentences": 0,
+    "uncovered_examples": [],
+    "roles": {
+      "R8_governance": 14,
+      "R1_physical_mitigation": 4,
+      "R7_contingent_adaptation": 11,
+      "R5_information_verification": 3,
+      "R6_security_remedy": 10,
+      "R9_definitions_scope": 1
+    },
+    "deontic": {
+      "shall": 27,
+      "shall_not": 8,
+      "may": 5,
+      "reasonable_efforts": 1,
+      "none": 2
+    },
+    "obligor_type": {
+      "both": 13,
+      "developer": 11,
+      "city": 14,
+      "none": 5
+    },
+    "verification": {
+      "none_stated": 35,
+      "city_inspection": 4,
+      "self_report": 4
+    },
+    "quantity_status": {
+      "absent": 38,
+      "stated": 5
+    },
+    "ledger": {
+      "sections_listed": 30,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "deforest",
+    "rows": 122,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.71,
+    "uncovered_obligation_sentences": 0,
+    "uncovered_examples": [],
+    "roles": {
+      "R4_fiscal_cost_sharing": 9,
+      "R8_governance": 31,
+      "R1_physical_mitigation": 17,
+      "R9_definitions_scope": 6,
+      "R7_contingent_adaptation": 13,
+      "R2_performance_limit": 11,
+      "R5_information_verification": 9,
+      "R3_community_investment": 15,
+      "R6_security_remedy": 11
+    },
+    "deontic": {
+      "shall": 82,
+      "reasonable_efforts": 3,
+      "may": 12,
+      "none": 10,
+      "shall_not": 15
+    },
+    "obligor_type": {
+      "developer": 87,
+      "city": 19,
+      "both": 15,
+      "third_party": 1
+    },
+    "verification": {
+      "self_report": 5,
+      "none_stated": 86,
+      "city_inspection": 17,
+      "third_party": 14
+    },
+    "quantity_status": {
+      "absent": 106,
+      "cross_ref": 2,
+      "stated": 13,
+      "ambiguous": 1
+    },
+    "ledger": {
+      "sections_listed": 57,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "desoto",
+    "rows": 254,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.527,
+    "uncovered_obligation_sentences": 48,
+    "uncovered_examples": [
+      "the parties acknowledge that until the time that developer closes its purchase of the project site from flint (the \"closing\") this agreement shall not be binding upon the project site.",
+      "upon closing, this agreement shall become binding upon the project site and, within ninety (90) days of closing, flint and the city will finalize an amendment to the original agreement reducing the sc",
+      "(g) \"hereunder\", \"hereof\", \"hereto\" and words of similar import shall be deemed references to this agreement as a whole and not to any particular article, section or other provision thereof;",
+      "all capitalized terms used in this agreement shall have the meanings ascribed to them in annex 1 attached hereto and made a part hereof, or as otherwise provided herein.",
+      "the parties agree that the total project budget will evolve and be modified as the project progresses and one or more specific tenants come to the project.",
+      "the costs of the project will generally be funded by private equity and debt.",
+      "the parties recognize that the city and rural water district #7 (rwd #7) are currently cooperatively analyzing the best service plan for the project and that the service to the project may be provided",
+      "the levels of wastewater service that developer will require initially and at full build out, as well as an estimate for the date for the initial service level are provided in the attached exhibit h (",
+      "the supplement(s) will identify how the parties will design, construct and fund the 7 improvements required consistent with the provisions set forth below.",
+      "developer acknowledges that each set of plans and specifications will be presented to and subject to the reasonable approval by the appropriate government authorities having authority over such plans ",
+      "developer represents that its construction documents relative to the project (or such portion thereof) (the \"construction documents\") will require and provide for the design, development, construction",
+      "for purposes hereof, the term \"permitted mortgage\" shall mean any security interest placed on the project or project site or any part thereof by developer, successor owners, tenants, users or other oc",
+      "for purposes of this section, \"substantially all of the portion of the project owned by developer, or other improvements constituting such portion of the project\" shall be deemed to have been taken if",
+      "notwithstanding anything set forth herein to the contrary, no provision contained herein shall in any manner diminish or usurp the inherent rights and powers of the city to act in its capacity as a pu",
+      "further, nothing herein shall relieve developer from complying, in all material respects, with the applicable rules and all applicable laws and requirements."
+    ],
+    "roles": {
+      "R8_governance": 51,
+      "R2_performance_limit": 7,
+      "R5_information_verification": 34,
+      "R4_fiscal_cost_sharing": 55,
+      "R7_contingent_adaptation": 40,
+      "R6_security_remedy": 45,
+      "R1_physical_mitigation": 11,
+      "R3_community_investment": 5,
+      "R9_definitions_scope": 6
+    },
+    "deontic": {
+      "shall": 162,
+      "may": 27,
+      "shall_not": 32,
+      "reasonable_efforts": 17,
+      "none": 16
+    },
+    "obligor_type": {
+      "developer": 127,
+      "city": 83,
+      "both": 33,
+      "third_party": 3,
+      "none": 8
+    },
+    "verification": {
+      "none_stated": 228,
+      "third_party": 5,
+      "self_report": 17,
+      "city_inspection": 4
+    },
+    "quantity_status": {
+      "absent": 182,
+      "stated": 45,
+      "cross_ref": 27
+    },
+    "ledger": {
+      "sections_listed": 176,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "frederick",
+    "rows": 186,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.569,
+    "uncovered_obligation_sentences": 12,
+    "uncovered_examples": [
+      "pursuant to bill 25-09, in order to establish a new critical digital infrastructure use after november 1, 2025, the property must be included within the newly established critical digital infrastructu",
+      "26-01 (a copy of which is attached hereto as exhibit f), and ii) legally establish the terms and conditions upon which the frederick digital campus will develop over the next eight (8) years, as the s",
+      "owner has agreed that in consideration for the county's commitment to freeze the county zoning laws and to allow development of the frederick digital campus at the density set forth herein to proceed ",
+      "the following words, when used in this agreement, shall have the following meanings: 5 a.",
+      "this agreement shall become legally effective on the effective date.",
+      "\"enhanced public benefits\" shall have the meaning set forth in the county drra ordinance, as more specifically defined in section 4 of this agreement .",
+      "owner shall provide funding to the county to be used for the following public improvements: a.",
+      "except as otherwise provided in this agreement, the county zoning laws, shall be the county zoning laws in force on the effective date.",
+      "the county acknowledges that, but for its commitment to \"freeze\" county zoning laws and to set forth in this agreement the binding terms and conditions upon which the county will permit owner's develo",
+      "the county further acknowledges that owner has already made substantial capital investments in developing the frederick digital campus for cdi uses, including the campus -wide fiber network, the water",
+      "the owner hereby warrants and represents to the county (l) that it is the fee simple, record owner of the property, (2) that it has the right, power and authority to enter into this agreement and to a",
+      "33 consent the undersigned beneficiary does hereby agree and consent to this development rights and responsibilities agreement and the petition therefore (collectively the \"development rights and resp"
+    ],
+    "roles": {
+      "R7_contingent_adaptation": 41,
+      "R8_governance": 54,
+      "R2_performance_limit": 8,
+      "R3_community_investment": 14,
+      "R1_physical_mitigation": 18,
+      "R5_information_verification": 10,
+      "R4_fiscal_cost_sharing": 12,
+      "R9_definitions_scope": 3,
+      "R6_security_remedy": 26
+    },
+    "deontic": {
+      "none": 34,
+      "shall": 91,
+      "shall_not": 30,
+      "reasonable_efforts": 7,
+      "may": 24
+    },
+    "obligor_type": {
+      "developer": 87,
+      "city": 60,
+      "both": 36,
+      "third_party": 3
+    },
+    "verification": {
+      "none_stated": 182,
+      "third_party": 2,
+      "self_report": 2
+    },
+    "quantity_status": {
+      "absent": 131,
+      "stated": 42,
+      "cross_ref": 10,
+      "ambiguous": 3
+    },
+    "ledger": {
+      "sections_listed": 167,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "lancaster",
+    "rows": 144,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.657,
+    "uncovered_obligation_sentences": 9,
+    "uncovered_examples": [
+      "1 community benefits agreement this community benefits agreement (this \"agreement\"), is made on and shall become effective this ___ day of november, 2025 (the \"effective date\") by and among lpe 01 pro",
+      "the owners intend to develop the \"lancaster ai hub\", an innovation hub that will host computer infrastructure dedicated to the latest artificial intelligence applications used every day by businesses,",
+      "it is anticipated that the development of lancaster ai hub east and lancaster ai hub west will occur in phases.",
+      "the owners expect that the project will employ approximately one hundred fifty (150) people at each campus to operate the secure facilities and the equipment hosted inside.",
+      "noise mitigation plan: a plan satisfactory to the city provided by an owner for each of the properties, including noise studies for the properties, addressing the amount of noise to be created by each",
+      "the plan must be prepared and certified by professional acoustical engineer retained by the owner(s), and is subject to review and comment by the city.",
+      "party or parties: shall mean the signatories to this agreement, as defined in the preamble above.",
+      "employers must pay social security, medical and unemployment taxes and withhold their employee's income tax, social security and medicare taxes.",
+      "the facsimile of a signature will have the same legal effect as an originally drawn signature, the parties hereby specifically authorize the use of electronic signatures to execute this agreement."
+    ],
+    "roles": {
+      "R2_performance_limit": 6,
+      "R9_definitions_scope": 14,
+      "R1_physical_mitigation": 30,
+      "R5_information_verification": 32,
+      "R7_contingent_adaptation": 12,
+      "R6_security_remedy": 21,
+      "R8_governance": 13,
+      "R4_fiscal_cost_sharing": 7,
+      "R3_community_investment": 9
+    },
+    "deontic": {
+      "shall_not": 17,
+      "shall": 107,
+      "may": 7,
+      "none": 9,
+      "reasonable_efforts": 4
+    },
+    "obligor_type": {
+      "developer": 105,
+      "city": 15,
+      "both": 23,
+      "third_party": 1
+    },
+    "verification": {
+      "third_party": 10,
+      "none_stated": 115,
+      "city_inspection": 7,
+      "self_report": 12
+    },
+    "quantity_status": {
+      "stated": 37,
+      "absent": 103,
+      "cross_ref": 4
+    },
+    "ledger": {
+      "sections_listed": 119,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "warrenton",
+    "rows": 24,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.121,
+    "uncovered_obligation_sentences": 45,
+    "uncovered_examples": [
+      "the bonds will be issued pursuant to the provisions of sections 100.010 to 100.200 of th e revised statutes of missouri (\"chapter 100\") and article vi, section 27(b) o f the missouri constitution (col",
+      "(the municipality must be the legal owner of the personal property while the bonds are outstanding for the property to be eligible for tax abatement, as further described below.) the municipality will",
+      "the lease agreement will require the company, acting on behalf of the municipality, to use the bond proceeds to purchase and install the personal property.",
+      "under the lease agreement, the benefitted company typically: (1) unconditionally agrees to make payments sufficient to pay the principal of and interest on the bonds as they become due;",
+      "and (6) agrees to indemnify the municipality for liability the m unicipality might incur as a result of its participation in the transaction absent the municipality's negligent act or omission.",
+      "if the municipality and the company determine that partial tax abatement is desirable, the company may agree to make payments in lieu of taxes (sometimes referred to as \"pilots\").",
+      "while the project improvements and the public improvements are anticipated in conjunction with the project, they will not be acquired or installed with the proceeds of the bonds nor will the city take",
+      "the city's approval of this plan and the acquisition of the project equipment will not result in any real property tax abatement at the project site.",
+      "although the company expects to complete both phase 1 and phase 2 , the bond documents will not obligate the company to do so , nor will they require the project improvements or the public improvement",
+      "the sources of funds to be expended for the project equipment will be the proceeds of the bonds , in the maximum principal amount of $85 billion, together with other available funds of the company.",
+      "the bonds will not be an indebtedness or general obligation, debt or liability of the city or the state.",
+      "the city will lease the project equipment to the company.",
+      "if the actual investment is less than or greater than the estimates shown above, the assessed valuation of the project equipment will also likely be less than or greater than estimated, as applicable.",
+      "the warren county assessor will always make the final determination of the assessed value of the project equipment during the term of the abatement.",
+      "as shown above, t his plan assumes that the ambulance district and the fire district will elect to set their reimbursement rate s at 100% of the taxes they would have otherwise received in each year o"
+    ],
+    "roles": {
+      "R4_fiscal_cost_sharing": 4,
+      "R7_contingent_adaptation": 5,
+      "R2_performance_limit": 2,
+      "R6_security_remedy": 1,
+      "R9_definitions_scope": 1,
+      "R3_community_investment": 8,
+      "R8_governance": 3
+    },
+    "deontic": {
+      "shall": 16,
+      "may": 3,
+      "none": 5
+    },
+    "obligor_type": {
+      "developer": 18,
+      "third_party": 2,
+      "none": 3,
+      "city": 1
+    },
+    "verification": {
+      "none_stated": 24
+    },
+    "quantity_status": {
+      "stated": 16,
+      "absent": 7,
+      "cross_ref": 1
+    },
+    "ledger": {
+      "sections_listed": 46,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "liberty",
+    "rows": 32,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.272,
+    "uncovered_obligation_sentences": 11,
+    "uncovered_examples": [
+      "all capitalized terms used but not otherwise defined herein shall have the meanings set forth below: (a) affiliate: (i) as to any person (as defined below) other than a governmental authority (as defi",
+      "as used in this definition, \"control\" (including, with its correlative meanings, \"controlled by\" and \"under common control with\") shall mean possession, directly or indirectly, of power to direct or c",
+      "(g) term: the term of this agreement, which shall begin on the effective date and conclude on december 31, 2050.",
+      "this agreement will provide for support of the institute and further the developer's commitment to support education and research initiatives related to artificial intelligence and other emerging tech",
+      "if any provision of this agreement proves to be illegal, invalid, or unenforceable, the remainder of this agreement will not be affected by such finding.",
+      "except as expressly provided in this agreement, to the extent that there are any discrepancies between any other agreement and this agreement, the terms and provisions of this agreement shall control.",
+      "this agreement shall be governed by and interpreted in accordance with the internal laws of the state of missouri, without giving effect to conflict of laws provisions.",
+      "the covenants, conditions and agreements contained in this agreement will bind and inure to the benefit of the parties and their respective successors and/or permitted assigns.",
+      "any party may execute this agreement by facsimile or pdf signature and the other parties shall be entitled to rely on such facsimile signature or a pdf copy of an original signature transmitted to the",
+      "without limiting the foregoing, any party executing this agreement by facsimile or pdf signature shall immediately forward to the other parties an original signature page by overnight mail.",
+      "this agreement is solely for the benefit of the parties, and their successors and permitted assigns, and no provisions of this agreement shall be deemed to confer upon any other person, any remedy, cl"
+    ],
+    "roles": {
+      "R3_community_investment": 11,
+      "R7_contingent_adaptation": 4,
+      "R5_information_verification": 3,
+      "R4_fiscal_cost_sharing": 1,
+      "R6_security_remedy": 8,
+      "R8_governance": 5
+    },
+    "deontic": {
+      "shall": 25,
+      "shall_not": 2,
+      "none": 2,
+      "may": 2,
+      "reasonable_efforts": 1
+    },
+    "obligor_type": {
+      "developer": 9,
+      "tenant": 6,
+      "both": 16,
+      "none": 1
+    },
+    "verification": {
+      "none_stated": 28,
+      "third_party": 1,
+      "self_report": 2,
+      "city_inspection": 1
+    },
+    "quantity_status": {
+      "cross_ref": 7,
+      "stated": 7,
+      "ambiguous": 1,
+      "absent": 17
+    },
+    "ledger": {
+      "sections_listed": 35,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "cedar_qts",
+    "rows": 14,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.502,
+    "uncovered_obligation_sentences": 0,
+    "uncovered_examples": [],
+    "roles": {
+      "R9_definitions_scope": 1,
+      "R2_performance_limit": 1,
+      "R3_community_investment": 2,
+      "R4_fiscal_cost_sharing": 3,
+      "R7_contingent_adaptation": 2,
+      "R8_governance": 5
+    },
+    "deontic": {
+      "shall": 11,
+      "shall_not": 1,
+      "none": 2
+    },
+    "obligor_type": {
+      "developer": 3,
+      "city": 11
+    },
+    "verification": {
+      "none_stated": 13,
+      "city_inspection": 1
+    },
+    "quantity_status": {
+      "stated": 6,
+      "absent": 8
+    },
+    "ledger": {
+      "sections_listed": 23,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "cedar_google",
+    "rows": 209,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.537,
+    "uncovered_obligation_sentences": 11,
+    "uncovered_examples": [
+      "in addition to other definitions set forth in this agreement, all capitalized terms used and not otherwise defined herein shall have the following meanings: (a) affiliate means an entity that directly",
+      "(u) project means the project as described in the hqj contract, as may be amended from time to time, which project must involve the construction of at least one (1) data center along with additional r",
+      "(v) qualifying wage threshold means the threshold laborshed wage rate in cedar rapids under the hqjp and the applicable hqj contract which the full time equivalent employees shall be paid.",
+      "(x) termination date shall have the meaning ascribed to such term in section 11.10.",
+      "(f) the company has, or will have prior to construction, firm financing or capital commitment sufficient to complete the project in accordance with this agreement.",
+      "(i) the company reasonably expects that the construction of the project on the development property will result in the creation and retention of jobs, both during the construction phase and thereafter",
+      "(j) the company reasonably expects that the construction of the project will result in the total capital investment of not less than five hundred seventy six million u.s.",
+      "the tax increment financing rebate incentive shall be deemed comparable if: (a) the annual rebate is equivalent to 70% (subject to - 10 - adjustment as set forth in section 6.1(b)) of the tax incremen",
+      "(ii) the company must be in material compliance with the terms of this agreement, including the obligations set forth in article v, with respect to the project.",
+      "any titles of the several parts, articles, and sections of this agreement are inserted for convenience of reference only and shall be disregarded in construing or interpreting any of its provisions.",
+      "if any provision of this agreement or the application of such provision to any person or circumstance shall be held invalid, then the remainder of this agreement or the application of such provision t"
+    ],
+    "roles": {
+      "R9_definitions_scope": 17,
+      "R8_governance": 42,
+      "R2_performance_limit": 22,
+      "R5_information_verification": 27,
+      "R7_contingent_adaptation": 39,
+      "R6_security_remedy": 28,
+      "R1_physical_mitigation": 4,
+      "R4_fiscal_cost_sharing": 26,
+      "R3_community_investment": 4
+    },
+    "deontic": {
+      "shall": 128,
+      "reasonable_efforts": 7,
+      "may": 22,
+      "none": 22,
+      "shall_not": 30
+    },
+    "obligor_type": {
+      "developer": 91,
+      "city": 69,
+      "both": 49
+    },
+    "verification": {
+      "none_stated": 195,
+      "city_inspection": 8,
+      "self_report": 6
+    },
+    "quantity_status": {
+      "stated": 28,
+      "absent": 170,
+      "cross_ref": 11
+    },
+    "ledger": {
+      "sections_listed": 190,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "hermantown",
+    "rows": 201,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.599,
+    "uncovered_obligation_sentences": 16,
+    "uncovered_examples": [
+      "stormwater $8.57 per equivalent rate unit * water and sewer availability charges will not be imposed because the company is paying for the public improvements described herein.",
+      "describe how storm water runoff will be collected and treated on-site.",
+      "describe how existing vegetation will be preserved or removed: e.",
+      "describe the quantity, type, and schedule of traffic that will be generated: 4.",
+      "will the proposed project require new or expanded public utility connections including water and sewer? yes ☐ or no ☐ b.",
+      "will the proposed project require a street extension or new drive-way access? yes ☐ or no ☐ c.",
+      "will the proposed project require a building permit? yes ☐ or no ☐ d.",
+      "will the proposed project include new signage? yes ☐ or no ☐ e.",
+      "will the proposed project require another land use approval from the city of hermantown including, but not limited to a special use permit, zoning amendment, platting, or a variance? yes ☐ or no ☐ wor",
+      "the scale that is used must be sufficient to show the project's necessary details.",
+      "show how runoff from the site will be collected and treated i.",
+      "if the property is within a shoreland overlay zone, will filling and grading occur within the zone? yes ☐ or no ☐ b.",
+      "will there be wetland impacts? yes ☐ or no ☐ d.",
+      "will the project result in the creation, addition, or replacement of 5,000 square feet or more of impervious surface? yes ☐ or no ☐ f.",
+      "all capitalized terms when used herein shall have the meaning given them in the development agreement."
+    ],
+    "roles": {
+      "R9_definitions_scope": 18,
+      "R8_governance": 41,
+      "R4_fiscal_cost_sharing": 34,
+      "R5_information_verification": 38,
+      "R1_physical_mitigation": 16,
+      "R2_performance_limit": 10,
+      "R7_contingent_adaptation": 20,
+      "R6_security_remedy": 24
+    },
+    "deontic": {
+      "shall": 84,
+      "shall_not": 18,
+      "reasonable_efforts": 14,
+      "may": 22,
+      "none": 63
+    },
+    "obligor_type": {
+      "both": 38,
+      "city": 62,
+      "developer": 98,
+      "none": 2,
+      "third_party": 1
+    },
+    "verification": {
+      "none_stated": 177,
+      "third_party": 6,
+      "city_inspection": 4,
+      "self_report": 14
+    },
+    "quantity_status": {
+      "absent": 163,
+      "stated": 37,
+      "cross_ref": 1
+    },
+    "ledger": {
+      "sections_listed": 122,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "stlouis",
+    "rows": 56,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.505,
+    "uncovered_obligation_sentences": 1,
+    "uncovered_examples": [
+      "armory innovation data center project: summary of cba provisions the term sheet outlines the core commitments the developer will make to the land clearance for redevelopment authority (lcra) in a futu"
+    ],
+    "roles": {
+      "R4_fiscal_cost_sharing": 4,
+      "R2_performance_limit": 14,
+      "R6_security_remedy": 2,
+      "R3_community_investment": 4,
+      "R9_definitions_scope": 1,
+      "R7_contingent_adaptation": 3,
+      "R1_physical_mitigation": 15,
+      "R5_information_verification": 7,
+      "R8_governance": 6
+    },
+    "deontic": {
+      "shall_not": 7,
+      "shall": 43,
+      "none": 1,
+      "reasonable_efforts": 2,
+      "may": 3
+    },
+    "obligor_type": {
+      "developer": 50,
+      "both": 3,
+      "city": 3
+    },
+    "verification": {
+      "none_stated": 51,
+      "self_report": 3,
+      "third_party": 2
+    },
+    "quantity_status": {
+      "absent": 48,
+      "stated": 8
+    },
+    "ledger": {
+      "sections_listed": 21,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "stlouis_ord",
+    "rows": 26,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.021,
+    "uncovered_obligation_sentences": 496,
+    "uncovered_examples": [
+      "____, the board 18 of aldermen has determined that completion of the redevelopment projects is are of 19 economic significance to the city, will serve to benefit the general welfare, qualifies for 20 ",
+      "the redevelopment agreements shall be in substantially the forms 23 attached, with such changes therein as shall be approved by said mayor and comptroller 24 january 20, 2017 page 5 of 6 board bill no",
+      "in the event that 22 any part, section or subsection of this ordinance shall be determined to be or to have 23 been unlawful or unconstitutional, the remaining parts, sections and subsections shall be",
+      "286cs sponsored by: aldermen joseph roddy and marlene davis and remain in full force and effect, unless the court making such finding shall determine 1 that the valid portions standing alone are incom",
+      "after adoption of this ordinance by the board of aldermen, 4 this ordinance shall become effective on the 30th day after its approval by the mayor or 5 adoption over his veto;",
+      "provided that if, within ninety (90) days after the effective date of 6 this ordinance, the developer has not (i) executed redevelopment agreement pertaining 7 to the each rpa's redevelopment project ",
+      "as used in this agreement, the following words and terms shall have the following meanings: \"acquisition costs\" means the consideration paid by the developer or related entity to a third party to acqu",
+      "\"best efforts\" means actual, reasonable, good faith at tempts to accomplish or achieve the required obligation which shall be documented by the party taking such action, and proof of such documentatio",
+      "th e failure to provide such documentation upon written request within a reasonable period of time after receipt of such written request shall be deemed noncompliance with such obligation and a breach",
+      "\"economic activity taxes\" or \"eats\" shall have the meaning ascribed to such term in section 99.805 of the tif act, but excluding any taxes not subject to tax increment financing pursuant to missouri l",
+      "provided, however, that any such related entity or project lender shall also qualify as an approved investor and shall be designated in writing by the developer as the original purchaser.",
+      "\"payments in lieu of taxes\" or \"pilots\" shall have the meaning ascribed to such term in section 99.805 of the tif act, reduced by the amounts of such taxes as are excluded from pilots pursuant to othe",
+      "\"pilots account\" means the account within the specia l allocation fund established by the city and the finance officer pursuant to section 6.1 hereof, into which the city shall promptly deposit all pi",
+      "if, pursuant to such purchase agreement, any po rtion of the proceeds is to be paid subsequent to the date upon which the statement required by section 4.3 is submitted, the present value of such por ",
+      "if no tax credit purchase agreement has been executed, then th e total value of such proceeds shall be calculated as 84% (or such other market value as may be agreed) of the amount approved by the tax"
+    ],
+    "roles": {
+      "R2_performance_limit": 8,
+      "R5_information_verification": 4,
+      "R7_contingent_adaptation": 2,
+      "R8_governance": 3,
+      "R6_security_remedy": 4,
+      "R9_definitions_scope": 2,
+      "R3_community_investment": 3
+    },
+    "deontic": {
+      "shall": 11,
+      "reasonable_efforts": 3,
+      "shall_not": 6,
+      "may": 2,
+      "none": 4
+    },
+    "obligor_type": {
+      "developer": 21,
+      "city": 3,
+      "both": 1,
+      "third_party": 1
+    },
+    "verification": {
+      "none_stated": 22,
+      "self_report": 2,
+      "third_party": 2
+    },
+    "quantity_status": {
+      "absent": 24,
+      "stated": 2
+    },
+    "ledger": {
+      "sections_listed": 164,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "loudoun_crossmill",
+    "rows": 141,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.692,
+    "uncovered_obligation_sentences": 1,
+    "uncovered_examples": [
+      "upon development, it will be accessed from sycolin road."
+    ],
+    "roles": {
+      "R8_governance": 11,
+      "R7_contingent_adaptation": 18,
+      "R6_security_remedy": 3,
+      "R9_definitions_scope": 6,
+      "R2_performance_limit": 20,
+      "R1_physical_mitigation": 46,
+      "R5_information_verification": 25,
+      "R3_community_investment": 10,
+      "R4_fiscal_cost_sharing": 2
+    },
+    "deontic": {
+      "shall": 116,
+      "none": 4,
+      "shall_not": 9,
+      "may": 12
+    },
+    "obligor_type": {
+      "developer": 139,
+      "city": 2
+    },
+    "verification": {
+      "none_stated": 125,
+      "self_report": 8,
+      "city_inspection": 2,
+      "third_party": 6
+    },
+    "quantity_status": {
+      "absent": 90,
+      "stated": 50,
+      "cross_ref": 1
+    },
+    "ledger": {
+      "sections_listed": 80,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "festus",
+    "rows": 140,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.456,
+    "uncovered_obligation_sentences": 63,
+    "uncovered_examples": [
+      "this ordinance shall be and become infull force and effect from and after the date of its passage by the city council and the approval of themayor.",
+      "the planning, approval, construction, dedication, acceptance, and service obligations relating to potable water, non- potable process water, wastewater treatment, and related water infrastructure shal",
+      "(ii) notwithstanding the foregoing, developer shall not be obligated under this agreement, including to construct, fund, or reimburse the city for any applicable law as a condition to theapproved enti",
+      "developer further agrees to convey or encumbrances except those identified and approved by the city or appropriate public entity within the instrument of conveyance or dedication.",
+      "the city shall not unreasonably withhold, condition, or delay its cooperation with respect to any such alternative.",
+      "(iii) 0 the city shall have no affirmative obligation to institute condemnation proceedings;",
+      "notwithstanding the foregoing, developer shall have no obligation to indemnify any city indemnified party for any claim to the extent resulting from the negligence, gross negligence, or willful miscon",
+      "this indeimnification obligation shall apply (i) only with respect to matters that occurred prior to the date of conveyance or dedication of the applicable public improvement to the city or appropriat",
+      "such cooperation shall inciude, as reasonably requested by developer, timely review of proposed alternatives, exchange of relevant technical information in the possession or control of the city or the",
+      "in any such event, the city, the water department, and developer shall cooperate in good faith to agree on revisions to the water infrastructure plan that preserve, to the maxiinum extent reasonabiy p",
+      "utility service and capacity:project-limited obligation (i) the city and the water department shall provide utility service and system capacity reasonably necessary for the project as contemplated by ",
+      "(iii) )nothing in this agreement shall require developer to fund utility infrastructure materially exceeding the capacity reasonably necessary to serve the project, except to the extent otherwise expr",
+      "the utility public improvements shall be constructed in the manner, sequencing, and timeframe reasonably determined by developer, with the mutual assent of the city, consistent with the project schedu",
+      "such acceptance shall mot be unreasonably withheld, conditioned,or delayed.",
+      "the city shall cause the water department to negotiate, execute, and perform the water department letter agreement in good faith."
+    ],
+    "roles": {
+      "R8_governance": 22,
+      "R7_contingent_adaptation": 26,
+      "R4_fiscal_cost_sharing": 35,
+      "R6_security_remedy": 21,
+      "R2_performance_limit": 5,
+      "R1_physical_mitigation": 4,
+      "R3_community_investment": 14,
+      "R5_information_verification": 12,
+      "R9_definitions_scope": 1
+    },
+    "deontic": {
+      "none": 9,
+      "shall": 80,
+      "shall_not": 31,
+      "reasonable_efforts": 8,
+      "may": 12
+    },
+    "obligor_type": {
+      "city": 43,
+      "developer": 72,
+      "both": 25
+    },
+    "verification": {
+      "none_stated": 139,
+      "third_party": 1
+    },
+    "quantity_status": {
+      "absent": 124,
+      "stated": 14,
+      "cross_ref": 2
+    },
+    "ledger": {
+      "sections_listed": 162,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "piqua",
+    "rows": 208,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.567,
+    "uncovered_obligation_sentences": 1,
+    "uncovered_examples": [
+      "arington re constructon' recommendaton: coatodonnpitvenss wll be knprery costtultpemansntimpozeme proposed intersection geometry (not to scale) c-1 .egal approved boosterpumpstation land transferto pi"
+    ],
+    "roles": {
+      "R8_governance": 41,
+      "R4_fiscal_cost_sharing": 24,
+      "R9_definitions_scope": 25,
+      "R6_security_remedy": 28,
+      "R7_contingent_adaptation": 26,
+      "R5_information_verification": 38,
+      "R1_physical_mitigation": 17,
+      "R2_performance_limit": 9
+    },
+    "deontic": {
+      "none": 36,
+      "shall": 113,
+      "may": 17,
+      "shall_not": 30,
+      "reasonable_efforts": 12
+    },
+    "obligor_type": {
+      "city": 92,
+      "developer": 54,
+      "none": 13,
+      "both": 45,
+      "third_party": 4
+    },
+    "verification": {
+      "none_stated": 196,
+      "self_report": 11,
+      "city_inspection": 1
+    },
+    "quantity_status": {
+      "absent": 140,
+      "cross_ref": 29,
+      "stated": 39
+    },
+    "ledger": {
+      "sections_listed": 96,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "beaverdam",
+    "rows": 183,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.376,
+    "uncovered_obligation_sentences": 31,
+    "uncovered_examples": [
+      "will create jobs.benefitting the residents of the city and the surrounding communities;",
+      "will increase the value of taxable propeity within the district;",
+      "will enhance the value of other properties in the city;",
+      "will promote the orderly developmient of the property in accordance with the city's comprehensive and long range plans for growth and development adopted by the city;",
+      "infrastructure will be available to facilitate and support the development and operation of the project, and (ii) the city is committed to facilitate and assist the company in the development and oper",
+      "in addition to the words and terms elsewhere defined in this agreement, the following words and terms when used in this agreement shall have the following meanings: *administrative period\" means each ",
+      "provided however, that if the city elects to remove portions of the property from the district, as provided for in section 4(d) below, the term available tax increment shall then \"district increment\" ",
+      "\"public improvements\" shall mean the public improvements, including but not limited to water work, identified in the attached exhibit e, which the city will undertake to support the project's firstpha",
+      "\"tax increment\" shall have the meaning set forth in wis.",
+      "for example, if final costs of the public improverments was eight million five hundred thousand and no/100 dollars ($8,500,000), but the deposits made by the company total nine million one hundred tho",
+      "the incentive mros may not be pre-paid by the city except as or more of the incentive mros in full, but not in part, at any time.",
+      "as used herein *comprehensive plan\" shall mean that.certain city of beaver dam comprehensive plan dated february 16, 2009, and \"zoning ordinance' shall mean.",
+      "the city believes that the project will proyide economic benefits to the city by stimulating economic growth in the region.",
+      "as used herein,\"applicable rules\" shall mean all.",
+      "the city acknowledges that as of the effective date, the company cannot predict if, when or at: what rate the development of the project will occur, which will depend upon numerous factors, including "
+    ],
+    "roles": {
+      "R4_fiscal_cost_sharing": 44,
+      "R8_governance": 35,
+      "R1_physical_mitigation": 3,
+      "R5_information_verification": 23,
+      "R7_contingent_adaptation": 28,
+      "R6_security_remedy": 32,
+      "R9_definitions_scope": 12,
+      "R2_performance_limit": 6
+    },
+    "deontic": {
+      "shall_not": 36,
+      "none": 24,
+      "shall": 90,
+      "reasonable_efforts": 9,
+      "may": 24
+    },
+    "obligor_type": {
+      "city": 97,
+      "developer": 48,
+      "both": 32,
+      "none": 3,
+      "third_party": 3
+    },
+    "verification": {
+      "none_stated": 180,
+      "self_report": 1,
+      "city_inspection": 2
+    },
+    "quantity_status": {
+      "stated": 39,
+      "absent": 139,
+      "cross_ref": 5
+    },
+    "ledger": {
+      "sections_listed": 113,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "dekalb_vector",
+    "rows": 147,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.168,
+    "uncovered_obligation_sentences": 25,
+    "uncovered_examples": [
+      "ordinance2025-050 sectlon 4:due to the urgent need to immediately effect the annexation of theproperty into the city's corporate limits, the city's corporate authorities, by a vote of two-thirds of th",
+      "the company anticipates that the project will require a substantial, long-term commitment of capital and resources of the company, as well as the careful integration of public capital facilities, cons",
+      "the company is unwilling to risk such capital and resources without sufficient assurances from the city that, after the adoption 1 all initial-capitalized terms used in this agreement shall have the m",
+      "ordinance2025-050 of the project approval ordinances, among other things: (1) the property will be adequately entitled and zoned to permit the development and operation of the project;",
+      "(2) all required permits, approvals and entitlements for the project will be granted;",
+      "(3) all necessary public infrastructure will be available to facilitate and support the development and operation of the project;",
+      "(4) after the adoption of the project approval ordinances by the city council, the city zoning ordinance, including the development standards set forth therein, applicable to the project will remain u",
+      "1.8 \"data center buildings\" means four (4) separate buildings totaling approximately 2,965,000 square-feet as depicted on the final plan that will be used as data centers (as defined in the zoning ord",
+      "1.30 \"public improvements\" means those improvements that will be constructed by 4 ordinance2025-050 developer and the city in accordance with the final engineering plan and, upon completion, dedicated",
+      "1.34\"waste water agreement\" means that certain agreement to be entered into by the company and the kwrd and dated as of the effective date, pursuant to which waste water agreement the kwrd shall agree",
+      "the city acknowledges that pursuant to section 4.05 of the zoning ordinance, the property will be located within the sfr-1 district upon the annexation of the property into the corporate boundaries of",
+      "rather, such terms shall be deemed to refer to all other items or matters that could reasonably fall within the broadest possible scope of such term, statement or matter.",
+      "as used herein, the term \"business day\" shall mean a day that is not a saturday, sunday or legal holiday in the state.",
+      "all other references to \"days\" hereunder shall mean calendar days.",
+      "the parties acknowledge and agree that the individuals who are members of the group constituting the corporate authorities of the city and the members, capacities as members of such group and shall ha"
+    ],
+    "roles": {
+      "R8_governance": 57,
+      "R4_fiscal_cost_sharing": 7,
+      "R7_contingent_adaptation": 15,
+      "R9_definitions_scope": 12,
+      "R5_information_verification": 12,
+      "R1_physical_mitigation": 18,
+      "R6_security_remedy": 18,
+      "R2_performance_limit": 8
+    },
+    "deontic": {
+      "none": 28,
+      "may": 21,
+      "shall_not": 23,
+      "shall": 74,
+      "reasonable_efforts": 1
+    },
+    "obligor_type": {
+      "city": 65,
+      "developer": 47,
+      "both": 31,
+      "third_party": 2,
+      "none": 2
+    },
+    "verification": {
+      "none_stated": 141,
+      "self_report": 1,
+      "city_inspection": 5
+    },
+    "quantity_status": {
+      "absent": 120,
+      "stated": 23,
+      "cross_ref": 4
+    },
+    "ledger": {
+      "sections_listed": 162,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  },
+  {
+    "project_id": "port_washington",
+    "rows": 253,
+    "bad_json_lines": 0,
+    "rows_with_issues": 0,
+    "span_not_found": 0,
+    "coverage_of_source_chars": 0.433,
+    "uncovered_obligation_sentences": 51,
+    "uncovered_examples": [
+      "development of the north phase may or may not occur at all or may occur in smaller phases and/or with pauses in development activities.",
+      "the city acknowledges that it is encouraging technology campus/industrial development within the project area, and that the project will generate significant ad valorem property taxes in the city.",
+      "the city finds that the development, construction, operation and use of the project and the fulfillment of the terms and conditions of this agreement are in the vital and best interests of the city an",
+      "all capitalized terms used and not otherwise defined herein shall have the following meanings unless a different meaning clearly appears from the context: a.",
+      "\"development costs\" means the cumulative total development expenditures by developer, its affiliates and/or its tenants in acquiring, developing and equipping the project, which will include all soft ",
+      "\"developer reimbursements\" means the reimbursements for costs that the city will pay to developer solely from tax increment.",
+      "\"plans and specifications\" means the site plan, building and improvements plan, landscaping plan and other materials that the developer shall submit to the city for approval consistent with this agree",
+      "\"term\" means the term of this agreement, which shall continue from the date this agreement is fully executed until each party satisfies all obligations described herein or until the date of the expira",
+      "the city acknowledges that developer has processes and procedures for the payment of such expenditures, and that the city will work in good faith with the developer to accommodate such procedures.",
+      "article iv: no partnership or venture developer, its successors and/or assigns, and/or owners of the property, and their contractors or subcontractors shall be solely responsible for the completion of",
+      "nothing contained in this agreement shall create or effect any partnership, venture, or relationship between the city and developer, its successors and/or assigns and/or owners of the property, or any",
+      "the occurrence of any one or more of the following events shall constitute a default by developer hereunder: 11 54320081 1.",
+      "mediation shall proceed before a single mediator.",
+      "however, the parties shall agree to alternative dispute resolution if ordered by the united states district court for the eastern district of wisconsin.",
+      "developer shall maintain the following insurance policies (the \"insurance policies\") issued by insurers licensed in the state of wisconsin, with best's a-, vii ratings and in the financial size catego"
+    ],
+    "roles": {
+      "R9_definitions_scope": 10,
+      "R2_performance_limit": 24,
+      "R1_physical_mitigation": 41,
+      "R7_contingent_adaptation": 29,
+      "R8_governance": 56,
+      "R6_security_remedy": 28,
+      "R4_fiscal_cost_sharing": 45,
+      "R5_information_verification": 20
+    },
+    "deontic": {
+      "none": 22,
+      "shall": 166,
+      "may": 18,
+      "reasonable_efforts": 5,
+      "shall_not": 42
+    },
+    "obligor_type": {
+      "city": 87,
+      "developer": 75,
+      "none": 3,
+      "both": 56,
+      "third_party": 32
+    },
+    "verification": {
+      "none_stated": 238,
+      "self_report": 7,
+      "city_inspection": 7,
+      "third_party": 1
+    },
+    "quantity_status": {
+      "stated": 50,
+      "absent": 191,
+      "cross_ref": 12
+    },
+    "ledger": {
+      "sections_listed": 234,
+      "row_locators_not_in_ledger": []
+    },
+    "issues": []
+  }
+]

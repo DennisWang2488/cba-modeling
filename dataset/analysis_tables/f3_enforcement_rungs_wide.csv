@@ -1,0 +1,21 @@
+﻿project_id,cure period then termination,fee shifting,liquidated damages or penalty,meet and confer or mediation only,none or disclaimed,security instrument,specific performance or injunction
+beaverdam,True,False,False,False,True,False,True
+cedar_google,False,True,False,False,True,False,False
+cedar_qts,False,False,False,False,False,False,False
+deforest,False,True,False,False,True,True,True
+dekalb_vector,True,False,False,False,True,False,True
+desoto,True,False,False,False,True,False,True
+festus,False,False,False,True,True,False,False
+frederick,False,False,False,True,True,False,True
+frye,False,False,False,False,True,False,False
+hermantown,True,False,False,False,True,True,True
+lancaster,False,False,False,False,True,True,True
+liberty,False,False,False,False,True,False,True
+loudoun_crossmill,False,False,False,False,True,True,False
+middlesex,False,True,False,False,True,True,False
+pima_blue,False,True,False,True,True,False,False
+piqua,False,False,False,False,True,True,False
+port_washington,False,True,True,True,True,False,True
+stlouis,False,False,True,False,False,False,False
+stlouis_ord,False,False,True,False,True,False,False
+warrenton,False,False,False,False,True,False,False

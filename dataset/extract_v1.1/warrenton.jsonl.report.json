@@ -1,0 +1,59 @@
+{
+  "project_id": "warrenton",
+  "rows": 24,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.121,
+  "uncovered_obligation_sentences": 45,
+  "uncovered_examples": [
+    "the bonds will be issued pursuant to the provisions of sections 100.010 to 100.200 of th e revised statutes of missouri (\"chapter 100\") and article vi, section 27(b) o f the missouri constitution (col",
+    "(the municipality must be the legal owner of the personal property while the bonds are outstanding for the property to be eligible for tax abatement, as further described below.) the municipality will",
+    "the lease agreement will require the company, acting on behalf of the municipality, to use the bond proceeds to purchase and install the personal property.",
+    "under the lease agreement, the benefitted company typically: (1) unconditionally agrees to make payments sufficient to pay the principal of and interest on the bonds as they become due;",
+    "and (6) agrees to indemnify the municipality for liability the m unicipality might incur as a result of its participation in the transaction absent the municipality's negligent act or omission.",
+    "if the municipality and the company determine that partial tax abatement is desirable, the company may agree to make payments in lieu of taxes (sometimes referred to as \"pilots\").",
+    "while the project improvements and the public improvements are anticipated in conjunction with the project, they will not be acquired or installed with the proceeds of the bonds nor will the city take",
+    "the city's approval of this plan and the acquisition of the project equipment will not result in any real property tax abatement at the project site.",
+    "although the company expects to complete both phase 1 and phase 2 , the bond documents will not obligate the company to do so , nor will they require the project improvements or the public improvement",
+    "the sources of funds to be expended for the project equipment will be the proceeds of the bonds , in the maximum principal amount of $85 billion, together with other available funds of the company.",
+    "the bonds will not be an indebtedness or general obligation, debt or liability of the city or the state.",
+    "the city will lease the project equipment to the company.",
+    "if the actual investment is less than or greater than the estimates shown above, the assessed valuation of the project equipment will also likely be less than or greater than estimated, as applicable.",
+    "the warren county assessor will always make the final determination of the assessed value of the project equipment during the term of the abatement.",
+    "as shown above, t his plan assumes that the ambulance district and the fire district will elect to set their reimbursement rate s at 100% of the taxes they would have otherwise received in each year o"
+  ],
+  "roles": {
+    "R4_fiscal_cost_sharing": 4,
+    "R7_contingent_adaptation": 5,
+    "R2_performance_limit": 2,
+    "R6_security_remedy": 1,
+    "R9_definitions_scope": 1,
+    "R3_community_investment": 8,
+    "R8_governance": 3
+  },
+  "deontic": {
+    "shall": 16,
+    "may": 3,
+    "none": 5
+  },
+  "obligor_type": {
+    "developer": 18,
+    "third_party": 2,
+    "none": 3,
+    "city": 1
+  },
+  "verification": {
+    "none_stated": 24
+  },
+  "quantity_status": {
+    "stated": 16,
+    "absent": 7,
+    "cross_ref": 1
+  },
+  "ledger": {
+    "sections_listed": 46,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

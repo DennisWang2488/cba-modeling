@@ -1,0 +1,61 @@
+=== A. REC-anywhere definition, linear cost ===
+
+### LPW: 100 MW, E=7.01 TWh over 10y, theta~U[0,10] $/MWh, gamma=0.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.36/0.00/0.64           0.743    6.43M     6.43M |          2   5.00 0.800    7.01M     7.01M |    8.2
+   2 | 0.36/0.00/0.64           0.743    6.43M    16.84M |          3   6.00 0.840    6.73M    18.50M |    9.0
+   5 | 0.36/0.00/0.64           0.743    6.43M    32.46M |          3   7.50 0.900    5.26M    36.79M |   11.8
+  10 | 0.36/0.00/0.64           0.743    6.43M    58.48M |          2  10.00 1.000    0.01M    70.08M |   16.6
+
+### LPW (200 MW): 200 MW, E=14.02 TWh over 10y, theta~U[0,10] $/MWh, gamma=0.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.18/0.00/0.82           0.671    8.22M     8.22M |          2   5.00 0.800   14.02M    14.02M |   41.4
+   2 | 0.18/0.00/0.82           0.671    8.22M    27.04M |          3   6.00 0.840   13.46M    37.00M |   26.9
+   5 | 0.18/0.00/0.82           0.671    8.22M    55.26M |          3   7.50 0.900   10.52M    73.58M |   24.9
+  10 | 0.18/0.00/0.82           0.671    8.22M   102.31M |          2  10.00 1.000    0.01M   140.16M |   27.0
+
+### LPE reading A (per campus): 105 MW, E=7.36 TWh over 10y, theta~U[0,10] $/MWh, gamma=0.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.17/0.00/0.83           0.668    4.15M     4.15M |          2   5.00 0.800    7.36M     7.36M |   43.6
+   2 | 0.17/0.00/0.83           0.668    4.15M    13.98M |          3   6.00 0.840    7.06M    19.43M |   28.0
+   5 | 0.17/0.00/0.83           0.668    4.15M    28.73M |          3   7.50 0.900    5.52M    38.63M |   25.6
+  10 | 0.17/0.00/0.83           0.668    4.15M    53.30M |          2  10.00 1.000    0.00M    73.58M |   27.6
+
+### LPE reading B (per building): 105 MW, E=7.36 TWh over 10y, theta~U[0,10] $/MWh, gamma=0.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.34/0.00/0.66           0.736    6.60M     6.60M |          2   5.00 0.800    7.36M     7.36M |   10.3
+   2 | 0.34/0.00/0.66           0.736    6.60M    17.43M |          3   6.00 0.840    7.06M    19.43M |   10.3
+   5 | 0.34/0.00/0.66           0.736    6.60M    33.68M |          3   7.50 0.900    5.52M    38.63M |   12.8
+  10 | 0.34/0.00/0.66           0.736    6.60M    60.75M |          2  10.00 1.000    0.00M    73.58M |   17.4
+
+=== B. REC-anywhere, convex cost gamma=1 (middle tier can be used) ===
+
+### LPW: 100 MW, E=7.01 TWh over 10y, theta~U[0,10] $/MWh, gamma=1.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.25/0.04/0.70           0.710    7.24M     7.24M |          2   5.00 0.800    9.11M     9.11M |   20.5
+   2 | 0.25/0.04/0.70           0.710    7.24M    17.20M |         99   5.67 0.831    8.89M    20.54M |   16.3
+   5 | 0.25/0.04/0.70           0.710    7.24M    32.13M |        244   6.67 0.878    7.75M    38.50M |   16.5
+  10 | 0.25/0.04/0.70           0.710    7.24M    57.03M |        396   8.34 0.955    3.68M    70.61M |   19.2
+
+=== C. Regional-PPA definition: theta~U[5,30], linear cost ===
+
+### LPW: 100 MW, E=7.01 TWh over 10y, theta~U[5,30] $/MWh, gamma=0.0, lambda=1.0
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.00/0.00/1.00           0.600   10.00M    10.00M |          2  15.00 0.760   25.23M    25.23M |   60.4
+   2 | 0.00/0.00/1.00           0.600   10.00M    18.41M |          3  16.00 0.776   25.12M    35.99M |   48.9
+   5 | 0.00/0.00/1.00           0.600   10.00M    31.02M |          3  17.50 0.800   24.53M    52.56M |   41.0
+  10 | 0.00/0.00/1.00           0.600   10.00M    52.05M |          3  20.00 0.840   22.43M    81.29M |   36.0
+
+=== D. Fund multiplier lambda=1.5, REC-anywhere, linear ===
+
+### LPW: 100 MW, E=7.01 TWh over 10y, theta~U[0,10] $/MWh, gamma=0.0, lambda=1.5
+   b | draft: share100/80/60      cov     E[P]         V | opt: tiers    thr   cov     E[P]         V |  loss%
+   0 | 0.36/0.00/0.64           0.743    6.43M     9.65M |          2   5.00 0.800    7.01M    10.51M |    8.2
+   2 | 0.36/0.00/0.64           0.743    6.43M    20.06M |          2   5.67 0.827    6.88M    21.91M |    8.5
+   5 | 0.36/0.00/0.64           0.743    6.43M    35.67M |          2   6.67 0.867    6.23M    39.71M |   10.2
+  10 | 0.36/0.00/0.64           0.743    6.43M    61.70M |          2   8.34 0.933    3.89M    71.25M |   13.4
+
+=== E. Draft thresholds (indifference theta, $/MWh) ===
+LPW    E=7.01 TWh  theta(100 vs 80)= 3.57  theta(80 vs 60)= 3.57  implied $/MWh of shortfall = 3.57
+LPE-A  E=7.36 TWh  theta(100 vs 80)= 1.70  theta(80 vs 60)= 1.70  implied $/MWh of shortfall = 1.70
+LPE-B  E=7.36 TWh  theta(100 vs 80)= 3.40  theta(80 vs 60)= 3.40  implied $/MWh of shortfall = 3.40

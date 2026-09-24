@@ -1,0 +1,63 @@
+{
+  "project_id": "festus",
+  "rows": 140,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.456,
+  "uncovered_obligation_sentences": 63,
+  "uncovered_examples": [
+    "this ordinance shall be and become infull force and effect from and after the date of its passage by the city council and the approval of themayor.",
+    "the planning, approval, construction, dedication, acceptance, and service obligations relating to potable water, non- potable process water, wastewater treatment, and related water infrastructure shal",
+    "(ii) notwithstanding the foregoing, developer shall not be obligated under this agreement, including to construct, fund, or reimburse the city for any applicable law as a condition to theapproved enti",
+    "developer further agrees to convey or encumbrances except those identified and approved by the city or appropriate public entity within the instrument of conveyance or dedication.",
+    "the city shall not unreasonably withhold, condition, or delay its cooperation with respect to any such alternative.",
+    "(iii) 0 the city shall have no affirmative obligation to institute condemnation proceedings;",
+    "notwithstanding the foregoing, developer shall have no obligation to indemnify any city indemnified party for any claim to the extent resulting from the negligence, gross negligence, or willful miscon",
+    "this indeimnification obligation shall apply (i) only with respect to matters that occurred prior to the date of conveyance or dedication of the applicable public improvement to the city or appropriat",
+    "such cooperation shall inciude, as reasonably requested by developer, timely review of proposed alternatives, exchange of relevant technical information in the possession or control of the city or the",
+    "in any such event, the city, the water department, and developer shall cooperate in good faith to agree on revisions to the water infrastructure plan that preserve, to the maxiinum extent reasonabiy p",
+    "utility service and capacity:project-limited obligation (i) the city and the water department shall provide utility service and system capacity reasonably necessary for the project as contemplated by ",
+    "(iii) )nothing in this agreement shall require developer to fund utility infrastructure materially exceeding the capacity reasonably necessary to serve the project, except to the extent otherwise expr",
+    "the utility public improvements shall be constructed in the manner, sequencing, and timeframe reasonably determined by developer, with the mutual assent of the city, consistent with the project schedu",
+    "such acceptance shall mot be unreasonably withheld, conditioned,or delayed.",
+    "the city shall cause the water department to negotiate, execute, and perform the water department letter agreement in good faith."
+  ],
+  "roles": {
+    "R8_governance": 22,
+    "R7_contingent_adaptation": 26,
+    "R4_fiscal_cost_sharing": 35,
+    "R6_security_remedy": 21,
+    "R2_performance_limit": 5,
+    "R1_physical_mitigation": 4,
+    "R3_community_investment": 14,
+    "R5_information_verification": 12,
+    "R9_definitions_scope": 1
+  },
+  "deontic": {
+    "none": 9,
+    "shall": 80,
+    "shall_not": 31,
+    "reasonable_efforts": 8,
+    "may": 12
+  },
+  "obligor_type": {
+    "city": 43,
+    "developer": 72,
+    "both": 25
+  },
+  "verification": {
+    "none_stated": 139,
+    "third_party": 1
+  },
+  "quantity_status": {
+    "absent": 124,
+    "stated": 14,
+    "cross_ref": 2
+  },
+  "ledger": {
+    "sections_listed": 162,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

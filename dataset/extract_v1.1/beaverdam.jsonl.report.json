@@ -1,0 +1,65 @@
+{
+  "project_id": "beaverdam",
+  "rows": 183,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.376,
+  "uncovered_obligation_sentences": 31,
+  "uncovered_examples": [
+    "will create jobs.benefitting the residents of the city and the surrounding communities;",
+    "will increase the value of taxable propeity within the district;",
+    "will enhance the value of other properties in the city;",
+    "will promote the orderly developmient of the property in accordance with the city's comprehensive and long range plans for growth and development adopted by the city;",
+    "infrastructure will be available to facilitate and support the development and operation of the project, and (ii) the city is committed to facilitate and assist the company in the development and oper",
+    "in addition to the words and terms elsewhere defined in this agreement, the following words and terms when used in this agreement shall have the following meanings: *administrative period\" means each ",
+    "provided however, that if the city elects to remove portions of the property from the district, as provided for in section 4(d) below, the term available tax increment shall then \"district increment\" ",
+    "\"public improvements\" shall mean the public improvements, including but not limited to water work, identified in the attached exhibit e, which the city will undertake to support the project's firstpha",
+    "\"tax increment\" shall have the meaning set forth in wis.",
+    "for example, if final costs of the public improverments was eight million five hundred thousand and no/100 dollars ($8,500,000), but the deposits made by the company total nine million one hundred tho",
+    "the incentive mros may not be pre-paid by the city except as or more of the incentive mros in full, but not in part, at any time.",
+    "as used herein *comprehensive plan\" shall mean that.certain city of beaver dam comprehensive plan dated february 16, 2009, and \"zoning ordinance' shall mean.",
+    "the city believes that the project will proyide economic benefits to the city by stimulating economic growth in the region.",
+    "as used herein,\"applicable rules\" shall mean all.",
+    "the city acknowledges that as of the effective date, the company cannot predict if, when or at: what rate the development of the project will occur, which will depend upon numerous factors, including "
+  ],
+  "roles": {
+    "R4_fiscal_cost_sharing": 44,
+    "R8_governance": 35,
+    "R1_physical_mitigation": 3,
+    "R5_information_verification": 23,
+    "R7_contingent_adaptation": 28,
+    "R6_security_remedy": 32,
+    "R9_definitions_scope": 12,
+    "R2_performance_limit": 6
+  },
+  "deontic": {
+    "shall_not": 36,
+    "none": 24,
+    "shall": 90,
+    "reasonable_efforts": 9,
+    "may": 24
+  },
+  "obligor_type": {
+    "city": 97,
+    "developer": 48,
+    "both": 32,
+    "none": 3,
+    "third_party": 3
+  },
+  "verification": {
+    "none_stated": 180,
+    "self_report": 1,
+    "city_inspection": 2
+  },
+  "quantity_status": {
+    "stated": 39,
+    "absent": 139,
+    "cross_ref": 5
+  },
+  "ledger": {
+    "sections_listed": 113,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

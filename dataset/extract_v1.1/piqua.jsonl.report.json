@@ -1,0 +1,51 @@
+{
+  "project_id": "piqua",
+  "rows": 208,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.567,
+  "uncovered_obligation_sentences": 1,
+  "uncovered_examples": [
+    "arington re constructon' recommendaton: coatodonnpitvenss wll be knprery costtultpemansntimpozeme proposed intersection geometry (not to scale) c-1 .egal approved boosterpumpstation land transferto pi"
+  ],
+  "roles": {
+    "R8_governance": 41,
+    "R4_fiscal_cost_sharing": 24,
+    "R9_definitions_scope": 25,
+    "R6_security_remedy": 28,
+    "R7_contingent_adaptation": 26,
+    "R5_information_verification": 38,
+    "R1_physical_mitigation": 17,
+    "R2_performance_limit": 9
+  },
+  "deontic": {
+    "none": 36,
+    "shall": 113,
+    "may": 17,
+    "shall_not": 30,
+    "reasonable_efforts": 12
+  },
+  "obligor_type": {
+    "city": 92,
+    "developer": 54,
+    "none": 13,
+    "both": 45,
+    "third_party": 4
+  },
+  "verification": {
+    "none_stated": 196,
+    "self_report": 11,
+    "city_inspection": 1
+  },
+  "quantity_status": {
+    "absent": 140,
+    "cross_ref": 29,
+    "stated": 39
+  },
+  "ledger": {
+    "sections_listed": 96,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

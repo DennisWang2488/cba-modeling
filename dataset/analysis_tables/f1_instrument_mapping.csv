@@ -1,0 +1,21 @@
+﻿project_id,instrument_type,instrument
+lancaster,CBA,CBA
+liberty,CBA,CBA
+middlesex,CBA,CBA + MDA + side letter
+pima_blue,CBA,Community-benefit MOA
+cedar_google,development agreement,Development agreement
+hermantown,development agreement,Development agreement
+piqua,development agreement,Development agreement
+desoto,development agreement,Development agreement (IRB/PILOT)
+frye,development agreement,Development agreement
+deforest,development agreement,Pre-annexation agreement (draft)
+festus,development agreement,Infrastructure development & funding agreement
+beaverdam,development agreement,Development/TIF agreement
+dekalb_vector,development agreement,Annexation & development agreement
+port_washington,development agreement,Development agreement
+stlouis,plan or termsheet,Future CBA term sheet
+frederick,development agreement,DRRA proposal
+warrenton,plan or termsheet,Ch.100 plan + cost/benefit
+loudoun_crossmill,plan or termsheet,Rezoning proffers
+cedar_qts,ordinance or resolution,Restatement approval resolution
+stlouis_ord,ordinance or resolution,Ordinance 70497 (coded subset)

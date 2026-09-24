@@ -1,0 +1,60 @@
+{
+  "project_id": "liberty",
+  "rows": 32,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.272,
+  "uncovered_obligation_sentences": 11,
+  "uncovered_examples": [
+    "all capitalized terms used but not otherwise defined herein shall have the meanings set forth below: (a) affiliate: (i) as to any person (as defined below) other than a governmental authority (as defi",
+    "as used in this definition, \"control\" (including, with its correlative meanings, \"controlled by\" and \"under common control with\") shall mean possession, directly or indirectly, of power to direct or c",
+    "(g) term: the term of this agreement, which shall begin on the effective date and conclude on december 31, 2050.",
+    "this agreement will provide for support of the institute and further the developer's commitment to support education and research initiatives related to artificial intelligence and other emerging tech",
+    "if any provision of this agreement proves to be illegal, invalid, or unenforceable, the remainder of this agreement will not be affected by such finding.",
+    "except as expressly provided in this agreement, to the extent that there are any discrepancies between any other agreement and this agreement, the terms and provisions of this agreement shall control.",
+    "this agreement shall be governed by and interpreted in accordance with the internal laws of the state of missouri, without giving effect to conflict of laws provisions.",
+    "the covenants, conditions and agreements contained in this agreement will bind and inure to the benefit of the parties and their respective successors and/or permitted assigns.",
+    "any party may execute this agreement by facsimile or pdf signature and the other parties shall be entitled to rely on such facsimile signature or a pdf copy of an original signature transmitted to the",
+    "without limiting the foregoing, any party executing this agreement by facsimile or pdf signature shall immediately forward to the other parties an original signature page by overnight mail.",
+    "this agreement is solely for the benefit of the parties, and their successors and permitted assigns, and no provisions of this agreement shall be deemed to confer upon any other person, any remedy, cl"
+  ],
+  "roles": {
+    "R3_community_investment": 11,
+    "R7_contingent_adaptation": 4,
+    "R5_information_verification": 3,
+    "R4_fiscal_cost_sharing": 1,
+    "R6_security_remedy": 8,
+    "R8_governance": 5
+  },
+  "deontic": {
+    "shall": 25,
+    "shall_not": 2,
+    "none": 2,
+    "may": 2,
+    "reasonable_efforts": 1
+  },
+  "obligor_type": {
+    "developer": 9,
+    "tenant": 6,
+    "both": 16,
+    "none": 1
+  },
+  "verification": {
+    "none_stated": 28,
+    "third_party": 1,
+    "self_report": 2,
+    "city_inspection": 1
+  },
+  "quantity_status": {
+    "cross_ref": 7,
+    "stated": 7,
+    "ambiguous": 1,
+    "absent": 17
+  },
+  "ledger": {
+    "sections_listed": 35,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

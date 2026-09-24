@@ -1,0 +1,43 @@
+{
+  "sections": [
+    {"locator": "Recitals(6)", "title": "Recital - future phases / successor entities", "rows": ["pima_blue-001"]},
+    {"locator": "Recitals(7)", "title": "Recital - voluntary nature of commitments", "rows": ["pima_blue-002"]},
+    {"locator": "1", "title": "Project Water Use", "rows": ["pima_blue-003", "pima_blue-004", "pima_blue-005"]},
+    {"locator": "2", "title": "Economic Projections (intro)", "rows": ["pima_blue-006"]},
+    {"locator": "2(b)", "title": "Economic Projections - Subsequent Phases", "rows": ["pima_blue-007"]},
+    {"locator": "3(a)", "title": "Renewable Energy Commitment", "rows": ["pima_blue-008"]},
+    {"locator": "3(b)", "title": "Verification", "rows": ["pima_blue-009"]},
+    {"locator": "3(c)(ii)-ack", "title": "ESA background - TEP service under ESA", "rows": ["pima_blue-010"]},
+    {"locator": "3(c)(iii)-ack", "title": "ESA background - future phases require new energy supply agreements", "rows": ["pima_blue-011"]},
+    {"locator": "3(c)(i)-agree", "title": "Renewable Energy Commitment does not affect ESA", "rows": ["pima_blue-012"]},
+    {"locator": "3(c)(ii)-agree", "title": "Section 3 severability if contrary to law or jeopardizes ACC approval", "rows": ["pima_blue-013"]},
+    {"locator": "4", "title": "Community Contribution (intro)", "rows": ["pima_blue-014"]},
+    {"locator": "4(a)", "title": "Contribution Framework", "rows": ["pima_blue-015", "pima_blue-016", "pima_blue-017", "pima_blue-018", "pima_blue-019"]},
+    {"locator": "4(b)", "title": "Phase 1 Payment", "rows": ["pima_blue-020", "pima_blue-021", "pima_blue-022"]},
+    {"locator": "4(c)", "title": "Subsequent Phase Collaboration", "rows": ["pima_blue-023", "pima_blue-024", "pima_blue-025", "pima_blue-026", "pima_blue-027", "pima_blue-028"]},
+    {"locator": "5", "title": "Conflict of Interest", "rows": ["pima_blue-029"]},
+    {"locator": "6(a)", "title": "Miscellaneous - entire agreement / TEP not a party", "rows": ["pima_blue-030"]},
+    {"locator": "6(b)", "title": "Miscellaneous - governing law / venue / attorney's fees", "rows": ["pima_blue-031"]},
+    {"locator": "6(c)", "title": "Miscellaneous - remedies and limitations", "rows": ["pima_blue-032", "pima_blue-033", "pima_blue-034", "pima_blue-035", "pima_blue-036", "pima_blue-037", "pima_blue-038", "pima_blue-039", "pima_blue-040"]}
+  ],
+  "skipped": [
+    {"locator": "cover-pages-1-3", "reason": "other: BOSAIR administrative intake/routing form (pages 1-3) is not part of the operative MOA text; no obligations stated"},
+    {"locator": "MOA-title-block", "reason": "boilerplate"},
+    {"locator": "MOA-preamble", "reason": "definition_without_threshold"},
+    {"locator": "Recitals(1)", "reason": "recital"},
+    {"locator": "Recitals(2)", "reason": "recital"},
+    {"locator": "Recitals(3)", "reason": "recital"},
+    {"locator": "Recitals(4)", "reason": "recital"},
+    {"locator": "Recitals(5)", "reason": "recital"},
+    {"locator": "NOW-THEREFORE-clause", "reason": "boilerplate"},
+    {"locator": "2(a)-intro", "reason": "other: descriptive introduction to the EIS study, no deontic language; content summarized in row pima_blue-006"},
+    {"locator": "2(a)(i)", "reason": "other: non-binding economic projection figure from independent EIS; no shall/must/will/agrees-to language and no explicit non-binding disclaimer attached to this specific figure"},
+    {"locator": "2(a)(ii)", "reason": "other: non-binding economic projection figure from independent EIS; no deontic language"},
+    {"locator": "2(a)(iii)", "reason": "other: non-binding economic projection figure from independent EIS; no deontic language"},
+    {"locator": "2(a)(iv)", "reason": "other: non-binding economic projection figure from independent EIS; no deontic language"},
+    {"locator": "3(c)(i)-ack", "reason": "other: background acknowledgment of ACC's regulatory authority; no shall/must/will language, not an obligation created by this MOA"},
+    {"locator": "6(a)-entire-agreement", "reason": "boilerplate"},
+    {"locator": "6(b)-governing-law-venue", "reason": "boilerplate"},
+    {"locator": "signature-block", "reason": "boilerplate"}
+  ]
+}

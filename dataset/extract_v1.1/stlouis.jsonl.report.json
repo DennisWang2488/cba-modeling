@@ -1,0 +1,49 @@
+{
+  "project_id": "stlouis",
+  "rows": 56,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.505,
+  "uncovered_obligation_sentences": 1,
+  "uncovered_examples": [
+    "armory innovation data center project: summary of cba provisions the term sheet outlines the core commitments the developer will make to the land clearance for redevelopment authority (lcra) in a futu"
+  ],
+  "roles": {
+    "R4_fiscal_cost_sharing": 4,
+    "R2_performance_limit": 14,
+    "R6_security_remedy": 2,
+    "R3_community_investment": 4,
+    "R9_definitions_scope": 1,
+    "R7_contingent_adaptation": 3,
+    "R1_physical_mitigation": 15,
+    "R5_information_verification": 7,
+    "R8_governance": 6
+  },
+  "deontic": {
+    "shall_not": 7,
+    "shall": 43,
+    "none": 1,
+    "reasonable_efforts": 2,
+    "may": 3
+  },
+  "obligor_type": {
+    "developer": 50,
+    "both": 3,
+    "city": 3
+  },
+  "verification": {
+    "none_stated": 51,
+    "self_report": 3,
+    "third_party": 2
+  },
+  "quantity_status": {
+    "absent": 48,
+    "stated": 8
+  },
+  "ledger": {
+    "sections_listed": 21,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

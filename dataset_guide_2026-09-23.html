@@ -1,0 +1,252 @@
+<title>Reading the CBA Clause Dataset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,500;7..72,650&family=Public+Sans:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --ground:#f4f5f2; --paper:#fcfcfa; --ink:#1c2320; --ink-2:#4e5a55; --muted:#7b8782; --rule:#dde1dc;
+  --pen:#2d4f9e; --pen-soft:#e7ecf8; --mark:#f2e3a0; --mark-ink:#3b3417; --warn:#9a4a1c; --warn-soft:#f7e9df; --ok:#2f6b4a; --ok-soft:#e3f0e8;
+  --serif:"Literata",Georgia,"Times New Roman",serif; --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --ground:#131715; --paper:#1a1f1d; --ink:#e3e8e5; --ink-2:#aeb9b4; --muted:#85918c; --rule:#2e3633;
+    --pen:#9fb4ee; --pen-soft:#1f2a42; --mark:#5a4f1e; --mark-ink:#f5ecc4; --warn:#e8a47c; --warn-soft:#3a2518; --ok:#8fd0aa; --ok-soft:#1b3326;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#131715; --paper:#1a1f1d; --ink:#e3e8e5; --ink-2:#aeb9b4; --muted:#85918c; --rule:#2e3633;
+  --pen:#9fb4ee; --pen-soft:#1f2a42; --mark:#5a4f1e; --mark-ink:#f5ecc4; --warn:#e8a47c; --warn-soft:#3a2518; --ok:#8fd0aa; --ok-soft:#1b3326;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;padding-inline:16px;padding-block:0 72px}
+.shell{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:210px minmax(0,1fr);gap:48px}
+@media (max-width:860px){.shell{grid-template-columns:1fr;gap:0}.toc{position:static!important;border-bottom:1px solid var(--rule);padding-block:12px}}
+.toc{position:sticky;top:env(safe-area-inset-top,0px);align-self:start;padding-top:40px;font-size:14px}
+.toc p{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.toc a{color:var(--ink-2);text-decoration:none}
+.toc a:hover,.toc a:focus-visible{color:var(--pen);text-decoration:underline}
+.toc .part{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:8px}
+main{max-width:700px;padding-top:40px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--pen);margin:0 0 12px}
+h1{font-family:var(--serif);font-weight:650;font-size:clamp(28px,4vw,36px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.lede{font-family:var(--serif);font-size:18.5px;line-height:1.5;color:var(--ink-2);margin:0 0 14px}
+section{padding-top:44px;scroll-margin-top:16px}
+h2{font-family:var(--serif);font-weight:650;font-size:25px;line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h2 .n{font-family:var(--mono);font-size:13px;font-weight:500;color:var(--pen);display:block;margin-bottom:4px;letter-spacing:.04em}
+p,li{max-width:68ch}
+p{margin:0 0 12px}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:5px}
+code,.id{font-family:var(--mono);font-size:.86em;background:var(--pen-soft);color:var(--pen);padding:1px 5px;border-radius:3px;white-space:nowrap}
+.q{background:linear-gradient(transparent 12%,var(--mark) 12%,var(--mark) 88%,transparent 88%);color:var(--mark-ink);font-family:var(--serif);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.tw{overflow-x:auto;margin:10px 0 16px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:8px 12px;border-bottom:1px solid var(--rule)}
+tr:last-child td{border-bottom:0}
+th{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--ground)}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.lit{margin:12px 0 16px;padding:10px 14px;border:1px solid var(--rule);background:var(--paper);border-radius:6px;font-size:14px;color:var(--ink-2)}
+.lit b{color:var(--ink)}
+.lit .tag{font-family:var(--mono);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--pen);margin-right:6px}
+.verdict{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 16px}
+@media (max-width:560px){.verdict{grid-template-columns:1fr}}
+.verdict>div{padding:10px 14px;border-radius:6px;font-size:14.5px}
+.verdict .good{background:var(--ok-soft)} .verdict .bad{background:var(--warn-soft)}
+.verdict b{display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+.verdict .good b{color:var(--ok)} .verdict .bad b{color:var(--warn)}
+.verdict ul{margin:0;padding-left:18px}
+.key{font-family:var(--serif);font-size:17.5px;line-height:1.45;margin:14px 0 16px;padding-left:14px;border-left:3px solid var(--pen)}
+.flag{padding:10px 14px;margin:12px 0 16px;background:var(--warn-soft);border-radius:6px;font-size:14.5px}
+.flag b{color:var(--warn)}
+.math{font-family:var(--serif);font-size:17px;text-align:center;margin:12px 0 14px;overflow-x:auto;white-space:nowrap}
+.math i{font-style:italic}
+details{margin:12px 0 4px;background:var(--paper);border:1px solid var(--rule);border-radius:6px}
+summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:15px}
+summary:focus-visible{outline:2px solid var(--pen);outline-offset:2px}
+details .body{padding:0 14px 10px;border-top:1px dashed var(--rule);padding-top:10px;font-size:15px}
+.refs{font-size:13.5px;color:var(--ink-2)}
+.refs li{margin-bottom:6px}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--rule);font-size:13px;color:var(--muted)}
+</style>
+
+<div class="shell">
+<nav class="toc" aria-label="Contents">
+  <p>Contents</p>
+  <ol>
+    <li class="part">The data</li>
+    <li><a href="#l1">1 · Where it came from</a></li>
+    <li><a href="#l2">2 · Paragraph to rows</a></li>
+    <li><a href="#l3">3 · Five kinds of term</a></li>
+    <li><a href="#l4">4 · How far to trust it</a></li>
+    <li class="part">From data to model</li>
+    <li><a href="#l5">5 · What the data shows</a></li>
+    <li><a href="#l6">6 · The city's choices</a></li>
+    <li><a href="#l7">7 · The model</a></li>
+    <li><a href="#refs">References</a></li>
+  </ol>
+</nav>
+
+<main>
+<header>
+  <p class="eyebrow">Study guide · 23 September 2026</p>
+  <h1>Reading the data-center agreement dataset</h1>
+  <p class="lede">The dataset is a tool for building the model, not the contribution itself. This guide explains how it was made, how far it can be trusted, and how it feeds the model.</p>
+  <p>Seven short lessons. Quotes from agreements are <span class="q">highlighted</span>. A literature card gives a one-line note on each source the first time it is used.</p>
+</header>
+
+<section id="l1">
+  <h2><span class="n">Lesson 1</span>Where the data came from</h2>
+  <p><b>What.</b> Agreements between a US local government and a data-center developer that contain community terms, January 2024 to September 2026. We found them in two rounds (a pilot, then a sweep of news, council packets, public records and trackers) and checked against an outside index that lists 10 executed data-center CBAs; we hold 9. The corpus was closed on 22 September 2026: 39 documents registered, 26 with full text, <b>20 coded</b>.</p>
+  <p><b>The catch.</b> Only four of the 20 are called CBAs. The rest are development agreements, a TIF deal, rezoning proffers, a rejected proposal and a withdrawn draft. And the sample is not random: private deals are missing, and public ones may be the contested ones.</p>
+  <div class="lit"><span class="tag">Literature</span><b>Heckman (1979)</b>, the classic paper on sample selection bias: a proportion computed on a non-random sample can be off in either direction, and more of the same data does not fix it.</div>
+  <p><b>Why that is acceptable.</b> We use the data to map <em>which terms a city can use and at what levels</em>, a menu, not a frequency count. A draft or a rejected proposal still shows that a term can be written.</p>
+  <p class="key">Two kinds of claim. An <b>existence</b> claim ("one agreement does X") needs one document and survives a biased sample. A <b>proportion</b> claim ("X percent do Y") does not; trust only its direction, and only if it is lopsided.</p>
+  <details><summary>Self-check</summary><div class="body">"An agreement lets the developer decide how community money is split" is an existence claim (Pima County proves it). "Most numbers are negotiated" is a proportion claim: 85 percent is lopsided enough to trust the direction, not the number.</div></details>
+</section>
+
+<section id="l2">
+  <h2><span class="n">Lesson 2</span>From a paragraph to rows</h2>
+  <p><b>One row, one obligation</b>: one party, one action. A sentence holding two duties becomes two rows, because the model needs each dial separately.</p>
+  <div class="lit"><span class="tag">Literature</span><b>Crawford and Ostrom (1995)</b>, "A Grammar of Institutions": any rule splits into who (Attribute), must or may (Deontic), what (aIm), when (Condition) and the sanction (Or else). <b>Siddiki et al. (2011)</b> first applied this grammar line by line to real regulations. Our fields follow it, plus one extra field for how compliance is checked.</div>
+  <p>Example, Pima County §4(a):</p>
+  <div class="tw"><table>
+    <thead><tr><th>Row</th><th>Quote</th><th>What it sets</th></tr></thead>
+    <tbody>
+      <tr><td><span class="id">015</span></td><td><span class="q">a total of $15 million community donation over the life of the Project</span></td><td>how much</td></tr>
+      <tr><td><span class="id">016</span></td><td><span class="q">payments for a phase … after it obtains certificates of occupancy</span></td><td>when (linked to 015)</td></tr>
+      <tr><td><span class="id">017</span></td><td><span class="q">Payment will not be made for portions of the Property that are not developed</span></td><td>when (linked to 015)</td></tr>
+      <tr><td><span class="id">019</span></td><td><span class="q">any decisions on distributions shall be at Beale's sole discretion</span></td><td>who decides the spending</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Four rules.</b> Quotes are word for word and checked by program (no invented terms). Every paragraph is coded or listed as skipped with a reason (nothing silently missed). An amount not written is "absent", never zero. Duty strength is recorded as worded, without legal interpretation (so coders agree).</p>
+  <div class="verdict">
+    <div class="good"><b>Strong</b><ul><li>Every row traces to the source's exact words.</li><li>A published coding method.</li></ul></div>
+    <div class="bad"><b>Weak</b><ul><li>The program checks quotes, not interpretation.</li><li>Literal coding can mislead: row 019 reads "shall" but grants power.</li><li>How finely to split is a judgment, so row counts are not frequencies.</li></ul></div>
+  </div>
+</section>
+
+<section id="l3">
+  <h2><span class="n">Lesson 3</span>Five kinds of term</h2>
+  <p>We sort rows by what they <em>do</em> in a model, not by topic. Each kind is one model object:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Kind</th><th>Meaning</th><th>Model object</th><th class="num">Rows</th></tr></thead>
+    <tbody>
+      <tr><td>Standard</td><td>What the developer must achieve</td><td>mitigation level <i>m</i></td><td class="num">444</td></tr>
+      <tr><td>Payment</td><td>Money the developer pays</td><td>transfers; price for shortfall</td><td class="num">473</td></tr>
+      <tr><td>Verification</td><td>How anyone finds out</td><td>chance a breach is caught</td><td class="num">316</td></tr>
+      <tr><td>Consequence</td><td>What follows a breach</td><td>deposit, penalty</td><td class="num">344</td></tr>
+      <tr><td>Governance</td><td>Who decides, who is covered, term</td><td>who controls each variable</td><td class="num">873</td></tr>
+    </tbody>
+  </table></div>
+  <div class="lit"><span class="tag">Literature</span><b>Weitzman (1974)</b>: a regulator can cap a quantity or set a price, and they differ under uncertainty (our standard). <b>Roberts and Spence (1976)</b>: a cap plus a price for exceeding it can beat both (our in-lieu payment). <b>Becker (1968)</b>: deterrence equals the chance of being caught times the penalty (our verification and consequence). <b>Ostrom (2005)</b>: a typology of rules, including who holds which position and who is in scope (our governance).</div>
+  <p class="key">Verification and consequence are kept apart because they are Becker's two separate levers. Merged, we could not see that 91 percent of statements write a duty but name no way to check it.</p>
+  <p><b>How the sorting works.</b> The coder gives each row a functional role (R1 to R9); a fixed program rule maps roles to the five kinds. A condition inherits the kind of the duty it modifies. Keeping the rule in one place means a wrong rule is fixed once and rerun for all 20 documents. On 23 September that fixed 49 of 52 rows wrongly tagged as "pay instead of meeting a standard".</p>
+  <p><b>Three cautions.</b></p>
+  <ol>
+    <li><b>The kinds come from theory.</b> A clustering test (sentence embeddings, k-means) groups quotes by topic and does not match our functional kinds in 18 of 20 clusters. That is expected, but it does not prove the codes right; only a second coder can.</li>
+    <li><b>Governance is partly a catch-all.</b> 220 of its 873 rows are unlinked conditions, and about 250 more look like what the <em>city</em> gives (permit approvals, infrastructure, frozen rules). The model will need a place for the city's side of the deal.</li>
+    <li><b>Rules misfire.</b> A program reads words, not meaning, so when wrong it is wrong everywhere. Key labels need a human read.</li>
+  </ol>
+  <div class="lit"><span class="tag">Literature</span><b>Reimers and Gurevych (2019)</b>, Sentence-BERT: turns sentences into vectors whose distance reflects meaning. <b>MacQueen (1967)</b>: k-means, which splits points into k groups around centers.</div>
+</section>
+
+<section id="l4">
+  <h2><span class="n">Lesson 4</span>How far to trust it</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Layer</th><th>Check</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>Quotes are real</td><td>Program found all 2,450 in the source</td><td>Strong (scans checked against OCR text only)</td></tr>
+      <tr><td>Nothing missed</td><td>Every paragraph coded or listed as skipped</td><td>Fairly strong (not every sentence verified)</td></tr>
+      <tr><td>Consistent format</td><td>Cleaning; every change logged, no quote edited, rebuild is reproducible</td><td>Strong</td></tr>
+      <tr><td>Correct reading</td><td>Human spot check; second coder</td><td><b>Weakest: one coder so far</b></td></tr>
+    </tbody>
+  </table></div>
+  <div class="flag"><b>Spot check not yet done.</b> A 30-row sample is prepared but not filled in. It should be completed, and a sample drawn for the new control rule.</div>
+  <div class="lit"><span class="tag">Literature</span><b>Hanley and Lippman-Hand (1983)</b>, the "rule of three": zero errors in <i>n</i> checks puts the true rate below about 3/<i>n</i> (95 percent). <b>Cohen (1960)</b> and <b>Krippendorff (2004)</b>: the standard measures of agreement between coders.</div>
+  <p>So 30 clean rows show only that the error rate is probably under 10 percent. A second coder on about 150 rows, reported with an agreement statistic, is what would let the dataset stand on its own. For our purpose, building the model, the traceable quotes plus a completed spot check are enough.</p>
+</section>
+
+<section id="l5">
+  <h2><span class="n">Lesson 5</span>What the data shows</h2>
+  <p>Sorted by the Lesson 1 test.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Finding</th><th>Type</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>Payments follow construction milestones (a phase, occupancy, construction start)</td><td>Existence</td><td>Pima (per phase), Lancaster ($2.5M at financing and at operation), Cedar Rapids QTS ($300k a year per completed phase)</td></tr>
+      <tr><td>Who allocates community money varies: the city in some, the developer in one</td><td>Existence</td><td>Festus, Middlesex, Frederick (city); Pima (developer)</td></tr>
+      <tr><td>Paying instead of meeting a standard exists but is rare</td><td>Existence</td><td>3 statements: Lancaster's 80% and 60% clean-energy options; one Frederick infrastructure clause</td></tr>
+      <tr><td>Enforcement ranges from nothing to court orders</td><td>Existence</td><td>Pima disclaims damages and court enforcement; Middlesex has a 10-day cure and fee shifting; Lancaster posts a $10M letter of credit</td></tr>
+      <tr><td>Checking is rarely written down</td><td>Proportion</td><td>2,239 of 2,450 statements name no verification (91%)</td></tr>
+      <tr><td>Most numbers are negotiated, not set by the city alone</td><td>Proportion</td><td>2,086 of 2,450 (85%)</td></tr>
+      <tr><td>No payment is triggered by measured environmental harm (noise, water)</td><td>Absence</td><td>None of 119 payment amounts. An absence behaves like a proportion: true of these 20, not proven in general</td></tr>
+    </tbody>
+  </table></div>
+  <p class="key">What this means for the model: payments should depend on completed phases, not on harm; checking is the missing lever; the city proposes and the developer accepts; and who splits the money is a fact to read from each agreement, not an assumption.</p>
+</section>
+
+<section id="l6">
+  <h2><span class="n">Lesson 6</span>The city's choices</h2>
+  <p>From the rows we listed <b>24 candidate decision variables</b> (<code>decision_variables_v1.csv</code>). For each, a keyword rule selects its rows; the table records the documents, typical values, linked verification and consequence rows (explicit links only), and who controls it.</p>
+  <p><b>Who controls it</b> answers one question per row: <em>who can change this number in the next contract?</em> Negotiated (both sides), city (its own code or discretion), developer (its discretion), or fixed by state law, a regulator or a utility.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Variables</th><th>Control</th><th>In the small model</th></tr></thead>
+    <tbody>
+      <tr><td>Six standards: water, noise, cooling, clean energy, generators, buffers</td><td>negotiated</td><td>one mitigation level <i>m</i></td></tr>
+      <tr><td>Community payments, lump sum or yearly</td><td>negotiated</td><td>total transfers</td></tr>
+      <tr><td>Who splits the money</td><td>city or developer, by agreement</td><td>who picks <i>t<sub>g</sub></i></td></tr>
+      <tr><td>Payment triggers; security deposits</td><td>negotiated</td><td>next step</td></tr>
+      <tr><td>Tax breaks, approvals, infrastructure the city gives</td><td>negotiated</td><td>later (would move <i>K</i>)</td></tr>
+      <tr><td>Reports, inspections, penalties, cure periods</td><td>negotiated</td><td>later</td></tr>
+      <tr><td>In-lieu prices, jobs, project size, term, assignment</td><td>negotiated</td><td>later</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>Caution.</b> Keyword rules over- and under-select, so the variable list is a map, not a measurement.</p>
+</section>
+
+<section id="l7">
+  <h2><span class="n">Lesson 7</span>The model</h2>
+  <p><b>Setup.</b> A city chooses one mitigation level <i>m</i> and cash per resident <i>t<sub>g</sub></i> for each group <i>g</i> (<i>n<sub>g</sub></i> people). A resident of group <i>g</i> gets</p>
+  <p class="math"><i>U<sub>g</sub></i> = −<i>d<sub>g</sub></i> + <i>a<sub>g</sub></i><i>m</i> + <i>t<sub>g</sub></i></p>
+  <p>The developer accepts any package whose total cost is at most <i>K</i>. The city maximizes total resident welfare:</p>
+  <p class="math">max Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>U<sub>g</sub></i> &nbsp; subject to &nbsp; <i>C</i>(<i>m</i>) + Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>t<sub>g</sub></i> ≤ <i>K</i>, &nbsp; <i>t<sub>g</sub></i> ≥ 0</p>
+  <p><b>Why this shape.</b> Each piece comes from Lesson 5 and 6: standards collapse into <i>m</i>, community payments into <i>t</i>, and because terms are negotiated the city is bounded by what the developer accepts, <i>K</i>.</p>
+  <div class="lit"><span class="tag">Literature</span><b>Samuelson (1954)</b>: for a good everyone shares, the efficient amount sets marginal cost equal to the <em>sum</em> of everyone's marginal benefit.</div>
+  <p><b>Result 1 (Samuelson rule).</b> Mitigate until <i>C′</i>(<i>m</i>*) = Σ<sub><i>g</i></sub> <i>n<sub>g</sub></i><i>a<sub>g</sub></i>, or spend the whole budget on mitigation if that level costs more than <i>K</i>.</p>
+  <p><b>Result 2 (transfer neutrality).</b> The leftover budget can be split among groups in any way; welfare and <i>m</i>* do not change.</p>
+  <p><b>Is it right?</b> Result 2 rests on two assumptions: each resident values a dollar the same, and the city weights everyone equally. It also assumes the city picks the split, which Pima County contradicts. These are the places the model will open up.</p>
+  <p><b>How it grows</b>, in order:</p>
+  <ol>
+    <li><b>Phases and a deposit.</b> Payments follow completed phases, so let construction be uncertain and add a security deposit.</li>
+    <li><b>The city's side of the deal.</b> Approvals, infrastructure and tax breaks raise <i>K</i> at a cost to the city.</li>
+    <li><b>Checking and penalties.</b> Becker's two levers, where the data shows the biggest gap.</li>
+    <li><b>Fairness last.</b> Unequal weights across groups; this is where transfer neutrality breaks and who splits the money starts to matter.</li>
+  </ol>
+  <details><summary>Self-check: why does fairness break Result 2?</summary><div class="body">With unequal weights, a dollar to a favored group is worth more than a dollar spent elsewhere. So how the leftover is split changes welfare, and a more valuable leftover pulls spending away from <i>m</i>.</div></details>
+  <p>The full note with assumptions and proofs is <code>model/stylized_model_v1.md</code>.</p>
+</section>
+
+<section id="refs">
+  <h2>References</h2>
+  <ol class="refs">
+    <li>Becker, G. S. (1968). Crime and punishment: An economic approach. <i>Journal of Political Economy</i>, 76(2), 169–217.</li>
+    <li>Cohen, J. (1960). A coefficient of agreement for nominal scales. <i>Educational and Psychological Measurement</i>, 20(1), 37–46.</li>
+    <li>Crawford, S. E. S., &amp; Ostrom, E. (1995). A grammar of institutions. <i>American Political Science Review</i>, 89(3), 582–600.</li>
+    <li>Hanley, J. A., &amp; Lippman-Hand, A. (1983). If nothing goes wrong, is everything all right? Interpreting zero numerators. <i>JAMA</i>, 249(13), 1743–1745.</li>
+    <li>Heckman, J. J. (1979). Sample selection bias as a specification error. <i>Econometrica</i>, 47(1), 153–161.</li>
+    <li>Krippendorff, K. (2004). <i>Content Analysis: An Introduction to Its Methodology</i> (2nd ed.). Sage.</li>
+    <li>MacQueen, J. (1967). Some methods for classification and analysis of multivariate observations. <i>Proc. Fifth Berkeley Symposium</i>, 1, 281–297.</li>
+    <li>Ostrom, E. (2005). <i>Understanding Institutional Diversity</i>. Princeton University Press.</li>
+    <li>Reimers, N., &amp; Gurevych, I. (2019). Sentence-BERT: Sentence embeddings using Siamese BERT-networks. <i>EMNLP-IJCNLP 2019</i>, 3982–3992.</li>
+    <li>Roberts, M. J., &amp; Spence, M. (1976). Effluent charges and licenses under uncertainty. <i>Journal of Public Economics</i>, 5(3–4), 193–208.</li>
+    <li>Samuelson, P. A. (1954). The pure theory of public expenditure. <i>Review of Economics and Statistics</i>, 36(4), 387–389.</li>
+    <li>Siddiki, S., Weible, C. M., Basurto, X., &amp; Calanni, J. (2011). Dissecting policy designs: An application of the institutional grammar tool. <i>Policy Studies Journal</i>, 39(1), 79–103.</li>
+    <li>Weitzman, M. L. (1974). Prices vs. quantities. <i>Review of Economic Studies</i>, 41(4), 477–491.</li>
+  </ol>
+</section>
+
+<footer>Figures from <code>clauses_v1.1.csv</code> after the 23 September rebuild: 20 documents, one coder. Counts are observations, not population estimates.</footer>
+</main>
+</div>

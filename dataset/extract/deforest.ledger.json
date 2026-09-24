@@ -1,0 +1,458 @@
+{
+  "sections": [
+    {
+      "locator": "1",
+      "title": "Section 1. Reimbursement of Village Expenses.",
+      "rows": [
+        "deforest-001"
+      ]
+    },
+    {
+      "locator": "2",
+      "title": "Section 2. Government Approvals. (intro paragraphs)",
+      "rows": [
+        "deforest-002",
+        "deforest-003",
+        "deforest-004",
+        "deforest-005",
+        "deforest-107",
+        "deforest-108"
+      ]
+    },
+    {
+      "locator": "2(A)",
+      "title": "Section 2(A). Annexation.",
+      "rows": [
+        "deforest-006",
+        "deforest-007",
+        "deforest-109"
+      ]
+    },
+    {
+      "locator": "2(B)",
+      "title": "Section 2(B). Initial Land Use and Zoning Approvals.",
+      "rows": [
+        "deforest-008",
+        "deforest-009",
+        "deforest-010",
+        "deforest-011"
+      ]
+    },
+    {
+      "locator": "3",
+      "title": "Section 3. Village Cooperation.",
+      "rows": [
+        "deforest-012",
+        "deforest-013"
+      ]
+    },
+    {
+      "locator": "4",
+      "title": "Section 4. Development Feasibility.",
+      "rows": [
+        "deforest-014",
+        "deforest-015",
+        "deforest-016",
+        "deforest-017",
+        "deforest-018"
+      ]
+    },
+    {
+      "locator": "5",
+      "title": "Section 5. Development Agreement Required. (intro)",
+      "rows": [
+        "deforest-019",
+        "deforest-110",
+        "deforest-111"
+      ]
+    },
+    {
+      "locator": "5(A)",
+      "title": "5(A) Public Infrastructure Improvements",
+      "rows": [
+        "deforest-020"
+      ]
+    },
+    {
+      "locator": "5(B)",
+      "title": "5(B) Utility Operating Expenses",
+      "rows": [
+        "deforest-021"
+      ]
+    },
+    {
+      "locator": "5(C)",
+      "title": "5(C) Utility Rate Stabilization Fund",
+      "rows": [
+        "deforest-022"
+      ]
+    },
+    {
+      "locator": "5(D)",
+      "title": "5(D) Renewable Energy",
+      "rows": [
+        "deforest-023",
+        "deforest-024",
+        "deforest-025",
+        "deforest-026"
+      ]
+    },
+    {
+      "locator": "5(E)",
+      "title": "5(E) Residential Energy Generation",
+      "rows": [
+        "deforest-027"
+      ]
+    },
+    {
+      "locator": "5(F)",
+      "title": "5(F) Electric Generation and Transmission Facilities",
+      "rows": [
+        "deforest-028",
+        "deforest-029"
+      ]
+    },
+    {
+      "locator": "5(G)",
+      "title": "5(G) Wastewater Monitoring",
+      "rows": [
+        "deforest-030",
+        "deforest-031"
+      ]
+    },
+    {
+      "locator": "5(H)",
+      "title": "5(H) Private Well Protection",
+      "rows": [
+        "deforest-032"
+      ]
+    },
+    {
+      "locator": "5(I)",
+      "title": "5(I) Quality of Life Assurance for Neighbors",
+      "rows": [
+        "deforest-033",
+        "deforest-034",
+        "deforest-035",
+        "deforest-036"
+      ]
+    },
+    {
+      "locator": "5(J)",
+      "title": "5(J) Public Safety Equipment Funding",
+      "rows": [
+        "deforest-037"
+      ]
+    },
+    {
+      "locator": "5(K)",
+      "title": "5(K) Public Safety Station staffing during construction",
+      "rows": [
+        "deforest-038",
+        "deforest-039",
+        "deforest-040"
+      ]
+    },
+    {
+      "locator": "5(L)",
+      "title": "5(L) Tax Base Guarantee",
+      "rows": [
+        "deforest-041",
+        "deforest-042"
+      ]
+    },
+    {
+      "locator": "5(M)",
+      "title": "5(M) Hickory Lane Sanitary Sewer Recapture",
+      "rows": [
+        "deforest-043"
+      ]
+    },
+    {
+      "locator": "5(N)",
+      "title": "5(N) Funding of a Yahara River Watershed Conservation Fund",
+      "rows": [
+        "deforest-044"
+      ]
+    },
+    {
+      "locator": "5(O)",
+      "title": "5(O) Contribution for Interchange Reconstruction Project",
+      "rows": [
+        "deforest-045",
+        "deforest-046",
+        "deforest-047"
+      ]
+    },
+    {
+      "locator": "5(P)",
+      "title": "5(P) Investment in Public Transit",
+      "rows": [
+        "deforest-048",
+        "deforest-049"
+      ]
+    },
+    {
+      "locator": "5(Q)",
+      "title": "5(Q) Snowmobile Trail",
+      "rows": [
+        "deforest-050"
+      ]
+    },
+    {
+      "locator": "5(R)",
+      "title": "5(R) Investment in Workforce Housing",
+      "rows": [
+        "deforest-051"
+      ]
+    },
+    {
+      "locator": "5(S)",
+      "title": "5(S) Road Repairs",
+      "rows": [
+        "deforest-052",
+        "deforest-053",
+        "deforest-054"
+      ]
+    },
+    {
+      "locator": "5(T)",
+      "title": "5(T) Construction and Operational Restrictions (intro)",
+      "rows": [
+        "deforest-055"
+      ]
+    },
+    {
+      "locator": "5(T)(1)",
+      "title": "5(T)(1) Electric Power",
+      "rows": [
+        "deforest-056"
+      ]
+    },
+    {
+      "locator": "5(T)(2)",
+      "title": "5(T)(2) Backup Power Sources",
+      "rows": [
+        "deforest-057",
+        "deforest-058"
+      ]
+    },
+    {
+      "locator": "5(T)(3)",
+      "title": "5(T)(3) Liquid Cooling",
+      "rows": [
+        "deforest-059",
+        "deforest-060",
+        "deforest-061",
+        "deforest-062",
+        "deforest-063",
+        "deforest-064",
+        "deforest-065"
+      ]
+    },
+    {
+      "locator": "5(T)(4)",
+      "title": "5(T)(4) Private Wells",
+      "rows": [
+        "deforest-066",
+        "deforest-067",
+        "deforest-068",
+        "deforest-069"
+      ]
+    },
+    {
+      "locator": "5(T)(5)",
+      "title": "5(T)(5) Nuisances",
+      "rows": [
+        "deforest-070"
+      ]
+    },
+    {
+      "locator": "5(T)(6)",
+      "title": "5(T)(6) Fuel Storage",
+      "rows": [
+        "deforest-071",
+        "deforest-072"
+      ]
+    },
+    {
+      "locator": "5(T)(7)",
+      "title": "5(T)(7) Stormwater Management",
+      "rows": [
+        "deforest-073",
+        "deforest-074",
+        "deforest-075",
+        "deforest-076",
+        "deforest-077",
+        "deforest-078"
+      ]
+    },
+    {
+      "locator": "5(T)(8)",
+      "title": "5(T)(8) Noise Mitigation",
+      "rows": [
+        "deforest-079",
+        "deforest-080"
+      ]
+    },
+    {
+      "locator": "5(U)",
+      "title": "5(U) Community Commitment",
+      "rows": [
+        "deforest-081",
+        "deforest-082",
+        "deforest-083"
+      ]
+    },
+    {
+      "locator": "5(V)",
+      "title": "5(V) Decommissioning and Reclamation Guarantee",
+      "rows": [
+        "deforest-084",
+        "deforest-085",
+        "deforest-086",
+        "deforest-087",
+        "deforest-088"
+      ]
+    },
+    {
+      "locator": "5(W)",
+      "title": "5(W) Energy Efficiency",
+      "rows": [
+        "deforest-089"
+      ]
+    },
+    {
+      "locator": "5(X)",
+      "title": "5(X) Cooperation with Local Labor",
+      "rows": [
+        "deforest-090"
+      ]
+    },
+    {
+      "locator": "6(A)",
+      "title": "6(A) No Waiver",
+      "rows": [
+        "deforest-112",
+        "deforest-113"
+      ]
+    },
+    {
+      "locator": "6(B)",
+      "title": "6(B) Binding Effect",
+      "rows": [
+        "deforest-091",
+        "deforest-092"
+      ]
+    },
+    {
+      "locator": "6(D)",
+      "title": "6(D) Remedies for Breach",
+      "rows": [
+        "deforest-093",
+        "deforest-094",
+        "deforest-095",
+        "deforest-096",
+        "deforest-097"
+      ]
+    },
+    {
+      "locator": "6(E)",
+      "title": "6(E) Force Majeure",
+      "rows": [
+        "deforest-098"
+      ]
+    },
+    {
+      "locator": "6(F)",
+      "title": "6(F) No Third-Party Beneficiaries",
+      "rows": [
+        "deforest-099"
+      ]
+    },
+    {
+      "locator": "6(G)",
+      "title": "6(G) Limitation on Damages",
+      "rows": [
+        "deforest-100",
+        "deforest-114"
+      ]
+    },
+    {
+      "locator": "6(I)",
+      "title": "6(I) Severability",
+      "rows": [
+        "deforest-115",
+        "deforest-116"
+      ]
+    },
+    {
+      "locator": "6(K)",
+      "title": "6(K) Reserved Powers",
+      "rows": [
+        "deforest-101",
+        "deforest-117"
+      ]
+    },
+    {
+      "locator": "6(L)",
+      "title": "6(L) Governmental Authority",
+      "rows": [
+        "deforest-118"
+      ]
+    },
+    {
+      "locator": "6(M)",
+      "title": "6(M) Standards and Ordinances",
+      "rows": [
+        "deforest-119",
+        "deforest-120",
+        "deforest-121",
+        "deforest-122"
+      ]
+    },
+    {
+      "locator": "6(N)",
+      "title": "6(N) Changes in Laws",
+      "rows": [
+        "deforest-102",
+        "deforest-103",
+        "deforest-104"
+      ]
+    },
+    {
+      "locator": "6(P)",
+      "title": "6(P) Agreement Interpretation",
+      "rows": [
+        "deforest-105",
+        "deforest-106"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "Recitals",
+      "reason": "recital"
+    },
+    {
+      "locator": "6(C)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "6(H)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "6(J)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "6(O)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "6(Q)",
+      "reason": "boilerplate"
+    }
+  ]
+}

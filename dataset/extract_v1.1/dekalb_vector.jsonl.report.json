@@ -1,0 +1,65 @@
+{
+  "project_id": "dekalb_vector",
+  "rows": 147,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.168,
+  "uncovered_obligation_sentences": 25,
+  "uncovered_examples": [
+    "ordinance2025-050 sectlon 4:due to the urgent need to immediately effect the annexation of theproperty into the city's corporate limits, the city's corporate authorities, by a vote of two-thirds of th",
+    "the company anticipates that the project will require a substantial, long-term commitment of capital and resources of the company, as well as the careful integration of public capital facilities, cons",
+    "the company is unwilling to risk such capital and resources without sufficient assurances from the city that, after the adoption 1 all initial-capitalized terms used in this agreement shall have the m",
+    "ordinance2025-050 of the project approval ordinances, among other things: (1) the property will be adequately entitled and zoned to permit the development and operation of the project;",
+    "(2) all required permits, approvals and entitlements for the project will be granted;",
+    "(3) all necessary public infrastructure will be available to facilitate and support the development and operation of the project;",
+    "(4) after the adoption of the project approval ordinances by the city council, the city zoning ordinance, including the development standards set forth therein, applicable to the project will remain u",
+    "1.8 \"data center buildings\" means four (4) separate buildings totaling approximately 2,965,000 square-feet as depicted on the final plan that will be used as data centers (as defined in the zoning ord",
+    "1.30 \"public improvements\" means those improvements that will be constructed by 4 ordinance2025-050 developer and the city in accordance with the final engineering plan and, upon completion, dedicated",
+    "1.34\"waste water agreement\" means that certain agreement to be entered into by the company and the kwrd and dated as of the effective date, pursuant to which waste water agreement the kwrd shall agree",
+    "the city acknowledges that pursuant to section 4.05 of the zoning ordinance, the property will be located within the sfr-1 district upon the annexation of the property into the corporate boundaries of",
+    "rather, such terms shall be deemed to refer to all other items or matters that could reasonably fall within the broadest possible scope of such term, statement or matter.",
+    "as used herein, the term \"business day\" shall mean a day that is not a saturday, sunday or legal holiday in the state.",
+    "all other references to \"days\" hereunder shall mean calendar days.",
+    "the parties acknowledge and agree that the individuals who are members of the group constituting the corporate authorities of the city and the members, capacities as members of such group and shall ha"
+  ],
+  "roles": {
+    "R8_governance": 57,
+    "R4_fiscal_cost_sharing": 7,
+    "R7_contingent_adaptation": 15,
+    "R9_definitions_scope": 12,
+    "R5_information_verification": 12,
+    "R1_physical_mitigation": 18,
+    "R6_security_remedy": 18,
+    "R2_performance_limit": 8
+  },
+  "deontic": {
+    "none": 28,
+    "may": 21,
+    "shall_not": 23,
+    "shall": 74,
+    "reasonable_efforts": 1
+  },
+  "obligor_type": {
+    "city": 65,
+    "developer": 47,
+    "both": 31,
+    "third_party": 2,
+    "none": 2
+  },
+  "verification": {
+    "none_stated": 141,
+    "self_report": 1,
+    "city_inspection": 5
+  },
+  "quantity_status": {
+    "absent": 120,
+    "stated": 23,
+    "cross_ref": 4
+  },
+  "ledger": {
+    "sections_listed": 162,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

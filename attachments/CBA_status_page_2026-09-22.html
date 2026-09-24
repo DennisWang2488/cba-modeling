@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>CBA Design Status</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1f2933; --ink-2:#52606d; --muted:#8a96a3; --line:#e4e7eb;
+  --accent:#2a7f8e; --accent-soft:#e8f4f6; --violet:#6b5ca5; --violet-soft:#efecf8; --good:#3f8f5a; --good-soft:#e7f3ea;
+  --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a; --s4:#eda100; --s5:#e87ba4;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; --sans:"IBM Plex Sans",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.55;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto}
+header.top{padding:40px 0 22px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h1{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:13.5px;color:var(--ink-2)}
+.meta b{color:var(--ink);font-weight:500}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0;font-size:13.5px;border-bottom:1px solid var(--line)}
+nav.toc a{color:var(--ink-2);text-decoration:none}
+nav.toc a:hover{color:var(--accent);text-decoration:underline}
+section{padding:40px 0 8px;scroll-margin-top:48px}
+h2{font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.2;margin:0 0 14px;text-wrap:balance}
+h3{font-size:16px;font-weight:600;margin:26px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+ul,ol{margin:0 0 12px;padding-left:22px;max-width:70ch}
+li{margin-bottom:5px}
+.plain{font-family:var(--serif);font-size:19px;line-height:1.45;max-width:62ch;margin:4px 0 18px}
+.plain b{color:var(--accent);font-weight:600}
+figure{margin:14px 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:13px;color:var(--ink-2);margin-top:10px}
+.svgt{font-family:var(--sans);font-size:12px;fill:var(--ink-2)}
+.svgb{font-family:var(--sans);font-size:13px;font-weight:600;fill:var(--ink)}
+.svgm{font-family:var(--mono);font-size:11px;fill:var(--muted)}
+.tablewrap{overflow-x:auto;margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500}
+td:first-child{font-weight:500}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0 18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card .k{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:4px}
+.card h4{margin:0 0 6px;font-size:15.5px}
+.card p{margin:0;font-size:14px;color:var(--ink-2)}
+.box{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 8px 8px 0;margin:14px 0 18px;padding:12px 18px}
+.box .lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet);margin-bottom:6px}
+.box p,.box li{max-width:none}
+.note{background:var(--good-soft);border-radius:8px;padding:12px 16px;margin:14px 0 20px}
+.note .lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--good);margin-bottom:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--ink-2);margin:6px 0 2px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
+.refs{font-size:13.5px;color:var(--ink-2)}
+.refs li{margin-bottom:4px}
+.files{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">Status page · 24 September 2026</p>
+  <h1>Designing a data-center community benefits agreement: where we are</h1>
+  <div class="meta">
+    <span><b>Decision maker</b> the city</span>
+    <span><b>Data</b> 39 documents registered, 20 coded, 2,450 statements</span>
+    <span><b>Model</b> small case written up with proofs, no fairness yet</span>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#pipeline">1 · The plan</a>
+  <a href="#data">2 · Data status</a>
+  <a href="#kinds">3 · Five kinds of terms</a>
+  <a href="#choices">4 · The city's choices</a>
+  <a href="#model">5 · The small model</a>
+  <a href="#road">6 · What comes next</a>
+  <a href="#refs">References</a>
+</nav>
+
+<!-- 1 -->
+<section id="pipeline">
+  <h2>1 · The plan, in one picture</h2>
+  <p class="plain">Read the real agreements, turn their terms into a table, read the city's choices off the table, then build the model <b>from the smallest case up</b>. Fairness comes last.</p>
+  <figure>
+    <svg viewBox="0 0 820 190" role="img" aria-label="Four-step pipeline: documents, statements, decision variables, model">
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a96a3"/></marker></defs>
+      <g>
+        <rect x="10" y="30" width="180" height="96" rx="10" fill="#e8f4f6" stroke="#2a7f8e"/>
+        <text x="100" y="56" text-anchor="middle" class="svgb">1 · Documents</text>
+        <text x="100" y="78" text-anchor="middle" class="svgt">39 registered</text>
+        <text x="100" y="96" text-anchor="middle" class="svgt">26 with full text</text>
+        <text x="100" y="114" text-anchor="middle" class="svgm">done: 75–85% of public</text>
+      </g>
+      <line x1="192" y1="78" x2="218" y2="78" stroke="#8a96a3" stroke-width="2" marker-end="url(#arr)"/>
+      <g>
+        <rect x="220" y="30" width="180" height="96" rx="10" fill="#e8f4f6" stroke="#2a7f8e"/>
+        <text x="310" y="56" text-anchor="middle" class="svgb">2 · Statements</text>
+        <text x="310" y="78" text-anchor="middle" class="svgt">20 documents coded</text>
+        <text x="310" y="96" text-anchor="middle" class="svgt">2,450 rows, quotes verified</text>
+        <text x="310" y="114" text-anchor="middle" class="svgm">done, single coder</text>
+      </g>
+      <line x1="402" y1="78" x2="428" y2="78" stroke="#8a96a3" stroke-width="2" marker-end="url(#arr)"/>
+      <g>
+        <rect x="430" y="30" width="180" height="96" rx="10" fill="#e8f4f6" stroke="#2a7f8e"/>
+        <text x="520" y="56" text-anchor="middle" class="svgb">3 · City's choices</text>
+        <text x="520" y="78" text-anchor="middle" class="svgt">24 variables read off</text>
+        <text x="520" y="96" text-anchor="middle" class="svgt">each mapped to the model</text>
+        <text x="520" y="114" text-anchor="middle" class="svgm">done in draft</text>
+      </g>
+      <line x1="612" y1="78" x2="638" y2="78" stroke="#8a96a3" stroke-width="2" marker-end="url(#arr)"/>
+      <g>
+        <rect x="640" y="30" width="170" height="96" rx="10" fill="#ffffff" stroke="#8a96a3" stroke-dasharray="5 4"/>
+        <text x="725" y="56" text-anchor="middle" class="svgb">4 · Model</text>
+        <text x="725" y="78" text-anchor="middle" class="svgt">small → uncertainty</text>
+        <text x="725" y="96" text-anchor="middle" class="svgt">→ fairness</text>
+        <text x="725" y="114" text-anchor="middle" class="svgm">small case written up</text>
+      </g>
+      <text x="410" y="165" text-anchor="middle" class="svgt">Solid boxes are done or in progress; dashed boxes are next.</text>
+    </svg>
+  </figure>
+</section>
+
+<!-- 2 -->
+<section id="data">
+  <h2>2 · Data status</h2>
+
+  <h3>What we have collected</h3>
+  <figure>
+    <svg viewBox="0 0 820 230" role="img" aria-label="Bar chart of the 39 registered documents by tier">
+      <g class="svgt">
+        <text x="10" y="40" text-anchor="start" fill="#1f2933">Agreements with real community terms</text>
+        <rect x="300" y="26" width="360" height="18" rx="4" fill="#2a7f8e"><title>12 documents</title></rect><text x="668" y="40" class="svgb">12</text>
+        <text x="10" y="70" text-anchor="start" fill="#1f2933">Development agreements, partial terms</text>
+        <rect x="300" y="56" width="180" height="18" rx="4" fill="#2a7f8e"><title>6 documents</title></rect><text x="488" y="70" class="svgb">6</text>
+        <text x="10" y="100" text-anchor="start" fill="#1f2933">Tax or incentive only</text>
+        <rect x="300" y="86" width="180" height="18" rx="4" fill="#2a7f8e"><title>6 documents</title></rect><text x="488" y="100" class="svgb">6</text>
+        <text x="10" y="130" text-anchor="start" fill="#1f2933">Government guidance</text>
+        <rect x="300" y="116" width="150" height="18" rx="4" fill="#2a7f8e"><title>5 documents</title></rect><text x="458" y="130" class="svgb">5</text>
+        <text x="10" y="160" text-anchor="start" fill="#1f2933">Leads not yet verified</text>
+        <rect x="300" y="146" width="210" height="18" rx="4" fill="#9fc6cd"><title>7 leads</title></rect><text x="518" y="160" class="svgb">7</text>
+        <text x="10" y="190" text-anchor="start" fill="#1f2933">Deals still in negotiation</text>
+        <rect x="300" y="176" width="90" height="18" rx="4" fill="#9fc6cd"><title>3 deals</title></rect><text x="398" y="190" class="svgb">3</text>
+        <text x="10" y="222" class="svgm">39 documents, US, dated 2024-01 to 2026-09. Lighter bars are not yet verified.</text>
+      </g>
+    </svg>
+    <figcaption>An independent index (FAS, September 2026) found 10 executed CBAs nationally by records request; we have 9 of them. Full text is extracted for 26 documents, four of them by OCR. A final sweep of June to September 2026 found no new agreement with a public text and no new kind of term, so the corpus is closed at 22 September 2026.</figcaption>
+  </figure>
+
+  <h3>How a paragraph becomes rows</h3>
+  <p>One paragraph of the Pima County agreement, and the rows it turns into. Every row keeps the exact quote, and a program checks that the quote is really in the document.</p>
+  <div class="box">
+    <div class="lab">Source · Pima County MOA §4(a)</div>
+    <p style="font-family:var(--serif)">"Beale commits to providing a total of $15 million community donation over the life of the Project, with payments occurring commensurate with each phase of the Project. Beale will make payments for a phase of the Project after it obtains certificates of occupancy for such phase. Payment will not be made for portions of the Property that are not developed. … any decisions on distributions shall be at Beale's sole discretion."</p>
+  </div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Row</th><th>Who</th><th>Must / may</th><th>What</th><th>Trigger</th><th>Amount</th><th>Kind of term</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Developer</td><td>must</td><td>donate over project life</td><td>none</td><td>$15M total</td><td>Payment (transfer)</td></tr>
+      <tr><td>2</td><td>Developer</td><td>must</td><td>pay each phase's share</td><td>certificate of occupancy for that phase</td><td>set elsewhere</td><td>Payment, phase-triggered</td></tr>
+      <tr><td>3</td><td>Developer</td><td>must not</td><td>pay for undeveloped land</td><td>land not developed</td><td>0</td><td>Payment, exception</td></tr>
+      <tr><td>4</td><td>Developer</td><td>may</td><td>decide where the money goes</td><td>none</td><td>none</td><td>Governance</td></tr>
+    </tbody>
+  </table></div>
+  <p>Row 4 matters for the model: in this agreement the developer, not the county, decides how the money is split.</p>
+
+  <h3>What the twenty coded documents contain</h3>
+  <p>Statements per document by kind of term, after the v1.1 cleaning pass (codebook v1.3), the 23 September relabelling of alternative paths and the 24 September human review. Every statement is a verbatim quote checked against the source (for the four scanned documents, against the OCR text).</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Document</th><th>Standard</th><th>Payment</th><th>Verification</th><th>Consequence</th><th>Governance &amp; scope</th><th>Total</th></tr></thead>
+    <tbody>
+<tr><td>De Soto KS, DA</td><td>23</td><td>60</td><td>37</td><td>48</td><td>86</td><td>254</td></tr>
+<tr><td>Port Washington WI, Vantage DA</td><td>66</td><td>46</td><td>20</td><td>31</td><td>90</td><td>253</td></tr>
+<tr><td>Cedar Rapids IA, Google DA</td><td>33</td><td>40</td><td>31</td><td>29</td><td>76</td><td>209</td></tr>
+<tr><td>Piqua OH, DA (OCR)</td><td>27</td><td>33</td><td>40</td><td>31</td><td>77</td><td>208</td></tr>
+<tr><td>Hermantown MN, DA</td><td>27</td><td>35</td><td>38</td><td>27</td><td>74</td><td>201</td></tr>
+<tr><td>Frederick MD, DRRA (rejected)</td><td>29</td><td>28</td><td>10</td><td>27</td><td>92</td><td>186</td></tr>
+<tr><td>Beaver Dam WI, TIF DA (OCR)</td><td>9</td><td>47</td><td>23</td><td>32</td><td>72</td><td>183</td></tr>
+<tr><td>DeKalb IL, annexation DA (OCR)</td><td>27</td><td>7</td><td>12</td><td>19</td><td>82</td><td>147</td></tr>
+<tr><td>Lancaster PA, CBA draft</td><td>39</td><td>18</td><td>33</td><td>22</td><td>32</td><td>144</td></tr>
+<tr><td>Loudoun VA, proffers</td><td>72</td><td>15</td><td>30</td><td>3</td><td>21</td><td>141</td></tr>
+<tr><td>Festus MO, infrastructure agreement (OCR)</td><td>11</td><td>53</td><td>12</td><td>23</td><td>41</td><td>140</td></tr>
+<tr><td>DeForest WI, draft (withdrawn)</td><td>29</td><td>26</td><td>9</td><td>13</td><td>45</td><td>122</td></tr>
+<tr><td>St. Louis MO, term sheet + permit</td><td>31</td><td>9</td><td>7</td><td>2</td><td>7</td><td>56</td></tr>
+<tr><td>Chandler AZ, DA</td><td>5</td><td>0</td><td>4</td><td>10</td><td>24</td><td>43</td></tr>
+<tr><td>Pima County AZ, MOA</td><td>4</td><td>7</td><td>1</td><td>11</td><td>17</td><td>40</td></tr>
+<tr><td>Liberty MO, CBA</td><td>0</td><td>15</td><td>3</td><td>8</td><td>6</td><td>32</td></tr>
+<tr><td>Middlesex PA, CBA</td><td>0</td><td>10</td><td>1</td><td>3</td><td>13</td><td>27</td></tr>
+<tr><td>St. Louis MO, TIF ordinance (CB sections)</td><td>9</td><td>3</td><td>5</td><td>4</td><td>5</td><td>26</td></tr>
+<tr><td>Warrenton MO, Ch.100 plan</td><td>2</td><td>14</td><td>0</td><td>1</td><td>7</td><td>24</td></tr>
+<tr><td>Cedar Rapids IA, QTS resolution</td><td>1</td><td>7</td><td>0</td><td>0</td><td>6</td><td>14</td></tr>
+<tr><td><b>All 20</b></td><td>444</td><td>473</td><td>316</td><td>344</td><td>873</td><td>2450</td></tr>
+    </tbody>
+  </table></div>
+  <p>Three things stand out. Verification is thin everywhere: 316 of 2,450 statements, and 91 percent of statements name no way of being checked. Development agreements (De Soto, Cedar Rapids, Hermantown, Piqua, Beaver Dam, Port Washington) are dominated by fiscal and procedural terms; the documents called "community benefits agreements" (Lancaster, Liberty, Middlesex, Pima) are short and payment-heavy. Piqua, Beaver Dam and Port Washington contain no community investment at all; the St. Louis TIF ordinance contains no standalone benefits agreement, only workforce clauses.</p>
+<h3>How good is the coding</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Check</th><th>Result on 20 documents</th></tr></thead>
+    <tbody>
+      <tr><td>Quotes found verbatim in the source</td><td>2,450 of 2,450</td></tr>
+      <tr><td>Paragraphs accounted for (coded or explicitly skipped)</td><td>all, per document ledgers</td></tr>
+      <tr><td>Obligation sentences left uncovered inside coded ranges</td><td>0 to 1 per document, each a recital or boilerplate the coder listed</td></tr>
+      <tr><td>Documents split between two coders</td><td>8 long ones (De Soto, Frederick, Lancaster, Cedar Rapids Google, Hermantown, Beaver Dam, DeKalb, Port Washington), joined afterwards</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note"><div class="lab">What this does and does not mean</div><p>The quotes are real and the coverage is complete. But one coder (a language model following our scheme) did the coding. Before we report any counts as findings, two people will code a sample of about 150 statements and we will report how often they agree.</p></div>
+</section>
+
+<!-- 3 -->
+<section id="kinds">
+  <h2>3 · Five kinds of terms</h2>
+  <p>Every statement in the four agreements does one of five jobs. The list is not ours; each kind has a home in the economics of regulation or in institutional analysis, and each maps to one object in the model.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Kind</th><th>Plain meaning</th><th>Example from the data</th><th>In the model</th></tr></thead>
+    <tbody>
+      <tr><td>Standard</td><td>What the developer must achieve</td><td>Water use at most 20,000 gallons per day (Lancaster); no water-based cooling (Chandler)</td><td>the mitigation level \(m\)</td></tr>
+      <tr><td>Payment</td><td>Money the developer pays, as a fund or instead of meeting a standard</td><td>$15M over the project (Pima); $5M (LPW campus) or $2.5M (LPE campus) if only 80% clean energy (Lancaster)</td><td>transfers \(t_g\); a price for shortfall</td></tr>
+      <tr><td>Verification</td><td>How anyone finds out</td><td>Third-party annual check of the renewable commitment (Pima)</td><td>the signal the city sees</td></tr>
+      <tr><td>Consequence</td><td>What happens after a verified breach</td><td>No damages, no court enforcement (Pima); 10-day cure then fees (Middlesex)</td><td>security and penalty</td></tr>
+      <tr><td>Governance &amp; scope</td><td>Who decides, who is covered, definitions</td><td>Developer decides the split (Pima); covenant runs with the land (Middlesex)</td><td>who controls each variable</td></tr>
+    </tbody>
+  </table></div>
+  <p>Sources: standards are Weitzman's quantity instrument; a payment for shortfall is Roberts and Spence's price on top of a cap; verification is Becker's and Harrington's detection probability; the consequence is Crawford and Ostrom's "or else". Details and citations are in the research log.</p>
+</section>
+
+<!-- 4 -->
+<section id="choices">
+  <h2>4 · The city's choices</h2>
+  <p class="plain">Reading the 2,450 statements gives <b>24 candidate decision variables</b>. Six standards become the one mitigation level of the small model; community payments become its transfers; the rest wait for later steps.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>What the city can put in the agreement</th><th>Kind of term</th><th>Documents</th><th>Who can change it next time</th><th>In the small model</th></tr></thead>
+    <tbody>
+      <tr><td>Standards: water, noise, cooling, clean energy, generators, buffers</td><td>Standard</td><td>15</td><td>negotiated</td><td>\(m\), one index</td></tr>
+      <tr><td>Community payments: lump sum or yearly</td><td>Payment</td><td>15</td><td>negotiated</td><td>\(\sum_g n_g t_g\)</td></tr>
+      <tr><td>Who splits the community money</td><td>Governance</td><td>13</td><td>city in Festus, Middlesex, Frederick; developer in Pima</td><td>who picks \(t_g\): the city, by assumption</td></tr>
+      <tr><td>Price for falling short of a standard (in lieu)</td><td>Payment</td><td>2</td><td>negotiated</td><td>not yet (a price \(p\))</td></tr>
+      <tr><td>Jobs and local hiring</td><td>Standard, payment</td><td>15</td><td>negotiated</td><td>not yet</td></tr>
+      <tr><td>Project size: minimum investment, payment per MW or square foot</td><td>Standard, payment</td><td>12</td><td>negotiated</td><td>not yet (size is fixed)</td></tr>
+      <tr><td>Tax breaks given; PILOTs and fees received</td><td>Payment</td><td>16</td><td>negotiated; some set by state law</td><td>not yet (tax breaks would move \(K\))</td></tr>
+      <tr><td>Payment triggers (building done, occupancy) and security (letter of credit, bond)</td><td>Payment, consequence</td><td>17</td><td>negotiated</td><td>next step: phases and a deposit</td></tr>
+      <tr><td>Reports and inspections</td><td>Verification</td><td>17</td><td>negotiated</td><td>not yet (every promise is kept)</td></tr>
+      <tr><td>Cure period, penalties, termination</td><td>Consequence</td><td>17</td><td>negotiated</td><td>not yet (every promise is kept)</td></tr>
+      <tr><td>Term of the agreement; assignment to a buyer</td><td>Governance</td><td>17</td><td>negotiated</td><td>not yet</td></tr>
+    </tbody>
+  </table></div>
+  <p>Variables are found by keyword rules over the coded statements, so the document counts are a map, not a measurement. The full list (24 rows, with value ranges and the linked verification and consequence statements) is in the <code>DecisionVariables</code> sheet of the workbook.</p>
+  <div class="box">
+    <div class="lab">Who controls the numbers</div>
+    <p>For each statement we now ask one question: who can change this number in the next contract? The answer is mostly <b>both sides together</b>: 2,087 of 2,450 statements are negotiated terms. 103 are left to the city (its own code, or its discretion), 83 to the developer, and 177 are fixed by state law, a regulator or a utility. So a "city choice" in the model is really a proposal the developer must accept; the budget \(K\) stands for that.</p>
+    <p>Who splits the community money differs by agreement. In Festus, Middlesex and Frederick the local government decides. In Pima County the developer decides (statements pima_blue-019, -021, -028). An earlier summary said no agreement gives the developer this choice; that was wrong and is corrected.</p>
+  </div>
+  <div class="note"><div class="lab">Paying instead of meeting a standard is rare</div><p>Only 4 statements let the developer pay instead of meeting a standard: Lancaster's two clean-energy options and two Frederick clauses (pay the County's estimated cost of right-of-way and public infrastructure instead of building it; pay $10M instead of building $10M of recreation improvements, decided by a person on 24 September). An automatic rule had flagged 52. The other 48 are relabelled: most are alternative routes that involve no money, and 6 are payments that replace another payment, not a standard. Buying renewable certificates (St. Louis) counts as meeting the standard another way, not as a payment.</p></div>
+</section>
+
+<!-- 5 -->
+<section id="model">
+  <h2>5 · The small model, written out</h2>
+  <p class="plain">Start with the simplest thing the data supports: a city sets <b>one mitigation level</b> and <b>some cash transfers</b>, and the developer pays for both up to a total. No uncertainty, no fairness yet.</p>
+
+  <h3>The setting</h3>
+  <p>A data center is going to be built. Its location and size are fixed. The city can require the developer to mitigate harm (quieter generators, less water, cleaner power) and can require cash for residents. The developer will accept a total cost of at most \(K\). The city wants residents, as a whole, to be as well off as possible.</p>
+
+  <h3>Notation</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Symbol</th><th>Meaning</th><th>Who sets it</th></tr></thead>
+    <tbody>
+      <tr><td>\(g = 1,\dots,G\)</td><td>groups of residents, for example by distance from the site</td><td>given</td></tr>
+      <tr><td>\(n_g\)</td><td>number of people in group \(g\)</td><td>given</td></tr>
+      <tr><td>\(m\)</td><td>the mitigation level, one number, higher is more mitigation</td><td><b>city</b></td></tr>
+      <tr><td>\(t_g \ge 0\)</td><td>cash per person to group \(g\)</td><td><b>city</b></td></tr>
+      <tr><td>\(d_g\)</td><td>harm per person in group \(g\) if there were no mitigation</td><td>given</td></tr>
+      <tr><td>\(a_g\)</td><td>how much one unit of mitigation helps a person in group \(g\)</td><td>given</td></tr>
+      <tr><td>\(C(m)\)</td><td>cost of mitigation, increasing and convex</td><td>given</td></tr>
+      <tr><td>\(K\)</td><td>the most the developer will pay in total</td><td>given</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>The problem</h3>
+  <p>A person in group \(g\) ends up with</p>
+  $$U_g = -d_g + a_g\,m + t_g .$$
+  <p>The city chooses \(m\) and the \(t_g\) to make the population total as large as possible, within the developer's budget:</p>
+  $$\max_{m,\,t}\ \sum_g n_g U_g \qquad \text{subject to}\qquad C(m) + \sum_g n_g t_g \le K,\quad t_g \ge 0 .$$
+
+  <h3>What the answer looks like</h3>
+  <div class="box">
+    <div class="lab">Result 1 · the mitigation rule</div>
+    <p>Set mitigation where its marginal cost equals the total marginal benefit across all residents:</p>
+    $$C'(m^*) = \sum_g n_g a_g .$$
+    <p>If that level costs more than \(K\), spend the whole budget on mitigation instead: \(m^* = C^{-1}(K)\).</p>
+    <p><i>Why.</i> Every dollar of budget not spent on mitigation becomes a dollar of transfers, and transfers add one to one to the total. So the total equals \(\sum_g n_g(a_g m - d_g) + K - C(m)\), and the best \(m\) is where the derivative is zero.</p>
+  </div>
+  <div class="box">
+    <div class="lab">Result 2 · transfers do not change the mitigation level</div>
+    <p>Once \(m^*\) is fixed, the leftover \(K - C(m^*)\) can be split among groups in any way; the total is the same. So in this model the split of the cash is a free choice for the city. This is exactly the slot where fairness will enter later.</p>
+  </div>
+
+  <h3>A worked example</h3>
+  <p>Two groups of one person each. Group 1 lives next to the site: harm 8, helped 1 per unit of mitigation. Group 2 lives farther away: harm 0, helped 3 per unit (say, from cleaner regional power). Mitigation costs \(C(m)=m^2\), and the developer will pay at most \(K = 8\).</p>
+  <p>Result 1 says \(2m^* = 1 + 3\), so \(m^* = 2\), costing 4. The remaining 4 goes to transfers. Total welfare is \((-8+2) + (0+6) + 4 = 4\).</p>
+  <figure>
+    <svg viewBox="0 0 820 300" role="img" aria-label="Line chart of total welfare against mitigation level, peaking at m equals 2">
+      <g class="svgt">
+        <!-- axes: x from m=0..4 maps 80..740 ; y W from -4..4 maps 250..40 -->
+        <line x1="80" y1="250" x2="740" y2="250" stroke="#e4e7eb"/>
+        <line x1="80" y1="145" x2="740" y2="145" stroke="#e4e7eb"/>
+        <line x1="80" y1="40" x2="740" y2="40" stroke="#e4e7eb"/>
+        <text x="70" y="254" text-anchor="end" class="svgm">−4</text><text x="70" y="149" text-anchor="end" class="svgm">0</text><text x="70" y="44" text-anchor="end" class="svgm">4</text>
+        <text x="80" y="272" text-anchor="middle" class="svgm">0</text><text x="245" y="272" text-anchor="middle" class="svgm">1</text><text x="410" y="272" text-anchor="middle" class="svgm">2</text><text x="575" y="272" text-anchor="middle" class="svgm">3</text><text x="740" y="272" text-anchor="middle" class="svgm">4</text>
+        <text x="410" y="292" text-anchor="middle">mitigation level \(m\)</text>
+        <text x="20" y="150" transform="rotate(-90 20 150)" text-anchor="middle">total welfare \(W(m)=4m-m^2\)</text>
+        <!-- curve W=4m-m^2 sampled -->
+        <polyline fill="none" stroke="#2a78d6" stroke-width="2" points="80,145 121,120 163,99 204,81 245,66 286,55 328,47 369,42 410,40 451,42 492,47 533,55 575,66 616,81 657,99 698,120 740,145"/>
+        <!-- feasible region shading: m <= sqrt(8)=2.83 -> x=80+2.83*165=547 -->
+        <line x1="547" y1="40" x2="547" y2="250" stroke="#8a96a3" stroke-dasharray="4 4"/>
+        <text x="552" y="60" class="svgm">budget limit</text><text x="552" y="74" class="svgm">C(m)=K at m=2.83</text>
+        <circle cx="410" cy="40" r="5" fill="#2a78d6" stroke="#fff" stroke-width="2"><title>m* = 2, W = 4</title></circle>
+        <text x="410" y="28" text-anchor="middle" class="svgb">m* = 2, W = 4</text>
+      </g>
+    </svg>
+    <figcaption>Total welfare as a function of the mitigation level in the example. The peak is where marginal cost \(2m\) equals total marginal benefit \(4\). Anything left of the budget line is affordable.</figcaption>
+  </figure>
+
+  <h3>What the small model says in words</h3>
+  <ul>
+    <li>Mitigation should be pushed until one more unit costs the developer more than it helps residents in total.</li>
+    <li>How much the developer pays in cash is whatever budget is left after that.</li>
+    <li>Who gets the cash is not decided by efficiency. That is why fairness is the natural next question, and why it comes after this model, not inside it.</li>
+  </ul>
+
+  <h3>What it leaves out, on purpose</h3>
+  <ul>
+    <li>Uncertainty: whether the buildings get built, whether the harm is as estimated.</li>
+    <li>Verification and penalties: here every promise is kept.</li>
+    <li>Several mitigation instruments at once, and menus of discrete options.</li>
+    <li>Fairness across groups.</li>
+  </ul>
+</section>
+
+<!-- 6 -->
+<section id="road">
+  <h2>6 · What comes next</h2>
+  <div class="cards">
+    <div class="card"><div class="k">Data · done</div><h4>Corpus coded and closed</h4><p>20 documents, 2,450 statements, including the four scans after OCR and Port Washington after a manual download. A cleaning pass (v1.1) normalised units, obligors and quantities with a full change log; on 23 September the control rule was rewritten and the in-lieu labels audited; on 24 September a person settled three open labels (codebook v1.3). Still open: Fort Meade, where only a scanned agenda packet exists.</p></div>
+    <div class="card"><div class="k">Data · needs a second person</div><h4>Agreement check</h4><p>Two people code about 150 statements independently; report how often they agree. Decides whether the dataset stands on its own. A hand check of 30 control labels is under way. Still open: whether Lancaster's LPE price is per building or per campus.</p></div>
+    <div class="card"><div class="k">Model · step 2</div><h4>Add completed phases</h4><p>Payments in the data are triggered by finished buildings, not by measured harm. Add a phase count and a security deposit; get a rule for the deposit.</p></div>
+    <div class="card"><div class="k">Model · last</div><h4>Fairness</h4><p>Guarantee each group does not lose, or weight groups by distance. We already have a note showing that such a guarantee can lower the mitigation level; it waits until the base model is written.</p></div>
+  </div>
+  <h3>Questions</h3>
+  <ol>
+    <li>Five kinds of terms, or the original four?</li>
+    <li>Small model first, fairness last: is that the right order for the paper?</li>
+    <li>Should the dataset be a contribution on its own, or only the evidence behind the model?</li>
+  </ol>
+</section>
+
+<section id="refs">
+  <h2>References</h2>
+  <ol class="refs">
+    <li>Weitzman, M. L. (1974). Prices vs. quantities. <i>Review of Economic Studies</i> 41(4).</li>
+    <li>Roberts, M. J. &amp; Spence, M. (1976). Effluent charges and licenses under uncertainty. <i>Journal of Public Economics</i> 5.</li>
+    <li>Becker, G. S. (1968). Crime and punishment: an economic approach. <i>Journal of Political Economy</i> 76(2).</li>
+    <li>Harrington, W. (1988). Enforcement leverage when penalties are restricted. <i>Journal of Public Economics</i> 37.</li>
+    <li>Crawford, S. E. S. &amp; Ostrom, E. (1995). A grammar of institutions. <i>American Political Science Review</i> 89(3).</li>
+    <li>Ostrom, E. (2005). <i>Understanding Institutional Diversity</i>. Princeton University Press.</li>
+    <li>Frantz, C. K. &amp; Siddiki, S. (2021). Institutional Grammar 2.0. <i>Public Administration</i> 99(2).</li>
+    <li>Halterman, A. &amp; Keith, K. A. (2025). Codebook LLMs. <i>Political Analysis</i> 34(2).</li>
+    <li>Egami, N., Hinck, M., Stewart, B. M. &amp; Wei, H. (2023). Using imperfect surrogates for downstream inference. <i>NeurIPS</i>.</li>
+  </ol>
+  <h3>Files</h3>
+  <ul class="files">
+    <li>CBA_research_log_2026-09-22.md — the log behind this page</li>
+    <li>CBA_clause_data_2026-09-23.xlsx — registry (39 documents) and coded statements (2,450, cleaned v1.1)</li>
+    <li>meeting_note_2026-09-17_original.html — the 17 September meeting note this page replaces</li>
+  </ul>
+</section>
+
+</div>
+</body>
+</html>

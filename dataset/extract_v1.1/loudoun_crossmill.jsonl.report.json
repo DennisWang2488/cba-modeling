@@ -1,0 +1,49 @@
+{
+  "project_id": "loudoun_crossmill",
+  "rows": 141,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.692,
+  "uncovered_obligation_sentences": 1,
+  "uncovered_examples": [
+    "upon development, it will be accessed from sycolin road."
+  ],
+  "roles": {
+    "R8_governance": 11,
+    "R7_contingent_adaptation": 18,
+    "R6_security_remedy": 3,
+    "R9_definitions_scope": 6,
+    "R2_performance_limit": 20,
+    "R1_physical_mitigation": 46,
+    "R5_information_verification": 25,
+    "R3_community_investment": 10,
+    "R4_fiscal_cost_sharing": 2
+  },
+  "deontic": {
+    "shall": 116,
+    "none": 4,
+    "shall_not": 9,
+    "may": 12
+  },
+  "obligor_type": {
+    "developer": 139,
+    "city": 2
+  },
+  "verification": {
+    "none_stated": 125,
+    "self_report": 8,
+    "city_inspection": 2,
+    "third_party": 6
+  },
+  "quantity_status": {
+    "absent": 90,
+    "stated": 50,
+    "cross_ref": 1
+  },
+  "ledger": {
+    "sections_listed": 80,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

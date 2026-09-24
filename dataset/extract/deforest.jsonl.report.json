@@ -1,0 +1,51 @@
+{
+  "project_id": "deforest",
+  "rows": 122,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.71,
+  "uncovered_obligation_sentences": 0,
+  "uncovered_examples": [],
+  "roles": {
+    "R4_fiscal_cost_sharing": 9,
+    "R8_governance": 31,
+    "R1_physical_mitigation": 17,
+    "R9_definitions_scope": 6,
+    "R7_contingent_adaptation": 13,
+    "R2_performance_limit": 11,
+    "R5_information_verification": 9,
+    "R3_community_investment": 15,
+    "R6_security_remedy": 11
+  },
+  "deontic": {
+    "shall": 82,
+    "reasonable_efforts": 3,
+    "may": 12,
+    "none": 10,
+    "shall_not": 15
+  },
+  "obligor_type": {
+    "developer": 87,
+    "city": 19,
+    "both": 15,
+    "third_party": 1
+  },
+  "verification": {
+    "self_report": 5,
+    "none_stated": 86,
+    "city_inspection": 17,
+    "third_party": 14
+  },
+  "quantity_status": {
+    "absent": 106,
+    "cross_ref": 2,
+    "stated": 13,
+    "ambiguous": 1
+  },
+  "ledger": {
+    "sections_listed": 57,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

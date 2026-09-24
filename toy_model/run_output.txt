@@ -1,0 +1,78 @@
+=== Baseline (k=30) ===
+design          rule                               d*         expR   expP   nVer     city    owner
+draft           complaint 1/2yr s=(1,1)            (0, 0)      0.0    0.0   6.63     13.3      0.0
+info-only       scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     10.0      0.0
+incentive-only  complaint 1/4yr s=(1,0)            (0, 0)      0.0    0.0   4.09      8.2      0.0
+joint           complaint 1/4yr s=(1,0)            (0, 0)      0.0    0.0   4.09      8.2      0.0
+
+=== Grid: where do the three designs differ? ===
+  k  c_v  l1P  l0R | incentive-only                     city | joint                              city d*      | info-only                city
+  3    1 0.05 0.05 | none                                nan | scheduled 1/4yr                    15.0 (1, 0)  | scheduled 1/4yr          15.0  <-- differ
+  3    1 0.05 0.20 | none                                nan | scheduled 1/4yr                    15.0 (1, 0)  | scheduled 1/4yr          15.0  <-- differ
+  3    1 0.30 0.05 | none                                nan | scheduled 1/4yr                    15.0 (1, 0)  | scheduled 1/4yr          15.0  <-- differ
+  3    1 0.30 0.20 | none                                nan | scheduled 1/4yr                    15.0 (1, 0)  | scheduled 1/4yr          15.0  <-- differ
+  3    5 0.05 0.05 | none                                nan | scheduled 1/4yr                    35.0 (1, 0)  | complaint 1/4yr s=(1,0)   52.9  <-- differ
+  3    5 0.05 0.20 | none                                nan | scheduled 1/4yr                    35.0 (1, 0)  | scheduled 1/4yr          35.0  <-- differ
+  3    5 0.30 0.05 | none                                nan | complaint 1/4yr s=(1,1)            33.0 (0, 1)  | complaint 1/4yr s=(1,1)   33.0  <-- differ
+  3    5 0.30 0.20 | none                                nan | complaint 1/4yr s=(1,1)            33.6 (0, 1)  | complaint 1/4yr s=(1,1)   33.6  <-- differ
+  3   15 0.05 0.05 | none                                nan | complaint 1/4yr s=(1,1)            81.3 (0, 1)  | complaint 1/4yr s=(1,0)   84.9  <-- differ
+  3   15 0.05 0.20 | none                                nan | complaint 1/4yr s=(1,1)            81.5 (0, 1)  | complaint 1/4yr s=(1,0)   82.0  <-- differ
+  3   15 0.30 0.05 | none                                nan | complaint 1/4yr s=(1,1)            69.9 (0, 1)  | complaint 1/4yr s=(1,0)   84.9  <-- differ
+  3   15 0.30 0.20 | none                                nan | complaint 1/4yr s=(1,1)            76.8 (0, 1)  | complaint 1/4yr s=(0,1)  233.0  <-- differ
+  6    1 0.05 0.05 | scheduled 1/4yr                     5.0 | scheduled 1/4yr                     5.0 (0, 0)  | scheduled 1/4yr           5.0
+  6    1 0.05 0.20 | scheduled 1/4yr                     5.0 | scheduled 1/4yr                     5.0 (0, 0)  | scheduled 1/4yr           5.0
+  6    1 0.30 0.05 | scheduled 1/4yr                     5.0 | scheduled 1/4yr                     5.0 (0, 0)  | scheduled 1/4yr           5.0
+  6    1 0.30 0.20 | complaint 1/4yr s=(1,1)             4.2 | complaint 1/4yr s=(1,1)             4.2 (0, 0)  | scheduled 1/4yr           5.0
+  6    5 0.05 0.05 | scheduled 1/4yr                    25.0 | scheduled 1/4yr                    25.0 (0, 0)  | complaint 1/4yr s=(1,0)   52.9
+  6    5 0.05 0.20 | scheduled 1/4yr                    25.0 | scheduled 1/4yr                    25.0 (0, 0)  | scheduled 1/4yr          25.0
+  6    5 0.30 0.05 | scheduled 1/4yr                    25.0 | scheduled 1/4yr                    25.0 (0, 0)  | complaint 1/4yr s=(1,1)   33.0
+  6    5 0.30 0.20 | complaint 1/4yr s=(1,1)            21.0 | complaint 1/4yr s=(1,1)            21.0 (0, 0)  | complaint 1/4yr s=(1,1)   21.0
+  6   15 0.05 0.05 | scheduled 1/4yr                    75.0 | scheduled 1/4yr                    75.0 (0, 0)  | complaint 1/4yr s=(1,0)   84.9
+  6   15 0.05 0.20 | scheduled 1/4yr                    75.0 | scheduled 1/4yr                    75.0 (0, 0)  | complaint 1/4yr s=(1,0)   82.0
+  6   15 0.30 0.05 | scheduled 1/4yr                    75.0 | complaint 1/4yr s=(1,1)            69.9 (0, 1)  | complaint 1/4yr s=(1,0)   84.9  <-- differ
+  6   15 0.30 0.20 | complaint 1/4yr s=(1,1)            63.1 | complaint 1/4yr s=(1,1)            63.1 (0, 0)  | complaint 1/4yr s=(0,1)  233.0
+ 10    1 0.05 0.05 | scheduled 1/4yr                     5.0 | scheduled 1/4yr                     5.0 (0, 0)  | scheduled 1/4yr           5.0
+ 10    1 0.05 0.20 | complaint 1/4yr s=(1,1)             4.2 | complaint 1/4yr s=(1,1)             4.2 (0, 0)  | scheduled 1/4yr           5.0
+ 10    1 0.30 0.05 | complaint 1/4yr s=(1,1)             3.5 | complaint 1/4yr s=(1,1)             3.5 (0, 0)  | scheduled 1/4yr           5.0
+ 10    1 0.30 0.20 | complaint 1/4yr s=(1,1)             4.2 | complaint 1/4yr s=(1,1)             4.2 (0, 0)  | scheduled 1/4yr           5.0
+ 10    5 0.05 0.05 | scheduled 1/4yr                    25.0 | scheduled 1/4yr                    25.0 (0, 0)  | complaint 1/4yr s=(1,0)   52.9
+ 10    5 0.05 0.20 | complaint 1/4yr s=(1,1)            21.0 | complaint 1/4yr s=(1,1)            21.0 (0, 0)  | scheduled 1/4yr          25.0
+ 10    5 0.30 0.05 | complaint 1/4yr s=(1,1)            17.3 | complaint 1/4yr s=(1,1)            17.3 (0, 0)  | complaint 1/4yr s=(1,1)   17.3
+ 10    5 0.30 0.20 | complaint 1/4yr s=(1,1)            21.0 | complaint 1/4yr s=(1,1)            21.0 (0, 0)  | complaint 1/4yr s=(1,1)   21.0
+ 10   15 0.05 0.05 | scheduled 1/4yr                    75.0 | scheduled 1/4yr                    75.0 (0, 0)  | complaint 1/4yr s=(1,0)   84.9
+ 10   15 0.05 0.20 | complaint 1/4yr s=(1,1)            62.9 | complaint 1/4yr s=(1,1)            62.9 (0, 0)  | complaint 1/4yr s=(1,0)   82.0
+ 10   15 0.30 0.05 | complaint 1/4yr s=(1,1)            52.0 | complaint 1/4yr s=(1,1)            52.0 (0, 0)  | complaint 1/4yr s=(1,0)   84.9
+ 10   15 0.30 0.20 | complaint 1/4yr s=(1,1)            63.1 | complaint 1/4yr s=(1,1)            63.1 (0, 0)  | complaint 1/4yr s=(0,1)  233.0
+ 30    1 0.05 0.05 | complaint 1/4yr s=(1,0)             3.2 | complaint 1/4yr s=(1,0)             3.2 (0, 0)  | scheduled 1/4yr           5.0
+ 30    1 0.05 0.20 | complaint 1/4yr s=(1,0)             4.1 | complaint 1/4yr s=(1,0)             4.1 (0, 0)  | scheduled 1/4yr           5.0
+ 30    1 0.30 0.05 | complaint 1/4yr s=(1,0)             3.2 | complaint 1/4yr s=(1,0)             3.2 (0, 0)  | scheduled 1/4yr           5.0
+ 30    1 0.30 0.20 | complaint 1/4yr s=(1,0)             4.1 | complaint 1/4yr s=(1,0)             4.1 (0, 0)  | scheduled 1/4yr           5.0
+ 30    5 0.05 0.05 | complaint 1/4yr s=(1,0)            16.0 | complaint 1/4yr s=(1,0)            16.0 (0, 0)  | complaint 1/4yr s=(1,0)   16.0
+ 30    5 0.05 0.20 | complaint 1/4yr s=(1,0)            20.4 | complaint 1/4yr s=(1,0)            20.4 (0, 0)  | scheduled 1/4yr          25.0
+ 30    5 0.30 0.05 | complaint 1/4yr s=(1,0)            16.0 | complaint 1/4yr s=(1,0)            16.0 (0, 0)  | complaint 1/4yr s=(1,1)   17.3
+ 30    5 0.30 0.20 | complaint 1/4yr s=(1,0)            20.4 | complaint 1/4yr s=(1,0)            20.4 (0, 0)  | complaint 1/4yr s=(1,1)   21.0
+ 30   15 0.05 0.05 | complaint 1/4yr s=(1,0)            48.0 | complaint 1/4yr s=(1,0)            48.0 (0, 0)  | complaint 1/4yr s=(1,0)   48.0
+ 30   15 0.05 0.20 | complaint 1/4yr s=(1,0)            61.3 | complaint 1/4yr s=(1,0)            61.3 (0, 0)  | complaint 1/4yr s=(1,0)   61.3
+ 30   15 0.30 0.05 | complaint 1/4yr s=(1,0)            48.0 | complaint 1/4yr s=(1,0)            48.0 (0, 0)  | complaint 1/4yr s=(1,0)   48.0
+ 30   15 0.30 0.20 | complaint 1/4yr s=(1,0)            61.3 | complaint 1/4yr s=(1,0)            61.3 (0, 0)  | complaint 1/4yr s=(0,1)  233.0
+
+=== Scope experiment: campus-wide vs point verification, k=6, c_v=5 ===
+complaint 1/2yr s=(1,0)            d*=(0, 1) expR=  0.0 expP=  3.4 nVer= 6.35 city=   52.4 owner=   4.3
+complaint 1/2yr s=(1,0) point      d*=(0, 1) expR=  0.0 expP= 40.0 nVer= 6.35 city=  271.7 owner= 120.0
+complaint 1/2yr s=(0,1)            d*=(1, 1) expR= 17.4 expP= 17.4 nVer= 1.43 city=  286.0 owner= 111.6
+complaint 1/2yr s=(0,1) point      d*=(1, 1) expR= 40.0 expP= 17.4 nVer= 1.43 city=  511.7 owner= 207.1
+complaint 1/2yr s=(1,1)            d*=(0, 1) expR=  0.0 expP=  3.1 nVer= 6.62 city=   51.5 owner=   3.2
+complaint 1/2yr s=(1,1) point      d*=(1, 1) expR=  1.3 expP= 25.3 nVer= 7.01 city=  199.8 owner=  71.2
+
+=== Fairness floor on park exposure (<= 2 periods), k=6, c_v=5, lam1_P=0.05 ===
+design          rule                               d*         expR   expP   nVer     city    owner
+draft           complaint 1/2yr s=(1,1)            (0, 1)      0.0    3.1   6.62     51.5      3.2
+info-only       scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0
+incentive-only  scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0
+joint           scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0
+-- with floor
+design          rule                               d*         expR   expP   nVer     city    owner
+draft           complaint 1/2yr s=(1,1)            (0, 1)      0.0    3.1   6.62     51.5      3.2
+info-only       scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0
+incentive-only  scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0
+joint           scheduled 1/4yr                    (0, 0)      0.0    0.0   5.00     25.0      0.0

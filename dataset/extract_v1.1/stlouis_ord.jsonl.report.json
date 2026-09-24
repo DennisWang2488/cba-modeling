@@ -1,0 +1,62 @@
+{
+  "project_id": "stlouis_ord",
+  "rows": 26,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.021,
+  "uncovered_obligation_sentences": 496,
+  "uncovered_examples": [
+    "____, the board 18 of aldermen has determined that completion of the redevelopment projects is are of 19 economic significance to the city, will serve to benefit the general welfare, qualifies for 20 ",
+    "the redevelopment agreements shall be in substantially the forms 23 attached, with such changes therein as shall be approved by said mayor and comptroller 24 january 20, 2017 page 5 of 6 board bill no",
+    "in the event that 22 any part, section or subsection of this ordinance shall be determined to be or to have 23 been unlawful or unconstitutional, the remaining parts, sections and subsections shall be",
+    "286cs sponsored by: aldermen joseph roddy and marlene davis and remain in full force and effect, unless the court making such finding shall determine 1 that the valid portions standing alone are incom",
+    "after adoption of this ordinance by the board of aldermen, 4 this ordinance shall become effective on the 30th day after its approval by the mayor or 5 adoption over his veto;",
+    "provided that if, within ninety (90) days after the effective date of 6 this ordinance, the developer has not (i) executed redevelopment agreement pertaining 7 to the each rpa's redevelopment project ",
+    "as used in this agreement, the following words and terms shall have the following meanings: \"acquisition costs\" means the consideration paid by the developer or related entity to a third party to acqu",
+    "\"best efforts\" means actual, reasonable, good faith at tempts to accomplish or achieve the required obligation which shall be documented by the party taking such action, and proof of such documentatio",
+    "th e failure to provide such documentation upon written request within a reasonable period of time after receipt of such written request shall be deemed noncompliance with such obligation and a breach",
+    "\"economic activity taxes\" or \"eats\" shall have the meaning ascribed to such term in section 99.805 of the tif act, but excluding any taxes not subject to tax increment financing pursuant to missouri l",
+    "provided, however, that any such related entity or project lender shall also qualify as an approved investor and shall be designated in writing by the developer as the original purchaser.",
+    "\"payments in lieu of taxes\" or \"pilots\" shall have the meaning ascribed to such term in section 99.805 of the tif act, reduced by the amounts of such taxes as are excluded from pilots pursuant to othe",
+    "\"pilots account\" means the account within the specia l allocation fund established by the city and the finance officer pursuant to section 6.1 hereof, into which the city shall promptly deposit all pi",
+    "if, pursuant to such purchase agreement, any po rtion of the proceeds is to be paid subsequent to the date upon which the statement required by section 4.3 is submitted, the present value of such por ",
+    "if no tax credit purchase agreement has been executed, then th e total value of such proceeds shall be calculated as 84% (or such other market value as may be agreed) of the amount approved by the tax"
+  ],
+  "roles": {
+    "R2_performance_limit": 8,
+    "R5_information_verification": 4,
+    "R7_contingent_adaptation": 2,
+    "R8_governance": 3,
+    "R6_security_remedy": 4,
+    "R9_definitions_scope": 2,
+    "R3_community_investment": 3
+  },
+  "deontic": {
+    "shall": 11,
+    "reasonable_efforts": 3,
+    "shall_not": 6,
+    "may": 2,
+    "none": 4
+  },
+  "obligor_type": {
+    "developer": 21,
+    "city": 3,
+    "both": 1,
+    "third_party": 1
+  },
+  "verification": {
+    "none_stated": 22,
+    "self_report": 2,
+    "third_party": 2
+  },
+  "quantity_status": {
+    "absent": 24,
+    "stated": 2
+  },
+  "ledger": {
+    "sections_listed": 164,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

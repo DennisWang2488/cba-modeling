@@ -1,0 +1,23 @@
+﻿trigger_type,q_denominator,terms,numeric_terms,numeric_min,numeric_max,stmt_ids
+certificate of occupancy,per_building,1,1,400000.0,400000.0,cedar_google-086
+certificate of occupancy,per_event,1,1,2333334.0,2333334.0,middlesex-008
+completed building or phase,per_phase,1,1,300000.0,300000.0,cedar_qts-003
+construction start,per_building,4,4,2500000.0,2500000.0,lancaster-086; lancaster-088; lancaster-095; lancaster-097
+construction start,per_event,1,0,,,hermantown-207
+construction start,per_year,1,1,200000.0,200000.0,deforest-051
+construction start,total,2,2,50000000.0,50000000.0,beaverdam-025; beaverdam-026
+other,other,2,1,1.3,1.3,cedar_google-093; middlesex-016
+other,per_building,7,7,735000.0,2500000.0,lancaster-087; lancaster-089; lancaster-096; lancaster-098; piqua-012; piqua-013; piqua-014
+other,per_event,11,10,150.0,25000.0,frederick-249; hermantown-201; hermantown-202; hermantown-203; hermantown-204; hermantown-205; hermantown-206; hermantown-209; hermantown-210; hermantown-218; lancaster-070
+other,per_phase,1,0,,,beaverdam-010
+other,per_sqft,2,2,0.405,1.8,desoto-214; piqua-025
+other,per_year,12,11,16199.74,3000000.0,beaverdam-235; festus-019; liberty-006; liberty-007; liberty-008; liberty-009; liberty-010; liberty-011; port_washington-034; port_washington-113; port_washington-114; warrenton-018
+other,total,22,21,0.0,20000000.0,desoto-252; festus-036; frederick-033; frederick-040; frederick-041; frederick-042; frederick-044; frederick-045; frederick-047; frederick-066; hermantown-211; lancaster-092; middlesex-017; pima_blue-015; pima_blue-023; piqua-036; warrenton-013; warrenton-014; warrenton-016; warrenton-017; warrenton-019; warrenton-020
+state program approval,total,1,1,5000000.0,5000000.0,warrenton-015
+unconditional,other,3,2,8.57,11.09,hermantown-220; hermantown-221; hermantown-222
+unconditional,per_building,8,2,20.0,6000000.0,beaverdam-222; beaverdam-223; beaverdam-224; beaverdam-226; beaverdam-227; cedar_google-084; cedar_google-088; cedar_google-119
+unconditional,per_event,3,1,200.0,200.0,beaverdam-225; beaverdam-228; hermantown-219
+unconditional,per_phase,4,3,450.0,1400.0,hermantown-213; hermantown-215; hermantown-216; hermantown-217
+unconditional,per_sqft,3,2,0.28,30.0,hermantown-214; loudoun_crossmill-131; stlouis-008
+unconditional,per_year,2,2,10000.0,100000.0,deforest-044; desoto-097
+unconditional,total,27,24,10000.0,50000000000.0,beaverdam-001; beaverdam-007; beaverdam-012; beaverdam-020; beaverdam-215; cedar_google-089; cedar_qts-005; deforest-043; deforest-045; desoto-010; desoto-121; desoto-123; desoto-201; festus-018; festus-028; festus-037; festus-106; festus-107; frederick-032; frederick-035; frederick-043; hermantown-053; loudoun_crossmill-109; middlesex-003; pima_blue-020; port_washington-118; warrenton-023

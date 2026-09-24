@@ -1,0 +1,804 @@
+{
+ "sections": [
+  {
+   "locator": "3.1.1",
+   "title": "Noise - performance limit",
+   "rows": [
+    "lancaster-001",
+    "lancaster-002",
+    "lancaster-003",
+    "lancaster-004",
+    "lancaster-005",
+    "lancaster-006",
+    "lancaster-007",
+    "lancaster-009",
+    "lancaster-010",
+    "lancaster-011",
+    "lancaster-012",
+    "lancaster-013"
+   ]
+  },
+  {
+   "locator": "3.1.2",
+   "title": "Noise Mitigation Plan",
+   "rows": [
+    "lancaster-008",
+    "lancaster-014",
+    "lancaster-017"
+   ]
+  },
+  {
+   "locator": "Article 2 - Letter of Credit",
+   "title": "Article 2 - Letter of Credit",
+   "rows": [
+    "lancaster-015"
+   ]
+  },
+  {
+   "locator": "Article 3 intro",
+   "title": "Article 3 intro",
+   "rows": [
+    "lancaster-016"
+   ]
+  },
+  {
+   "locator": "3.1.3",
+   "title": "Noise Mitigation Plan approval",
+   "rows": [
+    "lancaster-018"
+   ]
+  },
+  {
+   "locator": "3.2",
+   "title": "Air Quality",
+   "rows": [
+    "lancaster-019",
+    "lancaster-020",
+    "lancaster-021",
+    "lancaster-022",
+    "lancaster-023"
+   ]
+  },
+  {
+   "locator": "3.3.1",
+   "title": "Clean Energy - 100% requirement",
+   "rows": [
+    "lancaster-024"
+   ]
+  },
+  {
+   "locator": "3.3.2",
+   "title": "Clean Energy - safe harbor evidence",
+   "rows": [
+    "lancaster-025"
+   ]
+  },
+  {
+   "locator": "3.3.3",
+   "title": "Clean Energy - 80% alternative path (Degree 1)",
+   "rows": [
+    "lancaster-026",
+    "lancaster-027"
+   ]
+  },
+  {
+   "locator": "3.3.4",
+   "title": "Clean Energy - 60% alternative path (Degree 2)",
+   "rows": [
+    "lancaster-028",
+    "lancaster-029"
+   ]
+  },
+  {
+   "locator": "3.3.5",
+   "title": "Contingent Clean Energy Fund / Letter of Credit",
+   "rows": [
+    "lancaster-030",
+    "lancaster-031",
+    "lancaster-032",
+    "lancaster-033",
+    "lancaster-034"
+   ]
+  },
+  {
+   "locator": "3.3.6",
+   "title": "Clean Energy - default / interim compliance",
+   "rows": [
+    "lancaster-035",
+    "lancaster-036"
+   ]
+  },
+  {
+   "locator": "3.4",
+   "title": "Water Usage cap",
+   "rows": [
+    "lancaster-037"
+   ]
+  },
+  {
+   "locator": "3.5",
+   "title": "Wastewater Usage",
+   "rows": [
+    "lancaster-038"
+   ]
+  },
+  {
+   "locator": "4.1.1",
+   "title": "Landscaping and trees",
+   "rows": [
+    "lancaster-039"
+   ]
+  },
+  {
+   "locator": "4.1.2",
+   "title": "Landscape Plan / buffer yards",
+   "rows": [
+    "lancaster-040",
+    "lancaster-041"
+   ]
+  },
+  {
+   "locator": "4.1.3",
+   "title": "Utility crossings / buffer composition",
+   "rows": [
+    "lancaster-042",
+    "lancaster-043"
+   ]
+  },
+  {
+   "locator": "4.1.4",
+   "title": "Berm grade / landscape maintenance",
+   "rows": [
+    "lancaster-044",
+    "lancaster-045"
+   ]
+  },
+  {
+   "locator": "4.2.1",
+   "title": "Buffering and screening",
+   "rows": [
+    "lancaster-046"
+   ]
+  },
+  {
+   "locator": "4.2.2",
+   "title": "Ground-mounted equipment enclosure",
+   "rows": [
+    "lancaster-047"
+   ]
+  },
+  {
+   "locator": "4.2.3",
+   "title": "Screening if enclosure infeasible / rooftop screening",
+   "rows": [
+    "lancaster-048",
+    "lancaster-049"
+   ]
+  },
+  {
+   "locator": "4.2.4",
+   "title": "Rooftop equipment setback",
+   "rows": [
+    "lancaster-050"
+   ]
+  },
+  {
+   "locator": "4.3.1",
+   "title": "Lighting design principles",
+   "rows": [
+    "lancaster-051"
+   ]
+  },
+  {
+   "locator": "4.3.2",
+   "title": "Lighting Plan / updates",
+   "rows": [
+    "lancaster-052",
+    "lancaster-053"
+   ]
+  },
+  {
+   "locator": "4.4",
+   "title": "Thermal Heat Mitigation Plan",
+   "rows": [
+    "lancaster-054",
+    "lancaster-055"
+   ]
+  },
+  {
+   "locator": "4.5.1",
+   "title": "Chiller / closed-loop cooling",
+   "rows": [
+    "lancaster-056",
+    "lancaster-057"
+   ]
+  },
+  {
+   "locator": "4.5.2",
+   "title": "Generator enclosure / testing",
+   "rows": [
+    "lancaster-058"
+   ]
+  },
+  {
+   "locator": "4.6.1",
+   "title": "Rainwater/gray water capture",
+   "rows": [
+    "lancaster-059"
+   ]
+  },
+  {
+   "locator": "4.6.2",
+   "title": "Native plants / stormwater",
+   "rows": [
+    "lancaster-060"
+   ]
+  },
+  {
+   "locator": "4.6.3",
+   "title": "Post-construction restoration",
+   "rows": [
+    "lancaster-061"
+   ]
+  },
+  {
+   "locator": "4.6.4",
+   "title": "Climate resiliency / healthy buildings",
+   "rows": [
+    "lancaster-062"
+   ]
+  },
+  {
+   "locator": "4.7",
+   "title": "Fencing",
+   "rows": [
+    "lancaster-063",
+    "lancaster-064",
+    "lancaster-065"
+   ]
+  },
+  {
+   "locator": "5.1.1",
+   "title": "Emergency Management Plan",
+   "rows": [
+    "lancaster-066",
+    "lancaster-067"
+   ]
+  },
+  {
+   "locator": "5.1.2",
+   "title": "First responder training / notification",
+   "rows": [
+    "lancaster-068",
+    "lancaster-069"
+   ]
+  },
+  {
+   "locator": "5.1.3",
+   "title": "Emergency response cost reimbursement",
+   "rows": [
+    "lancaster-070"
+   ]
+  },
+  {
+   "locator": "5.2.1",
+   "title": "Noise complaint re-verification",
+   "rows": [
+    "lancaster-071"
+   ]
+  },
+  {
+   "locator": "5.2.2",
+   "title": "Noise testing at completion",
+   "rows": [
+    "lancaster-072"
+   ]
+  },
+  {
+   "locator": "5.3",
+   "title": "E-Waste Management Plan / decommissioning",
+   "rows": [
+    "lancaster-073",
+    "lancaster-074"
+   ]
+  },
+  {
+   "locator": "6.1",
+   "title": "Website / community portal / complaint policies",
+   "rows": [
+    "lancaster-075",
+    "lancaster-076",
+    "lancaster-077",
+    "lancaster-078"
+   ]
+  },
+  {
+   "locator": "6.2.1",
+   "title": "Hiring expectation",
+   "rows": [
+    "lancaster-079"
+   ]
+  },
+  {
+   "locator": "6.2.2",
+   "title": "Good faith local hiring",
+   "rows": [
+    "lancaster-080"
+   ]
+  },
+  {
+   "locator": "6.2.3",
+   "title": "Local Hiring Plan creation",
+   "rows": [
+    "lancaster-081"
+   ]
+  },
+  {
+   "locator": "6.2.4",
+   "title": "Local Hiring Plan content",
+   "rows": [
+    "lancaster-082"
+   ]
+  },
+  {
+   "locator": "6.3",
+   "title": "Avoiding worker misclassification / FLSA",
+   "rows": [
+    "lancaster-083"
+   ]
+  },
+  {
+   "locator": "7.1",
+   "title": "Annual Reporting",
+   "rows": [
+    "lancaster-084",
+    "lancaster-085"
+   ]
+  },
+  {
+   "locator": "8.1.1(a)",
+   "title": "LPE Unit 1 Foundation contribution - pre-financing",
+   "rows": [
+    "lancaster-086"
+   ]
+  },
+  {
+   "locator": "8.1.1(b)",
+   "title": "LPE Unit 1 Foundation contribution - post-ops",
+   "rows": [
+    "lancaster-087"
+   ]
+  },
+  {
+   "locator": "8.1.2(a)",
+   "title": "LPE Unit 2 Foundation contribution - pre-financing",
+   "rows": [
+    "lancaster-088"
+   ]
+  },
+  {
+   "locator": "8.1.2(b)",
+   "title": "LPE Unit 2 Foundation contribution - post-ops",
+   "rows": [
+    "lancaster-089"
+   ]
+  },
+  {
+   "locator": "8.1.3(a)",
+   "title": "Foundation fund governance committee",
+   "rows": [
+    "lancaster-090",
+    "lancaster-091"
+   ]
+  },
+  {
+   "locator": "8.1.3(b)",
+   "title": "Planning-process contribution ($250,000)",
+   "rows": [
+    "lancaster-092"
+   ]
+  },
+  {
+   "locator": "8.1.3(c)",
+   "title": "Audit right / annual report (Foundation funds)",
+   "rows": [
+    "lancaster-093",
+    "lancaster-094"
+   ]
+  },
+  {
+   "locator": "8.2.1(a)",
+   "title": "LPE Unit 1 City Fund contribution - pre-financing",
+   "rows": [
+    "lancaster-095"
+   ]
+  },
+  {
+   "locator": "8.2.1(b)",
+   "title": "LPE Unit 1 City Fund contribution - post-ops",
+   "rows": [
+    "lancaster-096"
+   ]
+  },
+  {
+   "locator": "8.2.2(a)",
+   "title": "LPE Unit 2 City Fund contribution - pre-financing",
+   "rows": [
+    "lancaster-097"
+   ]
+  },
+  {
+   "locator": "8.2.2(b)",
+   "title": "LPE Unit 2 City Fund contribution - post-ops",
+   "rows": [
+    "lancaster-098"
+   ]
+  },
+  {
+   "locator": "8.2.3(a)",
+   "title": "City Fund use governance",
+   "rows": [
+    "lancaster-099"
+   ]
+  },
+  {
+   "locator": "8.2.3(b)",
+   "title": "Audit right / annual report (City Fund)",
+   "rows": [
+    "lancaster-100",
+    "lancaster-101"
+   ]
+  },
+  {
+   "locator": "8.3",
+   "title": "Letter of Credit / corporate guarantee securing Article 8",
+   "rows": [
+    "lancaster-102"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "Duty to negotiate / consent standard",
+   "rows": [
+    "lancaster-103",
+    "lancaster-104"
+   ]
+  },
+  {
+   "locator": "9.2.1",
+   "title": "Enforcement of unpaid financial contributions",
+   "rows": [
+    "lancaster-201",
+    "lancaster-202",
+    "lancaster-203"
+   ]
+  },
+  {
+   "locator": "9.2.2",
+   "title": "Letter of Credit as sole remedy",
+   "rows": [
+    "lancaster-204"
+   ]
+  },
+  {
+   "locator": "9.3.1",
+   "title": "Notice of Event of Default",
+   "rows": [
+    "lancaster-205"
+   ]
+  },
+  {
+   "locator": "9.3.2",
+   "title": "10-day cure for payment default",
+   "rows": [
+    "lancaster-206"
+   ]
+  },
+  {
+   "locator": "9.3.3",
+   "title": "30(+30)-day cure for other defaults",
+   "rows": [
+    "lancaster-207"
+   ]
+  },
+  {
+   "locator": "9.4.1(a)",
+   "title": "Remedies at law or equity",
+   "rows": [
+    "lancaster-208"
+   ]
+  },
+  {
+   "locator": "9.4.1(b)",
+   "title": "Entitlement to equitable/injunctive relief",
+   "rows": [
+    "lancaster-209"
+   ]
+  },
+  {
+   "locator": "9.4.1(c)",
+   "title": "Money damages inadequate; enforcement by injunction/specific performance",
+   "rows": [
+    "lancaster-210",
+    "lancaster-211",
+    "lancaster-238"
+   ]
+  },
+  {
+   "locator": "9.4.2",
+   "title": "Agreed remedy does not limit other remedies",
+   "rows": [
+    "lancaster-212"
+   ]
+  },
+  {
+   "locator": "9.5.1",
+   "title": "No liability for indirect/consequential damages",
+   "rows": [
+    "lancaster-213"
+   ]
+  },
+  {
+   "locator": "9.5.2",
+   "title": "Personal liability limited to ownership interest; assignment on conveyance",
+   "rows": [
+    "lancaster-214",
+    "lancaster-215"
+   ]
+  },
+  {
+   "locator": "10.1",
+   "title": "Term and early termination",
+   "rows": [
+    "lancaster-216",
+    "lancaster-217"
+   ]
+  },
+  {
+   "locator": "10.2.1",
+   "title": "Conditions precedent to Owner obligations",
+   "rows": [
+    "lancaster-218"
+   ]
+  },
+  {
+   "locator": "10.2.2",
+   "title": "Automatic effectiveness of Section 8.1.3(b)",
+   "rows": [
+    "lancaster-219"
+   ]
+  },
+  {
+   "locator": "11.1.1",
+   "title": "LPE initial plan submissions",
+   "rows": [
+    "lancaster-220"
+   ]
+  },
+  {
+   "locator": "11.1.2",
+   "title": "LPW initial plan submissions",
+   "rows": [
+    "lancaster-221"
+   ]
+  },
+  {
+   "locator": "11.2",
+   "title": "Landscape/Lighting Plan submission deadlines",
+   "rows": [
+    "lancaster-222",
+    "lancaster-223"
+   ]
+  },
+  {
+   "locator": "12.1",
+   "title": "Prior zoning advisory opinions; Agreement not conditioned on permits",
+   "rows": [
+    "lancaster-224"
+   ]
+  },
+  {
+   "locator": "12.2",
+   "title": "Pending zoning legislation does not affect the Hub",
+   "rows": [
+    "lancaster-225",
+    "lancaster-239"
+   ]
+  },
+  {
+   "locator": "12.3",
+   "title": "LAH West subject to SALDO; building permit condition",
+   "rows": [
+    "lancaster-226"
+   ]
+  },
+  {
+   "locator": "13.1",
+   "title": "Contact Person",
+   "rows": [
+    "lancaster-227"
+   ]
+  },
+  {
+   "locator": "13.2",
+   "title": "No Partnership",
+   "rows": [
+    "lancaster-228"
+   ]
+  },
+  {
+   "locator": "13.3",
+   "title": "No Third Party Beneficiaries",
+   "rows": [
+    "lancaster-229"
+   ]
+  },
+  {
+   "locator": "13.4",
+   "title": "Compliance with Law",
+   "rows": [
+    "lancaster-230",
+    "lancaster-231"
+   ]
+  },
+  {
+   "locator": "13.6",
+   "title": "Force Majeure",
+   "rows": [
+    "lancaster-232"
+   ]
+  },
+  {
+   "locator": "13.8",
+   "title": "Binding on Successors",
+   "rows": [
+    "lancaster-233"
+   ]
+  },
+  {
+   "locator": "13.10",
+   "title": "Estoppel",
+   "rows": [
+    "lancaster-234",
+    "lancaster-240",
+    "lancaster-235"
+   ]
+  },
+  {
+   "locator": "13.13",
+   "title": "Amendments",
+   "rows": [
+    "lancaster-236"
+   ]
+  },
+  {
+   "locator": "13.17",
+   "title": "Public Records",
+   "rows": [
+    "lancaster-237"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Preamble",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Background A",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background B",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background C",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background D",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background E",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background F",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background G",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background H",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background I",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background J",
+   "reason": "recital"
+  },
+  {
+   "locator": "Background K",
+   "reason": "recital"
+  },
+  {
+   "locator": "Agreement (NOW THEREFORE preamble)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "1.1",
+   "reason": "recital"
+  },
+  {
+   "locator": "1.2",
+   "reason": "recital"
+  },
+  {
+   "locator": "Article 2",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article 2 - Noise Mitigation Plan (definition)",
+   "reason": "duplicate_of: engineer-certification requirement coded at 3.1.3"
+  },
+  {
+   "locator": "6.3 (FLSA background)",
+   "reason": "other: general explanatory description of federal wage/hour law and IRS misclassification criteria; not an obligation of a Party under this Agreement"
+  },
+  {
+   "locator": "9.2",
+   "reason": "other: heading only within pages 1-16; operative text of Section 9.2 continues on page 17, outside this annotator's assigned range"
+  },
+  {
+   "locator": "13.5",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.7",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.9",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.11",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.12",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.14",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.15",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "13.16",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "signature_block",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A",
+   "reason": "other:pure_land_description_metes_and_bounds"
+  },
+  {
+   "locator": "Exhibit B",
+   "reason": "other:pure_land_description_metes_and_bounds"
+  }
+ ]
+}

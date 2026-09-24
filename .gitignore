@@ -1,0 +1,7 @@
+# reinstallable tool dependencies (kept on disk, not versioned)
+node_modules/
+python_deps/
+__pycache__/
+*.pyc
+# Office lock files
+~$*

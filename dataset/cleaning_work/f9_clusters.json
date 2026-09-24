@@ -1,0 +1,720 @@
+[
+  {
+    "cluster": 0,
+    "n": 87,
+    "role_distribution": {
+      "R1_physical_mitigation": 26,
+      "R2_performance_limit": 5,
+      "R3_community_investment": 11,
+      "R4_fiscal_cost_sharing": 4,
+      "R5_information_verification": 18,
+      "R6_security_remedy": 3,
+      "R7_contingent_adaptation": 12,
+      "R8_governance": 7,
+      "R9_definitions_scope": 1
+    },
+    "largest_role_share": 0.2989,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "loudoun_crossmill-091",
+        "role_L1": "R2_performance_limit",
+        "statement_text": "Such deed shall include a provision that prohibits removal of trees within such Tree Conservation Easement as shown on the record plan, site plan, or CPAP  after construction has been completed by the Owner without specific permission of the County except as necessary to accommodate Forest Management Techniques, performed by or recommended by a professional forester or certified arborist, to protect or enhance the viability of the canopy. Such Management Techniques may include, without limitation, such actions as pruning and the removal of vines, invasive species, trees uprooted or damaged by extreme weather conditions, and trees or limbs that are diseased, insect-infested, dead, or are considered a hazard to life or property.  The record plat, site plan, or CPAP  for each portion of the Property  containing a TCA shall contain a note stating that the removal of trees within a Tree Conservation Easement is prohibited except in accordance with the Deed of Easement for the TCA."
+      },
+      {
+        "stmt_id": "loudoun_crossmill-083",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "The Owner reserves the right, in consultation with and approval by the County Urban Forester, to modify as part of site plan or CPAP approval, the exact species to be used in order to meet FSM requirements, or if some plant materials are not available, or not available in the quantities required for the project, or have been deemed by the County Urban Forester to no longer be appropriate."
+      },
+      {
+        "stmt_id": "frederick-066",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "the Owner shall be permitted to continue with development of the Property notwithstanding the County's decision, provided that the Owner then pays to the County the estimated cost to acquire the right of way or easements, up to the $2,000,000 limit set forth in Section 5.1, above, and the amount estimated to cover all other costs of completing the necessary 16 public infrastructure improvement"
+      }
+    ]
+  },
+  {
+    "cluster": 1,
+    "n": 136,
+    "role_distribution": {
+      "R1_physical_mitigation": 7,
+      "R2_performance_limit": 4,
+      "R3_community_investment": 4,
+      "R4_fiscal_cost_sharing": 8,
+      "R5_information_verification": 13,
+      "R6_security_remedy": 7,
+      "R7_contingent_adaptation": 15,
+      "R8_governance": 71,
+      "R9_definitions_scope": 7
+    },
+    "largest_role_share": 0.5221,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "dekalb_vector-041",
+        "role_L1": "R8_governance",
+        "statement_text": "the City agrees, upon receipt of notice thereof, to grant the approvals and take the actions necessary to authorize the Company to construct and operate a project similar to the Project on the Additional Property, including, without limitation, the execution and delivery of an"
+      },
+      {
+        "stmt_id": "dekalb_vector-022",
+        "role_L1": "R8_governance",
+        "statement_text": "No addition to, or modification of, the Code, including the Zoning Ordinance and any other zoning, land use or building regulation, adopted or effective after the effective date of the Project Approval Ordinances, shall be applied to the Project or the Property, unless the Company elects in its sole discretion upon notice to the"
+      },
+      {
+        "stmt_id": "festus-067",
+        "role_L1": "R8_governance",
+        "statement_text": "the City and Developer expressly agree that, as of the Effective Date of this Agreement, the zoning, land use, subdivision, permitting, building. sound, road, utility, and related development standards, regulations, ordinances, codes, rules, policies, practices, and requirements of the City applicable to the Project Site and the Project shall be the zoning, land use, subdivision, permitting, building, sound, road, utility, and related development standards, regulations, ordinances, codes, rules, policies, practices, and requirements in effect on the Effective Date, together with the Current Zoning and, once approved, the Entitlement Approvals and any final approved site plan(s) for the Project (collectively, the \"Applicable Regulations\")."
+      }
+    ]
+  },
+  {
+    "cluster": 2,
+    "n": 152,
+    "role_distribution": {
+      "R1_physical_mitigation": 29,
+      "R2_performance_limit": 22,
+      "R3_community_investment": 1,
+      "R4_fiscal_cost_sharing": 21,
+      "R5_information_verification": 22,
+      "R6_security_remedy": 4,
+      "R7_contingent_adaptation": 30,
+      "R8_governance": 12,
+      "R9_definitions_scope": 11
+    },
+    "largest_role_share": 0.1974,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-221",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "(1) the city’s Water Capacity will be sufficient to meet the Developer’s Water Need and Additional City Water Demand at all times for all phases once the City begins providing water and wastewater services (together, the “City Utility Services”) for the Project consistent with Appendix 2 and Appendix 3, on the condition that the Developer provides timely funding"
+      },
+      {
+        "stmt_id": "desoto-224",
+        "role_L1": "R8_governance",
+        "statement_text": "The City has the right to allocate to the Project a portion of City’s water or wastewater treatment capacity, or any excess capacity thereunder."
+      },
+      {
+        "stmt_id": "festus-044",
+        "role_L1": "R2_performance_limit",
+        "statement_text": "All water infrastructure constructed by or on behalf of Developer shall meet the City's existing standards for flow and pressure. Developer shall comply with all applicable sewer discharge requirements."
+      }
+    ]
+  },
+  {
+    "cluster": 3,
+    "n": 165,
+    "role_distribution": {
+      "R1_physical_mitigation": 1,
+      "R2_performance_limit": 2,
+      "R4_fiscal_cost_sharing": 4,
+      "R5_information_verification": 8,
+      "R6_security_remedy": 30,
+      "R7_contingent_adaptation": 12,
+      "R8_governance": 84,
+      "R9_definitions_scope": 24
+    },
+    "largest_role_share": 0.5091,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "deforest-091",
+        "role_L1": "R8_governance",
+        "statement_text": "This Agreement shall be binding upon the Developer (jointly and severally if more than one) and upon its successors and assigns. The obligations hereunder shall run with the land."
+      },
+      {
+        "stmt_id": "cedar_google-210",
+        "role_L1": "R8_governance",
+        "statement_text": "This Agreement is intended to and shall inure to the benefit of and be binding upon the Parties hereto and their respective successors and assigns, including any and all covenants and conditions contained in this Agreement."
+      },
+      {
+        "stmt_id": "beaverdam-094",
+        "role_L1": "R8_governance",
+        "statement_text": "except for assignees and successors-in-interests to either Party, this Agreement shall not be construed to. benefit or be enforceable by any other party whatsoever"
+      }
+    ]
+  },
+  {
+    "cluster": 4,
+    "n": 86,
+    "role_distribution": {
+      "R1_physical_mitigation": 52,
+      "R2_performance_limit": 12,
+      "R3_community_investment": 1,
+      "R5_information_verification": 2,
+      "R7_contingent_adaptation": 10,
+      "R8_governance": 1,
+      "R9_definitions_scope": 8
+    },
+    "largest_role_share": 0.6047,
+    "mixed_role_flag": false,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "loudoun_crossmill-036",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "all mechanical equipment, with the exception of data center generators which are referenced separately in Proffer III.C.b., shall be screened on all four sides by an opaque fence, screen wall or panel, parapet wall, or other screening compatible with those materials used in the exterior construction of the building . The effectiveness of this screening shall be evaluated when viewing the Property from the existing grade of adjacent public roads and the existing grade of adjacent properties."
+      },
+      {
+        "stmt_id": "loudoun_crossmill-031",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "To avoid large , blank, unarticulated walls, any Principal Building Facade shall feature architectural treatments. The horizontal plane of any Principal Building Façade shall include one or more of the following elements: building step backs, projections, or recesses to create shadow lines and variations in the façade at least every 210 linear feet."
+      },
+      {
+        "stmt_id": "dekalb_vector-328",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "This may\nbe accomplished with Landscaped Berms, Prefabricated Screen and/or Acoustical Walls, Solid\nSecurity Fencing Products, Parapet Walls extended above the Roof Lines and/or Rooftop\nEquipmentScreensas approved by the\nCityManager."
+      }
+    ]
+  },
+  {
+    "cluster": 5,
+    "n": 137,
+    "role_distribution": {
+      "R1_physical_mitigation": 3,
+      "R2_performance_limit": 5,
+      "R3_community_investment": 5,
+      "R4_fiscal_cost_sharing": 10,
+      "R5_information_verification": 23,
+      "R6_security_remedy": 36,
+      "R7_contingent_adaptation": 29,
+      "R8_governance": 21,
+      "R9_definitions_scope": 5
+    },
+    "largest_role_share": 0.2628,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "festus-132",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "City shall deliver to Developer a final accounting, together with supporting documentation for all unpaid Charges incurred on or before the termination date, within thirty (30) days after termination, and in any event not later than sixty (60) days after City's receipt or giving of the termination notice, consistent with Section IH1.C. of the Infrastructure Agreement. Any Charge not included in the final accounting delivered within such period shall be deemed waived."
+      },
+      {
+        "stmt_id": "hermantown-090",
+        "role_L1": "R8_governance",
+        "statement_text": "This Agreement will commence on the Effective Date and continue in effect until the termination of the Tax Abatement Agreement between the City and the Company, but under no circumstances longer than thirty-five (35) years."
+      },
+      {
+        "stmt_id": "hermantown-091",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "This Agreement does not obligate the Company to proceed with the Project, and either Party may terminate the Agreement if Company does not commence construction of the Project within five (5) years of the Effective Date, in which case the Parties shall have no further obligations."
+      }
+    ]
+  },
+  {
+    "cluster": 6,
+    "n": 194,
+    "role_distribution": {
+      "R1_physical_mitigation": 35,
+      "R2_performance_limit": 10,
+      "R3_community_investment": 7,
+      "R4_fiscal_cost_sharing": 16,
+      "R5_information_verification": 44,
+      "R6_security_remedy": 10,
+      "R7_contingent_adaptation": 9,
+      "R8_governance": 50,
+      "R9_definitions_scope": 13
+    },
+    "largest_role_share": 0.2577,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 3,
+    "role_fit_uncertainty_share": 0.0155,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-268",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "The City shall work in good faith to cause its employees, contractors, subcontractors and agents retained or employed in connection with constructing the Infrastructure Improvements (collectively, “City Representatives”) to construct the Infrastructure Improvements (i) in accordance with the agreed upon plans and specifications as referenced on Exhibit H-1; (ii) on the schedule set forth on Exhibit H-1; (iii) in such a manner as to maintain harmonious labor relations and as not to interfere with or delay the work on the Project to be performed by the Developer’s contractors; and (iv) in such a manner that the Developer shall have reasonable vehicular and pedestrian access to the Property in order to construct the Project via public rights of way or any easements recorded."
+      },
+      {
+        "stmt_id": "cedar_google-120",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "The Company shall provide all necessary permanent and/or construction easements and/or dedicate any right-of-way necessary for the City, at no cost to the City, at mutually agreed upon locations, for any public improvements deemed by the City to be reasonably necessary to serve the Development Property, including but not limited to road improvements along the Development Property."
+      },
+      {
+        "stmt_id": "piqua-110",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "The City shall obtain, or cause to be\nobtained, all necessary right of way, easement and crossing rights needed from any third parties\nto complete the Road Construction Improvements according to the Roadwork Plans set forth in\nExhibit C."
+      }
+    ]
+  },
+  {
+    "cluster": 7,
+    "n": 134,
+    "role_distribution": {
+      "R2_performance_limit": 3,
+      "R3_community_investment": 7,
+      "R4_fiscal_cost_sharing": 66,
+      "R5_information_verification": 16,
+      "R6_security_remedy": 17,
+      "R7_contingent_adaptation": 13,
+      "R8_governance": 9,
+      "R9_definitions_scope": 3
+    },
+    "largest_role_share": 0.4925,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-124",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "Additionally, in the event the City and Developer desire to amend, administer, interpret, or perform related activities with relation to this Agreement and the transactions contemplated herein, and the City provides staff and/or legal, financial, planning, or other assistance in relation thereto, Developer shall be responsible for payment of such reasonable costs incurred by the City, and such costs shall be excluded from and not apply to the Cap on City Fees."
+      },
+      {
+        "stmt_id": "festus-073",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "The City shall use Preliminary Funds and other funds required under this Agreement (collectively, the \"Funds\") paid by Developer, only to apply to Developer's obligations hereunder to pay (either directly or by reimbursement to the City) for the costs incurred by the City in connection with the Project."
+      },
+      {
+        "stmt_id": "festus-110",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "Developer shall reimburse City only for reasonable, actual, documented, out-of-pocket third-party fees and expenses actually incurred by City directly in connection with the Project and the services described in Section 1 (collectively, \"Charges\")."
+      }
+    ]
+  },
+  {
+    "cluster": 8,
+    "n": 82,
+    "role_distribution": {
+      "R1_physical_mitigation": 1,
+      "R2_performance_limit": 2,
+      "R3_community_investment": 2,
+      "R4_fiscal_cost_sharing": 3,
+      "R6_security_remedy": 62,
+      "R7_contingent_adaptation": 11,
+      "R8_governance": 1
+    },
+    "largest_role_share": 0.7561,
+    "mixed_role_flag": false,
+    "role_fit_uncertainty_count": 1,
+    "role_fit_uncertainty_share": 0.0122,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-081",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "Developer shall pay and indemnify and save the City and its governing body members, directors, officers, employees and agents (collectively, the “City Parties”) harmless from and against all actual loss, liability, damage or expense arising out of: (a) the acquisition of the Project Site by Developer; (b) the design, construction and completion of such portions of the Project owned by Developer; (c) any breach, default or failure to perform by Developer under this Agreement; (d) any act which is within or under the control of Developer or pursued with Developer’s prior written consent for the benefit of or on behalf of Developer by an employee of the City at the Project Site; and (e) any claims or challenges related to the legality of the approval of, or terms contained in the planning, zoning, platting or other governmental approvals necessary for this Project, this Agreement, the Development Plan, the IRBs and the terms thereof, and of the financing structure contemplated by this Agreement, except to the extent arising through no fault of Developer."
+      },
+      {
+        "stmt_id": "desoto-113",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "Notwithstanding the foregoing or anything in this Agreement to the contrary, under no circumstances will Developer be liable for or the City seek or have any right to: (i) specific performance of the Minimum Investment or construction of the Project or any portion thereof; (ii) remote, special, reliance, incidental, speculative, exemplary, indirect (such as loss of reputation) or punitive damages, including, without limitation, lost tax revenues; or (iii) if the default can be reasonably attributed to a specific portion of the Project or Project Site, terminate existing Abatements for any other portion of the Project or Project Site that is not in default."
+      },
+      {
+        "stmt_id": "desoto-115",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "If a default by the City occurs under this Agreement and is continuing, Developer may: (a) terminate this Agreement; and/or (b) take whatever action at law or in equity as may appear necessary or desirable to enforce performance and observance by the City of any provision of this Agreement; provided, however, that the City’s liability for monetary amounts shall be limited to the actual amount, if any, in question, and under no circumstances shall the City be liable for any remote, special, punitive, or consequential damages."
+      }
+    ]
+  },
+  {
+    "cluster": 9,
+    "n": 75,
+    "role_distribution": {
+      "R1_physical_mitigation": 28,
+      "R2_performance_limit": 12,
+      "R3_community_investment": 1,
+      "R4_fiscal_cost_sharing": 3,
+      "R5_information_verification": 15,
+      "R7_contingent_adaptation": 6,
+      "R8_governance": 4,
+      "R9_definitions_scope": 6
+    },
+    "largest_role_share": 0.3733,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "beaverdam-071",
+        "role_L1": "R5_information_verification",
+        "statement_text": "Upon the request of the Company, which request must include the necessary details and plans, the City shall promptly certify whether or not such alternative energy sources are permitted uses on the Property undertheApplicableRules"
+      },
+      {
+        "stmt_id": "beaverdam-070",
+        "role_L1": "R9_definitions_scope",
+        "statement_text": "The City acknowledges that the Company is exploring (but shall not be obligated to pursue) options to use alternative energy sources, including solar panels, geothermal cooling and wind energy, to operate the Project or a portion thereof"
+      },
+      {
+        "stmt_id": "loudoun_crossmill-124",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "but shall not be required to install natural gas-powered generators on the Property."
+      }
+    ]
+  },
+  {
+    "cluster": 10,
+    "n": 105,
+    "role_distribution": {
+      "R2_performance_limit": 3,
+      "R5_information_verification": 61,
+      "R6_security_remedy": 14,
+      "R7_contingent_adaptation": 4,
+      "R8_governance": 16,
+      "R9_definitions_scope": 7
+    },
+    "largest_role_share": 0.581,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 2,
+    "role_fit_uncertainty_share": 0.019,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "hermantown-088",
+        "role_L1": "R5_information_verification",
+        "statement_text": "The City will adhere to the procedures specified in Section 9.14 of this Agreement affording the Company with an opportunity to respond to requests for Confidential Information and protect the confidentiality thereof."
+      },
+      {
+        "stmt_id": "cedar_google-216",
+        "role_L1": "R8_governance",
+        "statement_text": "Company acknowledges and agrees that all of the obligations of the City under this Agreement shall be subject to, and performed by the City in accordance with, all applicable statutory, common law or constitutional provisions and procedures consistent with the City's lawful authority."
+      },
+      {
+        "stmt_id": "festus-118",
+        "role_L1": "R5_information_verification",
+        "statement_text": "Promptly following City's receipt thereof, City shall provide to Developer copies of any reports, studies, memoranda, drafts, review comments, correspondence, analyses, plans, or other substantive work product prepared by or received from any outside counsel, financial advisor, planner, engineer, consultant, or other third party to the extent relating to the Project or the services described in Section 1;"
+      }
+    ]
+  },
+  {
+    "cluster": 11,
+    "n": 152,
+    "role_distribution": {
+      "R1_physical_mitigation": 2,
+      "R2_performance_limit": 11,
+      "R3_community_investment": 1,
+      "R4_fiscal_cost_sharing": 12,
+      "R5_information_verification": 1,
+      "R6_security_remedy": 17,
+      "R7_contingent_adaptation": 33,
+      "R8_governance": 61,
+      "R9_definitions_scope": 14
+    },
+    "largest_role_share": 0.4013,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-134",
+        "role_L1": "R8_governance",
+        "statement_text": "Wherever in this Agreement it is provided that the City or Developer shall, may or must give its approval or consent, the City or Developer shall not, unless specifically herein provided otherwise, unreasonably withhold, condition, delay or refuse to give such approvals or consents."
+      },
+      {
+        "stmt_id": "festus-007",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "The City shall not condition any approval for the Project on Developer's agreement to fund or construct improvements that are not specifically attributable and reasonably necessary for the Project."
+      },
+      {
+        "stmt_id": "stlouis_ord-009",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "Except as provided in this S ection, the Developer shall have no obligation to \nenforce the covenants made by any transferee or lessee,  tenant, occupant or user of any of the facilities \nwithin the Redevelopment Area."
+      }
+    ]
+  },
+  {
+    "cluster": 12,
+    "n": 71,
+    "role_distribution": {
+      "R5_information_verification": 2,
+      "R6_security_remedy": 39,
+      "R7_contingent_adaptation": 28,
+      "R8_governance": 2
+    },
+    "largest_role_share": 0.5493,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "hermantown-100",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "However, no such notice or cure periods will apply in the case of any such failure which could, in the non-defaulting Party's judgment, absent immediate exercise by the non-defaulting Party of a right or remedy under this Agreement, result in irreparable harm to the non-defaulting Party or danger to the Project or third parties."
+      },
+      {
+        "stmt_id": "festus-087",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "if the term, condition, covenant or obligation to be performed by the defaulting party is of such nature that the same cannot reasonably be performed within such 30-day period, such default shall be deemed to have been cured if the defaulting party commences such performance within said 30. day period and thereafter diligently undertakes to complete the same."
+      },
+      {
+        "stmt_id": "hermantown-102",
+        "role_L1": "R6_security_remedy",
+        "statement_text": "Upon an event of default that is not cured within the applicable cure period, if any, the non-defaulting Party may seek enforcement or termination of the Agreement."
+      }
+    ]
+  },
+  {
+    "cluster": 13,
+    "n": 41,
+    "role_distribution": {
+      "R1_physical_mitigation": 6,
+      "R2_performance_limit": 5,
+      "R5_information_verification": 14,
+      "R6_security_remedy": 2,
+      "R7_contingent_adaptation": 9,
+      "R8_governance": 2,
+      "R9_definitions_scope": 3
+    },
+    "largest_role_share": 0.3415,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "loudoun_crossmill-047",
+        "role_L1": "R5_information_verification",
+        "statement_text": "For the data center use, a noise study of existing conditions on the Property shall be submitted to the Zoning Administrator prior to the approval of the first site plan on the Property and shall be prepared by a professional acoustical consultant or professional engineer verifying  the applicable maximum sound level measured at the lot line of any contiguous lot that permits single-family dwelling units as a principal use.  Such noise study, and all subsequent noise studies, shall be accompanied by an affidavit or certificate signed  by a professional acoustical consultant or professional engineer."
+      },
+      {
+        "stmt_id": "loudoun_crossmill-048",
+        "role_L1": "R5_information_verification",
+        "statement_text": "For the data center use, a noise study of existing conditions at the time of operations for each data center building and associated mechanical equipment shall be submitted to the Zoning Administrator within 6 months after the issuance of each certificate of occupancy on the Property and shall be prepared by a professional acoustical consultant or professional engineer verifying the applicable maximum sound level measured at the lot line of any contiguous lot that permits single -family dwelling units as a principal use.  Such noise study, and all subsequent noise studies, shall be accompanied by an affidavit or certificate signed by a professional acoustical co nsultant or professional engineer."
+      },
+      {
+        "stmt_id": "deforest-079",
+        "role_L1": "R1_physical_mitigation",
+        "statement_text": "The Developer shall retain an Institute of Noise Control Board Certified Noise Control Engineer to prepare a sound monitoring protocol to determine the pre -existing background sound level, conduct modeling of sound levels at the location of all residences within 1/4 mile of the Development, and recommend sound mitigation measures to reduce noise at the Property lines to the maximum extent practicable, all of which shall be approved by the Village’s consultant."
+      }
+    ]
+  },
+  {
+    "cluster": 14,
+    "n": 103,
+    "role_distribution": {
+      "R1_physical_mitigation": 2,
+      "R2_performance_limit": 2,
+      "R3_community_investment": 1,
+      "R4_fiscal_cost_sharing": 6,
+      "R5_information_verification": 6,
+      "R6_security_remedy": 25,
+      "R7_contingent_adaptation": 21,
+      "R8_governance": 31,
+      "R9_definitions_scope": 9
+    },
+    "largest_role_share": 0.301,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "frederick-073",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "so long as the Owner provides timely responses to staff comments and questions, the County agrees that during the Term of this Agreement, no County agency, department, division, subdivision, commission, committee, officer, or employee, and no other individual or entity that is part of the County government and structure, will unreasonably deny or recommend denial of any application or permit for the Property, provided the same comply with the County Zoning Laws in force on the Effective Date and any other applicable County laws and/or is otherwise consistent with the terms and conditions of this Agreement."
+      },
+      {
+        "stmt_id": "frederick-057",
+        "role_L1": "R8_governance",
+        "statement_text": "the County shall have the unilateral right, without the need to obtain the consent of Owner or to amend this Agreement, to allocate and re-allocate funds received from Owner pursuant to this Agreement by and between any one or more of such Community Benefits, at its sole discretion."
+      },
+      {
+        "stmt_id": "frederick-008",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "any County action taken after the Effective Date that would place any portion of the Property in 9 the State's Rural Legacy Area or a Priority Preservation Area is a potential violation of Section 8.3 of this Agreement"
+      }
+    ]
+  },
+  {
+    "cluster": 15,
+    "n": 90,
+    "role_distribution": {
+      "R1_physical_mitigation": 1,
+      "R2_performance_limit": 5,
+      "R3_community_investment": 33,
+      "R4_fiscal_cost_sharing": 36,
+      "R6_security_remedy": 9,
+      "R7_contingent_adaptation": 4,
+      "R9_definitions_scope": 2
+    },
+    "largest_role_share": 0.4,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "festus-019",
+        "role_L1": "R3_community_investment",
+        "statement_text": "Beginning in Abatement Year 1 and continuing through Abateiment Year 5, Developer agrees to provide to the City or a mutually agreeabie designee selected amongst the Parties an annual community development payment in the amount of Three Million and 00/100 Dollars ($3,000,000.00) per year."
+      },
+      {
+        "stmt_id": "cedar_qts-003",
+        "role_L1": "R3_community_investment",
+        "statement_text": "The Agreement also obligates Developer to provide 20 annual Community Betterment Payments per Project Phase to the City to assist with initiatives and projects which support the growth of amenities to benefit the community, with each annual payment in the amount of $300,000 per completed Project Phase and a maximum aggregate payment amount of $18 million for all Project Phases"
+      },
+      {
+        "stmt_id": "hermantown-207",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "Building Permit(s) 30 days Based on Valuation: $7,135 for the first $1,000,000 + $3 for each additional $1,000 or fraction thereof"
+      }
+    ]
+  },
+  {
+    "cluster": 16,
+    "n": 80,
+    "role_distribution": {
+      "R1_physical_mitigation": 5,
+      "R2_performance_limit": 5,
+      "R3_community_investment": 11,
+      "R4_fiscal_cost_sharing": 5,
+      "R5_information_verification": 10,
+      "R7_contingent_adaptation": 8,
+      "R8_governance": 28,
+      "R9_definitions_scope": 8
+    },
+    "largest_role_share": 0.35,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "frederick-002",
+        "role_L1": "R8_governance",
+        "statement_text": "Owner will pursue and obtain the 8 necessary Development Approvals and Property Permits necessary to complete the full buildout of said 11,245,753 million square feet of CDI Uses proposed within the Frederick Digital Campus on said portion of the Property on the terms and conditions set forth in this Agreement, under the County Zoning Laws in effect on the Effective Date"
+      },
+      {
+        "stmt_id": "frederick-215",
+        "role_L1": "R8_governance",
+        "statement_text": "The County agrees that it shall not, without \nfirst obtaining the consent of Owner,  allocate any density attributable to the Frederick Digital \nCampus under this Agreement or any infrastructure  capacity (traffic trips  or water/sewer ) \ndescribed in the APFO LOU (as the same may be amended) or this Agreement to any CDI \nOperator, third-party owner, contract purchaser, or developer of any lot or phase (including but"
+      },
+      {
+        "stmt_id": "frederick-230",
+        "role_L1": "R8_governance",
+        "statement_text": "Owner has \nagreed to forgo asserting any claims relating to vested rights during the Term of this Agreement, \nprovided that County agrees that nothing in this Agreement waives, limits, or prejudices Owner’s \nright to seek a declaration, in the event of a moratorium or a breach, suspension, or termination of \nthis Agreement, that i) Owner’s right to develop and use the portion of the Property described on \nExhibit A-1 for CDI Uses at the density approved under the APFO LOU (as the same may be \namended) vested before the County Council enacted Ordinance 26 -01-001; ii) that Owner has \nvested its zoning and its right to establish CDI Uses on any other lot, section or phase of within \nthe Frederick Digital Campus for which Owner hereinafter commences and/or complete s the \nphysical construction of the water, sewer, fiber and electrical infrastructure necessary to serve the \nCDI facilities constructed or to be constructed on said portion of the Property and/or iii) that the \nprovisions of Section 1-25-9 (A) and (C) of the County Code impermissibly restrict the scope of \na DRRA in violation of Maryland law on preemption."
+      }
+    ]
+  },
+  {
+    "cluster": 17,
+    "n": 123,
+    "role_distribution": {
+      "R2_performance_limit": 14,
+      "R3_community_investment": 12,
+      "R4_fiscal_cost_sharing": 19,
+      "R5_information_verification": 17,
+      "R6_security_remedy": 8,
+      "R7_contingent_adaptation": 17,
+      "R8_governance": 32,
+      "R9_definitions_scope": 4
+    },
+    "largest_role_share": 0.2602,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 2,
+    "role_fit_uncertainty_share": 0.0163,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "desoto-002",
+        "role_L1": "R8_governance",
+        "statement_text": "On and subject to the terms and provisions set forth in this Agreement, Developer shall have the sole right to, and shall be responsible for, design, construction, equipment and completion of the Project, and shall operate and use the Project in the 3 manner described herein, all in accordance with the terms of this Section and all other Applicable Laws and Requirements."
+      },
+      {
+        "stmt_id": "desoto-085",
+        "role_L1": "R8_governance",
+        "statement_text": "During the Term, Developer will not, without the prior written consent of the City, assign this Agreement, or any of the rights, benefits or obligations hereunder."
+      },
+      {
+        "stmt_id": "desoto-044",
+        "role_L1": "R8_governance",
+        "statement_text": "Developer shall, subject to the terms of this Agreement and the Development Plan, have the sole right, and the responsibility, to design, manage, operate, and construct the Project."
+      }
+    ]
+  },
+  {
+    "cluster": 18,
+    "n": 106,
+    "role_distribution": {
+      "R2_performance_limit": 2,
+      "R3_community_investment": 2,
+      "R4_fiscal_cost_sharing": 43,
+      "R5_information_verification": 2,
+      "R6_security_remedy": 10,
+      "R7_contingent_adaptation": 34,
+      "R8_governance": 6,
+      "R9_definitions_scope": 7
+    },
+    "largest_role_share": 0.4057,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "beaverdam-216",
+        "role_L1": "R4_fiscal_cost_sharing",
+        "statement_text": "This MRO shall be payable in installments of principal on (the \"Payment Dates\") in each of the years to the extent of eighty (80%) percent of all Available Tax Increment generated by [Phase One] (\"Payment Amount) in accordance with Section 4(b) of the Development Agreement."
+      },
+      {
+        "stmt_id": "beaverdam-219",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "The City's payment obligations hereunder are subject to appropriation, by the Common Council, of Available Tax Increments to make principal and interest payiments due on this MRO."
+      },
+      {
+        "stmt_id": "beaverdam-209",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "The City's payment obligations hereunder are subject to appropriation, by the Common Council, of Available Tax Increments to make principal payments due on this MRO."
+      }
+    ]
+  },
+  {
+    "cluster": 19,
+    "n": 78,
+    "role_distribution": {
+      "R1_physical_mitigation": 7,
+      "R2_performance_limit": 15,
+      "R3_community_investment": 6,
+      "R4_fiscal_cost_sharing": 13,
+      "R5_information_verification": 5,
+      "R6_security_remedy": 1,
+      "R7_contingent_adaptation": 14,
+      "R8_governance": 11,
+      "R9_definitions_scope": 6
+    },
+    "largest_role_share": 0.1923,
+    "mixed_role_flag": true,
+    "role_fit_uncertainty_count": 0,
+    "role_fit_uncertainty_share": 0.0,
+    "role_fit_dominated_flag": false,
+    "central_statements": [
+      {
+        "stmt_id": "cedar_google-087",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "which payments shall commence on January 1 following the completion of each Data Center building in the Project, as evidenced by the Company’s receipt from the City of an occupancy permit for the Data Center building"
+      },
+      {
+        "stmt_id": "cedar_google-117",
+        "role_L1": "R7_contingent_adaptation",
+        "statement_text": "If any additional Data Center constructed after completion of the first Data Center requires additional water and/or waste water capacity which exceeds the Development Property Capacity or other capacity then available to the City as determined by the City in its reasonable discretion, the City shall develop plans for water and/or wastewater expansion, as the case may be, to serve the additional Data Center."
+      },
+      {
+        "stmt_id": "cedar_google-169",
+        "role_L1": "R9_definitions_scope",
+        "statement_text": "For purposes of this section, the completion of the first Data Center shall occur when the Company has received a certificate of occupancy from the City for the first Data Center building and other support buildings for that Data Center identified in the Plans for the Project."
+      }
+    ]
+  }
+]

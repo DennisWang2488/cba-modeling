@@ -1,0 +1,113 @@
+﻿obligor,obligor_canon,obligor_label
+Agreement (constitutive),none,Agreement (constitutive)
+"Applicant (applicant, owners, successors, and parties developing/occupying/using the Property)",developer,"Applicant (applicant, owners, successors, and parties developing/occupying/using the Property)"
+Assignee,third_party,Assignee
+assignee,third_party,assignee
+Assignor,developer,Assignor
+Beale,developer,Beale
+Beale and County,both,Beale and County
+Beale and TEP,both,Beale and TEP
+Board,city,Board
+both,both,both
+Carroll Manor Fire Department,third_party,Carroll Manor Fire Department
+CDP,developer,CDP
+certain emergency service providers,third_party,certain emergency service providers
+City,city,City
+City / Lancaster County Community Foundation,both,City / Lancaster County Community Foundation
+City and Company,both,City and Company
+City and Developer,both,City and Developer
+City and Jefferson County Water Authority,city,City and Jefferson County Water Authority
+City and the Institute,both,City and the Institute
+City and Water Department,city,City and Water Department
+City and/or the Institute,both,City and/or the Institute
+City Clerk,city,City Clerk
+City Commission,city,City Commission
+City Council,city,City Council
+City Engineer,city,City Engineer
+City Manager,city,City Manager
+City Manager and City Clerk,city,City Manager and City Clerk
+City Manager or his designee,city,City Manager or his designee
+City of Beaver Dam,city,City of Beaver Dam
+City of Beaver Dam and Developer,both,City of Beaver Dam and Developer
+City of DeKalb,city,City of DeKalb
+City of DeKalb corporate authorities,city,City of DeKalb corporate authorities
+City official,city,City official
+City officials and Company officers,both,City officials and Company officers
+City staff,city,City staff
+City's corporate authorities,city,City's corporate authorities
+"City's PzC Chairperson, Mayor, Clerk, and Engineer",city,"City's PzC Chairperson, Mayor, Clerk, and Engineer"
+City/LCRA and Petitioner,both,City/LCRA and Petitioner
+"committee (City, LPE 1 Owner, Greenfield Owner, Lancaster County Economic Development Company, Lancaster Community Foundation, Mayoral appointee)",both,"committee (City, LPE 1 Owner, Greenfield Owner, Lancaster County Economic Development Company, Lancaster Community Foundation, Mayoral appointee)"
+Company,developer,Company
+contractor/respondent,third_party,contractor/respondent
+County,city,County
+defaulting party,both,defaulting party
+defaulting Party,both,defaulting Party
+Developer,developer,Developer
+Developer and any Permitted Transferee,developer,Developer and any Permitted Transferee
+Developer and City,both,Developer and City
+Developer and Company,developer,Developer and Company
+Developer and each Tenant,both,Developer and each Tenant
+Developer and its contractors,both,Developer and its contractors
+Developer and large tenants,both,Developer and large tenants
+Developer and Permitted Transferee,developer,Developer and Permitted Transferee
+Developer and successors,developer,Developer and successors
+Developer and Water Department,both,Developer and Water Department
+"Developer, City, and Water Department",both,"Developer, City, and Water Department"
+"Developer, its contractors and subcontractors",developer,"Developer, its contractors and subcontractors"
+Developer/Company,developer,Developer/Company
+Developer/prime contractor,developer,Developer/prime contractor
+each Party,both,each Party
+each Tenant,tenant,each Tenant
+either Party,both,either Party
+Escrow Agent,third_party,Escrow Agent
+"Flint Commerce Center, LLC",developer,"Flint Commerce Center, LLC"
+General Contractor,third_party,General Contractor
+Greenfield Owner,developer,Greenfield Owner
+Harrisburg Owner,developer,Harrisburg Owner
+Lancaster County Community Foundation,third_party,Lancaster County Community Foundation
+lienholders,third_party,lienholders
+losing party,both,losing party
+lot owner,developer,lot owner
+LPE 1 Owner,developer,LPE 1 Owner
+LPE 1 Owner and Greenfield Owner,developer,LPE 1 Owner and Greenfield Owner
+"Mayor, City Administrator, City Clerk, and other City officials",city,"Mayor, City Administrator, City Clerk, and other City officials"
+Mortgagee,third_party,Mortgagee
+MRO transferee or assignee,third_party,MRO transferee or assignee
+non-breaching Party,both,non-breaching Party
+non-defaulting Party,both,non-defaulting Party
+non-Defaulting Party,both,non-Defaulting Party
+none,none,none
+objecting Party,both,objecting Party
+"officers, agents, and employees of either Party",none,"officers, agents, and employees of either Party"
+Owner,developer,Owner
+"Owner (JJK 343, LLC)",developer,"Owner (JJK 343, LLC)"
+Owner and City,both,Owner and City
+Owner and City Manager,both,Owner and City Manager
+Owner and City Staff,both,Owner and City Staff
+Owner or Owners of the particular DC Building,developer,Owner or Owners of the particular DC Building
+Owner(s),developer,Owner(s)
+Owners,developer,Owners
+Parties,both,Parties
+Party,both,Party
+Petitioner,developer,Petitioner
+Planning Commission,third_party,Planning Commission
+prevailing party,both,prevailing party
+Property,none,Property
+Property Owner,developer,Property Owner
+Property owners,developer,Property owners
+qualifying private property owners,third_party,qualifying private property owners
+screening areas,none,screening areas
+South St. Louis Soil and Water Conservation District,third_party,South St. Louis Soil and Water Conservation District
+St. Louis City Water Division,city,St. Louis City Water Division
+TEP,third_party,TEP
+the City,city,the City
+the Company,developer,the Company
+the Parties,both,the Parties
+the Warren County Collector,third_party,the Warren County Collector
+third parties,third_party,third parties
+third-party non-residential user,third_party,third-party non-residential user
+Township,city,Township
+Village,city,Village
+Village and Developer,both,Village and Developer
+Village or Developer,both,Village or Developer

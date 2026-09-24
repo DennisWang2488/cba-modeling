@@ -1,0 +1,25 @@
+{
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "cached_snapshot_id": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "max_seq_length_tokens": 256,
+  "truncated_statement_count": 0,
+  "maximum_input_tokens": 246,
+  "embedding_dimension": 384,
+  "n_rows": 2197,
+  "normalization": "unit length",
+  "ordered_stmt_id_sha256": "547c1b3a43e7ad8bc83499f4e66f124fe493c7695f0aef92264d57409f7c9dd8",
+  "original_ordered_text_sha256": "73d5b6391872b96a963be8ffbe60cf4522a1bda12ee8ff1b920aa8145c43ba01",
+  "final_ordered_text_sha256": "73d5b6391872b96a963be8ffbe60cf4522a1bda12ee8ff1b920aa8145c43ba01",
+  "kmeans": {
+    "k": 20,
+    "random_state": 42,
+    "n_init": 10
+  },
+  "packages": {
+    "sentence-transformers": "6.1.0",
+    "transformers": "5.17.0",
+    "torch": "2.11.0+cu128",
+    "scikit-learn": "1.9.0",
+    "numpy": "2.5.3"
+  }
+}

@@ -1,0 +1,1604 @@
+{
+ "sections": [
+  {
+   "locator": "Definitions(A)",
+   "title": "Definitions(A)",
+   "rows": [
+    "port_washington-001"
+   ]
+  },
+  {
+   "locator": "Definitions(E)",
+   "title": "Definitions(E)",
+   "rows": [
+    "port_washington-002"
+   ]
+  },
+  {
+   "locator": "Definitions(H)",
+   "title": "Definitions(H)",
+   "rows": [
+    "port_washington-003"
+   ]
+  },
+  {
+   "locator": "Definitions(K)",
+   "title": "Definitions(K)",
+   "rows": [
+    "port_washington-004"
+   ]
+  },
+  {
+   "locator": "Definitions(N)",
+   "title": "Definitions(N)",
+   "rows": [
+    "port_washington-005"
+   ]
+  },
+  {
+   "locator": "Definitions(O)",
+   "title": "Definitions(O)",
+   "rows": [
+    "port_washington-006"
+   ]
+  },
+  {
+   "locator": "Definitions(R)",
+   "title": "Definitions(R)",
+   "rows": [
+    "port_washington-007"
+   ]
+  },
+  {
+   "locator": "II.A",
+   "title": "II.A",
+   "rows": [
+    "port_washington-008",
+    "port_washington-009",
+    "port_washington-010"
+   ]
+  },
+  {
+   "locator": "II.B",
+   "title": "II.B",
+   "rows": [
+    "port_washington-011"
+   ]
+  },
+  {
+   "locator": "II.C.1",
+   "title": "II.C.1",
+   "rows": [
+    "port_washington-012",
+    "port_washington-013",
+    "port_washington-014",
+    "port_washington-015",
+    "port_washington-016"
+   ]
+  },
+  {
+   "locator": "II.C.2(a)",
+   "title": "II.C.2(a)",
+   "rows": [
+    "port_washington-017",
+    "port_washington-018",
+    "port_washington-019",
+    "port_washington-020"
+   ]
+  },
+  {
+   "locator": "II.C.2(b)",
+   "title": "II.C.2(b)",
+   "rows": [
+    "port_washington-021",
+    "port_washington-022",
+    "port_washington-023",
+    "port_washington-024"
+   ]
+  },
+  {
+   "locator": "II.C.2(c)",
+   "title": "II.C.2(c)",
+   "rows": [
+    "port_washington-025",
+    "port_washington-026",
+    "port_washington-027",
+    "port_washington-028"
+   ]
+  },
+  {
+   "locator": "II.C.2(d)",
+   "title": "II.C.2(d)",
+   "rows": [
+    "port_washington-029"
+   ]
+  },
+  {
+   "locator": "II.C.2(e)",
+   "title": "II.C.2(e)",
+   "rows": [
+    "port_washington-030",
+    "port_washington-031"
+   ]
+  },
+  {
+   "locator": "II.D",
+   "title": "II.D",
+   "rows": [
+    "port_washington-032",
+    "port_washington-033"
+   ]
+  },
+  {
+   "locator": "II.E",
+   "title": "II.E",
+   "rows": [
+    "port_washington-034"
+   ]
+  },
+  {
+   "locator": "II.F",
+   "title": "II.F",
+   "rows": [
+    "port_washington-035"
+   ]
+  },
+  {
+   "locator": "II.G",
+   "title": "II.G",
+   "rows": [
+    "port_washington-036"
+   ]
+  },
+  {
+   "locator": "II.H",
+   "title": "II.H",
+   "rows": [
+    "port_washington-037"
+   ]
+  },
+  {
+   "locator": "II.I",
+   "title": "II.I",
+   "rows": [
+    "port_washington-038",
+    "port_washington-039"
+   ]
+  },
+  {
+   "locator": "II.J",
+   "title": "II.J",
+   "rows": [
+    "port_washington-040"
+   ]
+  },
+  {
+   "locator": "II.K",
+   "title": "II.K",
+   "rows": [
+    "port_washington-041"
+   ]
+  },
+  {
+   "locator": "III.A",
+   "title": "III.A",
+   "rows": [
+    "port_washington-042",
+    "port_washington-043",
+    "port_washington-044"
+   ]
+  },
+  {
+   "locator": "III.B",
+   "title": "III.B",
+   "rows": [
+    "port_washington-045"
+   ]
+  },
+  {
+   "locator": "III.C",
+   "title": "III.C",
+   "rows": [
+    "port_washington-046",
+    "port_washington-047",
+    "port_washington-048",
+    "port_washington-049",
+    "port_washington-050",
+    "port_washington-051",
+    "port_washington-052"
+   ]
+  },
+  {
+   "locator": "III.D",
+   "title": "III.D",
+   "rows": [
+    "port_washington-053",
+    "port_washington-054"
+   ]
+  },
+  {
+   "locator": "III.E",
+   "title": "III.E",
+   "rows": [
+    "port_washington-055",
+    "port_washington-056",
+    "port_washington-057",
+    "port_washington-058",
+    "port_washington-059",
+    "port_washington-060"
+   ]
+  },
+  {
+   "locator": "III.F",
+   "title": "III.F",
+   "rows": [
+    "port_washington-061"
+   ]
+  },
+  {
+   "locator": "Article V",
+   "title": "Article V",
+   "rows": [
+    "port_washington-062"
+   ]
+  },
+  {
+   "locator": "VII.A.1",
+   "title": "VII.A.1",
+   "rows": [
+    "port_washington-063"
+   ]
+  },
+  {
+   "locator": "VII.A.2",
+   "title": "VII.A.2",
+   "rows": [
+    "port_washington-064"
+   ]
+  },
+  {
+   "locator": "VII.A.3",
+   "title": "VII.A.3",
+   "rows": [
+    "port_washington-065"
+   ]
+  },
+  {
+   "locator": "VII.A",
+   "title": "VII.A",
+   "rows": [
+    "port_washington-066"
+   ]
+  },
+  {
+   "locator": "VII.B",
+   "title": "VII.B",
+   "rows": [
+    "port_washington-067"
+   ]
+  },
+  {
+   "locator": "VII.C",
+   "title": "VII.C",
+   "rows": [
+    "port_washington-068",
+    "port_washington-069",
+    "port_washington-070"
+   ]
+  },
+  {
+   "locator": "VII.D",
+   "title": "VII.D",
+   "rows": [
+    "port_washington-071"
+   ]
+  },
+  {
+   "locator": "VII.E",
+   "title": "VII.E",
+   "rows": [
+    "port_washington-072",
+    "port_washington-073"
+   ]
+  },
+  {
+   "locator": "VIII.A",
+   "title": "VIII.A",
+   "rows": [
+    "port_washington-074"
+   ]
+  },
+  {
+   "locator": "VIII.B.1",
+   "title": "VIII.B.1",
+   "rows": [
+    "port_washington-075"
+   ]
+  },
+  {
+   "locator": "VIII.B.2",
+   "title": "VIII.B.2",
+   "rows": [
+    "port_washington-076"
+   ]
+  },
+  {
+   "locator": "VIII.B.3",
+   "title": "VIII.B.3",
+   "rows": [
+    "port_washington-077"
+   ]
+  },
+  {
+   "locator": "VIII.B.4",
+   "title": "VIII.B.4",
+   "rows": [
+    "port_washington-078"
+   ]
+  },
+  {
+   "locator": "VIII.B",
+   "title": "VIII.B",
+   "rows": [
+    "port_washington-079"
+   ]
+  },
+  {
+   "locator": "VIII.C",
+   "title": "VIII.C",
+   "rows": [
+    "port_washington-080"
+   ]
+  },
+  {
+   "locator": "VIII.D",
+   "title": "VIII.D",
+   "rows": [
+    "port_washington-081",
+    "port_washington-082",
+    "port_washington-083"
+   ]
+  },
+  {
+   "locator": "VIII.E",
+   "title": "VIII.E",
+   "rows": [
+    "port_washington-084"
+   ]
+  },
+  {
+   "locator": "VIII.F",
+   "title": "VIII.F",
+   "rows": [
+    "port_washington-085",
+    "port_washington-086",
+    "port_washington-087",
+    "port_washington-088"
+   ]
+  },
+  {
+   "locator": "VIII.H",
+   "title": "VIII.H",
+   "rows": [
+    "port_washington-089",
+    "port_washington-090",
+    "port_washington-091",
+    "port_washington-092",
+    "port_washington-093"
+   ]
+  },
+  {
+   "locator": "VIII.I",
+   "title": "VIII.I",
+   "rows": [
+    "port_washington-094"
+   ]
+  },
+  {
+   "locator": "VIII.K",
+   "title": "VIII.K",
+   "rows": [
+    "port_washington-095"
+   ]
+  },
+  {
+   "locator": "VIII.N",
+   "title": "VIII.N",
+   "rows": [
+    "port_washington-096"
+   ]
+  },
+  {
+   "locator": "VIII.O",
+   "title": "VIII.O",
+   "rows": [
+    "port_washington-097",
+    "port_washington-098"
+   ]
+  },
+  {
+   "locator": "VIII.O.3",
+   "title": "VIII.O.3",
+   "rows": [
+    "port_washington-099"
+   ]
+  },
+  {
+   "locator": "VIII.Q",
+   "title": "VIII.Q",
+   "rows": [
+    "port_washington-100"
+   ]
+  },
+  {
+   "locator": "VIII.R",
+   "title": "VIII.R",
+   "rows": [
+    "port_washington-101"
+   ]
+  },
+  {
+   "locator": "Exhibit C",
+   "title": "Exhibit C",
+   "rows": [
+    "port_washington-102",
+    "port_washington-122"
+   ]
+  },
+  {
+   "locator": "Exhibit D",
+   "title": "Exhibit D",
+   "rows": [
+    "port_washington-103"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 1",
+   "title": "Exhibit F, Section 1",
+   "rows": [
+    "port_washington-104"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 2(a)",
+   "title": "Exhibit F, Section 2(a)",
+   "rows": [
+    "port_washington-105"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 2(b)",
+   "title": "Exhibit F, Section 2(b)",
+   "rows": [
+    "port_washington-106"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 2(c)",
+   "title": "Exhibit F, Section 2(c)",
+   "rows": [
+    "port_washington-107"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 3",
+   "title": "Exhibit F, Section 3",
+   "rows": [
+    "port_washington-108",
+    "port_washington-109",
+    "port_washington-110",
+    "port_washington-111",
+    "port_washington-112",
+    "port_washington-123"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 4(a)",
+   "title": "Exhibit F, Section 4(a)",
+   "rows": [
+    "port_washington-113"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 4(b)",
+   "title": "Exhibit F, Section 4(b)",
+   "rows": [
+    "port_washington-114",
+    "port_washington-115"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 4(c)",
+   "title": "Exhibit F, Section 4(c)",
+   "rows": [
+    "port_washington-116"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 4(d)",
+   "title": "Exhibit F, Section 4(d)",
+   "rows": [
+    "port_washington-117"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 4(e)",
+   "title": "Exhibit F, Section 4(e)",
+   "rows": [
+    "port_washington-118",
+    "port_washington-119"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 5(a)",
+   "title": "Exhibit F, Section 5(a)",
+   "rows": [
+    "port_washington-120"
+   ]
+  },
+  {
+   "locator": "Exhibit F, Section 5(b)",
+   "title": "Exhibit F, Section 5(b)",
+   "rows": [
+    "port_washington-121"
+   ]
+  },
+  {
+   "locator": "5.c",
+   "title": "Town covenant not to object to City acquisitions",
+   "rows": [
+    "port_washington-301"
+   ]
+  },
+  {
+   "locator": "6",
+   "title": "Contingencies",
+   "rows": [
+    "port_washington-302",
+    "port_washington-303",
+    "port_washington-304",
+    "port_washington-305"
+   ]
+  },
+  {
+   "locator": "10",
+   "title": "Remedies",
+   "rows": [
+    "port_washington-306"
+   ]
+  },
+  {
+   "locator": "11",
+   "title": "Amended Stipulation",
+   "rows": [
+    "port_washington-307"
+   ]
+  },
+  {
+   "locator": "12",
+   "title": "Force Majure",
+   "rows": [
+    "port_washington-308"
+   ]
+  },
+  {
+   "locator": "I",
+   "title": "Temporary Common Borders Established",
+   "rows": [
+    "port_washington-309",
+    "port_washington-411"
+   ]
+  },
+  {
+   "locator": "II",
+   "title": "Permanent Common Borders Established",
+   "rows": [
+    "port_washington-310"
+   ]
+  },
+  {
+   "locator": "III",
+   "title": "Detachment of City Islands located in Knellsville",
+   "rows": [
+    "port_washington-311"
+   ]
+  },
+  {
+   "locator": "IV.A",
+   "title": "Detachment - Jacque property",
+   "rows": [
+    "port_washington-312"
+   ]
+  },
+  {
+   "locator": "IV.B",
+   "title": "Detachment - remainder of City Growth Area",
+   "rows": [
+    "port_washington-313",
+    "port_washington-314"
+   ]
+  },
+  {
+   "locator": "V.A",
+   "title": "Procedure - petition for detachment",
+   "rows": [
+    "port_washington-315"
+   ]
+  },
+  {
+   "locator": "V.B",
+   "title": "Procedure - City attachment ordinance",
+   "rows": [
+    "port_washington-316"
+   ]
+  },
+  {
+   "locator": "V.C",
+   "title": "Procedure - Town detachment ordinance",
+   "rows": [
+    "port_washington-317"
+   ]
+  },
+  {
+   "locator": "VI",
+   "title": "Territory outside the City Growth Area",
+   "rows": [
+    "port_washington-318",
+    "port_washington-319"
+   ]
+  },
+  {
+   "locator": "VII.A",
+   "title": "Provision of Sewer Service",
+   "rows": [
+    "port_washington-320",
+    "port_washington-321",
+    "port_washington-322",
+    "port_washington-323"
+   ]
+  },
+  {
+   "locator": "VII.B",
+   "title": "Provision of Water Service",
+   "rows": [
+    "port_washington-324",
+    "port_washington-325",
+    "port_washington-326",
+    "port_washington-327",
+    "port_washington-428"
+   ]
+  },
+  {
+   "locator": "IX",
+   "title": "Cooperative Land Use Planning",
+   "rows": [
+    "port_washington-328"
+   ]
+  },
+  {
+   "locator": "IX.A",
+   "title": "Road plan",
+   "rows": [
+    "port_washington-329"
+   ]
+  },
+  {
+   "locator": "IX.B",
+   "title": "Utility plan",
+   "rows": [
+    "port_washington-330"
+   ]
+  },
+  {
+   "locator": "IX.C",
+   "title": "Architectural/landscape standards",
+   "rows": [
+    "port_washington-331"
+   ]
+  },
+  {
+   "locator": "IX.E",
+   "title": "Compliance review procedures",
+   "rows": [
+    "port_washington-332"
+   ]
+  },
+  {
+   "locator": "X",
+   "title": "Temporary and Permanent Boundaries",
+   "rows": [
+    "port_washington-333",
+    "port_washington-334"
+   ]
+  },
+  {
+   "locator": "XI",
+   "title": "Term",
+   "rows": [
+    "port_washington-335"
+   ]
+  },
+  {
+   "locator": "XII.A(1)",
+   "title": "Maritime Drive - Town waiver of claims",
+   "rows": [
+    "port_washington-336"
+   ]
+  },
+  {
+   "locator": "XII.A(2)",
+   "title": "Maritime Drive - public highway",
+   "rows": [
+    "port_washington-426"
+   ]
+  },
+  {
+   "locator": "XII.A(3)",
+   "title": "Maritime Drive - City control and cost, special assessments",
+   "rows": [
+    "port_washington-337",
+    "port_washington-338",
+    "port_washington-429"
+   ]
+  },
+  {
+   "locator": "XII.A(4)",
+   "title": "Maritime Drive - transportation aids payment",
+   "rows": [
+    "port_washington-339"
+   ]
+  },
+  {
+   "locator": "XII.A(5)",
+   "title": "Maritime Drive - perpetual term",
+   "rows": [
+    "port_washington-427"
+   ]
+  },
+  {
+   "locator": "XII.B",
+   "title": "2003 Wisconsin Act 317",
+   "rows": [
+    "port_washington-340"
+   ]
+  },
+  {
+   "locator": "XIII",
+   "title": "Division of Assets and Liabilities",
+   "rows": [
+    "port_washington-341"
+   ]
+  },
+  {
+   "locator": "XV",
+   "title": "Enforcement of Agreement",
+   "rows": [
+    "port_washington-342"
+   ]
+  },
+  {
+   "locator": "XVI",
+   "title": "Effect of Referendum",
+   "rows": [
+    "port_washington-343"
+   ]
+  },
+  {
+   "locator": "XVIII",
+   "title": "Complete Agreement / Recording",
+   "rows": [
+    "port_washington-344"
+   ]
+  },
+  {
+   "locator": "A",
+   "title": "General Intent (Wastewater/Water Agreement)",
+   "rows": [
+    "port_washington-345"
+   ]
+  },
+  {
+   "locator": "B",
+   "title": "Service Area and Capacity",
+   "rows": [
+    "port_washington-346"
+   ]
+  },
+  {
+   "locator": "C(1)",
+   "title": "Town Sewer Collection and Water Distribution Systems",
+   "rows": [
+    "port_washington-347",
+    "port_washington-348",
+    "port_washington-349",
+    "port_washington-350",
+    "port_washington-351",
+    "port_washington-352"
+   ]
+  },
+  {
+   "locator": "C(2)",
+   "title": "Wastewater connection points",
+   "rows": [
+    "port_washington-353"
+   ]
+  },
+  {
+   "locator": "C(3)",
+   "title": "Water connection points",
+   "rows": [
+    "port_washington-354",
+    "port_washington-355",
+    "port_washington-356"
+   ]
+  },
+  {
+   "locator": "C(4)",
+   "title": "O&M handover",
+   "rows": [
+    "port_washington-357",
+    "port_washington-358"
+   ]
+  },
+  {
+   "locator": "E",
+   "title": "Flow Volumes and Characteristics",
+   "rows": [
+    "port_washington-359",
+    "port_washington-360"
+   ]
+  },
+  {
+   "locator": "F",
+   "title": "Town Metering of Water",
+   "rows": [
+    "port_washington-361",
+    "port_washington-362"
+   ]
+  },
+  {
+   "locator": "G",
+   "title": "Review of Costs",
+   "rows": [
+    "port_washington-363",
+    "port_washington-364",
+    "port_washington-365",
+    "port_washington-366",
+    "port_washington-367"
+   ]
+  },
+  {
+   "locator": "H(1)",
+   "title": "Sewerage and Water Service - Municipal Code compliance",
+   "rows": [
+    "port_washington-368",
+    "port_washington-369"
+   ]
+  },
+  {
+   "locator": "H(2)",
+   "title": "Sewer and water use ordinance",
+   "rows": [
+    "port_washington-370"
+   ]
+  },
+  {
+   "locator": "H(3)",
+   "title": "Inspection and cease-and-desist",
+   "rows": [
+    "port_washington-371",
+    "port_washington-372"
+   ]
+  },
+  {
+   "locator": "H(4)",
+   "title": "Pretreatment enforcement",
+   "rows": [
+    "port_washington-373"
+   ]
+  },
+  {
+   "locator": "I(1)",
+   "title": "Service Connections - notice and fees",
+   "rows": [
+    "port_washington-374"
+   ]
+  },
+  {
+   "locator": "I(2)",
+   "title": "Service Connections - inspection rights",
+   "rows": [
+    "port_washington-375"
+   ]
+  },
+  {
+   "locator": "J(1)",
+   "title": "Billing Dates and Payment Terms",
+   "rows": [
+    "port_washington-376",
+    "port_washington-377",
+    "port_washington-378"
+   ]
+  },
+  {
+   "locator": "K(1)",
+   "title": "Rates - sewer",
+   "rows": [
+    "port_washington-379"
+   ]
+  },
+  {
+   "locator": "K(3)",
+   "title": "Rates - metered application",
+   "rows": [
+    "port_washington-380"
+   ]
+  },
+  {
+   "locator": "K(4)",
+   "title": "Rates - water",
+   "rows": [
+    "port_washington-381"
+   ]
+  },
+  {
+   "locator": "L(1)",
+   "title": "Treatment Plant Expansion - future capacity",
+   "rows": [
+    "port_washington-382"
+   ]
+  },
+  {
+   "locator": "L(2)",
+   "title": "Treatment Plant Expansion - City financed",
+   "rows": [
+    "port_washington-383"
+   ]
+  },
+  {
+   "locator": "L(3)",
+   "title": "Treatment Plant Expansion - Town financed",
+   "rows": [
+    "port_washington-384"
+   ]
+  },
+  {
+   "locator": "M(1)",
+   "title": "Sewer Availability Charges - levy and collection",
+   "rows": [
+    "port_washington-385"
+   ]
+  },
+  {
+   "locator": "M(2)",
+   "title": "Sewer Availability Charges - impact fee equivalent",
+   "rows": [
+    "port_washington-386"
+   ]
+  },
+  {
+   "locator": "M(3)",
+   "title": "Sewer Availability Charges - monthly records",
+   "rows": [
+    "port_washington-387"
+   ]
+  },
+  {
+   "locator": "N",
+   "title": "Disputes",
+   "rows": [
+    "port_washington-388",
+    "port_washington-417"
+   ]
+  },
+  {
+   "locator": "O",
+   "title": "Maintenance and Repair",
+   "rows": [
+    "port_washington-389",
+    "port_washington-390",
+    "port_washington-391",
+    "port_washington-418"
+   ]
+  },
+  {
+   "locator": "P",
+   "title": "Penalties",
+   "rows": [
+    "port_washington-392",
+    "port_washington-393"
+   ]
+  },
+  {
+   "locator": "Q",
+   "title": "Books and Records",
+   "rows": [
+    "port_washington-394",
+    "port_washington-419"
+   ]
+  },
+  {
+   "locator": "R",
+   "title": "Effective Date",
+   "rows": [
+    "port_washington-420"
+   ]
+  },
+  {
+   "locator": "S(1)",
+   "title": "Term of Contract",
+   "rows": [
+    "port_washington-395"
+   ]
+  },
+  {
+   "locator": "S(2)",
+   "title": "Remedies",
+   "rows": [
+    "port_washington-396"
+   ]
+  },
+  {
+   "locator": "T",
+   "title": "Effect of Agreement",
+   "rows": [
+    "port_washington-422"
+   ]
+  },
+  {
+   "locator": "U",
+   "title": "Severability (Wastewater Agreement)",
+   "rows": [
+    "port_washington-423"
+   ]
+  },
+  {
+   "locator": "V",
+   "title": "Binding Agreement",
+   "rows": [
+    "port_washington-397",
+    "port_washington-424"
+   ]
+  },
+  {
+   "locator": "A.1",
+   "title": "BP District - building size",
+   "rows": [
+    "port_washington-398"
+   ]
+  },
+  {
+   "locator": "A.3",
+   "title": "BP District - enclosed buildings",
+   "rows": [
+    "port_washington-399"
+   ]
+  },
+  {
+   "locator": "A.4",
+   "title": "BP District - underground utilities",
+   "rows": [
+    "port_washington-400"
+   ]
+  },
+  {
+   "locator": "A.6",
+   "title": "BP District - nuisance prohibition",
+   "rows": [
+    "port_washington-401"
+   ]
+  },
+  {
+   "locator": "A.7",
+   "title": "BP District - coordinated design",
+   "rows": [
+    "port_washington-402"
+   ]
+  },
+  {
+   "locator": "A.8",
+   "title": "BP District - Design Review Board approval",
+   "rows": [
+    "port_washington-403"
+   ]
+  },
+  {
+   "locator": "B.1",
+   "title": "BP District - noise restriction",
+   "rows": [
+    "port_washington-404"
+   ]
+  },
+  {
+   "locator": "B.2",
+   "title": "BP District - emissions restriction",
+   "rows": [
+    "port_washington-405"
+   ]
+  },
+  {
+   "locator": "B.3",
+   "title": "BP District - vibration restriction",
+   "rows": [
+    "port_washington-406"
+   ]
+  },
+  {
+   "locator": "B.4",
+   "title": "BP District - glare/heat restriction",
+   "rows": [
+    "port_washington-407"
+   ]
+  },
+  {
+   "locator": "B.5",
+   "title": "BP District - merchandise restriction",
+   "rows": [
+    "port_washington-408"
+   ]
+  },
+  {
+   "locator": "E",
+   "title": "BP District - Permitted Accessory Uses",
+   "rows": [
+    "port_washington-359",
+    "port_washington-360"
+   ]
+  },
+  {
+   "locator": "F",
+   "title": "BP District - Prohibited Uses",
+   "rows": [
+    "port_washington-361",
+    "port_washington-362"
+   ]
+  },
+  {
+   "locator": "C.6",
+   "title": "BP District - Conditional Uses, utility transmission notice",
+   "rows": [
+    "port_washington-409"
+   ]
+  },
+  {
+   "locator": "H",
+   "title": "BP District - Lot Size",
+   "rows": [
+    "port_washington-410"
+   ]
+  },
+  {
+   "locator": "I",
+   "title": "BP District - Floor to Lot Area Ratio",
+   "rows": [
+    "port_washington-309",
+    "port_washington-411"
+   ]
+  },
+  {
+   "locator": "J",
+   "title": "BP District - Building Height",
+   "rows": [
+    "port_washington-412"
+   ]
+  },
+  {
+   "locator": "K",
+   "title": "BP District - Minimum Building Setback",
+   "rows": [
+    "port_washington-413"
+   ]
+  },
+  {
+   "locator": "L",
+   "title": "BP District - Minimum Building and Parking Offset",
+   "rows": [
+    "port_washington-414"
+   ]
+  },
+  {
+   "locator": "M",
+   "title": "BP District - Buffer Area Landscaping",
+   "rows": [
+    "port_washington-415",
+    "port_washington-416",
+    "port_washington-430"
+   ]
+  },
+  {
+   "locator": "N",
+   "title": "BP District - Lot Coverage and Open Space Ratio",
+   "rows": [
+    "port_washington-388",
+    "port_washington-417"
+   ]
+  },
+  {
+   "locator": "O",
+   "title": "BP District - Lot Width",
+   "rows": [
+    "port_washington-389",
+    "port_washington-390",
+    "port_washington-391",
+    "port_washington-418"
+   ]
+  },
+  {
+   "locator": "P",
+   "title": "BP District - Off-street Parking",
+   "rows": [
+    "port_washington-392",
+    "port_washington-393"
+   ]
+  },
+  {
+   "locator": "Q",
+   "title": "BP District - Minimum Parking and Driveway Offset",
+   "rows": [
+    "port_washington-394",
+    "port_washington-419"
+   ]
+  },
+  {
+   "locator": "R",
+   "title": "BP District - Minimum Parking Setback",
+   "rows": [
+    "port_washington-420"
+   ]
+  },
+  {
+   "locator": "S",
+   "title": "BP District - Landscaping",
+   "rows": [
+    "port_washington-421"
+   ]
+  },
+  {
+   "locator": "T",
+   "title": "BP District - Loading Docks",
+   "rows": [
+    "port_washington-422"
+   ]
+  },
+  {
+   "locator": "U",
+   "title": "BP District - Exterior Mechanical Equipment",
+   "rows": [
+    "port_washington-423"
+   ]
+  },
+  {
+   "locator": "V",
+   "title": "BP District - Storage/refuse screening",
+   "rows": [
+    "port_washington-397",
+    "port_washington-424"
+   ]
+  },
+  {
+   "locator": "W",
+   "title": "BP District - Minimum Design Standards",
+   "rows": [
+    "port_washington-425"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Preamble/Parties",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Recitals A-H",
+   "reason": "recital"
+  },
+  {
+   "locator": "Definitions(B) Agreement",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(C) Annual Reimbursement Payment",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(D) Building",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(F) Developer",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(G) Development Costs",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(I) District",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(J) Fees",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(L) North Phase",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(M) Plans and Specifications",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(P) Project Plan",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(Q) Property",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(S) Public Improvement Work",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(T) South Phase",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(U) Substantial Completion",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(V) Tax Increment",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(W) Tax Increment Law",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Definitions(X) Term",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Article I(A) Representations of City",
+   "reason": "other: representations/warranties of legal capacity and non-conflict, no obligor action or threshold"
+  },
+  {
+   "locator": "Article I(A)(4) City vested-rights finding",
+   "reason": "recital"
+  },
+  {
+   "locator": "Article I(B) Representations of Developer",
+   "reason": "other: representations/warranties of legal capacity and non-conflict, no obligor action or threshold"
+  },
+  {
+   "locator": "Article IV No Partnership or Venture",
+   "reason": "other: constitutive disclaimer of partnership/joint-venture relationship, no obligor action or threshold"
+  },
+  {
+   "locator": "Article VI Written Notices",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "VII.E mediation recommendation fallback",
+   "reason": "other: procedural fallback (parties shall agree to ADR if ordered by federal court); folded into VII.E rows already coded, remainder is procedural"
+  },
+  {
+   "locator": "VIII.G Severability",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "VIII.H Confidential Information definition",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "VIII.J Governing Law/Venue",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "VIII.L Counterparts/Electronic Signatures",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "VIII.M Captions/Construction",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "VIII.P Computation of Time",
+   "reason": "other: procedural time-computation rule (business-day extension), no substantive obligor action"
+  },
+  {
+   "locator": "Signature pages 18-19",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Exhibit A Property Legal Description",
+   "reason": "other: metes-and-bounds legal description (pages 20-27), no obligation-bearing language"
+  },
+  {
+   "locator": "Exhibit B Site Plan",
+   "reason": "other: reference to attached site-plan graphic (page 28), no text obligation"
+  },
+  {
+   "locator": "Exhibit E Public Improvements Project Plan (table)",
+   "reason": "other: OCR-garbled budget/schedule table (page 31) referenced by Article III(D)-(E) and Definitions(R); underlying obligations already coded from Article II/III text; no independently extractable shall-language in the table itself"
+  },
+  {
+   "locator": "Exhibit F cover page",
+   "reason": "other: exhibit cover sheet ('CITY/TOWN SUPPLEMENTAL AGREEMENT [SEE NEXT PAGES]'), no substantive text"
+  },
+  {
+   "locator": "Exhibit F preamble/recitals (Supplemental Agreement)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Exhibit F, Section 1 (remainder)",
+   "reason": "other: procedural clarification of annexation-law status (boundary agreement classification, referendum inapplicability), no obligor action beyond the row coded from Section 1's final sentence"
+  },
+  {
+   "locator": "Exhibit F, Section 2(b) (remainder)",
+   "reason": "other: procedural annexation-mechanism clarification (no required detachment/attachment as of Feb 1, 2025); substantive Knellsville non-annexation commitment coded separately"
+  },
+  {
+   "locator": "Exhibit F, Section 2(d)",
+   "reason": "other: extends Settlement Agreement term for land outside the Project Site/Growth Area, not a Project-related obligor obligation"
+  },
+  {
+   "locator": "II.D acknowledgment of Developer payment procedures",
+   "reason": "other: constitutive acknowledgment clause within II.D ('City acknowledges Developer has processes...City will work in good faith'), no independent obligor action beyond the reasonable-efforts payment row already coded"
+  },
+  {
+   "locator": "VII.A intro clause",
+   "reason": "other: structural lead-in sentence ('occurrence of any...events shall constitute a default') introducing the enumerated default types; substance captured in rows for VII.A.1, VII.A.2, VII.A.3"
+  },
+  {
+   "locator": "VII.E mediator/ADR procedural detail",
+   "reason": "other: procedural detail (single mediator; court-ordered ADR fallback) subsidiary to the mediation obligation already coded from VII.E"
+  },
+  {
+   "locator": "VIII.B intro clause",
+   "reason": "other: structural lead-in sentence ('Developer shall maintain the following insurance policies') introducing the enumerated insurance requirements; substance captured in rows for VIII.B.1-4"
+  },
+  {
+   "locator": "VIII.D Force Majeure definition",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "Exhibit F, Section 4(d) allowed-uses exception list",
+   "reason": "other: enumerated carve-out uses (existing use, agricultural/residential, Town BP-1/BP-2 uses, unobjected uses) captured in the 'exception' field of the Section 4(d) row rather than as a separate quote"
+  },
+  {
+   "locator": "9",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "signature-p39-40",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "ExhibitA-cover-p41",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "StipulationOrder-p42-43",
+   "reason": "recital"
+  },
+  {
+   "locator": "recitals-p44",
+   "reason": "recital"
+  },
+  {
+   "locator": "IX.D",
+   "reason": "other:procedural_list_no_threshold"
+  },
+  {
+   "locator": "XIV",
+   "reason": "other:no_operative_obligation_boilerplate_third_party_clause"
+  },
+  {
+   "locator": "XVII",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "XVIII-entire-agreement",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "XVIII-evidence-clause",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "signature-p50",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "ExhibitsIndex-p51",
+   "reason": "other:index_list"
+  },
+  {
+   "locator": "MapA-p52",
+   "reason": "other:map_graphic"
+  },
+  {
+   "locator": "MapB-p53",
+   "reason": "other:map_graphic"
+  },
+  {
+   "locator": "AttachmentC-p54",
+   "reason": "other:metes_and_bounds_legal_description"
+  },
+  {
+   "locator": "AttachmentD-p55",
+   "reason": "other:metes_and_bounds_legal_description"
+  },
+  {
+   "locator": "ExhibitE-header-p56",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "ExhibitE-recitals-p56-57",
+   "reason": "recital"
+  },
+  {
+   "locator": "R(effective-date)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "T(effect-of-agreement)",
+   "reason": "recital"
+  },
+  {
+   "locator": "U(severability-WW)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "signature-p65",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "ExhibitF-StatementOfIntent",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "A.2",
+   "reason": "other:vague_general_no_measurable_threshold"
+  },
+  {
+   "locator": "A.5",
+   "reason": "other:vague_general_no_measurable_threshold"
+  },
+  {
+   "locator": "C",
+   "reason": "other:permitted_use_list_no_obligation"
+  },
+  {
+   "locator": "E(accessory-uses)",
+   "reason": "other:permitted_accessory_use_list_no_obligation"
+  },
+  {
+   "locator": "F(prohibited-uses)",
+   "reason": "other:prohibited_use_list_no_obligation"
+  },
+  {
+   "locator": "C-conditional-list",
+   "reason": "other:conditional_use_list_no_obligation_except_C6_coded"
+  },
+  {
+   "locator": "P(off-street-parking)",
+   "reason": "other:cross_reference_to_zoning_code_no_text_here"
+  },
+  {
+   "locator": "MapG-p70",
+   "reason": "other:map_graphic"
+  },
+  {
+   "locator": "ExhibitB-cover-p71",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "p72-blank",
+   "reason": "other:blank_page"
+  }
+ ]
+}

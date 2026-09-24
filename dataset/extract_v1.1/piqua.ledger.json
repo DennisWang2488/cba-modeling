@@ -1,0 +1,746 @@
+{
+  "sections": [
+    {
+      "locator": "2.1",
+      "title": "City Commission Approval of the Agreement",
+      "rows": [
+        "piqua-001"
+      ]
+    },
+    {
+      "locator": "2.2",
+      "title": "City Commission Approval of the Project Incentives",
+      "rows": [
+        "piqua-002",
+        "piqua-003"
+      ]
+    },
+    {
+      "locator": "3.1",
+      "title": "General Representations of the City",
+      "rows": [
+        "piqua-004"
+      ]
+    },
+    {
+      "locator": "3.2",
+      "title": "General Representations of the Company",
+      "rows": [
+        "piqua-005"
+      ]
+    },
+    {
+      "locator": "3.3(A)",
+      "title": "Payment of Non-Exempt Taxes",
+      "rows": [
+        "piqua-006",
+        "piqua-007",
+        "piqua-008"
+      ]
+    },
+    {
+      "locator": "4.1",
+      "title": "Taxes and Payments (no new taxes)",
+      "rows": [
+        "piqua-009"
+      ]
+    },
+    {
+      "locator": "4.2",
+      "title": "Tax Abatement",
+      "rows": [
+        "piqua-010"
+      ]
+    },
+    {
+      "locator": "4.3(A)",
+      "title": "Payment in Lieu of Taxes - Amount",
+      "rows": [
+        "piqua-011",
+        "piqua-015",
+        "piqua-016",
+        "piqua-017",
+        "piqua-018",
+        "piqua-019",
+        "piqua-020",
+        "piqua-021",
+        "piqua-022",
+        "piqua-023",
+        "piqua-024",
+        "piqua-025",
+        "piqua-181",
+        "piqua-182"
+      ]
+    },
+    {
+      "locator": "4.3(A)(i)",
+      "title": "PILOT tax years 1-5",
+      "rows": [
+        "piqua-012"
+      ]
+    },
+    {
+      "locator": "4.3(A)(ii)",
+      "title": "PILOT mid-term tax years",
+      "rows": [
+        "piqua-013"
+      ]
+    },
+    {
+      "locator": "4.3(A)(iii)",
+      "title": "PILOT tax years 21+",
+      "rows": [
+        "piqua-014"
+      ]
+    },
+    {
+      "locator": "4.3(B)",
+      "title": "PILOT Payment Timing",
+      "rows": [
+        "piqua-026",
+        "piqua-027",
+        "piqua-028",
+        "piqua-029"
+      ]
+    },
+    {
+      "locator": "4.4",
+      "title": "Maintenance of CRA Exemption",
+      "rows": [
+        "piqua-030",
+        "piqua-031",
+        "piqua-032",
+        "piqua-033",
+        "piqua-034",
+        "piqua-035"
+      ]
+    },
+    {
+      "locator": "4.5",
+      "title": "One-Time Fee",
+      "rows": [
+        "piqua-036",
+        "piqua-037"
+      ]
+    },
+    {
+      "locator": "5.1",
+      "title": "Entitlement to Develop",
+      "rows": [
+        "piqua-038",
+        "piqua-039",
+        "piqua-040",
+        "piqua-041",
+        "piqua-183",
+        "piqua-184"
+      ]
+    },
+    {
+      "locator": "5.2",
+      "title": "Changes in Applicable Rules",
+      "rows": [
+        "piqua-042",
+        "piqua-043",
+        "piqua-044",
+        "piqua-045"
+      ]
+    },
+    {
+      "locator": "5.3",
+      "title": "Project Approvals",
+      "rows": [
+        "piqua-046",
+        "piqua-047",
+        "piqua-185"
+      ]
+    },
+    {
+      "locator": "5.4",
+      "title": "Moratoria or Interim Control Ordinances",
+      "rows": [
+        "piqua-048"
+      ]
+    },
+    {
+      "locator": "5.5",
+      "title": "Timeframes and Staffing for Processing and Review",
+      "rows": [
+        "piqua-049",
+        "piqua-050"
+      ]
+    },
+    {
+      "locator": "5.6",
+      "title": "Other Approvals",
+      "rows": [
+        "piqua-051",
+        "piqua-052"
+      ]
+    },
+    {
+      "locator": "5.7",
+      "title": "Phasing / Notice to Proceed",
+      "rows": [
+        "piqua-053",
+        "piqua-054",
+        "piqua-055",
+        "piqua-056",
+        "piqua-186",
+        "piqua-187"
+      ]
+    },
+    {
+      "locator": "5.8",
+      "title": "Additional Property",
+      "rows": [
+        "piqua-057",
+        "piqua-058",
+        "piqua-059"
+      ]
+    },
+    {
+      "locator": "5.9",
+      "title": "Additional Assistance with Lot Reconfiguration or Consolidation",
+      "rows": [
+        "piqua-060"
+      ]
+    },
+    {
+      "locator": "5.10",
+      "title": "Public Services",
+      "rows": [
+        "piqua-061",
+        "piqua-062",
+        "piqua-063",
+        "piqua-064",
+        "piqua-188"
+      ]
+    },
+    {
+      "locator": "5.11",
+      "title": "Alternative Solar Energy Sources",
+      "rows": [
+        "piqua-065"
+      ]
+    },
+    {
+      "locator": "6.1",
+      "title": "Water and Wastewater",
+      "rows": [
+        "piqua-066",
+        "piqua-067",
+        "piqua-068"
+      ]
+    },
+    {
+      "locator": "6.2",
+      "title": "Road Reconstruction Improvements",
+      "rows": [
+        "piqua-069",
+        "piqua-070",
+        "piqua-189"
+      ]
+    },
+    {
+      "locator": "6.2(b)",
+      "title": "Design and Engineering",
+      "rows": [
+        "piqua-071",
+        "piqua-072",
+        "piqua-073",
+        "piqua-074",
+        "piqua-077",
+        "piqua-078",
+        "piqua-190"
+      ]
+    },
+    {
+      "locator": "6.2(a)",
+      "title": "Roadwork Approvals",
+      "rows": [
+        "piqua-075",
+        "piqua-076"
+      ]
+    },
+    {
+      "locator": "6.2(c)",
+      "title": "Contractor Selection and Right of Way",
+      "rows": [
+        "piqua-079",
+        "piqua-080",
+        "piqua-081",
+        "piqua-082",
+        "piqua-191"
+      ]
+    },
+    {
+      "locator": "6.2(d)",
+      "title": "Company Contribution, Escrow Account and Disbursement Request",
+      "rows": [
+        "piqua-083",
+        "piqua-084",
+        "piqua-085",
+        "piqua-086",
+        "piqua-087",
+        "piqua-088",
+        "piqua-089",
+        "piqua-090",
+        "piqua-091",
+        "piqua-092",
+        "piqua-093",
+        "piqua-094",
+        "piqua-095",
+        "piqua-096",
+        "piqua-097",
+        "piqua-098",
+        "piqua-099",
+        "piqua-100",
+        "piqua-101",
+        "piqua-102",
+        "piqua-103",
+        "piqua-104",
+        "piqua-105",
+        "piqua-192",
+        "piqua-193",
+        "piqua-194"
+      ]
+    },
+    {
+      "locator": "6.2(e)",
+      "title": "Construction Guidelines",
+      "rows": [
+        "piqua-106",
+        "piqua-107"
+      ]
+    },
+    {
+      "locator": "6.2(f)",
+      "title": "Access to the Property",
+      "rows": [
+        "piqua-108"
+      ]
+    },
+    {
+      "locator": "6.2(g)",
+      "title": "Roadwork Development Grant",
+      "rows": [
+        "piqua-109",
+        "piqua-195"
+      ]
+    },
+    {
+      "locator": "6.2(h)",
+      "title": "Easements and Right of Ways",
+      "rows": [
+        "piqua-110"
+      ]
+    },
+    {
+      "locator": "6.3",
+      "title": "Communication, Coordination and Scheduling: Time",
+      "rows": [
+        "piqua-111"
+      ]
+    },
+    {
+      "locator": "6.4",
+      "title": "Remedies for Failure to Make Timely Progress on Road Reconstruction Improvements",
+      "rows": [
+        "piqua-112",
+        "piqua-113",
+        "piqua-114",
+        "piqua-115",
+        "piqua-116",
+        "piqua-117",
+        "piqua-118",
+        "piqua-119",
+        "piqua-120",
+        "piqua-196",
+        "piqua-197"
+      ]
+    },
+    {
+      "locator": "6.4(a)",
+      "title": "Overpayment Amount",
+      "rows": [
+        "piqua-121"
+      ]
+    },
+    {
+      "locator": "6.4(b)",
+      "title": "Underpayment Amount",
+      "rows": [
+        "piqua-122"
+      ]
+    },
+    {
+      "locator": "6.4(c)",
+      "title": "Dispute Resolution on Calculation",
+      "rows": [
+        "piqua-123"
+      ]
+    },
+    {
+      "locator": "6.4(d)",
+      "title": "Grant Funds Received after Itemization",
+      "rows": [
+        "piqua-124"
+      ]
+    },
+    {
+      "locator": "7.1",
+      "title": "Mortgages",
+      "rows": [
+        "piqua-125",
+        "piqua-126"
+      ]
+    },
+    {
+      "locator": "7.2",
+      "title": "Mortgagee Not Obligated",
+      "rows": [
+        "piqua-127"
+      ]
+    },
+    {
+      "locator": "7.3",
+      "title": "Mortgagee Notice and Cure Rights",
+      "rows": [
+        "piqua-128",
+        "piqua-129"
+      ]
+    },
+    {
+      "locator": "8.1",
+      "title": "Term",
+      "rows": [
+        "piqua-130",
+        "piqua-131"
+      ]
+    },
+    {
+      "locator": "8.2",
+      "title": "Company Termination",
+      "rows": [
+        "piqua-132",
+        "piqua-133",
+        "piqua-134",
+        "piqua-135",
+        "piqua-198"
+      ]
+    },
+    {
+      "locator": "9.1",
+      "title": "Estoppel Certificate",
+      "rows": [
+        "piqua-136",
+        "piqua-137"
+      ]
+    },
+    {
+      "locator": "9.2",
+      "title": "No Third-Party Beneficiaries",
+      "rows": [
+        "piqua-138"
+      ]
+    },
+    {
+      "locator": "10.1",
+      "title": "Generally (Default and Remedies)",
+      "rows": [
+        "piqua-139",
+        "piqua-140",
+        "piqua-141",
+        "piqua-142",
+        "piqua-143"
+      ]
+    },
+    {
+      "locator": "10.2",
+      "title": "Mutual Waiver of Consequential Damages",
+      "rows": [
+        "piqua-144"
+      ]
+    },
+    {
+      "locator": "10.3",
+      "title": "Project Incentive Agreements",
+      "rows": [
+        "piqua-145"
+      ]
+    },
+    {
+      "locator": "11.1",
+      "title": "Force Majeure",
+      "rows": [
+        "piqua-146",
+        "piqua-147",
+        "piqua-148"
+      ]
+    },
+    {
+      "locator": "11.2",
+      "title": "Recitals",
+      "rows": [
+        "piqua-149"
+      ]
+    },
+    {
+      "locator": "11.4",
+      "title": "Restriction on Assignment or Transfer",
+      "rows": [
+        "piqua-150",
+        "piqua-151",
+        "piqua-152",
+        "piqua-153",
+        "piqua-154"
+      ]
+    },
+    {
+      "locator": "11.5",
+      "title": "Discretion of the City Commission",
+      "rows": [
+        "piqua-155",
+        "piqua-156"
+      ]
+    },
+    {
+      "locator": "11.9",
+      "title": "No Joint Venture",
+      "rows": [
+        "piqua-157"
+      ]
+    },
+    {
+      "locator": "11.14",
+      "title": "Business Days",
+      "rows": [
+        "piqua-158",
+        "piqua-202",
+        "piqua-203"
+      ]
+    },
+    {
+      "locator": "11.16",
+      "title": "Confidential Information",
+      "rows": [
+        "piqua-159",
+        "piqua-160",
+        "piqua-161",
+        "piqua-162",
+        "piqua-204"
+      ]
+    },
+    {
+      "locator": "11.17",
+      "title": "Attorneys' Fees",
+      "rows": [
+        "piqua-163",
+        "piqua-205"
+      ]
+    },
+    {
+      "locator": "11.19",
+      "title": "Further Assurances",
+      "rows": [
+        "piqua-164"
+      ]
+    },
+    {
+      "locator": "11.20",
+      "title": "Anti-Corruption Compliance",
+      "rows": [
+        "piqua-165",
+        "piqua-166",
+        "piqua-167"
+      ]
+    },
+    {
+      "locator": "11.21",
+      "title": "Ethical Business Practices; No Procurement Process",
+      "rows": [
+        "piqua-168",
+        "piqua-169"
+      ]
+    },
+    {
+      "locator": "11.24",
+      "title": "Binding Agreement and Amendments",
+      "rows": [
+        "piqua-170",
+        "piqua-206"
+      ]
+    },
+    {
+      "locator": "11.25",
+      "title": "Primary Contact Person",
+      "rows": [
+        "piqua-171",
+        "piqua-172"
+      ]
+    },
+    {
+      "locator": "Exhibit B",
+      "title": "Project Approvals",
+      "rows": [
+        "piqua-173"
+      ]
+    },
+    {
+      "locator": "Exhibit C",
+      "title": "Construction Schedule and Specifications for Road Reconstruction Improvements",
+      "rows": [
+        "piqua-174",
+        "piqua-175",
+        "piqua-176",
+        "piqua-177"
+      ]
+    },
+    {
+      "locator": "Exhibit D",
+      "title": "Form of Disbursement Request",
+      "rows": [
+        "piqua-178",
+        "piqua-179",
+        "piqua-207",
+        "piqua-208"
+      ]
+    },
+    {
+      "locator": "Recitals",
+      "title": "Recitals",
+      "rows": [
+        "piqua-180"
+      ]
+    },
+    {
+      "locator": "11.7",
+      "title": "11.7",
+      "rows": [
+        "piqua-199",
+        "piqua-200"
+      ]
+    },
+    {
+      "locator": "11.12",
+      "title": "11.12",
+      "rows": [
+        "piqua-201"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "1.1",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.2",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.3",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.4",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.5",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.6",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.7",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.8",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.9",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.10",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.11",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.12",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.13",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.14",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "11.3",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.6",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.7",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.8",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.10",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.11",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.12",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.13",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.18",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11.22",
+      "reason": "other:no_personal_liability_clause_contains_no_shall/must_obligation_language"
+    },
+    {
+      "locator": "11.23",
+      "reason": "other:non_debt_obligation_declaration_contains_no_shall/must_obligation_language"
+    },
+    {
+      "locator": "11.15",
+      "reason": "ocr_unreadable"
+    },
+    {
+      "locator": "Exhibit A",
+      "reason": "other:metes_and_bounds_property_survey_description_no_obligations"
+    },
+    {
+      "locator": "Exhibit C (diagrams)",
+      "reason": "ocr_unreadable"
+    }
+  ]
+}

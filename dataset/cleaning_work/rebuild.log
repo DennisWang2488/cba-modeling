@@ -1,0 +1,78 @@
+rows=2197 files=19 -> E:\DDid\dataset\clauses_v1.1.csv
+project,R1,R2,R3,R4,R5,R6,R7,R8,R9,total,span_fail,issues
+beaverdam,3,6,0,44,23,32,28,35,12,183,0,0
+cedar_google,4,22,4,26,27,28,39,42,17,209,0,0
+cedar_qts,0,1,2,3,0,0,2,5,1,14,0,0
+deforest,17,11,15,9,9,11,13,31,6,122,0,0
+dekalb_vector,18,8,0,7,12,18,15,57,12,147,0,0
+desoto,11,7,5,55,34,45,40,51,6,254,0,0
+festus,4,5,14,35,12,21,26,22,1,140,0,0
+frederick,18,8,14,12,10,26,41,54,3,186,0,0
+frye,4,0,0,0,3,10,11,14,1,43,0,0
+hermantown,16,10,0,34,38,24,20,41,18,201,0,0
+lancaster,30,6,9,7,32,21,12,13,14,144,0,0
+liberty,0,0,11,1,3,8,4,5,0,32,0,0
+loudoun_crossmill,46,20,10,2,25,3,18,11,6,141,0,0
+middlesex,0,0,1,2,1,2,8,6,7,27,0,0
+pima_blue,2,2,5,0,1,10,6,9,5,40,0,0
+piqua,17,9,0,24,38,28,26,41,25,208,0,0
+stlouis,15,14,4,4,7,2,3,6,1,56,0,0
+stlouis_ord,0,8,3,0,4,4,2,3,2,26,0,0
+warrenton,0,2,8,4,0,1,5,3,1,24,0,0
+
+control_locus: {'city': 1030, 'joint': 1007, 'fixed_legal': 160}
+model_role: {'potential_design_variable': 345, 'fixed_case_parameter': 487, 'out_of_scope': 587, 'information_structure': 293, 'state_transition': 174, 'contingent_rule': 311}
+deontic: {'shall_not': 299, 'none': 289, 'shall': 1297, 'reasonable_efforts': 91, 'may': 221}
+verification: {'none_stated': 2001, 'self_report': 89, 'city_inspection': 57, 'third_party': 50}
+R7 subtypes: {'other': 183, 'alternative_path': 48, 'suspension': 21, 'substitution': 25, 'force_majeure': 29, 'shortage_priority': 8, 'escrow_or_holdback': 4, 'baseline_reset': 1}
+Validation: [('pima_blue', 0, 0), ('middlesex', 0, 0), ('frye', 0, 0), ('deforest', 0, 0), ('desoto', 0, 0), ('frederick', 0, 0), ('lancaster', 0, 0), ('warrenton', 0, 0), ('liberty', 0, 0), ('cedar_qts', 0, 0), ('cedar_google', 0, 0), ('hermantown', 0, 0), ('stlouis', 0, 0), ('stlouis_ord', 0, 0), ('loudoun_crossmill', 0, 0), ('festus', 0, 0), ('piqua', 0, 0), ('beaverdam', 0, 0), ('dekalb_vector', 0, 0)]
+E:\DDid\dataset\extract_v1.1\pima_blue.jsonl.validated.jsonl -> pima_blue.jsonl.mapped.jsonl {'governance_scope': 17, 'standard': 4, 'verification': 1, 'payment': 7, 'consequence': 11}
+E:\DDid\dataset\extract_v1.1\middlesex.jsonl.validated.jsonl -> middlesex.jsonl.mapped.jsonl {'governance_scope': 13, 'payment': 10, 'consequence': 3, 'verification': 1}
+E:\DDid\dataset\extract_v1.1\frye.jsonl.validated.jsonl -> frye.jsonl.mapped.jsonl {'governance_scope': 19, 'standard': 5, 'verification': 3, 'consequence': 10, 'payment': 6}
+E:\DDid\dataset\extract_v1.1\deforest.jsonl.validated.jsonl -> deforest.jsonl.mapped.jsonl {'payment': 29, 'governance_scope': 44, 'standard': 28, 'verification': 9, 'consequence': 12}
+E:\DDid\dataset\extract_v1.1\desoto.jsonl.validated.jsonl -> desoto.jsonl.mapped.jsonl {'governance_scope': 80, 'standard': 18, 'verification': 36, 'payment': 72, 'consequence': 48}
+E:\DDid\dataset\extract_v1.1\frederick.jsonl.validated.jsonl -> frederick.jsonl.mapped.jsonl {'governance_scope': 91, 'standard': 29, 'payment': 29, 'verification': 10, 'consequence': 27}
+E:\DDid\dataset\extract_v1.1\lancaster.jsonl.validated.jsonl -> lancaster.jsonl.mapped.jsonl {'standard': 39, 'governance_scope': 32, 'verification': 32, 'consequence': 22, 'payment': 19}
+E:\DDid\dataset\extract_v1.1\warrenton.jsonl.validated.jsonl -> warrenton.jsonl.mapped.jsonl {'payment': 14, 'standard': 2, 'consequence': 1, 'governance_scope': 7}
+E:\DDid\dataset\extract_v1.1\liberty.jsonl.validated.jsonl -> liberty.jsonl.mapped.jsonl {'payment': 15, 'verification': 3, 'consequence': 8, 'governance_scope': 6}
+E:\DDid\dataset\extract_v1.1\cedar_qts.jsonl.validated.jsonl -> cedar_qts.jsonl.mapped.jsonl {'governance_scope': 6, 'standard': 1, 'payment': 7}
+E:\DDid\dataset\extract_v1.1\cedar_google.jsonl.validated.jsonl -> cedar_google.jsonl.mapped.jsonl {'governance_scope': 73, 'standard': 32, 'verification': 31, 'consequence': 28, 'payment': 45}
+E:\DDid\dataset\extract_v1.1\hermantown.jsonl.validated.jsonl -> hermantown.jsonl.mapped.jsonl {'governance_scope': 73, 'payment': 37, 'verification': 38, 'standard': 26, 'consequence': 27}
+E:\DDid\dataset\extract_v1.1\stlouis.jsonl.validated.jsonl -> stlouis.jsonl.mapped.jsonl {'payment': 11, 'standard': 29, 'consequence': 2, 'governance_scope': 7, 'verification': 7}
+E:\DDid\dataset\extract_v1.1\stlouis_ord.jsonl.validated.jsonl -> stlouis_ord.jsonl.mapped.jsonl {'standard': 9, 'verification': 5, 'governance_scope': 5, 'consequence': 4, 'payment': 3}
+E:\DDid\dataset\extract_v1.1\loudoun_crossmill.jsonl.validated.jsonl -> loudoun_crossmill.jsonl.mapped.jsonl {'governance_scope': 21, 'consequence': 3, 'standard': 71, 'verification': 30, 'payment': 16}
+E:\DDid\dataset\extract_v1.1\festus.jsonl.validated.jsonl -> festus.jsonl.mapped.jsonl {'governance_scope': 39, 'payment': 57, 'consequence': 23, 'standard': 9, 'verification': 12}
+E:\DDid\dataset\extract_v1.1\piqua.jsonl.validated.jsonl -> piqua.jsonl.mapped.jsonl {'governance_scope': 76, 'payment': 34, 'consequence': 31, 'verification': 40, 'standard': 27}
+E:\DDid\dataset\extract_v1.1\beaverdam.jsonl.validated.jsonl -> beaverdam.jsonl.mapped.jsonl {'payment': 49, 'governance_scope': 70, 'standard': 9, 'verification': 23, 'consequence': 32}
+E:\DDid\dataset\extract_v1.1\dekalb_vector.jsonl.validated.jsonl -> dekalb_vector.jsonl.mapped.jsonl {'governance_scope': 82, 'payment': 8, 'verification': 12, 'standard': 26, 'consequence': 19}
+money rows 152
+{
+  "rows": 2197,
+  "documents": 19,
+  "deleted_rows": 0,
+  "statement_text_edits": 0,
+  "field_changes": {
+    "time.frequency": 11,
+    "quantity.unit": 25,
+    "quantity.denominator": 20,
+    "quantity.status": 2,
+    "quantity.value": 2,
+    "obligor_canon": 2197,
+    "obligor_label": 2197,
+    "obligor_type": 18,
+    "uncertainty_flag": 16,
+    "page": 1,
+    "cross_reference_stmt_id": 339,
+    "q_value_num": 2197,
+    "codebook_version": 2197
+  },
+  "changes_by_agent": {
+    "AC": 60,
+    "B": 4413,
+    "D": 347,
+    "orchestrator": 8,
+    "C-derived": 2197,
+    "pipeline": 2197
+  },
+  "changed_source_rows": 73
+}

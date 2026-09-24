@@ -1,0 +1,14 @@
+# Theory review (subagent) - key points
+- verify.py passes. Lemma correct; hidden assumptions: t_g>=0 unbounded uniform in group; tau_g=0 only (generalizes d_g->d_g+tau_g); R folded into D; w_g silently =1 in Sec 2-3.
+- Counterexample airtight; note uniqueness only in m; mechanism = floor shrinks feasible set via budget, objective unchanged (equal weights).
+- Prop1 no floors: W_0 concave, m^0=min(m_S, m_K), Samuelson C'(m)=sum n_g a_g.
+- Prop2 floors: reduce to 1-D; W_tau concave; feasible set interval [m_L,m_U]; m^tau = proj(hat m); generalized Samuelson with harmed set valued at bar w.
+- Prop3: m^tau=min(hat m, m_U); equal weights => m^tau<=m^0 strictly iff F_tau(m^0)>K>=K_min; UNEQUAL weights floors can RAISE m (w_1=0 harmed group).
+- Prop4 comparative statics: m^tau nondecreasing concave in K; nondecreasing in a_g; nonincreasing in d_g,tau_g (equal w); n_g ambiguous by regime.
+- Prop5 PoF (equal w) = int_{m^tau}^{m^0}(A-C'(u))du; bounds mu/2 dm^2 <= PoF <= L/2 dm^2; dm bounded by (F_tau(m^0)-K)/F_tau'. Example: PoF=1 tight.
+- Prop6 nonbinding iff K>=F_tau(m^0) (+ weight cond).
+- Prop7 linear C: bang-bang / LP vertex structure; discrete menu MILP, knapsack-hard, compensation term supermodular -> complementarity.
+- Intermediate: P8 concavity; P9 value of signal >=0 with soft floors, but hard conditional floors can LOWER welfare (more info creates obligations); P10 newsvendor e* = lambda/(w+lambda) quantile of R(m,S), e* nonincreasing in m (substitutes, Topkis); P11 threshold rule under MLRP.
+- Full problem: multi-period LP/MILP deterministic; SP w/ SAA+Benders; DDID needs approximation.
+- Ignored features ranked: 1 phase-contingent payments w/ caps; 2 security/reserve+remedies; 3 payer split; 4 alternative paths; 5 fiscal netting; 6 water priority; 7 substitution; 8 monitoring.
+- Recommendation: S = N (completed phases), NOT measured-harm signal; d_g(N) and pi*N scale with N; e = security amount (125% = quantile choice).

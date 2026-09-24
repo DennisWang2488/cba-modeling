@@ -1,0 +1,1005 @@
+{
+  "note": "festus_2.txt is the Preliminary Funding Agreement, a distinct companion contract referenced by and implementing Infrastructure Agreement Section I.E.1 -- it is NOT a duplicate of festus.txt and its clauses are coded separately (locators prefixed '2-').",
+  "sections": [
+    {
+      "locator": "p1 §Ord-I",
+      "title": "p1 §Ord-I",
+      "rows": [
+        "festus-001"
+      ]
+    },
+    {
+      "locator": "p1 §Ord-II",
+      "title": "p1 §Ord-II",
+      "rows": [
+        "festus-002"
+      ]
+    },
+    {
+      "locator": "p4 §I(intro)",
+      "title": "p4 §I(intro)",
+      "rows": [
+        "festus-003",
+        "festus-004",
+        "festus-005"
+      ]
+    },
+    {
+      "locator": "p4 §I.A.1(i)",
+      "title": "p4 §I.A.1(i)",
+      "rows": [
+        "festus-006"
+      ]
+    },
+    {
+      "locator": "p4 §I.A.1(ii)",
+      "title": "p4 §I.A.1(ii)",
+      "rows": [
+        "festus-007"
+      ]
+    },
+    {
+      "locator": "p4 §I.A.1(iii)",
+      "title": "p4 §I.A.1(iii)",
+      "rows": [
+        "festus-008"
+      ]
+    },
+    {
+      "locator": "p5 §I.A.2(i)",
+      "title": "p5 §I.A.2(i)",
+      "rows": [
+        "festus-009",
+        "festus-010"
+      ]
+    },
+    {
+      "locator": "p5 §I.A.2(ii)",
+      "title": "p5 §I.A.2(ii)",
+      "rows": [
+        "festus-011"
+      ]
+    },
+    {
+      "locator": "p5 §I.A.2(iii)",
+      "title": "p5 §I.A.2(iii)",
+      "rows": [
+        "festus-012"
+      ]
+    },
+    {
+      "locator": "p5 §I.A.3",
+      "title": "p5 §I.A.3",
+      "rows": [
+        "festus-013"
+      ]
+    },
+    {
+      "locator": "p6 §I.A.4",
+      "title": "p6 §I.A.4",
+      "rows": [
+        "festus-014"
+      ]
+    },
+    {
+      "locator": "p6 §I.A.5",
+      "title": "p6 §I.A.5",
+      "rows": [
+        "festus-015"
+      ]
+    },
+    {
+      "locator": "p6 §I.A.6",
+      "title": "p6 §I.A.6",
+      "rows": [
+        "festus-016",
+        "festus-017"
+      ]
+    },
+    {
+      "locator": "p6 §I.A.7",
+      "title": "p6 §I.A.7",
+      "rows": [
+        "festus-018"
+      ]
+    },
+    {
+      "locator": "p6 §I.B.1(i)",
+      "title": "p6 §I.B.1(i)",
+      "rows": [
+        "festus-019"
+      ]
+    },
+    {
+      "locator": "p6 §I.B.1(i)(a)",
+      "title": "p6 §I.B.1(i)(a)",
+      "rows": [
+        "festus-020"
+      ]
+    },
+    {
+      "locator": "p7 §I.B.1(ii)",
+      "title": "p7 §I.B.1(ii)",
+      "rows": [
+        "festus-021"
+      ]
+    },
+    {
+      "locator": "p7 §I.B.1(iii)",
+      "title": "p7 §I.B.1(iii)",
+      "rows": [
+        "festus-022"
+      ]
+    },
+    {
+      "locator": "p7 §I.B.2",
+      "title": "p7 §I.B.2",
+      "rows": [
+        "festus-023",
+        "festus-024"
+      ]
+    },
+    {
+      "locator": "p7 §I.B.3",
+      "title": "p7 §I.B.3",
+      "rows": [
+        "festus-025",
+        "festus-026"
+      ]
+    },
+    {
+      "locator": "p7 §I.B.4",
+      "title": "p7 §I.B.4",
+      "rows": [
+        "festus-027"
+      ]
+    },
+    {
+      "locator": "p7 §I.C.1",
+      "title": "p7 §I.C.1",
+      "rows": [
+        "festus-028"
+      ]
+    },
+    {
+      "locator": "p7 §I.C.2",
+      "title": "p7 §I.C.2",
+      "rows": [
+        "festus-029"
+      ]
+    },
+    {
+      "locator": "p7 §I.C.3",
+      "title": "p7 §I.C.3",
+      "rows": [
+        "festus-030",
+        "festus-031"
+      ]
+    },
+    {
+      "locator": "p8 §I.C.4",
+      "title": "p8 §I.C.4",
+      "rows": [
+        "festus-032"
+      ]
+    },
+    {
+      "locator": "p8 §I.D.1",
+      "title": "p8 §I.D.1",
+      "rows": [
+        "festus-033",
+        "festus-034"
+      ]
+    },
+    {
+      "locator": "p8 §I.D.2",
+      "title": "p8 §I.D.2",
+      "rows": [
+        "festus-035"
+      ]
+    },
+    {
+      "locator": "p8 §I.E.1",
+      "title": "p8 §I.E.1",
+      "rows": [
+        "festus-036",
+        "festus-037",
+        "festus-038"
+      ]
+    },
+    {
+      "locator": "p8 §I.F.1(i)",
+      "title": "p8 §I.F.1(i)",
+      "rows": [
+        "festus-039"
+      ]
+    },
+    {
+      "locator": "p9 §I.F.1(ii)",
+      "title": "p9 §I.F.1(ii)",
+      "rows": [
+        "festus-040",
+        "festus-041",
+        "festus-042",
+        "festus-043",
+        "festus-044"
+      ]
+    },
+    {
+      "locator": "p9 §I.F.1(iii)",
+      "title": "p9 §I.F.1(iii)",
+      "rows": [
+        "festus-045"
+      ]
+    },
+    {
+      "locator": "p9 §I.F.2",
+      "title": "p9 §I.F.2",
+      "rows": [
+        "festus-046"
+      ]
+    },
+    {
+      "locator": "p9 §I.F.3",
+      "title": "p9 §I.F.3",
+      "rows": [
+        "festus-047",
+        "festus-048"
+      ]
+    },
+    {
+      "locator": "p10 §I.F.4",
+      "title": "p10 §I.F.4",
+      "rows": [
+        "festus-049"
+      ]
+    },
+    {
+      "locator": "p10 §I.F.5(ii)",
+      "title": "p10 §I.F.5(ii)",
+      "rows": [
+        "festus-050",
+        "festus-051"
+      ]
+    },
+    {
+      "locator": "p10 §I.F.6",
+      "title": "p10 §I.F.6",
+      "rows": [
+        "festus-052",
+        "festus-053"
+      ]
+    },
+    {
+      "locator": "p11 §I.F.7",
+      "title": "p11 §I.F.7",
+      "rows": [
+        "festus-054"
+      ]
+    },
+    {
+      "locator": "p11 §I.F.8",
+      "title": "p11 §I.F.8",
+      "rows": [
+        "festus-055"
+      ]
+    },
+    {
+      "locator": "p11 §I.G.1",
+      "title": "p11 §I.G.1",
+      "rows": [
+        "festus-056"
+      ]
+    },
+    {
+      "locator": "p11 §I.G.2",
+      "title": "p11 §I.G.2",
+      "rows": [
+        "festus-057"
+      ]
+    },
+    {
+      "locator": "p11 §I.G.3",
+      "title": "p11 §I.G.3",
+      "rows": [
+        "festus-058",
+        "festus-059",
+        "festus-060"
+      ]
+    },
+    {
+      "locator": "p12 §I.H.1",
+      "title": "p12 §I.H.1",
+      "rows": [
+        "festus-061"
+      ]
+    },
+    {
+      "locator": "p12 §I.I.A",
+      "title": "p12 §I.I.A",
+      "rows": [
+        "festus-062"
+      ]
+    },
+    {
+      "locator": "p12 §I.I.B",
+      "title": "p12 §I.I.B",
+      "rows": [
+        "festus-063"
+      ]
+    },
+    {
+      "locator": "p12 §I.I.C",
+      "title": "p12 §I.I.C",
+      "rows": [
+        "festus-064"
+      ]
+    },
+    {
+      "locator": "p13 §I.I.D",
+      "title": "p13 §I.I.D",
+      "rows": [
+        "festus-065",
+        "festus-066"
+      ]
+    },
+    {
+      "locator": "p13 §I.I.E",
+      "title": "p13 §I.I.E",
+      "rows": [
+        "festus-067"
+      ]
+    },
+    {
+      "locator": "p13 §I.I.E.1",
+      "title": "p13 §I.I.E.1",
+      "rows": [
+        "festus-068"
+      ]
+    },
+    {
+      "locator": "p14 §I.I.E.2",
+      "title": "p14 §I.I.E.2",
+      "rows": [
+        "festus-069"
+      ]
+    },
+    {
+      "locator": "p14 §I.I.E.3",
+      "title": "p14 §I.I.E.3",
+      "rows": [
+        "festus-070"
+      ]
+    },
+    {
+      "locator": "p15 §I.I.E.5",
+      "title": "p15 §I.I.E.5",
+      "rows": [
+        "festus-071"
+      ]
+    },
+    {
+      "locator": "p15 §I.I.F",
+      "title": "p15 §I.I.F",
+      "rows": [
+        "festus-072"
+      ]
+    },
+    {
+      "locator": "p16 §I.I.I",
+      "title": "p16 §I.I.I",
+      "rows": [
+        "festus-073"
+      ]
+    },
+    {
+      "locator": "p16 §I.I.J",
+      "title": "p16 §I.I.J",
+      "rows": [
+        "festus-074"
+      ]
+    },
+    {
+      "locator": "p16 §I.F(Abatement).1",
+      "title": "p16 §I.F(Abatement).1",
+      "rows": [
+        "festus-075"
+      ]
+    },
+    {
+      "locator": "p16 §I.F(Abatement).2",
+      "title": "p16 §I.F(Abatement).2",
+      "rows": [
+        "festus-076"
+      ]
+    },
+    {
+      "locator": "p16 §I.F(Abatement).3",
+      "title": "p16 §I.F(Abatement).3",
+      "rows": [
+        "festus-077"
+      ]
+    },
+    {
+      "locator": "p16 §I.F(Abatement).4",
+      "title": "p16 §I.F(Abatement).4",
+      "rows": [
+        "festus-078"
+      ]
+    },
+    {
+      "locator": "p16 §I.G(process)",
+      "title": "p16 §I.G(process)",
+      "rows": [
+        "festus-079"
+      ]
+    },
+    {
+      "locator": "p16 §III.A.1",
+      "title": "p16 §III.A.1",
+      "rows": [
+        "festus-080"
+      ]
+    },
+    {
+      "locator": "p16 §III.B",
+      "title": "p16 §III.B",
+      "rows": [
+        "festus-081"
+      ]
+    },
+    {
+      "locator": "p17 §III.C",
+      "title": "p17 §III.C",
+      "rows": [
+        "festus-082"
+      ]
+    },
+    {
+      "locator": "p17 §IV.A",
+      "title": "p17 §IV.A",
+      "rows": [
+        "festus-083",
+        "festus-084",
+        "festus-085"
+      ]
+    },
+    {
+      "locator": "p18 §IV.B",
+      "title": "p18 §IV.B",
+      "rows": [
+        "festus-086",
+        "festus-087"
+      ]
+    },
+    {
+      "locator": "p18 §IV.C.1",
+      "title": "p18 §IV.C.1",
+      "rows": [
+        "festus-088",
+        "festus-089"
+      ]
+    },
+    {
+      "locator": "p18 §IV.C.2",
+      "title": "p18 §IV.C.2",
+      "rows": [
+        "festus-090",
+        "festus-091"
+      ]
+    },
+    {
+      "locator": "p18 §IV.D",
+      "title": "p18 §IV.D",
+      "rows": [
+        "festus-092"
+      ]
+    },
+    {
+      "locator": "p18 §IV.G",
+      "title": "p18 §IV.G",
+      "rows": [
+        "festus-093",
+        "festus-094"
+      ]
+    },
+    {
+      "locator": "p18 §IV.I",
+      "title": "p18 §IV.I",
+      "rows": [
+        "festus-095",
+        "festus-096"
+      ]
+    },
+    {
+      "locator": "p19 §IV.I.1",
+      "title": "p19 §IV.I.1",
+      "rows": [
+        "festus-097"
+      ]
+    },
+    {
+      "locator": "p19 §IV.I.3",
+      "title": "p19 §IV.I.3",
+      "rows": [
+        "festus-098"
+      ]
+    },
+    {
+      "locator": "p20 §IV.T",
+      "title": "p20 §IV.T",
+      "rows": [
+        "festus-099",
+        "festus-100",
+        "festus-101"
+      ]
+    },
+    {
+      "locator": "p20 §IV.R",
+      "title": "p20 §IV.R",
+      "rows": [
+        "festus-102"
+      ]
+    },
+    {
+      "locator": "2-p1 §Recitals",
+      "title": "2-p1 §Recitals",
+      "rows": [
+        "festus-103"
+      ]
+    },
+    {
+      "locator": "2-p1 §1(a)-(c)",
+      "title": "2-p1 §1(a)-(c)",
+      "rows": [
+        "festus-104"
+      ]
+    },
+    {
+      "locator": "2-p2 §1",
+      "title": "2-p2 §1",
+      "rows": [
+        "festus-105"
+      ]
+    },
+    {
+      "locator": "2-p2 §2.1",
+      "title": "2-p2 §2.1",
+      "rows": [
+        "festus-106"
+      ]
+    },
+    {
+      "locator": "2-p2 §2.3",
+      "title": "2-p2 §2.3",
+      "rows": [
+        "festus-107"
+      ]
+    },
+    {
+      "locator": "2-p2 §2.4",
+      "title": "2-p2 §2.4",
+      "rows": [
+        "festus-108"
+      ]
+    },
+    {
+      "locator": "2-p2 §2.5",
+      "title": "2-p2 §2.5",
+      "rows": [
+        "festus-109"
+      ]
+    },
+    {
+      "locator": "2-p2 §3.1",
+      "title": "2-p2 §3.1",
+      "rows": [
+        "festus-110"
+      ]
+    },
+    {
+      "locator": "2-p3 §3.1.1",
+      "title": "2-p3 §3.1.1",
+      "rows": [
+        "festus-111",
+        "festus-112"
+      ]
+    },
+    {
+      "locator": "2-p3 §3.2",
+      "title": "2-p3 §3.2",
+      "rows": [
+        "festus-113"
+      ]
+    },
+    {
+      "locator": "2-p4 §3.3",
+      "title": "2-p4 §3.3",
+      "rows": [
+        "festus-114",
+        "festus-115"
+      ]
+    },
+    {
+      "locator": "2-p4 §3.4",
+      "title": "2-p4 §3.4",
+      "rows": [
+        "festus-116"
+      ]
+    },
+    {
+      "locator": "2-p5 §3.5",
+      "title": "2-p5 §3.5",
+      "rows": [
+        "festus-117"
+      ]
+    },
+    {
+      "locator": "2-p5 §3.6",
+      "title": "2-p5 §3.6",
+      "rows": [
+        "festus-118"
+      ]
+    },
+    {
+      "locator": "2-p5 §3.7",
+      "title": "2-p5 §3.7",
+      "rows": [
+        "festus-119"
+      ]
+    },
+    {
+      "locator": "2-p6 §4.3",
+      "title": "2-p6 §4.3",
+      "rows": [
+        "festus-120"
+      ]
+    },
+    {
+      "locator": "2-p6 §4.4",
+      "title": "2-p6 §4.4",
+      "rows": [
+        "festus-121"
+      ]
+    },
+    {
+      "locator": "2-p6 §4.5",
+      "title": "2-p6 §4.5",
+      "rows": [
+        "festus-122"
+      ]
+    },
+    {
+      "locator": "2-p6 §5.1",
+      "title": "2-p6 §5.1",
+      "rows": [
+        "festus-123"
+      ]
+    },
+    {
+      "locator": "2-p6 §5.2",
+      "title": "2-p6 §5.2",
+      "rows": [
+        "festus-124",
+        "festus-125"
+      ]
+    },
+    {
+      "locator": "2-p7 §5.3",
+      "title": "2-p7 §5.3",
+      "rows": [
+        "festus-126"
+      ]
+    },
+    {
+      "locator": "2-p7 §5.5",
+      "title": "2-p7 §5.5",
+      "rows": [
+        "festus-127"
+      ]
+    },
+    {
+      "locator": "2-p7 §6.1",
+      "title": "2-p7 §6.1",
+      "rows": [
+        "festus-128"
+      ]
+    },
+    {
+      "locator": "2-p7 §6.2",
+      "title": "2-p7 §6.2",
+      "rows": [
+        "festus-129",
+        "festus-130"
+      ]
+    },
+    {
+      "locator": "2-p7 §6.3",
+      "title": "2-p7 §6.3",
+      "rows": [
+        "festus-131",
+        "festus-132"
+      ]
+    },
+    {
+      "locator": "2-p7 §6.4",
+      "title": "2-p7 §6.4",
+      "rows": [
+        "festus-133"
+      ]
+    },
+    {
+      "locator": "2-p7 §6.5",
+      "title": "2-p7 §6.5",
+      "rows": [
+        "festus-134"
+      ]
+    },
+    {
+      "locator": "2-p8 §6.6",
+      "title": "2-p8 §6.6",
+      "rows": [
+        "festus-135"
+      ]
+    },
+    {
+      "locator": "2-p8 §8.1",
+      "title": "2-p8 §8.1",
+      "rows": [
+        "festus-136",
+        "festus-137"
+      ]
+    },
+    {
+      "locator": "2-p8 §8.2",
+      "title": "2-p8 §8.2",
+      "rows": [
+        "festus-138"
+      ]
+    },
+    {
+      "locator": "2-p8 §8.3",
+      "title": "2-p8 §8.3",
+      "rows": [
+        "festus-139"
+      ]
+    },
+    {
+      "locator": "2-p9 §10.9",
+      "title": "2-p9 §10.9",
+      "rows": [
+        "festus-140"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "Ord-III",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Ord-IV",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Recital A",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital B",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital C",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital D",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital E",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital F",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital G",
+      "reason": "recital"
+    },
+    {
+      "locator": "I.A.7 (route designation sentence)",
+      "reason": "duplicate_of:festus-018"
+    },
+    {
+      "locator": "I.I.E (Section E vesting intro remainder / definitions of Subsequent Changes etc.)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "I.I.E.4",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "I.I.E.6",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "I.I.E.7",
+      "reason": "recital"
+    },
+    {
+      "locator": "I.I.G (reliance on annexation/rezoning approvals)",
+      "reason": "recital"
+    },
+    {
+      "locator": "IV.E (jury trial waiver, all-caps)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.F (Non-Waiver)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.H (Authority; Enforceability)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.I.2 (partial-transfer mechanics)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "IV.J (Severability)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.K (Counterparts)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.L (Electronic Copies)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.M (City Signature Authority)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.N (Anti-Boycott)",
+      "reason": "other:certification clause with no quantified obligation or threshold beyond a bare non-boycott certification; treated as boilerplate-adjacent representation"
+    },
+    {
+      "locator": "IV.O (Notice)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.P (Covenants; Binding on Successors)",
+      "reason": "duplicate_of:festus-085"
+    },
+    {
+      "locator": "IV.Q (Limitation of Liability)",
+      "reason": "other:carve-out on damages triggered only by a judicial invalidity determination; no independent obligor action or quantified obligation to code"
+    },
+    {
+      "locator": "IV.S (Consequential Damages waiver)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.U (No Third Party Beneficiaries)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "IV.V (Sovereign Immunity, Police Powers)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Signature blocks (pp.22-23)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Exhibit A (Project Site plan, p.24)",
+      "reason": "other:skipped:ocr_unreadable - graphic site plan exhibit, OCR text is fragmentary/nonsensical ('CRG I PARCEL USHNGHWAYOT CEONSTPUN SITEEHBITPLAN PRELIMINARY SK-1M') with no coherent obligation text"
+    },
+    {
+      "locator": "Exhibit B (Ridge Area plan, p.25)",
+      "reason": "other:skipped:ocr_unreadable - graphic exhibit, OCR text is fragmentary ('NODISTURBLIMITS 20.1Acres TRIBUTARYT-4h TRUEUTARYT4') with no coherent obligation text"
+    },
+    {
+      "locator": "Recitals A",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recitals C",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recitals D",
+      "reason": "recital"
+    },
+    {
+      "locator": "2.2",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "3.1 (professional rate basis sentence)",
+      "reason": "duplicate_of:festus-100"
+    },
+    {
+      "locator": "5.4",
+      "reason": "other:garbled OCR sentence ('No Adverse Inference...') whose surviving fragment states only a definitional non-waiver principle without an independent obligor action; substance overlaps 7.2/7.5 no-waiver provisions"
+    },
+    {
+      "locator": "6.1 (remainder: effective date of Developer termination notice)",
+      "reason": "duplicate_of:festus-129"
+    },
+    {
+      "locator": "7.1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "7.2",
+      "reason": "other:no-waiver/non-prejudice clause protecting vested rights already established in the Infrastructure Agreement (see festus rows under I.I.E); restates rather than creates an obligation"
+    },
+    {
+      "locator": "7.3",
+      "reason": "other:non-commitment/no-waiver representation, not an obligation"
+    },
+    {
+      "locator": "7.4",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "7.5",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "7.6",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "9 (Notice)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.1 (Counterparts)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.2 (Electronic Transactions)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.3 (Governing Law)",
+      "reason": "duplicate_of:festus-114"
+    },
+    {
+      "locator": "10.4 (Dispute Resolution)",
+      "reason": "duplicate_of:festus-081"
+    },
+    {
+      "locator": "10.5 (Venue; Jury Waiver)",
+      "reason": "duplicate_of:festus-114"
+    },
+    {
+      "locator": "10.6 (Authority)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.7 (No Third-Party Beneficiaries)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.8 (Severability)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10.10 (Non-Waiver)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Signature blocks (pp.11-12)",
+      "reason": "boilerplate"
+    }
+  ]
+}

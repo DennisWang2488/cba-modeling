@@ -1,0 +1,66 @@
+{
+  "project_id": "port_washington",
+  "rows": 253,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.433,
+  "uncovered_obligation_sentences": 51,
+  "uncovered_examples": [
+    "development of the north phase may or may not occur at all or may occur in smaller phases and/or with pauses in development activities.",
+    "the city acknowledges that it is encouraging technology campus/industrial development within the project area, and that the project will generate significant ad valorem property taxes in the city.",
+    "the city finds that the development, construction, operation and use of the project and the fulfillment of the terms and conditions of this agreement are in the vital and best interests of the city an",
+    "all capitalized terms used and not otherwise defined herein shall have the following meanings unless a different meaning clearly appears from the context: a.",
+    "\"development costs\" means the cumulative total development expenditures by developer, its affiliates and/or its tenants in acquiring, developing and equipping the project, which will include all soft ",
+    "\"developer reimbursements\" means the reimbursements for costs that the city will pay to developer solely from tax increment.",
+    "\"plans and specifications\" means the site plan, building and improvements plan, landscaping plan and other materials that the developer shall submit to the city for approval consistent with this agree",
+    "\"term\" means the term of this agreement, which shall continue from the date this agreement is fully executed until each party satisfies all obligations described herein or until the date of the expira",
+    "the city acknowledges that developer has processes and procedures for the payment of such expenditures, and that the city will work in good faith with the developer to accommodate such procedures.",
+    "article iv: no partnership or venture developer, its successors and/or assigns, and/or owners of the property, and their contractors or subcontractors shall be solely responsible for the completion of",
+    "nothing contained in this agreement shall create or effect any partnership, venture, or relationship between the city and developer, its successors and/or assigns and/or owners of the property, or any",
+    "the occurrence of any one or more of the following events shall constitute a default by developer hereunder: 11 54320081 1.",
+    "mediation shall proceed before a single mediator.",
+    "however, the parties shall agree to alternative dispute resolution if ordered by the united states district court for the eastern district of wisconsin.",
+    "developer shall maintain the following insurance policies (the \"insurance policies\") issued by insurers licensed in the state of wisconsin, with best's a-, vii ratings and in the financial size catego"
+  ],
+  "roles": {
+    "R9_definitions_scope": 10,
+    "R2_performance_limit": 24,
+    "R1_physical_mitigation": 41,
+    "R7_contingent_adaptation": 29,
+    "R8_governance": 56,
+    "R6_security_remedy": 28,
+    "R4_fiscal_cost_sharing": 45,
+    "R5_information_verification": 20
+  },
+  "deontic": {
+    "none": 22,
+    "shall": 166,
+    "may": 18,
+    "reasonable_efforts": 5,
+    "shall_not": 42
+  },
+  "obligor_type": {
+    "city": 87,
+    "developer": 75,
+    "none": 3,
+    "both": 56,
+    "third_party": 32
+  },
+  "verification": {
+    "none_stated": 238,
+    "self_report": 7,
+    "city_inspection": 7,
+    "third_party": 1
+  },
+  "quantity_status": {
+    "stated": 50,
+    "absent": 191,
+    "cross_ref": 12
+  },
+  "ledger": {
+    "sections_listed": 234,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

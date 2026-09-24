@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Fair CBA Design Meeting Note</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+<style>
+:root{
+  --bg:#fbfaf7; --paper:#ffffff; --ink:#1f2933; --ink-2:#52606d; --muted:#8a96a3;
+  --line:#e4e7eb; --accent:#2a7f8e; --accent-soft:#e8f4f6;
+  --harm:#c8553d; --harm-soft:#fbeae5; --good:#3f8f5a; --good-soft:#e7f3ea;
+  --warn:#a36a12; --warn-soft:#fdf3e1; --violet:#6b5ca5; --violet-soft:#efecf8;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15.5px;line-height:1.55;padding:0 16px 64px}
+.wrap{max-width:860px;margin:0 auto}
+header.top{padding:40px 0 22px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h1{font-family:var(--serif);font-weight:600;font-size:34px;line-height:1.15;margin:0 0 12px;text-wrap:balance}
+.meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:13.5px;color:var(--ink-2)}
+.meta b{color:var(--ink);font-weight:500}
+nav.toc{position:sticky;top:0;z-index:5;background:rgba(251,250,247,.94);backdrop-filter:blur(6px);display:flex;flex-wrap:wrap;gap:6px 18px;padding:12px 0;font-size:13.5px;border-bottom:1px solid var(--line)}
+nav.toc a{color:var(--ink-2);text-decoration:none}
+nav.toc a:hover,nav.toc a:focus-visible{color:var(--accent);text-decoration:underline;outline:none}
+section{padding:40px 0 8px;scroll-margin-top:48px}
+h2{font-family:var(--serif);font-weight:600;font-size:25px;line-height:1.2;margin:0;text-wrap:balance}
+.h2row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.time{font-family:var(--mono);font-size:12px;color:var(--muted)}
+h3{font-size:16px;font-weight:600;margin:26px 0 8px}
+p{margin:0 0 12px;max-width:70ch}
+ul,ol{margin:0 0 12px;padding-left:22px;max-width:70ch}
+li{margin-bottom:5px}
+.plain{font-family:var(--serif);font-size:19px;line-height:1.45;color:var(--ink);max-width:62ch;margin:4px 0 18px}
+.plain b{color:var(--accent);font-weight:600}
+.cite{font-family:var(--mono);font-size:11px;color:var(--accent);text-decoration:none;vertical-align:super;line-height:0}
+figure{margin:14px 0 20px;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:16px}
+figure svg{display:block;width:100%;height:auto}
+figcaption{font-size:13px;color:var(--ink-2);margin-top:10px}
+.svgtext{font-family:var(--sans)}
+.math{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--violet);border-radius:0 8px 8px 0;margin:14px 0 18px;padding:12px 18px}
+.math>summary{cursor:pointer;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--violet);list-style:none}
+.math>summary::-webkit-details-marker{display:none}
+.math>summary::before{content:"▸ ";}
+.math[open]>summary::before{content:"▾ ";}
+.math .body{padding-top:8px;font-size:14.5px}
+.math .body p,.math .body li{max-width:none}
+.math .katex-display{overflow-x:auto;overflow-y:hidden;padding:2px 0}
+.lbl{font-family:var(--mono);font-size:10.5px;padding:1px 5px;border-radius:3px;background:var(--violet-soft);color:var(--violet);margin-left:4px;vertical-align:1px}
+.interp{background:var(--good-soft);border-radius:8px;padding:12px 16px;margin:14px 0 20px}
+.interp .lab{font-family:var(--mono);font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--good);margin-bottom:6px}
+.interp p,.interp ul{margin-bottom:6px;max-width:none}
+.interp p:last-child,.interp ul:last-child{margin-bottom:0}
+.note{background:var(--warn-soft);border-radius:8px;padding:10px 14px;font-size:14px;margin:12px 0;max-width:70ch}
+.q{border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 8px 8px 0;padding:14px 18px;margin:16px 0;font-family:var(--serif);font-size:19px;line-height:1.4}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.card .k{font-family:var(--mono);font-size:12px;color:var(--accent);margin-bottom:4px}
+.card h4{margin:0 0 6px;font-size:15.5px}
+.card p{margin:0 0 6px;font-size:14px;color:var(--ink-2)}
+.card .opts{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.chip{font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent)}
+.chip.h{background:var(--harm-soft);color:var(--harm)}
+.chip.w{background:var(--warn-soft);color:var(--warn)}
+.tablewrap{overflow-x:auto;margin:10px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:500;border-bottom:1px solid var(--ink-2)}
+td:first-child{font-weight:500}
+.agenda{display:flex;height:34px;border-radius:8px;overflow:hidden;margin:12px 0 6px;font-size:12.5px;font-family:var(--mono)}
+.agenda div{display:flex;align-items:center;justify-content:center;color:#fff;white-space:nowrap;overflow:hidden}
+.qa{border-top:1px solid var(--line);padding:11px 0;max-width:74ch}
+.qa .ask{font-weight:600;margin-bottom:3px}
+.qa .ans{color:var(--ink-2);margin:0}
+.tag{display:inline-block;font-family:var(--mono);font-size:10.5px;padding:1px 6px;border-radius:3px;white-space:nowrap}
+.tag.read{background:var(--good-soft);color:var(--good)}
+.tag.unread{background:var(--warn-soft);color:var(--warn)}
+ol.refs{padding-left:26px;font-size:13.5px;max-width:80ch}
+ol.refs li{margin-bottom:7px}
+ol.refs a{color:var(--accent);word-break:break-all}
+.files{font-family:var(--mono);font-size:12.5px;color:var(--ink-2)}
+footer{margin-top:40px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+@media (max-width:560px){h1{font-size:27px}.plain{font-size:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <p class="eyebrow">Advisor meeting · 17 September 2026</p>
+  <h1>Fair design of data-center community benefit agreements</h1>
+  <div class="meta">
+    <span><b>Purpose</b> report the decision variables, confirm the new question, get three decisions</span>
+    <span><b>Case</b> Lancaster, PA CBA draft (Nov 2025)</span>
+    <span><b>Time</b> 35 min</span>
+  </div>
+  <div class="agenda" aria-label="Agenda: 10 min variables, 10 min reframing, 15 min decisions">
+    <div style="flex:10;background:#2a7f8e">1 · Variables · 10′</div>
+    <div style="flex:10;background:#6b5ca5">2 · Question · 10′</div>
+    <div style="flex:15;background:#c8553d">3 · Decisions · 15′</div>
+  </div>
+  <p style="font-size:13px;color:var(--muted);margin:0">Not on the agenda: numerical results, the Fallah–Jordan extension, DDID. Held in reserve.</p>
+</header>
+
+<nav class="toc">
+  <a href="#vars">1 · Variables</a>
+  <a href="#reframe">2 · Question &amp; model</a>
+  <a href="#decisions">3 · Decisions</a>
+  <a href="#qa">4 · Likely questions</a>
+  <a href="#next">5 · Next week</a>
+  <a href="#lit">Literature</a>
+  <a href="#refs">References</a>
+</nav>
+
+<!-- ============================ 1 ============================ -->
+<section id="vars">
+  <div class="h2row"><h2>1 · What a city can actually write into a CBA</h2><span class="time">10 min</span></div>
+
+  <p class="plain">A CBA promise only works if it has three parts: <b>a rule</b>, <b>a way to check</b>, and <b>a penalty</b>. Lancaster writes good rules, checks rarely, and has almost no penalty.</p>
+
+  <p>Sources: Lancaster draft<a class="cite" href="#r1">1</a>, BPC<a class="cite" href="#r2">2</a>, AAAS EPI Center<a class="cite" href="#r3">3</a>, AEP Ohio tariff, Cuyahoga County. About 50 items in the catalog; below is the structure.</p>
+
+  <h3>Every term does one of four jobs</h3>
+  <figure>
+    <svg viewBox="0 0 820 270" class="svgtext" role="img" aria-label="Four term types in a chain: standard, verification, consequence, with payment in lieu as an exit from the standard">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8a96a3"/></marker></defs>
+      <!-- boxes -->
+      <g>
+        <rect x="10" y="20" width="220" height="118" rx="10" fill="#e8f4f6" stroke="#2a7f8e"/>
+        <text x="28" y="48" font-size="12" font-family="IBM Plex Mono" fill="#2a7f8e">① STANDARD</text>
+        <text x="28" y="72" font-size="15" font-weight="600" fill="#1f2933">"Don't exceed X"</text>
+        <text x="28" y="96" font-size="12.5" fill="#52606d">noise ≤ baseline §3.1.1</text>
+        <text x="28" y="113" font-size="12.5" fill="#52606d">water ≤ 20k gal/day §3.4</text>
+        <text x="28" y="130" font-size="12.5" fill="#52606d">100% clean power §3.3.1</text>
+      </g>
+      <line x1="232" y1="79" x2="296" y2="79" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="300" y="20" width="220" height="118" rx="10" fill="#fdf3e1" stroke="#a36a12"/>
+        <text x="318" y="48" font-size="12" font-family="IBM Plex Mono" fill="#a36a12">② VERIFICATION</text>
+        <text x="318" y="72" font-size="15" font-weight="600" fill="#1f2933">"How do we know?"</text>
+        <text x="318" y="96" font-size="12.5" fill="#52606d">1 noise test at completion</text>
+        <text x="318" y="113" font-size="12.5" fill="#52606d">retest on complaint, ≤ 1 / 2 yr §5.2</text>
+        <text x="318" y="130" font-size="12.5" fill="#52606d">annual clean-energy report §7.1</text>
+      </g>
+      <line x1="522" y1="79" x2="586" y2="79" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar)"/>
+      <g>
+        <rect x="590" y="20" width="220" height="118" rx="10" fill="#fbeae5" stroke="#c8553d"/>
+        <text x="608" y="48" font-size="12" font-family="IBM Plex Mono" fill="#c8553d">③ CONSEQUENCE</text>
+        <text x="608" y="72" font-size="15" font-weight="600" fill="#1f2933">"What if not?"</text>
+        <text x="608" y="96" font-size="12.5" fill="#52606d">30-day cure → injunction (Art. 9)</text>
+        <text x="608" y="113" font-size="12.5" fill="#c8553d" font-weight="600">no fines</text>
+        <text x="608" y="130" font-size="12.5" fill="#52606d">$30M letters of credit §3.3.5, §8.3</text>
+      </g>
+      <!-- PIL branch -->
+      <path d="M120,140 C120,185 180,205 240,205" fill="none" stroke="#8a96a3" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+      <rect x="244" y="178" width="500" height="58" rx="10" fill="#efecf8" stroke="#6b5ca5"/>
+      <text x="262" y="200" font-size="12" font-family="IBM Plex Mono" fill="#6b5ca5">④ PAYMENT IN LIEU — "or pay instead"</text>
+      <text x="262" y="222" font-size="12.5" fill="#52606d">80% clean → $5M · 60% clean → $10M (§3.3.3–3.3.4). Clean energy only.</text>
+      <text x="244" y="260" font-size="12" fill="#8a96a3">+ governance: who spends the fund. Committee of 6, 2 seats for the developer (§8.1.3)</text>
+    </svg>
+    <figcaption>A standard is only as strong as the weakest link to its right. Only clean energy has the purple exit.</figcaption>
+  </figure>
+
+  <h3>Can the city see what the developer does?</h3>
+  <figure>
+    <svg viewBox="0 0 820 230" class="svgtext" role="img" aria-label="Timeline of developer actions from signing to responding, colored by whether the city can observe them">
+      <line x1="30" y1="120" x2="800" y2="120" stroke="#cbd2d9" stroke-width="3"/>
+      <!-- sign -->
+      <circle cx="100" cy="120" r="12" fill="#3f8f5a"/>
+      <text x="100" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Sign or walk</text>
+      <text x="100" y="98" text-anchor="middle" font-size="12" fill="#52606d">before</text>
+      <text x="100" y="160" text-anchor="middle" font-size="12" fill="#3f8f5a">visible</text>
+      <!-- build -->
+      <circle cx="300" cy="120" r="12" fill="#3f8f5a"/>
+      <text x="300" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Build</text>
+      <text x="300" y="98" text-anchor="middle" font-size="12" fill="#52606d">cooling, enclosures, SCR</text>
+      <text x="300" y="160" text-anchor="middle" font-size="12" fill="#3f8f5a">visible once</text>
+      <text x="300" y="177" text-anchor="middle" font-size="12" fill="#52606d">irreversible</text>
+      <!-- operate: repeated hidden -->
+      <rect x="400" y="105" width="210" height="30" rx="15" fill="#fbeae5" stroke="#c8553d"/>
+      <g fill="#c8553d"><circle cx="425" cy="120" r="5"/><circle cx="460" cy="120" r="5"/><circle cx="495" cy="120" r="5"/><circle cx="530" cy="120" r="5"/><circle cx="565" cy="120" r="5"/><circle cx="595" cy="120" r="5"/></g>
+      <text x="505" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Operate, every period</text>
+      <text x="505" y="98" text-anchor="middle" font-size="12" fill="#52606d">generator tests, maintenance, water</text>
+      <text x="505" y="160" text-anchor="middle" font-size="12" fill="#c8553d" font-weight="600">hidden unless tested</text>
+      <text x="505" y="177" text-anchor="middle" font-size="12" fill="#52606d">can shirk again next period</text>
+      <!-- respond -->
+      <circle cx="710" cy="120" r="12" fill="#3f8f5a"/>
+      <text x="710" y="80" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2933">Respond to notice</text>
+      <text x="710" y="98" text-anchor="middle" font-size="12" fill="#52606d">cure, pay, litigate</text>
+      <text x="710" y="160" text-anchor="middle" font-size="12" fill="#3f8f5a">visible</text>
+      <g font-size="12"><circle cx="40" cy="215" r="6" fill="#3f8f5a"/><text x="52" y="219" fill="#52606d">a rule alone is enough</text>
+      <circle cx="240" cy="215" r="6" fill="#c8553d"/><text x="252" y="219" fill="#52606d">needs rule + checking + penalty</text></g>
+    </svg>
+  </figure>
+
+  <div class="cards">
+    <div class="card"><div class="k">Fact 1</div><h4>Only clean energy can be bought out</h4><p>Noise, water, air: comply or breach.</p></div>
+    <div class="card"><div class="k">Fact 2</div><h4>Only noise and clean energy are checked</h4><p>Everything else is self-reported or not reported.</p></div>
+    <div class="card"><div class="k">Fact 3</div><h4>Some levers are not the city's</h4><p>Electricity rates, air permits, sewer capacity, residents' right to sue (§13.3).</p></div>
+  </div>
+
+  <details class="math" open>
+    <summary>The math: when does a promise bind?</summary>
+    <div class="body">
+      <p><b>Terms.</b> For harm \(h\), a term bundle is \(k_h=(s_h,\,P_h,\,m_h,\,\kappa_h)\): standard \(s_h\), payment-in-lieu schedule \(P_h(\cdot)\), verification probability per period \(m_h\in[0,1]\), and the loss \(\kappa_h\ge 0\) the developer suffers when a violation is found. <span class="lbl">[M]</span></p>
+      <p><b>Lancaster payment in lieu</b> (per DC building, clean-energy share \(q\)): <span class="lbl">[S] §3.3.2–3.3.6</span></p>
+      $$P(q)=\begin{cases}0,& q=1\\ \$5\text{M},& 0.8\le q<1\\ \$10\text{M},& 0.6\le q<0.8\\ \text{not allowed (must reach } q=1\text{, else Art. 9)},& q<0.6\end{cases}\qquad P_h\equiv\text{undefined for } h\ne\text{clean energy}.$$
+      <p><b>Visible action.</b> If \(a_h\) is observed before the developer receives what it values (permit, occupancy), the city can condition on it, so the standard binds for any \(\kappa_h>0\).</p>
+      <p><b>Hidden, repeated action.</b> Static one-period simplification <span class="lbl">[M]</span>: each period the developer either complies or shirks, saving \(\sigma_h>0\). A check happens with probability \(m_h\) and a shirk is then found. Shirking is not worth it iff</p>
+      $$\sigma_h\;\le\; m_h\,\kappa_h \quad\Longleftrightarrow\quad m_h\;\ge\; m_h^*(\kappa_h):=\frac{\sigma_h}{\kappa_h}.$$
+      <p>Two consequences. (i) \(m_h^*\) falls in \(\kappa_h\): a bigger penalty needs less checking (the same direction as Fallah–Jordan Lemma 2, where \(\beta(\gamma)\) falls in \(\gamma\)<a class="cite" href="#r4">4</a>). (ii) If \(\kappa_h<\sigma_h\), then \(m_h^*>1\): <b>no amount of checking makes the promise bind.</b></p>
+      <p><b>Lancaster values.</b> No fines, so \(\kappa_h\) is the cure cost only. Complaint-triggered retests at most once per two years give, with half-year periods, \(m_h\le \tfrac14\). So a hidden standard binds only if \(\kappa_h\ge 4\sigma_h\). <span class="lbl">[M]</span> The repeated version with permanent cure is in the noise toy note; the threshold changes form but not direction.</p>
+    </div>
+  </details>
+
+  <div class="interp">
+    <div class="lab">What this means for the research</div>
+    <ul>
+      <li>The choice set is not "a list of 50 terms". It is bundles \((s,P,m,\kappa)\) per harm, and only some bundles are real promises.</li>
+      <li>The inequality \(m\kappa\ge\sigma\) is where the enforcement literature plugs in. It turns each promise into a <i>price</i>: the monitoring and penalty needed to make it real. That is why Fallah–Jordan is a subroutine, not the paper.</li>
+      <li>Lancaster's lack of fines is a finding in itself: it caps \(\kappa\), so some operating-period standards may be unenforceable on paper. Worth checking against the signed version.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ 2 ============================ -->
+<section id="reframe">
+  <div class="h2row"><h2>2 · Reframing the question</h2><span class="time">10 min</span></div>
+
+  <p class="plain">Benefits of a data center are <b>spread out</b>. Harms are <b>piled on a few streets</b>. A CBA is the tool that decides who gets what share. So the real question is <b>fair division</b>, not enforcement.</p>
+
+  <figure>
+    <svg viewBox="0 0 820 330" class="svgtext" role="img" aria-label="Concentric rings around the data center: adjacent streets get high harm and low benefit, the city gets fund benefits, the region pays electricity prices">
+      <g transform="translate(200,165)">
+        <circle r="150" fill="#f5f7fa" stroke="#cbd2d9"/>
+        <circle r="100" fill="#e8f4f6" stroke="#9fcbd3"/>
+        <circle r="52" fill="#fbeae5" stroke="#c8553d"/>
+        <rect x="-16" y="-16" width="32" height="32" rx="4" fill="#1f2933"/>
+        <text y="4" text-anchor="middle" font-size="10" fill="#fff" font-family="IBM Plex Mono">DC</text>
+        <text y="-30" text-anchor="middle" font-size="11" fill="#c8553d" font-weight="600">adjacent</text>
+        <text y="-75" text-anchor="middle" font-size="12" fill="#2a7f8e" font-weight="600">rest of city</text>
+        <text y="-125" text-anchor="middle" font-size="12" fill="#52606d" font-weight="600">region / ratepayers</text>
+      </g>
+      <!-- bars -->
+      <g transform="translate(420,40)" font-size="12.5">
+        <text x="0" y="0" font-family="IBM Plex Mono" font-size="11" fill="#8a96a3">GROUP</text>
+        <text x="150" y="0" font-family="IBM Plex Mono" font-size="11" fill="#c8553d">HARM</text>
+        <text x="270" y="0" font-family="IBM Plex Mono" font-size="11" fill="#3f8f5a">BENEFIT</text>
+        <!-- rows -->
+        <text x="0" y="40" fill="#1f2933" font-weight="600">Adjacent streets</text>
+        <text x="0" y="56" fill="#8a96a3" font-size="11">noise, exhaust</text>
+        <rect x="150" y="30" width="105" height="16" rx="3" fill="#c8553d"/>
+        <rect x="270" y="30" width="25" height="16" rx="3" fill="#3f8f5a"/>
+        <text x="0" y="106" fill="#1f2933" font-weight="600">Rest of city</text>
+        <text x="0" y="122" fill="#8a96a3" font-size="11">water system</text>
+        <rect x="150" y="96" width="35" height="16" rx="3" fill="#c8553d"/>
+        <rect x="270" y="96" width="95" height="16" rx="3" fill="#3f8f5a"/>
+        <text x="0" y="172" fill="#1f2933" font-weight="600">Regional ratepayers</text>
+        <text x="0" y="188" fill="#8a96a3" font-size="11">electricity price</text>
+        <rect x="150" y="162" width="55" height="16" rx="3" fill="#c8553d"/>
+        <rect x="270" y="162" width="6" height="16" rx="3" fill="#3f8f5a"/>
+        <text x="0" y="238" fill="#1f2933" font-weight="600">Local workers</text>
+        <text x="0" y="254" fill="#8a96a3" font-size="11">jobs</text>
+        <rect x="150" y="228" width="8" height="16" rx="3" fill="#c8553d"/>
+        <rect x="270" y="228" width="60" height="16" rx="3" fill="#3f8f5a"/>
+        <text x="0" y="285" fill="#8a96a3" font-size="11">Bar lengths are illustrative, not estimates. The sourced table is next week's task.</text>
+      </g>
+    </svg>
+  </figure>
+
+  <div class="cards">
+    <div class="card"><div class="k">This week</div><h4>Drifted into enforcement</h4><p>Extending Fallah–Jordan<a class="cite" href="#r4">4</a> (third-party harm, injunctions, fairness at the end) gave a one-firm enforcement model. Not our starting point.</p></div>
+    <div class="card"><div class="k">Where we started</div><h4>Who gets what share</h4><p>BPC, AAAS and the news are about distribution: spread benefits, concentrated harms.</p></div>
+  </div>
+
+  <p class="eyebrow" style="margin-top:18px">Proposed research question</p>
+  <div class="q">How should a city set the terms of a data-center CBA so that the net effect across affected groups is fair, given that the developer accepts only a bounded total burden and responds strategically to the terms?</div>
+
+  <h3>The model in one picture</h3>
+  <figure>
+    <svg viewBox="0 0 820 200" class="svgtext" role="img" aria-label="Model timing: city chooses terms, developer accepts or walks, developer chooses hidden effort, harms and benefits land on groups, city scores with a fairness rule">
+      <defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#8a96a3"/></marker></defs>
+      <g font-size="12.5">
+        <rect x="6" y="40" width="140" height="92" rx="10" fill="#e8f4f6" stroke="#2a7f8e"/>
+        <text x="76" y="64" text-anchor="middle" font-weight="600" fill="#1f2933">City writes</text>
+        <text x="76" y="86" text-anchor="middle" fill="#52606d">terms x</text>
+        <text x="76" y="103" text-anchor="middle" fill="#52606d">checking m</text>
+        <text x="76" y="120" text-anchor="middle" fill="#52606d">fund split y</text>
+        <line x1="148" y1="86" x2="178" y2="86" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar2)"/>
+        <rect x="182" y="40" width="140" height="92" rx="10" fill="#fdf3e1" stroke="#a36a12"/>
+        <text x="252" y="64" text-anchor="middle" font-weight="600" fill="#1f2933">Developer</text>
+        <text x="252" y="86" text-anchor="middle" fill="#52606d">sign if burden</text>
+        <text x="252" y="103" text-anchor="middle" fill="#52606d">≤ reservation R̄</text>
+        <text x="252" y="164" text-anchor="middle" fill="#8a96a3" font-size="11.5">else walks → no deal</text>
+        <line x1="252" y1="134" x2="252" y2="150" stroke="#cbd2d9" stroke-width="2"/>
+        <line x1="324" y1="86" x2="354" y2="86" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar2)"/>
+        <rect x="358" y="40" width="140" height="92" rx="10" fill="#fdf3e1" stroke="#a36a12"/>
+        <text x="428" y="64" text-anchor="middle" font-weight="600" fill="#1f2933">Developer</text>
+        <text x="428" y="86" text-anchor="middle" fill="#52606d">builds (visible)</text>
+        <text x="428" y="103" text-anchor="middle" fill="#52606d">operates (hidden)</text>
+        <text x="428" y="120" text-anchor="middle" fill="#52606d">given m, κ</text>
+        <line x1="500" y1="86" x2="530" y2="86" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar2)"/>
+        <rect x="534" y="40" width="130" height="92" rx="10" fill="#fbeae5" stroke="#c8553d"/>
+        <text x="599" y="64" text-anchor="middle" font-weight="600" fill="#1f2933">Groups get</text>
+        <text x="599" y="86" text-anchor="middle" fill="#52606d">net benefit</text>
+        <text x="599" y="103" text-anchor="middle" fill="#52606d">u₁, u₂, …, u_G</text>
+        <line x1="666" y1="86" x2="696" y2="86" stroke="#8a96a3" stroke-width="2" marker-end="url(#ar2)"/>
+        <rect x="700" y="40" width="114" height="92" rx="10" fill="#efecf8" stroke="#6b5ca5"/>
+        <text x="757" y="64" text-anchor="middle" font-weight="600" fill="#1f2933">City scores</text>
+        <text x="757" y="86" text-anchor="middle" fill="#52606d">fairness</text>
+        <text x="757" y="103" text-anchor="middle" fill="#52606d">rule Φ(u)</text>
+      </g>
+      <text x="410" y="20" text-anchor="middle" font-size="11.5" fill="#8a96a3">the developer's hidden choice is where "price of a promise" (section 1) enters</text>
+    </svg>
+  </figure>
+
+  <details class="math" open>
+    <summary>The math: fair allocation with a participation constraint</summary>
+    <div class="body">
+      <p><b>Sets.</b> Groups \(g\in G\) with population weights \(\pi_g>0,\ \sum_g\pi_g=1\); harms \(h\in H\); terms \(k\in K\). <span class="lbl">[M]</span></p>
+      <p><b>Data.</b> Exposure \(e_{gh}\ge0\); baseline harm \(H^0_h\); reduction of harm \(h\) per unit of term \(k\): \(a_{kh}\ge0\); developer cost per unit \(c_k\); non-fund benefits \(b_g\) (tax base, jobs); city monitoring cost \(c^{m}_k\) and budget \(B\); developer reservation \(\bar R\).</p>
+      <p><b>Decisions.</b> Term levels \(x\in[0,1]^K\), checking \(m\in[0,1]^K\), fund split \(y\in\mathbb R^G_+\) with total \(Y\).</p>
+      <p><b>Developer.</b> For hidden-action terms \(k\in K^{\mathrm{hid}}\), the term delivers its reduction only if it binds (section 1):</p>
+      $$z_k(m_k)=\mathbf 1\{m_k\kappa_k\ge\sigma_k\},\qquad z_k\equiv1 \text{ for } k\in K^{\mathrm{vis}}.$$
+      <p><b>Group net benefit.</b></p>
+      $$u_g(x,m,y)=b_g+y_g-\sum_{h\in H}e_{gh}\Big(H^0_h-\sum_{k\in K}a_{kh}\,x_k\,z_k(m_k)\Big).$$
+      <p><b>City problem.</b></p>
+      $$\begin{aligned}\max_{x,m,y}\quad &\Phi\big(u_1,\dots,u_G\big)\\ \text{s.t.}\quad &\textstyle\sum_k c_k x_k+Y\;\le\;\bar R &&\text{(developer signs)}\\ &\textstyle\sum_g y_g=Y,\ \ y\ge0 &&\text{(fund split)}\\ &\textstyle\sum_k c^{m}_k m_k\;\le\;B &&\text{(city checking budget)}\\ &x\in[0,1]^K,\ m\in[0,1]^K,\ Y\ge0 &&\text{(Been: city cannot net-pay developer)}\end{aligned}$$
+      <p><b>Tractability.</b></p>
+      <ul>
+        <li><i>All terms visible</i> (\(z\equiv1\)): each \(u_g\) is affine in \((x,y)\). With max-min or CVaR as \(\Phi\), the problem is an <b>LP</b>; with Nash, a convex program.</li>
+        <li><i>Hidden terms, fixed \(\kappa,\sigma\)</i>: \(z_k\) is a step in \(m_k\). With binary \(z_k\), \(m_k\kappa_k\ge\sigma_k z_k\) and McCormick for \(x_kz_k\), it is a <b>MILP</b>. Standard.</li>
+        <li><i>Hidden terms, \(\sigma_k\) depends on \(x_k\)</i> (a stricter standard makes shirking more tempting): the constraint \(m_k\kappa_k\ge\sigma_k(x_k)\) couples design and enforcement non-convexly. <b>This is where a method contribution could sit.</b> <span class="lbl">[C]</span></li>
+      </ul>
+    </div>
+  </details>
+
+  <div class="interp">
+    <div class="lab">What this means for the research</div>
+    <ul>
+      <li><b>Positioning.</b> This is allocation with a strategic agent, which sits in OR fairness, not in contract theory. The data-center geography (spread benefit, concentrated harm) is the reason the problem exists, not a footnote.</li>
+      <li><b>Robust to any one paper.</b> If Fallah–Jordan were replaced by Harrington or Varas et al., only the function \(z_k(\cdot)\) changes. The question stands.</li>
+      <li><b>The testable tension.</b> The participation constraint makes protection a zero-sum budget: money spent protecting adjacent streets is money not spent on the city fund. A fair rule will pick a different point on that trade-off than the efficient one. Showing how different, on Lancaster numbers, is the first result.</li>
+      <li><b>Weakest input.</b> \(\bar R\) has no number in the draft. Results should be stated as functions of \(\bar R\), not at one value.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ 3 ============================ -->
+<section id="decisions">
+  <div class="h2row"><h2>3 · Three decisions needed</h2><span class="time">15 min</span></div>
+  <p class="plain">Each answer changes <b>what kind of math problem</b> we solve next week.</p>
+
+  <h3>Q1 · Which fairness rule? A small example</h3>
+  <p>Two ways to split the same deal across three groups. The rules disagree.</p>
+  <figure>
+    <svg viewBox="0 0 820 280" class="svgtext" role="img" aria-label="Bar chart: allocation A gives -2, 6, 9; allocation B gives 2, 4, 5. Sum prefers A; max-min, CVaR and Nash prefer B">
+      <g transform="translate(40,20)" font-size="12">
+        <!-- axis: zero at y=150, 1 unit = 13px -->
+        <line x1="0" y1="150" x2="360" y2="150" stroke="#8a96a3"/>
+        <text x="-8" y="154" text-anchor="end" fill="#8a96a3">0</text>
+        <line x1="0" y1="33" x2="360" y2="33" stroke="#e4e7eb" stroke-dasharray="3 3"/><text x="-8" y="37" text-anchor="end" fill="#8a96a3">9</text>
+        <!-- A -->
+        <text x="80" y="232" text-anchor="middle" font-weight="600" fill="#1f2933">Split A</text>
+        <rect x="20" y="150" width="34" height="26" fill="#c8553d"/><text x="37" y="192" text-anchor="middle" fill="#c8553d">−2</text>
+        <rect x="62" y="72" width="34" height="78" fill="#2a7f8e"/><text x="79" y="66" text-anchor="middle" fill="#52606d">6</text>
+        <rect x="104" y="33" width="34" height="117" fill="#2a7f8e"/><text x="121" y="27" text-anchor="middle" fill="#52606d">9</text>
+        <!-- B -->
+        <text x="280" y="232" text-anchor="middle" font-weight="600" fill="#1f2933">Split B</text>
+        <rect x="220" y="124" width="34" height="26" fill="#2a7f8e"/><text x="237" y="118" text-anchor="middle" fill="#52606d">2</text>
+        <rect x="262" y="98" width="34" height="52" fill="#2a7f8e"/><text x="279" y="92" text-anchor="middle" fill="#52606d">4</text>
+        <rect x="304" y="85" width="34" height="65" fill="#2a7f8e"/><text x="321" y="79" text-anchor="middle" fill="#52606d">5</text>
+        <text x="180" y="256" text-anchor="middle" fill="#8a96a3" font-size="11">bars: adjacent · city · workers (equal weights)</text>
+      </g>
+      <g transform="translate(440,30)" font-size="13">
+        <text x="0" y="0" font-family="IBM Plex Mono" font-size="11" fill="#8a96a3">RULE</text>
+        <text x="190" y="0" font-family="IBM Plex Mono" font-size="11" fill="#8a96a3">A</text>
+        <text x="240" y="0" font-family="IBM Plex Mono" font-size="11" fill="#8a96a3">B</text>
+        <text x="290" y="0" font-family="IBM Plex Mono" font-size="11" fill="#8a96a3">PICKS</text>
+        <line x1="0" y1="10" x2="360" y2="10" stroke="#e4e7eb"/>
+        <text x="0" y="40" fill="#1f2933">Sum (efficiency)</text><text x="190" y="40" fill="#1f2933" font-weight="600">13</text><text x="240" y="40" fill="#52606d">11</text><text x="290" y="40" fill="#c8553d" font-weight="600">A</text>
+        <text x="0" y="80" fill="#1f2933">Max-min</text><text x="190" y="80" fill="#52606d">−2</text><text x="240" y="80" fill="#1f2933" font-weight="600">2</text><text x="290" y="80" fill="#2a7f8e" font-weight="600">B</text>
+        <text x="0" y="120" fill="#1f2933">CVaR, worst ⅔</text><text x="190" y="120" fill="#52606d">2</text><text x="240" y="120" fill="#1f2933" font-weight="600">3</text><text x="290" y="120" fill="#2a7f8e" font-weight="600">B</text>
+        <text x="0" y="160" fill="#1f2933">Nash (Σ log u)</text><text x="190" y="160" fill="#52606d">−∞</text><text x="240" y="160" fill="#1f2933" font-weight="600">3.69</text><text x="290" y="160" fill="#2a7f8e" font-weight="600">B</text>
+        <text x="0" y="205" fill="#8a96a3" font-size="11.5">Nash rules out any group ending below zero.</text>
+        <text x="0" y="222" fill="#8a96a3" font-size="11.5">CVaR slides from max-min (α→0) to sum (α=1).</text>
+      </g>
+    </svg>
+  </figure>
+
+  <details class="math">
+    <summary>The math: the four candidate rules</summary>
+    <div class="body">
+      $$\Phi_{\text{sum}}(u)=\sum_g\pi_g u_g,\qquad \Phi_{\min}(u)=\min_g u_g,\qquad \Phi_{\text{Nash}}(u)=\sum_g\pi_g\log u_g\ \ (u>0).$$
+      <p>Lower-tail CVaR at level \(\alpha\in(0,1]\) (average of the worst \(\alpha\)-share of the population):</p>
+      $$\Phi_{\mathrm{CVaR}_\alpha}(u)=\max_{t\in\mathbb R}\Big\{t-\frac1\alpha\sum_g\pi_g\,(t-u_g)^+\Big\},$$
+      <p>so \(\alpha=1\) gives \(\Phi_{\text{sum}}\), and for \(\alpha\le\min_g\pi_g\) it gives \(\Phi_{\min}\). Epigraph form: \(\max\ t-\tfrac1\alpha\sum_g\pi_g r_g\) s.t. \(r_g\ge t-u_g,\ r_g\ge0\), linear when \(u\) is. In the example \(\pi_g=\tfrac13\), \(\alpha=\tfrac23\): A gives \((-2+6)/2=2\), B gives \((2+4)/2=3\).</p>
+    </div>
+  </details>
+
+  <div class="cards">
+    <div class="card"><div class="k">Q1</div><h4>Fairness rule</h4><p>Sets the model class.</p><div class="opts"><span class="chip">CVaR → LP</span><span class="chip">max-min → LP</span><span class="chip">Nash → convex</span><span class="chip w">your formulation?</span></div></div>
+    <div class="card"><div class="k">Q2</div><h4>The developer</h4><p>Only accept/reject a bounded burden, or bargain over each term? The draft was negotiated, but one-sided design is cleaner and matches BPC/AAAS advice.</p><div class="opts"><span class="chip">constraint → single level</span><span class="chip h">bargaining → bilevel / game</span></div></div>
+    <div class="card"><div class="k">Q3</div><h4>Scope</h4><p>One city and one agreement, or several cities competing for the same project?</p><div class="opts"><span class="chip">one city → optimization</span><span class="chip h">many → equilibrium</span></div></div>
+  </div>
+
+  <div class="interp">
+    <div class="lab">What this means for the research</div>
+    <p>The default path (CVaR, participation constraint only, one city) keeps week one an LP/MILP and puts all novelty in the fairness–enforcement coupling. Bargaining or city competition are each a paper-sized extension on their own; picking either now doubles the risk that the core result gets buried.</p>
+  </div>
+</section>
+
+<!-- ============================ 4 ============================ -->
+<section id="qa">
+  <div class="h2row"><h2>4 · Likely questions, short answers</h2></div>
+  <div class="qa"><div class="ask">Is this already done?</div><p class="ans">Not checked for this framing. The 9 September check covered inspection games and DDID, not fair allocation of CBA terms. First task next week.</p></div>
+  <div class="qa"><div class="ask">Where is the OR?</div><p class="ans">A fair allocation program with incentive-derived term prices and a participation constraint. Visible terms only: LP. Hidden terms whose shirking gain depends on the standard: non-convex, where a method contribution would sit.</p></div>
+  <div class="qa"><div class="ask">Where does Fallah–Jordan go?</div><p class="ans">Inside \(z_k(\cdot)\), the price of a hidden-action term. Prop. 1(3) gives the minimum inspection probability \(\beta(\gamma)\) that makes a promise bind; Lemma 2 says it falls as payment \(\gamma\) rises.<a class="cite" href="#r4">4</a></p></div>
+  <div class="qa"><div class="ask">What about last week's clean-energy menu and noise toy?</div><p class="ans">Finished sub-results. The noise toy found that campus-wide testing lets high-complaint areas protect low-complaint areas: one input to term pricing. Held in reserve.</p></div>
+  <div class="qa"><div class="ask">Why not DDID?</div><p class="ans">Monitoring does reveal exposure (decision-dependent discovery<a class="cite" href="#r7">7</a>), but adding it before the allocation structure is settled would bury the question in method. Later extension.</p></div>
+  <div class="qa"><div class="ask">What is the developer's reservation level \(\bar R\)?</div><p class="ans">Unknown; no number in the draft. Candidates: AEP Ohio minimum-demand charges, totals in other signed CBAs. The least-grounded parameter, so results will be reported as functions of \(\bar R\).</p></div>
+</section>
+
+<!-- ============================ 5 ============================ -->
+<section id="next">
+  <div class="h2row"><h2>5 · Next week, if the question is confirmed</h2></div>
+  <div class="cards">
+    <div class="card"><div class="k">1 · Literature</div><h4>Three nearest competitors</h4><p>CBA/exaction design as optimization; OR fairness with a participation constraint; environmental-justice compensation. Plus Been §III.<a class="cite" href="#r8">8</a></p></div>
+    <div class="card"><div class="k">2 · Data</div><h4>Exposure table</h4><p>\(e_{gh}\) and \(b_g\): group × harm/benefit, direction and concentration, with sources.</p></div>
+    <div class="card"><div class="k">3 · Data</div><h4>Term-price table</h4><p>\(c_k\), \(c^m_k\), \(\sigma_k\), \(\kappa_k\): what each term costs the developer and the city to make it bind.</p></div>
+    <div class="card"><div class="k">4 · Model</div><h4>First formulation</h4><p>Two groups, two harms. LP version and incentive (MILP) version.</p></div>
+  </div>
+</section>
+
+<!-- ============================ Lit ============================ -->
+<section id="lit">
+  <div class="h2row"><h2>Literature so far</h2></div>
+  <p>What each paper gives us, and what it is missing for our question.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Paper</th><th>Gives us</th><th>Missing for us</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>[4] Fallah &amp; Jordan 2024</td><td>Payment γ + inspection β for a hidden safety action. Prop. 1(3) threshold β(γ); Lemma 2 β falls in γ; Prop. 2 costly-to-inspect agents get paid more instead; Thm 3 budget DP.</td><td>Harm borne by principal at −∞ (eq. 4); no third party, no penalty cap, no fairness. <b>Prices hidden-action terms.</b></td><td><span class="tag read">full text</span></td></tr>
+      <tr><td>[5] Harrington 1988</td><td>With capped fines, inspect past violators more often.</td><td>Assumes a fine paid with certainty; Lancaster has none. <b>Prices consequence terms.</b></td><td><span class="tag unread">notes only</span></td></tr>
+      <tr><td>[6] Varas, Marinovic &amp; Skrzypacz 2020</td><td>Thm 1: scheduled reviews (information) + Poisson inspections (incentives).</td><td>One agent, no geography, no capacity, no fairness. "Dual role of monitoring" is not new.</td><td><span class="tag read">intro + Thm 1</span></td></tr>
+      <tr><td>[7] Jin, Georghiou, Vayanos &amp; Hanasusanto 2026</td><td>DRO where paying to observe parameters is a decision; Thm 1–3 reformulations, Thm 5–6 algorithms.</td><td>No strategic responder, no fairness. 10 Sept revision withdrew "robustness over-protects unmonitored areas". Parked.</td><td><span class="tag read">arXiv v2</span></td></tr>
+      <tr><td>[8] Been 2010</td><td>Legal limits of CBAs: representation, enforceability, payments in lieu as exactions.</td><td>No model, but defines the feasible set: payments tied to impacts, city cannot net-pay developer (\(Y\ge0\)).</td><td><span class="tag read">§III</span></td></tr>
+      <tr><td>[9] Solan &amp; Zhao 2021</td><td>Inspector with limited capacity, many inspectees.</td><td>No harm learning, no fairness.</td><td><span class="tag unread">abstract</span></td></tr>
+      <tr><td>[10] EJ-weighted sensor placement</td><td>Sensors weighted toward low-income or minority areas.</td><td>No strategic polluter. "Monitoring as fairness" alone is not a contribution.</td><td><span class="tag unread">abstracts</span></td></tr>
+      <tr><td>[11] Besanko 1987</td><td>Believed: design vs performance standards under imperfect monitoring. Closest to build vs operate.</td><td>Unknown. Do not cite in the meeting.</td><td><span class="tag unread">not read</span></td></tr>
+      <tr><td>[1–3] Lancaster draft; BPC; AAAS</td><td>The case and every term in section 1; guidance that motivates city-as-designer.</td><td>No model, no fairness criterion. Draft unsigned; changes to §3.3 or §5.2 unverified.</td><td><span class="tag read">read</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="refs">
+  <div class="h2row"><h2>References</h2></div>
+  <ol class="refs">
+    <li id="r1">City of Lancaster, PA. <i>Community Benefits Agreement</i>, draft, November 2025. Local file: <span class="files">sources/Lancaster-CBA-Draft.pdf</span>.</li>
+    <li id="r2">Bipartisan Policy Center. <i>Key Considerations for Data Center Development</i>. <a href="https://bipartisanpolicy.org/report/key-considerations-for-data-center-development/">bipartisanpolicy.org/report/key-considerations-for-data-center-development</a></li>
+    <li id="r3">AAAS EPI Center. <i>Data Centers</i>. <a href="https://www.aaas.org/programs/epi-center/datacenters">aaas.org/programs/epi-center/datacenters</a></li>
+    <li id="r4">Fallah, A. and Jordan, M. I. (2024). Contract Design With Safety Inspections. <i>ACM EC 2024</i>. <a href="https://arxiv.org/abs/2311.02537">arXiv:2311.02537</a></li>
+    <li id="r5">Harrington, W. (1988). Enforcement leverage when penalties are restricted. <i>Journal of Public Economics</i> 37(1), 29–53.</li>
+    <li id="r6">Varas, F., Marinovic, I. and Skrzypacz, A. (2020). Random inspections and periodic reviews: optimal dynamic monitoring. <i>Review of Economic Studies</i> 87(6), 2893–2937.</li>
+    <li id="r7">Jin, Q., Georghiou, A., Vayanos, P. and Hanasusanto, G. A. (2026). Distributionally robust optimization with decision-dependent information discovery. <i>Mathematical Programming</i>, online. <a href="https://arxiv.org/abs/2404.05900">arXiv:2404.05900</a></li>
+    <li id="r8">Been, V. (2010). Community benefits agreements: a new local government tool or another variation on the exactions theme? <i>University of Chicago Law Review</i> 77(1), 5–35.</li>
+    <li id="r9">Solan, E. and Zhao, C. (2021). Dynamic inspection games with capacity. <i>Games and Economic Behavior</i> 129. [title from notes, unverified]</li>
+    <li id="r10">Environmental-justice-weighted monitor placement: PMC10499371; <i>Environmental Research Letters</i> (2025). [identifiers from notes, unverified]</li>
+    <li id="r11">Besanko, D. (1987). Performance versus design standards in the regulation of pollution. <i>Journal of Public Economics</i> 34(1), 19–44. [not yet read]</li>
+  </ol>
+  <h3>Working files</h3>
+  <ul class="files">
+    <li>cba_decision_variable_catalog_2026-09-15.md — decision variable inventory</li>
+    <li>research_direction_evaluation_2026-09-09.md — prior literature check and 10 Sept revision</li>
+    <li>toy_model/noise_toy_model_note_2026-09-15.md — repeated inspection version of the compliance condition</li>
+    <li>continuation_prompt_2026-09-16.md — next-week execution plan</li>
+    <li>email_to_advisor_2026-09-16.md — the same three questions in email form</li>
+  </ul>
+</section>
+
+<footer>Math labels: [S] from the source document · [M] derived here · [C] conjecture. The compliance inequality in section 1 is our static simplification, not a result quoted from Fallah–Jordan. Theorem and section numbers cited only where the full text was checked.</footer>
+</div>
+</body>
+</html>

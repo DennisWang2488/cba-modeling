@@ -1,0 +1,24 @@
+E:\DDid\attachments\CBA_clause_data_v1.1.xlsx 39 registry rows, 2197 clause rows
+top_level          consequence  governance_scope  ...  verification  total
+project_id                                        ...                     
+beaverdam                   32                70  ...            23    183
+cedar_google                28                73  ...            31    209
+cedar_qts                    0                 6  ...             0     14
+deforest                    12                44  ...             9    122
+dekalb_vector               19                82  ...            12    147
+desoto                      48                80  ...            36    254
+festus                      23                39  ...            12    140
+frederick                   27                91  ...            10    186
+frye                        10                19  ...             3     43
+hermantown                  27                73  ...            38    201
+lancaster                   22                32  ...            32    144
+liberty                      8                 6  ...             3     32
+loudoun_crossmill            3                21  ...            30    141
+middlesex                    3                13  ...             1     27
+pima_blue                   11                17  ...             1     40
+piqua                       31                76  ...            40    208
+stlouis                      2                 7  ...             7     56
+stlouis_ord                  4                 5  ...             5     26
+warrenton                    1                 7  ...             0     24
+
+[19 rows x 6 columns]

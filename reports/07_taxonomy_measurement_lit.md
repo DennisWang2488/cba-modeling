@@ -1,0 +1,12 @@
+# Literature verification: 4-category grounding + LLM measurement (subagent, 2026-09-22)
+## Verdict on top level
+Defensible as a SYNTHESIS across three literatures, not one source's taxonomy:
+- Standard = quantity instrument (Weitzman 1974 REStud), Ostrom 2005 choice rule, front-end specification (Scott & Triantis 2006 Yale LJ).
+- Payment terms = Roberts & Spence 1976 JPubE (finite per-unit penalty over license = price instrument on top of quantity), Pizer 2002 safety valve; Shavell 1980, Goetz & Scott 1977 (stipulated sums = pre-priced breach); Ostrom payoff rules; Laffont-Tirole transfer term. Test for coders: "can the party elect it without being in breach?" -> in-lieu; else consequence. Community funds = unconditional transfers -> subclass.
+- Verification = detection probability as separate instrument (Becker 1968 JPE; Harrington 1988 JPubE; Cohen 1999; Heyes 2000 JRegEcon); self-reporting distinct (Malik 1993 JEEM); Hart-Moore 1988 verifiability; Ostrom information rules.
+- Consequences = "Or else" of Crawford & Ostrom 1995 APSR (the only component distinguishing rules from norms); Edlin & Reichelstein 1996 AER remedy regimes.
+- Add 5th: Governance & scope = Ostrom position/boundary/aggregation/scope rules. Conditions/triggers are FIELDS (ADICO C, IG2.0 activation condition), not a category.
+- No canonical law&econ "clause anatomy"; Adams Manual of Style categories (obligation/discretion/prohibition/condition/policy/declaration) [unverified].
+## LLM measurement
+Adcock & Collier 2001 APSR validity chain; Krippendorff alpha thresholds .667/.80; Halterman & Keith 2025 Political Analysis 34(2) "Codebook LLMs" (LLMs use lexical heuristics; need hand-labeled subset); Tornberg 2024 Sociologica; Gilardi 2023 PNAS; Ziems 2024 CL; Pangakis 2023 arXiv; Angelopoulos 2023 Science PPI, PPI++; Egami et al 2023 NeurIPS DSL + R package dsl (plug-in LLM labels bias estimates even at 80-90% accuracy); Fong & Tyler 2021 PA; Chen-Guo-Li 2026 arXiv PPI power: labeled need falls by ~R^2.
+Protocol: (1) conceptualize + pilot 30 w/ two humans; (2) gold set sampled at AGREEMENT level, ~100 random + 40-60 oversampled rare (weights recorded) = 140-160; (3) double-code, alpha per field (.80 nominal; .67 tentative), adjudicate; (4) LLM as instrument: fixed model/temp 0, 3 seeds/paraphrases, LLM-LLM alpha, LLM-gold alpha/P/R/F1, route F1<.75 to humans; (5) estimate shares with DSL/PPI not plug-in; (6) report model id/date, prompt, seeds, alpha/F1 table, sampling weights, software.
