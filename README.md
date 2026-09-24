@@ -9,7 +9,7 @@ City-side model of US data-center community benefits agreements. All paths are r
 | `dataset/cleaning_work/` | Rebuild, cleaning and analysis scripts, the patch files they read, and their QA outputs cited in `CLEANING_REPORT_v1.1.md`. |
 | `model/` | Stylized model note (`stylized_model_v1.md`, `.tex`, `.pdf`). |
 | `notes/` | `dataset_guide_zh_2026-09-24.html`: study guide to the dataset and the model (Chinese, key terms in English). |
-| `reports/` | Literature and theory reports (01–07) and the 2026-09-17 synthesis. |
+| `reports/` | Literature and theory reports (01–08) and the 2026-09-17 synthesis. `08_neighbor_lit.md` covers neighboring application areas (facility siting, reclamation bonds, incentive competition) and template papers in MS/OR/MSOM/POMS. |
 | `sources/` | Source PDFs; `sources/pdftext/` holds the page-marked text the pipeline reads. |
 | `_archive/` | Everything not needed to work forward: advisor emails and attachments (`advisor_2026-09/`), superseded dataset versions, cleaning audit helpers, old snapshots and notes, early exploration. `_archive/MANIFEST_2026-09-24.md` lists every move. |
 
