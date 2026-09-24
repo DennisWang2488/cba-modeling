@@ -29,6 +29,7 @@ TYPE = {
     'frye': 'development agreement', 'deforest': 'development agreement',
     'festus': 'development agreement', 'beaverdam': 'development agreement',
     'dekalb_vector': 'development agreement', 'port_washington': 'development agreement',
+    'elpaso': 'development agreement',  # Ch.380 program agreement + Ch.312 abatement + road DA
     'stlouis': 'plan or termsheet', 'frederick': 'development agreement',
     'warrenton': 'plan or termsheet', 'loudoun_crossmill': 'plan or termsheet',
     'cedar_qts': 'ordinance or resolution', 'stlouis_ord': 'ordinance or resolution',
@@ -354,10 +355,10 @@ def main() -> None:
     clusters = json.loads((F9 / 'f9_clusters.json').read_text(encoding='utf-8'))
     assignments = pd.read_csv(F9 / 'f9_assignments.csv', dtype=str, keep_default_na=False)
     assert assignments.stmt_id.is_unique
-    # F9 was run before Port Washington was coded; it covers the first 19 documents only.
+    # F9 was run before Port Washington and El Paso were coded; it covers the first 19 documents only.
     assert set(assignments.stmt_id) <= set(d.stmt_id)
     f9_missing = sorted(set(d.stmt_id) - set(assignments.stmt_id))
-    assert {s.rsplit('-', 1)[0] for s in f9_missing} <= {'port_washington'}, 'F9 missing rows outside Port Washington'
+    assert {s.rsplit('-', 1)[0] for s in f9_missing} <= {'port_washington', 'elpaso'}, 'F9 missing rows outside Port Washington and El Paso'
     assert assignments.set_index('stmt_id').role_L1.equals(d.set_index('stmt_id').loc[assignments.stmt_id, 'role_L1'])
     shutil.copyfile(F9 / 'f9_clusters.csv', TABLES / 'f9_clusters.csv')
     save(assignments, 'f9_assignments.csv')
@@ -396,7 +397,7 @@ def main() -> None:
         '## F8. Conditions and state transitions', '',
         f'{len(contingent)} R7 rows are cross-tabulated by adaptation subtype and a single precedence trigger in [the table](analysis_tables/f8_subtype_by_trigger.csv). [The row inventory](analysis_tables/f8_contingent_rows.csv) retains all matched triggers, so a clause about litigation and a construction pause does not lose either signal. “Other” also includes clauses without one of the six named trigger phrases.', '',
         '## F9. Codebook validity check', '',
-        f"The offline `{metadata['model']}` snapshot `{metadata['cached_snapshot_id']}` (KMeans k={metadata['kmeans']['k']}, seed={metadata['kmeans']['random_state']}) grouped all {len(assignments)} unchanged quotes of the 19 documents coded before Port Washington; its {len(f9_missing)} rows are not yet clustered. None exceeded the encoder's {metadata['max_seq_length_tokens']}-token limit (longest input: {metadata['maximum_input_tokens']} tokens). {sum(bool(c['mixed_role_flag']) for c in clusters)} of {len(clusters)} clusters have no role above 60%; {sum(bool(c['role_fit_dominated_flag']) for c in clusters)} are dominated by role-fit uncertainty flags. Mixed semantic clusters are prompts for manual review, not proof of miscoding or a missing role. [Cluster distributions](analysis_tables/f9_clusters.csv), [three central full-text statements per cluster](analysis_tables/f9_central_statements.csv), [row assignments](analysis_tables/f9_assignments.csv), and [model metadata](analysis_tables/f9_metadata.json) make the check inspectable.", '',
+        f"The offline `{metadata['model']}` snapshot `{metadata['cached_snapshot_id']}` (KMeans k={metadata['kmeans']['k']}, seed={metadata['kmeans']['random_state']}) grouped all {len(assignments)} unchanged quotes of the 19 documents coded before Port Washington and El Paso; their {len(f9_missing)} rows are not yet clustered. None exceeded the encoder's {metadata['max_seq_length_tokens']}-token limit (longest input: {metadata['maximum_input_tokens']} tokens). {sum(bool(c['mixed_role_flag']) for c in clusters)} of {len(clusters)} clusters have no role above 60%; {sum(bool(c['role_fit_dominated_flag']) for c in clusters)} are dominated by role-fit uncertainty flags. Mixed semantic clusters are prompts for manual review, not proof of miscoding or a missing role. [Cluster distributions](analysis_tables/f9_clusters.csv), [three central full-text statements per cluster](analysis_tables/f9_central_statements.csv), [row assignments](analysis_tables/f9_assignments.csv), and [model metadata](analysis_tables/f9_metadata.json) make the check inspectable.", '',
         '## Implications for the model', '',
         'Most numbers in these agreements are negotiated, so a city "choice" in the model is a proposal the developer must accept. Who allocates community money differs by document: the local government in Festus, Middlesex, Frederick and Cedar Rapids (Google), the developer in Pima County. The model should therefore treat the allocation of transfers as the city\'s variable only where the agreement gives it to the city. The candidate decision variables and their model symbols are in `decision_variables_v1.csv`. Payment rules depend on heterogeneous event signals and denominators, so the model should keep amount, trigger, and cap separate. Verification should be represented as a stated information mechanism, with consequence as a separate contingent rule. Standards span several subjects and measured units. Lancaster supplies a source-linked discrete clean-energy menu (100% standard; 80% or 60% with campus-specific payment), while the other coded standards do not establish a comparable priced menu and should not automatically be treated as a continuous choice level.', ''
     ]

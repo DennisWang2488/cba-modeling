@@ -11887,3 +11887,14 @@ ALL,codebook_version,"""v1.2""","""v1.3""","codebook v1.3 (control_locus definit
 stlouis-011,review,"""needs_human""","""confirmed: standard, no payment_subclass""","human decision 2026-09-24: REC rule (codebook v1.3): buying local RECs is a non-monetary alternative path to the renewable standard, not a payment; no payment_subclass.",20260924_human
 stlouis-131,review,"""needs_human""","""confirmed: standard, no payment_subclass""","human decision 2026-09-24: REC rule (codebook v1.3): buying local RECs is a non-monetary alternative path to the renewable standard, not a payment; no payment_subclass.",20260924_human
 piqua-062,decision_variable_membership,"""DV13""",null,"human decision 2026-09-24 (known misfire): Electric supplier choice (AES vs Piqua Power); 'distribution' means power transmission and distribution, not distribution of community money. Excluded from DV13 only; labels unchanged.",20260924_human
+elpaso-*,ROWS_ADDED,null,513,"El Paso (Meta/Wurldwide) Ch.380 agreement, Ch.312 tax abatement and Stan Roberts road DA added as project elpaso; coded under codebook v1.3",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""City Manager or authorized designee""","new label from elpaso, canon city from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""City Manager, or designee""","new label from elpaso, canon city from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""City, its agents and representatives""","new label from elpaso, canon city from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""Company or City""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""Party claiming Force Majeure""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""Party delayed by Force Majeure""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""breaching Party""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""non-prevailing Party""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""permitted assignee or successor""","new label from elpaso, canon developer from obligor_type",20260924_add_elpaso
+obligor_map,obligor_label_added,null,"""unstated (OCR loss)""","new label from elpaso, canon none from obligor_type",20260924_add_elpaso

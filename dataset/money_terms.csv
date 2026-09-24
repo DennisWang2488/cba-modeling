@@ -49,6 +49,21 @@ desoto,desoto-220,standard,,city,Developer,0.0,0,,,0,,total,,,,none stated,none_
 desoto,desoto-252,payment,transfer,city,Developer,0.0,0,,,0,,total,,,,future infrastructure improvements become necessary not part of initial improvements,none_stated,none stated
 desoto,desoto-253,governance_scope,,developer,City,0.0,0,,,0,,total,,,,construction of infrastructure improvements requires easements,none_stated,none stated
 desoto,desoto-257,verification,,city,Developer,35000.0,35000,,,0,,per_phase,35000,completion of each phase of Water or Wastewater Infrastructure,,completion of each phase of Developer-funded infrastructure,third_party,none stated
+elpaso,elpaso-001,governance_scope,,none,employees in Full-Time Jobs,,"BLS OEWS median hourly wage, El Paso MSA, all occupations x 2,080 hours",16.43,"floor on median hourly wage used (USD/hour), per OCR-truncated proviso",0,,per_year,,January 1 of each calendar year (adjustment),annual,none stated,none_stated,none stated
+elpaso,elpaso-030,standard,,developer,City,800000000.0,800000000,,,0,,total,,Effective Date,one_time,subject to Force Majeure extension,self_report,"see 6.1: City may terminate, sole remedy; grants conditional (5.1.1)"
+elpaso,elpaso-058,verification,,developer,unstated,800000000.0,800000000,,,0,,total,,,,none stated,self_report,none stated
+elpaso,elpaso-066,standard,,developer,City,800000000.0,800000000,,,0,,per_phase,,,per_phase,Company elects to file a Subsequent Investment Report,self_report,none stated
+elpaso,elpaso-067,verification,,developer,unstated,800000000.0,800000000,,,0,,per_phase,,,,none stated,self_report,none stated
+elpaso,elpaso-078,payment,transfer,city,Company,7500000.0,7500000,,,0,,total,7500000,City acceptance and Disbursement Request,one_time,Disbursement Request and City acceptance of improvements,none_stated,"see 6.9 general breach: Company may terminate, seek specific performance or other remedies"
+elpaso,elpaso-136,consequence,,developer,City,,aggregate Property Tax Grants received + 4% simple interest per annum,120,days after written demand to repay,0,,total,,receipt of written demand from the City,one_time,"conviction under 8 U.S.C. 1324a(f) (after exhaustion of appeals, per lost text)",none_stated,none stated
+elpaso,elpaso-231,governance_scope,,none,unstated,16.43,16.43,2080,"hours per year multiplier (hourly wage x 2,080)",0,,other,,January 1 of each calendar year,annual,none stated,none_stated,none stated
+elpaso,elpaso-254,standard,,developer,City,800000000.0,800000000,,,0,,total,,Effective Date,one_time,condition to receipt of the Abatement,self_report,see 6.1 (termination) and 6.10 (repayment of abated taxes)
+elpaso,elpaso-278,verification,,developer,City,800000000.0,800000000,,,0,,total,,,,none stated,self_report,none stated
+elpaso,elpaso-286,standard,,developer,City,800000000.0,800000000,,,0,,per_phase,,,,condition to Abatement for a Subsequent Phase,self_report,none stated
+elpaso,elpaso-287,verification,,developer,City,800000000.0,800000000,,,0,,per_phase,,,,none stated,self_report,none stated
+elpaso,elpaso-336,consequence,,developer,City,,"aggregate value of the Abatement received, plus simple interest at 4% per annum",120,days after written demand to repay,0,,total,,receipt of written demand from the City,per_event,conviction under 8 U.S.C. 1324a(f) after appeals,none_stated,none stated
+elpaso,elpaso-345,consequence,,developer,City,,all taxes abated under this Agreement that otherwise would have been paid to the City,,,0,,total,,,,City terminates for failure to meet Investment Commitment or Completion Date by the Completion Deadline,none_stated,none stated
+elpaso,elpaso-407,payment,transfer,city,Wurldwide LLC / Company's Property development,5000000.0,5000000,,,0,,total,5000000,,one_time,in connection with development under the Chapter 380 Agreement,none_stated,none stated
 festus,festus-018,payment,transfer,developer,City,,all costs,,,0,,total,,,,none stated,none_stated,none stated
 festus,festus-019,payment,transfer,developer,City or a mutually agreeable designee,3000000.0,3000000,,,0,,per_year,,Abatement Year 1,annual,Abatement Year 1 through Abatement Year 5,none_stated,none stated
 festus,festus-028,payment,transfer,developer,City,5000000.0,5000000,,,0,,total,5000000,,,none stated,none_stated,none stated

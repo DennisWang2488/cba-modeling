@@ -1,0 +1,68 @@
+{
+  "project_id": "elpaso",
+  "rows": 513,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.537,
+  "uncovered_obligation_sentences": 39,
+  "uncovered_examples": [
+    "company's proposed project, including its proposed construction of the project improvements (defined herein), will benefit the city by developing currently vacant land into a viable commercial operati",
+    "in recognition of the potential economic benefits that will accrue to the city as a result of the proposed project, the city desires to enter into this agreement to provide economic incentives in retu",
+    "in accordance with a resolution adopted by the city council of the city (the \"city council\") on january 19, 2021, the city has established an economic development program pursuant to which the city ma",
+    "e。 the city council has determined that by entering into this agreement, the potential economic benefits that will accrue to the city under the terms and conditions of this agreement are consistent wi",
+    "the city council has determined that the potential economic benefits that will accrue to the city pursuant the terms and conditions of this agreement are consistent with the city's economic developmen",
+    "the city believes that the project will provide economic benefits to the city by stimulating economic growth in the region.",
+    "in addition to this agreement, the city has also entered into that certain tax abatement agreement of even date herewith between the city and company under which the city will grant company abatement ",
+    "business day shall mean a day that is not a saturday, sunday or legal holiday in the state of texas.",
+    "all other references to \"days\" hereunder shall mean calendar days.",
+    "an el paso company may or may not also be classified as an el paso certified m/wbe company.",
+    "water and wastewater agreement means that certain water and wastewater agreement between the company and the el paso water utilities public service board, a component unit of the city (\"epwater\"), pur",
+    "by way of example, if company designates five (5) phases and then completes additional improvements and/or installs additional personal considered a part of phase 5 and will be included in the calcula",
+    "if the date for the performance of any covenant or obligation under this agreement shall fall on a saturday, sunday or legal holiday in the state of texas, then the date for performance thereof shall ",
+    "if any provision of this agreement is held to be invalid, illegal or unenforceable, the validity, legality and enforceability of the remaining provisions shall not in any way be affected or impaired.",
+    "interpretation in the event of any dispute over the meaning or application of any provision of this agreement, this agreement shall be interpreted fairly and reasonably, and neither 25.captions."
+  ],
+  "roles": {
+    "R9_definitions_scope": 87,
+    "R4_fiscal_cost_sharing": 40,
+    "R7_contingent_adaptation": 36,
+    "R8_governance": 138,
+    "R6_security_remedy": 136,
+    "R2_performance_limit": 12,
+    "R5_information_verification": 57,
+    "R3_community_investment": 2,
+    "R1_physical_mitigation": 5
+  },
+  "deontic": {
+    "none": 210,
+    "shall": 151,
+    "may": 95,
+    "shall_not": 37,
+    "reasonable_efforts": 20
+  },
+  "obligor_type": {
+    "none": 82,
+    "developer": 173,
+    "both": 72,
+    "city": 184,
+    "third_party": 2
+  },
+  "verification": {
+    "none_stated": 446,
+    "self_report": 59,
+    "third_party": 2,
+    "city_inspection": 6
+  },
+  "quantity_status": {
+    "stated": 95,
+    "absent": 400,
+    "ambiguous": 12,
+    "cross_ref": 6
+  },
+  "ledger": {
+    "sections_listed": 399,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

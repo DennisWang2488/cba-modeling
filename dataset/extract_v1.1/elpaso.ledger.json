@@ -1,0 +1,2533 @@
+{
+  "sections": [
+    {
+      "locator": "380:2(Annual Area Median Wage)",
+      "title": "Definitions - Annual Area Median Wage",
+      "rows": [
+        "elpaso-001"
+      ]
+    },
+    {
+      "locator": "380:2(Annual Payment Date)",
+      "title": "Definitions - Annual Payment Date",
+      "rows": [
+        "elpaso-002"
+      ]
+    },
+    {
+      "locator": "380:2(Commencement of Construction)",
+      "title": "Definitions - Commencement of Construction",
+      "rows": [
+        "elpaso-003"
+      ]
+    },
+    {
+      "locator": "380:2(Commencement of Vertical Construction)",
+      "title": "Definitions - Commencement of Vertical Construction (head lost)",
+      "rows": [
+        "elpaso-004"
+      ]
+    },
+    {
+      "locator": "380:2(Company's Proportionate Share)",
+      "title": "Definitions - Company's Proportionate Share",
+      "rows": [
+        "elpaso-005"
+      ]
+    },
+    {
+      "locator": "380:2(Completion Date)",
+      "title": "Definitions - Completion Date",
+      "rows": [
+        "elpaso-006"
+      ]
+    },
+    {
+      "locator": "380:2(Completion Deadline)",
+      "title": "Definitions - Completion Deadline",
+      "rows": [
+        "elpaso-007"
+      ]
+    },
+    {
+      "locator": "380:2(Construction Costs)",
+      "title": "Definitions - Construction Costs",
+      "rows": [
+        "elpaso-008"
+      ]
+    },
+    {
+      "locator": "380:2(First Grant Year)",
+      "title": "Definitions - First Grant Year",
+      "rows": [
+        "elpaso-009"
+      ]
+    },
+    {
+      "locator": "380:2(Force Majeure)",
+      "title": "Definitions - Force Majeure",
+      "rows": [
+        "elpaso-010",
+        "elpaso-011",
+        "elpaso-012"
+      ]
+    },
+    {
+      "locator": "380:2(Full-Time Job)",
+      "title": "Definitions - Full-Time Job",
+      "rows": [
+        "elpaso-013"
+      ]
+    },
+    {
+      "locator": "380:2(Initial Project Improvements)",
+      "title": "Definitions - Initial Project Improvements",
+      "rows": [
+        "elpaso-014"
+      ]
+    },
+    {
+      "locator": "380:2(Investment)",
+      "title": "Definitions - Investment",
+      "rows": [
+        "elpaso-015"
+      ]
+    },
+    {
+      "locator": "380:2(Land)",
+      "title": "Definitions - Land",
+      "rows": [
+        "elpaso-016"
+      ]
+    },
+    {
+      "locator": "380:2(Personal Property)",
+      "title": "Definitions - Personal Property",
+      "rows": [
+        "elpaso-017"
+      ]
+    },
+    {
+      "locator": "380:2(Phase)",
+      "title": "Definitions - Phase (max 5)",
+      "rows": [
+        "elpaso-018"
+      ]
+    },
+    {
+      "locator": "380:2(Property Tax Revenues)",
+      "title": "Definitions - Property Tax Revenues",
+      "rows": [
+        "elpaso-019"
+      ]
+    },
+    {
+      "locator": "380:2(Regional Resident(s))",
+      "title": "Definitions - Regional Resident(s)",
+      "rows": [
+        "elpaso-020"
+      ]
+    },
+    {
+      "locator": "380:2(Stan Roberts Sr. Avenue Improvements)",
+      "title": "Definitions - Stan Roberts Sr. Avenue Improvements",
+      "rows": [
+        "elpaso-021",
+        "elpaso-022",
+        "elpaso-023"
+      ]
+    },
+    {
+      "locator": "380:2(Subsequent Phase)",
+      "title": "Definitions - Subsequent Phase",
+      "rows": [
+        "elpaso-024"
+      ]
+    },
+    {
+      "locator": "380:2(Twelve-Month Period)",
+      "title": "Definitions - Twelve-Month Period",
+      "rows": [
+        "elpaso-025"
+      ]
+    },
+    {
+      "locator": "380:3",
+      "title": "Term",
+      "rows": [
+        "elpaso-026",
+        "elpaso-027"
+      ]
+    },
+    {
+      "locator": "380:4.1",
+      "title": "Investment Commitment and Use",
+      "rows": [
+        "elpaso-028",
+        "elpaso-029",
+        "elpaso-030",
+        "elpaso-031",
+        "elpaso-032",
+        "elpaso-033"
+      ]
+    },
+    {
+      "locator": "380:4.2",
+      "title": "Phasing; Timing of Development",
+      "rows": [
+        "elpaso-034",
+        "elpaso-035",
+        "elpaso-036",
+        "elpaso-037",
+        "elpaso-038",
+        "elpaso-039",
+        "elpaso-040",
+        "elpaso-041",
+        "elpaso-042",
+        "elpaso-043",
+        "elpaso-044",
+        "elpaso-045",
+        "elpaso-046",
+        "elpaso-047",
+        "elpaso-048",
+        "elpaso-049"
+      ]
+    },
+    {
+      "locator": "380:4.3",
+      "title": "Employment Commitment",
+      "rows": [
+        "elpaso-050",
+        "elpaso-051",
+        "elpaso-052",
+        "elpaso-053",
+        "elpaso-054",
+        "elpaso-055",
+        "elpaso-056"
+      ]
+    },
+    {
+      "locator": "380:4.4.1",
+      "title": "Initial Completion Report",
+      "rows": [
+        "elpaso-057",
+        "elpaso-058",
+        "elpaso-059",
+        "elpaso-060"
+      ]
+    },
+    {
+      "locator": "380:4.4.2",
+      "title": "Employment Report",
+      "rows": [
+        "elpaso-061",
+        "elpaso-062",
+        "elpaso-063",
+        "elpaso-064"
+      ]
+    },
+    {
+      "locator": "380:4.4.3",
+      "title": "Subsequent Investment Report",
+      "rows": [
+        "elpaso-065",
+        "elpaso-066",
+        "elpaso-067",
+        "elpaso-068",
+        "elpaso-069",
+        "elpaso-070",
+        "elpaso-071",
+        "elpaso-072"
+      ]
+    },
+    {
+      "locator": "380:4.5",
+      "title": "El Paso Companies and M/WBE Companies",
+      "rows": [
+        "elpaso-073",
+        "elpaso-074"
+      ]
+    },
+    {
+      "locator": "380:4.6.1",
+      "title": "Stan Roberts Sr. Avenue Improvements - construction and Maximum Reimbursement Amount",
+      "rows": [
+        "elpaso-075",
+        "elpaso-076",
+        "elpaso-077",
+        "elpaso-078",
+        "elpaso-079"
+      ]
+    },
+    {
+      "locator": "380:4.6.2",
+      "title": "Road - Disbursement Request, acceptance, payment",
+      "rows": [
+        "elpaso-080",
+        "elpaso-081",
+        "elpaso-082",
+        "elpaso-083",
+        "elpaso-084"
+      ]
+    },
+    {
+      "locator": "380:4.6.3",
+      "title": "Road - TxDOT coordination",
+      "rows": [
+        "elpaso-085",
+        "elpaso-086"
+      ]
+    },
+    {
+      "locator": "380:4.6.4",
+      "title": "Road - no public bidding",
+      "rows": [
+        "elpaso-087"
+      ]
+    },
+    {
+      "locator": "380:4.6.5",
+      "title": "Road - no condition on Project approvals",
+      "rows": [
+        "elpaso-088"
+      ]
+    },
+    {
+      "locator": "380:4.6.6",
+      "title": "Road - rights-of-way",
+      "rows": [
+        "elpaso-089",
+        "elpaso-090",
+        "elpaso-091"
+      ]
+    },
+    {
+      "locator": "380:4.7",
+      "title": "Inspections of Land and Project Improvements",
+      "rows": [
+        "elpaso-092",
+        "elpaso-093",
+        "elpaso-094",
+        "elpaso-095",
+        "elpaso-096"
+      ]
+    },
+    {
+      "locator": "380:5.1.1",
+      "title": "Property Tax Grants - Initial Project Improvements",
+      "rows": [
+        "elpaso-097",
+        "elpaso-098",
+        "elpaso-099"
+      ]
+    },
+    {
+      "locator": "380:5.1.2",
+      "title": "Property Tax Grants - Subsequent Phases",
+      "rows": [
+        "elpaso-100",
+        "elpaso-101",
+        "elpaso-102",
+        "elpaso-103",
+        "elpaso-104",
+        "elpaso-105",
+        "elpaso-106"
+      ]
+    },
+    {
+      "locator": "380:5.2",
+      "title": "Appropriation of Funds",
+      "rows": [
+        "elpaso-107",
+        "elpaso-108",
+        "elpaso-109"
+      ]
+    },
+    {
+      "locator": "380:5.3",
+      "title": "Waiver of Fees; No Parkland Dedication",
+      "rows": [
+        "elpaso-110",
+        "elpaso-111",
+        "elpaso-112",
+        "elpaso-113"
+      ]
+    },
+    {
+      "locator": "380:6.1",
+      "title": "Failure to Meet Investment Commitment",
+      "rows": [
+        "elpaso-114"
+      ]
+    },
+    {
+      "locator": "380:6.2",
+      "title": "Failure to Timely Commence Construction",
+      "rows": [
+        "elpaso-115",
+        "elpaso-116",
+        "elpaso-117"
+      ]
+    },
+    {
+      "locator": "380:6.3",
+      "title": "Failure to Meet Employment Commitment",
+      "rows": [
+        "elpaso-118",
+        "elpaso-119",
+        "elpaso-120"
+      ]
+    },
+    {
+      "locator": "380:6.3.1",
+      "title": "Jobs 41-49: sliding grant reduction",
+      "rows": [
+        "elpaso-121"
+      ]
+    },
+    {
+      "locator": "380:6.3.2",
+      "title": "Jobs 40 or fewer: no grant",
+      "rows": [
+        "elpaso-122",
+        "elpaso-123"
+      ]
+    },
+    {
+      "locator": "380:6.4",
+      "title": "Failure to Pay City Taxes",
+      "rows": [
+        "elpaso-124",
+        "elpaso-125",
+        "elpaso-126",
+        "elpaso-127",
+        "elpaso-128"
+      ]
+    },
+    {
+      "locator": "380:6.5",
+      "title": "Foreclosure",
+      "rows": [
+        "elpaso-129"
+      ]
+    },
+    {
+      "locator": "380:6.6",
+      "title": "Failure to Submit Reports",
+      "rows": [
+        "elpaso-130",
+        "elpaso-131",
+        "elpaso-132",
+        "elpaso-133",
+        "elpaso-134"
+      ]
+    },
+    {
+      "locator": "380:6.7",
+      "title": "Knowing Employment of Undocumented Workers (clawback)",
+      "rows": [
+        "elpaso-135",
+        "elpaso-136",
+        "elpaso-137",
+        "elpaso-138"
+      ]
+    },
+    {
+      "locator": "380:6.8",
+      "title": "Failure to Construct Stan Roberts Sr. Avenue Improvements",
+      "rows": [
+        "elpaso-139",
+        "elpaso-140",
+        "elpaso-141",
+        "elpaso-142"
+      ]
+    },
+    {
+      "locator": "380:6.9",
+      "title": "General Breach",
+      "rows": [
+        "elpaso-143",
+        "elpaso-144",
+        "elpaso-145",
+        "elpaso-146"
+      ]
+    },
+    {
+      "locator": "380:6.10",
+      "title": "City's Sole Remedy",
+      "rows": [
+        "elpaso-147",
+        "elpaso-148"
+      ]
+    },
+    {
+      "locator": "380:6.11",
+      "title": "Mutual Waiver of Consequential Damages",
+      "rows": [
+        "elpaso-149"
+      ]
+    },
+    {
+      "locator": "380:6.12",
+      "title": "No Cross-Defaults",
+      "rows": [
+        "elpaso-150",
+        "elpaso-151"
+      ]
+    },
+    {
+      "locator": "380:7",
+      "title": "Independent Contractor",
+      "rows": [
+        "elpaso-152",
+        "elpaso-153",
+        "elpaso-154"
+      ]
+    },
+    {
+      "locator": "380:8",
+      "title": "Indemnification and Release",
+      "rows": [
+        "elpaso-155",
+        "elpaso-156",
+        "elpaso-157",
+        "elpaso-158"
+      ]
+    },
+    {
+      "locator": "380:10.1",
+      "title": "Assignment - Affiliates, owners, lessees",
+      "rows": [
+        "elpaso-159",
+        "elpaso-160"
+      ]
+    },
+    {
+      "locator": "380:10.2",
+      "title": "Collateral Assignment",
+      "rows": [
+        "elpaso-161"
+      ]
+    },
+    {
+      "locator": "380:10.3",
+      "title": "Sale/Leaseback",
+      "rows": [
+        "elpaso-162"
+      ]
+    },
+    {
+      "locator": "380:10.4",
+      "title": "Other Assignment",
+      "rows": [
+        "elpaso-163",
+        "elpaso-164"
+      ]
+    },
+    {
+      "locator": "380:11",
+      "title": "Estoppel Certificate",
+      "rows": [
+        "elpaso-165",
+        "elpaso-166",
+        "elpaso-167"
+      ]
+    },
+    {
+      "locator": "380:12",
+      "title": "Compliance with Laws",
+      "rows": [
+        "elpaso-168"
+      ]
+    },
+    {
+      "locator": "380:13",
+      "title": "Limited Waiver of Immunity",
+      "rows": [
+        "elpaso-169",
+        "elpaso-170",
+        "elpaso-171"
+      ]
+    },
+    {
+      "locator": "380:14.1",
+      "title": "Future Land Uses and Zoning",
+      "rows": [
+        "elpaso-172",
+        "elpaso-173"
+      ]
+    },
+    {
+      "locator": "380:14.2",
+      "title": "Changes in Applicable City Rules",
+      "rows": [
+        "elpaso-174",
+        "elpaso-175"
+      ]
+    },
+    {
+      "locator": "380:14.3",
+      "title": "Expedited Permitting",
+      "rows": [
+        "elpaso-176",
+        "elpaso-177"
+      ]
+    },
+    {
+      "locator": "380:14.4",
+      "title": "New Taxes",
+      "rows": [
+        "elpaso-178"
+      ]
+    },
+    {
+      "locator": "380:14.5",
+      "title": "Entitlement to Develop",
+      "rows": [
+        "elpaso-179",
+        "elpaso-180",
+        "elpaso-181"
+      ]
+    },
+    {
+      "locator": "380:14.7",
+      "title": "Alternative Energy",
+      "rows": [
+        "elpaso-182",
+        "elpaso-183"
+      ]
+    },
+    {
+      "locator": "380:14.8",
+      "title": "Project Approvals",
+      "rows": [
+        "elpaso-184",
+        "elpaso-185",
+        "elpaso-186"
+      ]
+    },
+    {
+      "locator": "380:14.9",
+      "title": "Moratoria or Interim Control Ordinances",
+      "rows": [
+        "elpaso-187"
+      ]
+    },
+    {
+      "locator": "380:14.10",
+      "title": "Other Approvals",
+      "rows": [
+        "elpaso-188",
+        "elpaso-189"
+      ]
+    },
+    {
+      "locator": "380:14.11",
+      "title": "Ethical Business Practices; No Procurement Process",
+      "rows": [
+        "elpaso-190",
+        "elpaso-191"
+      ]
+    },
+    {
+      "locator": "380:16",
+      "title": "Venue; Attorneys' Fees (fees and survival coded)",
+      "rows": [
+        "elpaso-192",
+        "elpaso-193"
+      ]
+    },
+    {
+      "locator": "380:17.1",
+      "title": "Mortgages",
+      "rows": [
+        "elpaso-194",
+        "elpaso-195",
+        "elpaso-196"
+      ]
+    },
+    {
+      "locator": "380:17.2",
+      "title": "Mortgagee Not Obligated",
+      "rows": [
+        "elpaso-197"
+      ]
+    },
+    {
+      "locator": "380:17.3",
+      "title": "Mortgagee Notice and Cure Rights",
+      "rows": [
+        "elpaso-198",
+        "elpaso-199"
+      ]
+    },
+    {
+      "locator": "380:17.4",
+      "title": "Disaffirmation",
+      "rows": [
+        "elpaso-200",
+        "elpaso-201"
+      ]
+    },
+    {
+      "locator": "380:18",
+      "title": "Severability; Conflicting Law (change-in-law coded)",
+      "rows": [
+        "elpaso-202"
+      ]
+    },
+    {
+      "locator": "380:19",
+      "title": "Confidential Information",
+      "rows": [
+        "elpaso-203",
+        "elpaso-204",
+        "elpaso-205",
+        "elpaso-206",
+        "elpaso-207",
+        "elpaso-208",
+        "elpaso-209",
+        "elpaso-210",
+        "elpaso-211"
+      ]
+    },
+    {
+      "locator": "380:20",
+      "title": "Mutual Assistance; Dispute Resolution",
+      "rows": [
+        "elpaso-212",
+        "elpaso-213",
+        "elpaso-214",
+        "elpaso-215"
+      ]
+    },
+    {
+      "locator": "380:21",
+      "title": "City Procedures and Actions",
+      "rows": [
+        "elpaso-216",
+        "elpaso-217"
+      ]
+    },
+    {
+      "locator": "380:22",
+      "title": "No Third Party Rights",
+      "rows": [
+        "elpaso-218"
+      ]
+    },
+    {
+      "locator": "380:23",
+      "title": "Force Majeure",
+      "rows": [
+        "elpaso-219",
+        "elpaso-220"
+      ]
+    },
+    {
+      "locator": "380:26",
+      "title": "Entirety of Agreement (amendment clause coded)",
+      "rows": [
+        "elpaso-221"
+      ]
+    },
+    {
+      "locator": "380:27",
+      "title": "Waiver of Jury Trial",
+      "rows": [
+        "elpaso-222"
+      ]
+    },
+    {
+      "locator": "380:29",
+      "title": "Conflicts of Interest",
+      "rows": [
+        "elpaso-223"
+      ]
+    },
+    {
+      "locator": "380:30",
+      "title": "Effect on Other Vested Rights",
+      "rows": [
+        "elpaso-224"
+      ]
+    },
+    {
+      "locator": "380:Exh.B(1)",
+      "title": "Exhibit B - Initial Completion Report form, note (1)",
+      "rows": [
+        "elpaso-225"
+      ]
+    },
+    {
+      "locator": "380:Exh.D(1)",
+      "title": "Exhibit D - Subsequent Investment Report form, note (1)",
+      "rows": [
+        "elpaso-226"
+      ]
+    },
+    {
+      "locator": "312:Recital J",
+      "title": "Recital - link to 380 Economic Development Program Agreement",
+      "rows": [
+        "elpaso-227"
+      ]
+    },
+    {
+      "locator": "312:2(Abatement)",
+      "title": "Definition - Abatement",
+      "rows": [
+        "elpaso-228",
+        "elpaso-229"
+      ]
+    },
+    {
+      "locator": "312:2(Abatement Period)",
+      "title": "Definition - Abatement Period",
+      "rows": [
+        "elpaso-230"
+      ]
+    },
+    {
+      "locator": "312:2(Annual Area Median Wage)",
+      "title": "Definition - Annual Area Median Wage",
+      "rows": [
+        "elpaso-231"
+      ]
+    },
+    {
+      "locator": "312:2(Commencement of Vertical Construction)",
+      "title": "Definition - Commencement of Vertical Construction",
+      "rows": [
+        "elpaso-232"
+      ]
+    },
+    {
+      "locator": "312:2(Completion Date)",
+      "title": "Definition - Completion Date",
+      "rows": [
+        "elpaso-233"
+      ]
+    },
+    {
+      "locator": "312:2(Completion Deadline)",
+      "title": "Definition - Completion Deadline",
+      "rows": [
+        "elpaso-234"
+      ]
+    },
+    {
+      "locator": "312:2(Construction Costs)",
+      "title": "Definition - Construction Costs",
+      "rows": [
+        "elpaso-235"
+      ]
+    },
+    {
+      "locator": "312:2(First Year of Abatement)",
+      "title": "Definition - First Year of Abatement",
+      "rows": [
+        "elpaso-236"
+      ]
+    },
+    {
+      "locator": "312:2(Force Majeure)",
+      "title": "Definition - Force Majeure",
+      "rows": [
+        "elpaso-237",
+        "elpaso-238"
+      ]
+    },
+    {
+      "locator": "312:2(Full-Time Job)",
+      "title": "Definition - Full-Time Job",
+      "rows": [
+        "elpaso-239",
+        "elpaso-240"
+      ]
+    },
+    {
+      "locator": "312:2(Initial Project Improvements)",
+      "title": "Definition - Initial Project Improvements",
+      "rows": [
+        "elpaso-241"
+      ]
+    },
+    {
+      "locator": "312:2(Investment)",
+      "title": "Definition - Investment",
+      "rows": [
+        "elpaso-242"
+      ]
+    },
+    {
+      "locator": "312:2(Land)",
+      "title": "Definition - Land",
+      "rows": [
+        "elpaso-243",
+        "elpaso-244"
+      ]
+    },
+    {
+      "locator": "312:2(Personal Property)",
+      "title": "Definition - Personal Property",
+      "rows": [
+        "elpaso-245"
+      ]
+    },
+    {
+      "locator": "312:2(Phase)",
+      "title": "Definition - Phase",
+      "rows": [
+        "elpaso-246"
+      ]
+    },
+    {
+      "locator": "312:2(Regional Resident(s))",
+      "title": "Definition - Regional Resident(s)",
+      "rows": [
+        "elpaso-247"
+      ]
+    },
+    {
+      "locator": "312:2(Subsequent Phase)",
+      "title": "Definition - Subsequent Phase",
+      "rows": [
+        "elpaso-248",
+        "elpaso-249"
+      ]
+    },
+    {
+      "locator": "312:3",
+      "title": "Term; Company termination right",
+      "rows": [
+        "elpaso-250",
+        "elpaso-251"
+      ]
+    },
+    {
+      "locator": "312:4.1",
+      "title": "Investment Commitment",
+      "rows": [
+        "elpaso-252",
+        "elpaso-253",
+        "elpaso-254",
+        "elpaso-255"
+      ]
+    },
+    {
+      "locator": "312:4.2",
+      "title": "Phasing; Timing of Development",
+      "rows": [
+        "elpaso-256",
+        "elpaso-257",
+        "elpaso-258",
+        "elpaso-259",
+        "elpaso-260",
+        "elpaso-261",
+        "elpaso-262",
+        "elpaso-263",
+        "elpaso-264",
+        "elpaso-265",
+        "elpaso-266",
+        "elpaso-267",
+        "elpaso-268",
+        "elpaso-269"
+      ]
+    },
+    {
+      "locator": "312:4.3",
+      "title": "Employment Commitment",
+      "rows": [
+        "elpaso-270",
+        "elpaso-271",
+        "elpaso-272",
+        "elpaso-273",
+        "elpaso-274",
+        "elpaso-275",
+        "elpaso-276"
+      ]
+    },
+    {
+      "locator": "312:4.4.1",
+      "title": "Initial Completion Report",
+      "rows": [
+        "elpaso-277",
+        "elpaso-278",
+        "elpaso-279",
+        "elpaso-280"
+      ]
+    },
+    {
+      "locator": "312:4.4.2",
+      "title": "Employment Report",
+      "rows": [
+        "elpaso-281",
+        "elpaso-282",
+        "elpaso-283",
+        "elpaso-284"
+      ]
+    },
+    {
+      "locator": "312:4.4.3",
+      "title": "Subsequent Investment Report",
+      "rows": [
+        "elpaso-285",
+        "elpaso-286",
+        "elpaso-287",
+        "elpaso-288",
+        "elpaso-289",
+        "elpaso-290",
+        "elpaso-291"
+      ]
+    },
+    {
+      "locator": "312:4.4.4",
+      "title": "Annual Certification",
+      "rows": [
+        "elpaso-292",
+        "elpaso-293"
+      ]
+    },
+    {
+      "locator": "312:4.5",
+      "title": "El Paso Companies and M/WBE Companies",
+      "rows": [
+        "elpaso-294",
+        "elpaso-295"
+      ]
+    },
+    {
+      "locator": "312:4.7",
+      "title": "Inspections of Land and Project Improvements",
+      "rows": [
+        "elpaso-296",
+        "elpaso-297",
+        "elpaso-298"
+      ]
+    },
+    {
+      "locator": "312:4.8",
+      "title": "Real Property Ownership; Use of Land",
+      "rows": [
+        "elpaso-299",
+        "elpaso-300",
+        "elpaso-301"
+      ]
+    },
+    {
+      "locator": "312:5.1",
+      "title": "Abatement - Initial Project Improvements",
+      "rows": [
+        "elpaso-302",
+        "elpaso-303"
+      ]
+    },
+    {
+      "locator": "312:5.2",
+      "title": "Abatement - Subsequent Phases",
+      "rows": [
+        "elpaso-304",
+        "elpaso-305"
+      ]
+    },
+    {
+      "locator": "312:5.3",
+      "title": "Commencement of Abatement Period",
+      "rows": [
+        "elpaso-306",
+        "elpaso-307"
+      ]
+    },
+    {
+      "locator": "312:5.4",
+      "title": "Remaining Taxes Not Abated",
+      "rows": [
+        "elpaso-308"
+      ]
+    },
+    {
+      "locator": "312:6.1",
+      "title": "Failure to Meet Investment Commitment",
+      "rows": [
+        "elpaso-309"
+      ]
+    },
+    {
+      "locator": "312:6.2",
+      "title": "Failure to Timely Cause Commencement of Construction",
+      "rows": [
+        "elpaso-310",
+        "elpaso-311",
+        "elpaso-312",
+        "elpaso-313",
+        "elpaso-314"
+      ]
+    },
+    {
+      "locator": "312:6.3",
+      "title": "Failure to Meet Employment Commitment",
+      "rows": [
+        "elpaso-315",
+        "elpaso-316",
+        "elpaso-317",
+        "elpaso-318"
+      ]
+    },
+    {
+      "locator": "312:6.3.1",
+      "title": "Jobs 41-49: proportional Abatement reduction",
+      "rows": [
+        "elpaso-319"
+      ]
+    },
+    {
+      "locator": "312:6.3.2",
+      "title": "Jobs 40 or less: no Abatement",
+      "rows": [
+        "elpaso-320",
+        "elpaso-321"
+      ]
+    },
+    {
+      "locator": "312:6.4",
+      "title": "Failure to Pay City Taxes",
+      "rows": [
+        "elpaso-322",
+        "elpaso-323",
+        "elpaso-324",
+        "elpaso-325",
+        "elpaso-326",
+        "elpaso-327"
+      ]
+    },
+    {
+      "locator": "312:6.5",
+      "title": "Foreclosure",
+      "rows": [
+        "elpaso-328",
+        "elpaso-329"
+      ]
+    },
+    {
+      "locator": "312:6.6",
+      "title": "Failure to Submit Reports",
+      "rows": [
+        "elpaso-330",
+        "elpaso-331",
+        "elpaso-332",
+        "elpaso-333",
+        "elpaso-334"
+      ]
+    },
+    {
+      "locator": "312:6.7",
+      "title": "Knowing Employment of Undocumented Workers",
+      "rows": [
+        "elpaso-335",
+        "elpaso-336",
+        "elpaso-337",
+        "elpaso-338"
+      ]
+    },
+    {
+      "locator": "312:6.8",
+      "title": "General Breach",
+      "rows": [
+        "elpaso-339",
+        "elpaso-340",
+        "elpaso-341",
+        "elpaso-342"
+      ]
+    },
+    {
+      "locator": "312:6.9",
+      "title": "City's Sole Remedy in the Event of Breach",
+      "rows": [
+        "elpaso-343",
+        "elpaso-344"
+      ]
+    },
+    {
+      "locator": "312:6.10",
+      "title": "Repayment for Failure to Meet Investment Commitment / Completion Date",
+      "rows": [
+        "elpaso-345",
+        "elpaso-346",
+        "elpaso-347",
+        "elpaso-348"
+      ]
+    },
+    {
+      "locator": "312:6.11",
+      "title": "Mutual Waiver of Consequential Damages",
+      "rows": [
+        "elpaso-349"
+      ]
+    },
+    {
+      "locator": "312:6.12",
+      "title": "No Cross-Defaults",
+      "rows": [
+        "elpaso-350",
+        "elpaso-351"
+      ]
+    },
+    {
+      "locator": "312:7",
+      "title": "Independent Contractor",
+      "rows": [
+        "elpaso-352",
+        "elpaso-353"
+      ]
+    },
+    {
+      "locator": "312:8",
+      "title": "Indemnification and Release",
+      "rows": [
+        "elpaso-354",
+        "elpaso-355",
+        "elpaso-356",
+        "elpaso-357"
+      ]
+    },
+    {
+      "locator": "312:10.1",
+      "title": "Assignment - Affiliates and Future Owners or Lessees",
+      "rows": [
+        "elpaso-358"
+      ]
+    },
+    {
+      "locator": "312:10.2",
+      "title": "Collateral Assignment",
+      "rows": [
+        "elpaso-359"
+      ]
+    },
+    {
+      "locator": "312:10.3",
+      "title": "Sale/Leaseback",
+      "rows": [
+        "elpaso-360"
+      ]
+    },
+    {
+      "locator": "312:10.4",
+      "title": "Other Assignment",
+      "rows": [
+        "elpaso-361",
+        "elpaso-362",
+        "elpaso-363"
+      ]
+    },
+    {
+      "locator": "312:11",
+      "title": "Estoppel Certificate",
+      "rows": [
+        "elpaso-364",
+        "elpaso-365"
+      ]
+    },
+    {
+      "locator": "312:12",
+      "title": "Compliance with Laws",
+      "rows": [
+        "elpaso-366"
+      ]
+    },
+    {
+      "locator": "312:13",
+      "title": "Limited Waiver of Immunity",
+      "rows": [
+        "elpaso-367",
+        "elpaso-368"
+      ]
+    },
+    {
+      "locator": "312:14.1",
+      "title": "Future Land Uses and Zoning",
+      "rows": [
+        "elpaso-369",
+        "elpaso-370"
+      ]
+    },
+    {
+      "locator": "312:14.2",
+      "title": "Compliance With and Changes in Applicable City Rules",
+      "rows": [
+        "elpaso-371",
+        "elpaso-372"
+      ]
+    },
+    {
+      "locator": "312:14.3",
+      "title": "Expedited Permitting",
+      "rows": [
+        "elpaso-373",
+        "elpaso-374"
+      ]
+    },
+    {
+      "locator": "312:14.4",
+      "title": "New Taxes",
+      "rows": [
+        "elpaso-375"
+      ]
+    },
+    {
+      "locator": "312:14.6",
+      "title": "Ethical Business Practices; No Procurement Process",
+      "rows": [
+        "elpaso-376",
+        "elpaso-377"
+      ]
+    },
+    {
+      "locator": "312:16",
+      "title": "Venue and Jurisdiction; Attorneys' Fees",
+      "rows": [
+        "elpaso-378"
+      ]
+    },
+    {
+      "locator": "312:17.1",
+      "title": "Mortgages",
+      "rows": [
+        "elpaso-379",
+        "elpaso-380"
+      ]
+    },
+    {
+      "locator": "312:17.3",
+      "title": "Mortgagee Notice and Cure Rights",
+      "rows": [
+        "elpaso-381",
+        "elpaso-382"
+      ]
+    },
+    {
+      "locator": "312:17.4",
+      "title": "Disaffirmation",
+      "rows": [
+        "elpaso-383"
+      ]
+    },
+    {
+      "locator": "312:18",
+      "title": "Severability; Conflicting Law",
+      "rows": [
+        "elpaso-384"
+      ]
+    },
+    {
+      "locator": "312:19",
+      "title": "Confidential Information",
+      "rows": [
+        "elpaso-385",
+        "elpaso-386",
+        "elpaso-387",
+        "elpaso-388",
+        "elpaso-389",
+        "elpaso-390",
+        "elpaso-391"
+      ]
+    },
+    {
+      "locator": "312:20",
+      "title": "Mutual Assistance; Dispute Resolution",
+      "rows": [
+        "elpaso-392",
+        "elpaso-393",
+        "elpaso-394"
+      ]
+    },
+    {
+      "locator": "312:21",
+      "title": "City Procedures and Actions",
+      "rows": [
+        "elpaso-395"
+      ]
+    },
+    {
+      "locator": "312:22",
+      "title": "No Third Party Rights",
+      "rows": [
+        "elpaso-396"
+      ]
+    },
+    {
+      "locator": "312:23",
+      "title": "Force Majeure",
+      "rows": [
+        "elpaso-397"
+      ]
+    },
+    {
+      "locator": "312:26",
+      "title": "Entirety of Agreement (amendment rule)",
+      "rows": [
+        "elpaso-398"
+      ]
+    },
+    {
+      "locator": "312:29",
+      "title": "Conflicts of Interest",
+      "rows": [
+        "elpaso-399"
+      ]
+    },
+    {
+      "locator": "312:30",
+      "title": "Effect on Other Vested Rights",
+      "rows": [
+        "elpaso-400"
+      ]
+    },
+    {
+      "locator": "312:Exh.B(1)",
+      "title": "Exhibit B - Form of Initial Completion Report, note (1)",
+      "rows": [
+        "elpaso-401"
+      ]
+    },
+    {
+      "locator": "312:Exh.C",
+      "title": "Exhibit C - Form of Employment Report",
+      "rows": [
+        "elpaso-402"
+      ]
+    },
+    {
+      "locator": "312:Exh.D(1)",
+      "title": "Exhibit D - Form of Subsequent Investment Report, note (1)",
+      "rows": [
+        "elpaso-403"
+      ]
+    },
+    {
+      "locator": "312:Exh.E(1)",
+      "title": "Exhibit E - Certificate of Compliance item 1)",
+      "rows": [
+        "elpaso-404"
+      ]
+    },
+    {
+      "locator": "312:Exh.E(3)",
+      "title": "Exhibit E - Certificate of Compliance item 3)",
+      "rows": [
+        "elpaso-405"
+      ]
+    },
+    {
+      "locator": "312:Exh.E(alt)",
+      "title": "Exhibit E - alternative non-compliance certification",
+      "rows": [
+        "elpaso-406"
+      ]
+    },
+    {
+      "locator": "RES:2",
+      "title": "Resolution - allocation of TED funds (<= $5,000,000)",
+      "rows": [
+        "elpaso-407"
+      ]
+    },
+    {
+      "locator": "RES:3",
+      "title": "Resolution - City Manager authorization",
+      "rows": [
+        "elpaso-408"
+      ]
+    },
+    {
+      "locator": "DA:2(Approvals Deadline)",
+      "title": "Definitions - Approvals Deadline (notice to proceed)",
+      "rows": [
+        "elpaso-409",
+        "elpaso-410",
+        "elpaso-411"
+      ]
+    },
+    {
+      "locator": "DA:2(Development Costs)",
+      "title": "Definitions - Development Costs",
+      "rows": [
+        "elpaso-412"
+      ]
+    },
+    {
+      "locator": "DA:2(Force Majeure)",
+      "title": "Definitions - Force Majeure",
+      "rows": [
+        "elpaso-413",
+        "elpaso-414"
+      ]
+    },
+    {
+      "locator": "DA:2(Road Improvements)",
+      "title": "Definitions - Road Improvements",
+      "rows": [
+        "elpaso-415",
+        "elpaso-416",
+        "elpaso-417",
+        "elpaso-418",
+        "elpaso-419",
+        "elpaso-420"
+      ]
+    },
+    {
+      "locator": "DA:3",
+      "title": "Term",
+      "rows": [
+        "elpaso-421"
+      ]
+    },
+    {
+      "locator": "DA:4.1",
+      "title": "City's Obligations",
+      "rows": [
+        "elpaso-422",
+        "elpaso-423",
+        "elpaso-424",
+        "elpaso-425",
+        "elpaso-426",
+        "elpaso-427"
+      ]
+    },
+    {
+      "locator": "DA:4.2.1",
+      "title": "Company commitments; Reimbursement",
+      "rows": [
+        "elpaso-428",
+        "elpaso-429",
+        "elpaso-430",
+        "elpaso-431",
+        "elpaso-432"
+      ]
+    },
+    {
+      "locator": "DA:4.2.2",
+      "title": "Disbursement Request; acceptance; payment timing",
+      "rows": [
+        "elpaso-433",
+        "elpaso-434",
+        "elpaso-435",
+        "elpaso-436",
+        "elpaso-437"
+      ]
+    },
+    {
+      "locator": "DA:4.2.3",
+      "title": "No competitive bidding",
+      "rows": [
+        "elpaso-438"
+      ]
+    },
+    {
+      "locator": "DA:4.2.4",
+      "title": "Failure of TxDOT Approval / rights-of-way; termination option; Design Plans",
+      "rows": [
+        "elpaso-439",
+        "elpaso-440",
+        "elpaso-441",
+        "elpaso-442",
+        "elpaso-443",
+        "elpaso-444",
+        "elpaso-445",
+        "elpaso-446",
+        "elpaso-447",
+        "elpaso-448",
+        "elpaso-449",
+        "elpaso-450"
+      ]
+    },
+    {
+      "locator": "DA:4.2.5",
+      "title": "No conditioning of site approvals; independence from 380 Agreement",
+      "rows": [
+        "elpaso-451",
+        "elpaso-452"
+      ]
+    },
+    {
+      "locator": "DA:5",
+      "title": "Waiver of Fees",
+      "rows": [
+        "elpaso-453",
+        "elpaso-454"
+      ]
+    },
+    {
+      "locator": "DA:6.1",
+      "title": "General Breach",
+      "rows": [
+        "elpaso-455",
+        "elpaso-456",
+        "elpaso-457",
+        "elpaso-458",
+        "elpaso-459"
+      ]
+    },
+    {
+      "locator": "DA:6.2",
+      "title": "City's Sole Remedy",
+      "rows": [
+        "elpaso-460"
+      ]
+    },
+    {
+      "locator": "DA:6.3",
+      "title": "Mutual Waiver of Consequential Damages",
+      "rows": [
+        "elpaso-461"
+      ]
+    },
+    {
+      "locator": "DA:6.4",
+      "title": "No Cross-Defaults",
+      "rows": [
+        "elpaso-462",
+        "elpaso-463"
+      ]
+    },
+    {
+      "locator": "DA:7",
+      "title": "Independent Contractor",
+      "rows": [
+        "elpaso-464",
+        "elpaso-465",
+        "elpaso-466"
+      ]
+    },
+    {
+      "locator": "DA:8",
+      "title": "Indemnification and Release",
+      "rows": [
+        "elpaso-467",
+        "elpaso-468",
+        "elpaso-469",
+        "elpaso-470"
+      ]
+    },
+    {
+      "locator": "DA:10.1",
+      "title": "Assignment - Affiliates",
+      "rows": [
+        "elpaso-471",
+        "elpaso-472"
+      ]
+    },
+    {
+      "locator": "DA:10.2",
+      "title": "Collateral Assignment",
+      "rows": [
+        "elpaso-473"
+      ]
+    },
+    {
+      "locator": "DA:10.3",
+      "title": "Other Assignment",
+      "rows": [
+        "elpaso-474",
+        "elpaso-475",
+        "elpaso-476"
+      ]
+    },
+    {
+      "locator": "DA:11",
+      "title": "Estoppel Certificate",
+      "rows": [
+        "elpaso-477",
+        "elpaso-478",
+        "elpaso-479"
+      ]
+    },
+    {
+      "locator": "DA:12",
+      "title": "Compliance with Laws; Agreement controls",
+      "rows": [
+        "elpaso-480"
+      ]
+    },
+    {
+      "locator": "DA:13",
+      "title": "Limited Waiver of Immunity",
+      "rows": [
+        "elpaso-481",
+        "elpaso-482",
+        "elpaso-483"
+      ]
+    },
+    {
+      "locator": "DA:14.2",
+      "title": "Ethical Business Practices; No Procurement Process",
+      "rows": [
+        "elpaso-484",
+        "elpaso-485",
+        "elpaso-486",
+        "elpaso-487",
+        "elpaso-488"
+      ]
+    },
+    {
+      "locator": "DA:16",
+      "title": "Venue and Jurisdiction; Attorneys' Fees",
+      "rows": [
+        "elpaso-489",
+        "elpaso-490"
+      ]
+    },
+    {
+      "locator": "DA:17",
+      "title": "Severability; Conflicting Law",
+      "rows": [
+        "elpaso-491"
+      ]
+    },
+    {
+      "locator": "DA:18",
+      "title": "Confidential Information",
+      "rows": [
+        "elpaso-492",
+        "elpaso-493",
+        "elpaso-494",
+        "elpaso-495",
+        "elpaso-496",
+        "elpaso-497",
+        "elpaso-498",
+        "elpaso-499",
+        "elpaso-500"
+      ]
+    },
+    {
+      "locator": "DA:19",
+      "title": "Mutual Assistance; Dispute Resolution",
+      "rows": [
+        "elpaso-501",
+        "elpaso-502",
+        "elpaso-503",
+        "elpaso-504"
+      ]
+    },
+    {
+      "locator": "DA:20",
+      "title": "City Procedures and Actions",
+      "rows": [
+        "elpaso-505",
+        "elpaso-506",
+        "elpaso-507"
+      ]
+    },
+    {
+      "locator": "DA:21",
+      "title": "No Third-Party Rights",
+      "rows": [
+        "elpaso-508"
+      ]
+    },
+    {
+      "locator": "DA:22",
+      "title": "Force Majeure",
+      "rows": [
+        "elpaso-509",
+        "elpaso-510"
+      ]
+    },
+    {
+      "locator": "DA:25",
+      "title": "Entirety of Agreement (amendment rule)",
+      "rows": [
+        "elpaso-511"
+      ]
+    },
+    {
+      "locator": "DA:26",
+      "title": "Waiver of Jury Trial",
+      "rows": [
+        "elpaso-512"
+      ]
+    },
+    {
+      "locator": "DA:28",
+      "title": "Effect on Other Vested Rights",
+      "rows": [
+        "elpaso-513"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "380:title-preamble",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:Recital A",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital B",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital C",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital D",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital E",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital F",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:Recital G",
+      "reason": "recital"
+    },
+    {
+      "locator": "380:NOW-THEREFORE",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:2(intro)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(380 Program)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Affiliate)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Applicable City Rules)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Business Day)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(City Council)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(City's Proportionate Share)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Comprehensive Plan)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Confidential Business Information)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Contract of Sale for the Land)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Data Center)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Effective Date)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(El Paso Certified M/WBE Company)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(El Paso Company(ies))",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Employment Commitment)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Employment Commitment Date)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Employment Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(EPCAD)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Existing Zoning)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Grant Year)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Initial Completion Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Initial Project Improvements Boundary)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Mortgage)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Mortgagee)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Phase 1)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Project)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Project Approvals)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Project Improvements)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Property Tax Grants)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Reports)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(State)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Subsequent Investment Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Subsequent Investment Threshold)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Subsequent Phase Boundary)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Tax Abatement Agreement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Tax Account)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Tax Year)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Taxes)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Term)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(TPIA)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:2(Water and Wastewater Agreement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "380:4",
+      "reason": "other:article heading only; content coded at 380:4.1-4.7"
+    },
+    {
+      "locator": "380:4.4",
+      "reason": "other:subsection heading only; content coded at 380:4.4.1-4.4.3"
+    },
+    {
+      "locator": "380:4.6",
+      "reason": "other:subsection heading only; content coded at 380:4.6.1-4.6.6"
+    },
+    {
+      "locator": "380:5",
+      "reason": "other:article heading only; content coded at 380:5.1.1-5.3"
+    },
+    {
+      "locator": "380:5.1",
+      "reason": "other:subsection heading only; content coded at 380:5.1.1-5.1.2"
+    },
+    {
+      "locator": "380:6",
+      "reason": "other:article heading only (number lost in OCR); content coded at 380:6.1-6.12"
+    },
+    {
+      "locator": "380:9",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:10",
+      "reason": "other:article heading only; content coded at 380:10.1-10.4"
+    },
+    {
+      "locator": "380:14",
+      "reason": "other:article heading only; content coded at 380:14.1-14.11"
+    },
+    {
+      "locator": "380:14.6",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:15",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:17",
+      "reason": "other:article heading only; content coded at 380:17.1-17.4"
+    },
+    {
+      "locator": "380:24",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:25",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:28",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:signatures",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "380:Exh.index",
+      "reason": "other:exhibit index page"
+    },
+    {
+      "locator": "380:Exh.A",
+      "reason": "other:legal description"
+    },
+    {
+      "locator": "380:Exh.B",
+      "reason": "other:blank report form (columns: calendar year, Construction Costs, Personal Property, total Investment); note (1) coded at 380:Exh.B(1)"
+    },
+    {
+      "locator": "380:Exh.C",
+      "reason": "other:blank employment report form (redacted employee no., start date, full-time Y/N, meets wage requirement Y/N; 50 lines); no additional obligation"
+    },
+    {
+      "locator": "380:Exh.D",
+      "reason": "other:blank report form (same columns as Exh.B for applicable Phase); note (1) coded at 380:Exh.D(1)"
+    },
+    {
+      "locator": "380:Exh.E",
+      "reason": "other:list of Project Approvals already taken (zoning Ord. 019573; Council resolutions Dec 4 and Dec 5, 2023); referenced by elpaso rows at 380:14.8 and 380:21"
+    },
+    {
+      "locator": "380:Exh.F",
+      "reason": "other:map and street cross-section drawing; no extractable obligations (referenced by 380:2(Stan Roberts Sr. Avenue Improvements) rows)"
+    },
+    {
+      "locator": "312:preamble",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:Recital A",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital B",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital C",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital D",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital E",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital F",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital G",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital H",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:Recital I",
+      "reason": "recital"
+    },
+    {
+      "locator": "312:NOW THEREFORE",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:2",
+      "reason": "other: introductory sentence of Definitions section; individual definitions listed separately"
+    },
+    {
+      "locator": "312:2(380 Program Agreement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Affiliate)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Applicable City Rules)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Annual Compliance Certificate)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Business Day)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(City Council)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Code)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Commencement of Construction)",
+      "reason": "other: definition illegible in OCR (only 'land has commenced.' survives)"
+    },
+    {
+      "locator": "312:2(Comprehensive Plan)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Confidential Business Information)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Contract of Sale for the Land)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Data Center)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Effective Date)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(El Paso Certified M/WBE Company)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(El Paso Company(ies))",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Employment Commitment)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Employment Commitment Date)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Employment Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(EPCAD)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Initial Completion Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Initial Project Improvements Boundary)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Mortgage)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Mortgagee)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Ordinance)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Phase 1)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Policy)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Project)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Project Improvements)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Reports)",
+      "reason": "other: definition mostly illegible in OCR (only '...Subsequent Investment Report(s) (if any).' survives); no threshold"
+    },
+    {
+      "locator": "312:2(Subsequent Investment Report)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Subsequent Investment Threshold)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Subsequent Phase Boundary)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Tax Account)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Taxable Value)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Taxes)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Term)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(TPIA)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Water and Wastewater Agreement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:2(Zone)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "312:4",
+      "reason": "other: article heading 'Company's Obligations and Commitments' only; subsections coded separately"
+    },
+    {
+      "locator": "312:4.4",
+      "reason": "other: heading 'Reports and Filings' only; subsections 4.4.1-4.4.4 coded separately"
+    },
+    {
+      "locator": "312:4.6",
+      "reason": "other: intentionally omitted"
+    },
+    {
+      "locator": "312:5",
+      "reason": "other: article heading 'Tax Abatement' only"
+    },
+    {
+      "locator": "312:6",
+      "reason": "other: article heading only"
+    },
+    {
+      "locator": "312:9",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:10",
+      "reason": "other: article heading 'Assignment and Successors' only; subsections coded separately"
+    },
+    {
+      "locator": "312:14",
+      "reason": "other: article heading 'Additional Provisions' only"
+    },
+    {
+      "locator": "312:14.5",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:15",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:17",
+      "reason": "other: article heading 'Mortgages' only"
+    },
+    {
+      "locator": "312:17.2",
+      "reason": "other: Mortgagee Not Obligated - text illegible in OCR (only 'the terms set forth in this Agreement.' survives)"
+    },
+    {
+      "locator": "312:24",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:25",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:27",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:28",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:signature pages",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:Exhibits list",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "312:Exh.A",
+      "reason": "other: legal description"
+    },
+    {
+      "locator": "312:Exh.B",
+      "reason": "other: blank reporting form table (investment columns); operative note coded under Exh.B(1)"
+    },
+    {
+      "locator": "312:Exh.D",
+      "reason": "other: blank reporting form table (investment columns); operative note coded under Exh.D(1)"
+    },
+    {
+      "locator": "312:Exh.E",
+      "reason": "other: form heading and filing instruction (April 30 annually), duplicate of 4.4.4 row; certification items coded separately"
+    },
+    {
+      "locator": "312:Exh.E(2)",
+      "reason": "other: certification item 2) illegible in OCR"
+    },
+    {
+      "locator": "MEMO",
+      "reason": "other:internal review memo"
+    },
+    {
+      "locator": "RES:recitals",
+      "reason": "recital"
+    },
+    {
+      "locator": "RES:1",
+      "reason": "recital"
+    },
+    {
+      "locator": "RES:signatures",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:title-preamble",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:Recital A",
+      "reason": "recital"
+    },
+    {
+      "locator": "DA:Recital B",
+      "reason": "recital"
+    },
+    {
+      "locator": "DA:Recital C",
+      "reason": "recital"
+    },
+    {
+      "locator": "DA:Recital D",
+      "reason": "duplicate_of:elpaso-407"
+    },
+    {
+      "locator": "DA:NOW-THEREFORE",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:2(intro)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(380 Agreement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Affiliate)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Applicable City Rules)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Business Day)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(City Council)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Company's Property)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Confidential Business Information)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Contract of Sale)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Effective Date)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(First Segment of Stan Roberts)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Reimbursement)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(Term)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(TPIA)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(TxDOT)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:2(TxDOT Approval)",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "DA:4",
+      "reason": "other:article heading only; content coded at DA:4.1-4.2.5"
+    },
+    {
+      "locator": "DA:4.2",
+      "reason": "other:subsection heading only; content coded at DA:4.2.1-4.2.5"
+    },
+    {
+      "locator": "DA:6",
+      "reason": "other:article heading only; content coded at DA:6.1-6.4"
+    },
+    {
+      "locator": "DA:9",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:10",
+      "reason": "other:article heading only; content coded at DA:10.1-10.3"
+    },
+    {
+      "locator": "DA:14",
+      "reason": "other:article heading only; content coded at DA:14.2"
+    },
+    {
+      "locator": "DA:14.1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:15",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:23",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:24",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:27",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:signatures",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "DA:Exh.index",
+      "reason": "other:exhibit index page"
+    },
+    {
+      "locator": "DA:Exh.A",
+      "reason": "other:map exhibit (First Segment of Stan Roberts); no extractable text"
+    },
+    {
+      "locator": "DA:Exh.B",
+      "reason": "other:map exhibit (location of Road Improvements); no extractable text"
+    },
+    {
+      "locator": "DA:Exh.C",
+      "reason": "other:street cross-section drawing; no extractable text (referenced by elpaso-DA:2(Road Improvements) rows)"
+    }
+  ],
+  "notes": {
+    "380": "elpaso_380.txt: Chapter 380 Economic Development Program Agreement, City of El Paso - Wurldwide LLC d/b/a Statue LLC (Project Seafox), executed Dec 2023, with Exhibits A-F (p1-53). No MOU, resolution or memo is bundled in this file. Row page = source page (no offset). Codebook v1.3. Heavy OCR line loss: many rows carry uncertainty_flag. Partial sections: 380:16 venue/governing-law sentences, 380:18 severability sentence and 380:26 entire-agreement sentences are boilerplate within coded sections. Section numbers 4.6.1, 6 and 13 are lost in OCR and inferred from cross-references/position.",
+    "DA": "elpaso_road.txt: City Attorney memo (p1), City Council Resolution Dec 5 2023 (p2-3), Development Agreement for Road Improvements - Stan Roberts Sr. Avenue (p4-29). Row page = 95 + source page. Codebook v1.3. Partial sections: DA:16 venue/governing-law sentences and DA:17 severability sentence are boilerplate within coded sections; DA:14.2 embedded definitions (Anything of Value, Government Authority, Government Official) are definition_without_threshold."
+  }
+}

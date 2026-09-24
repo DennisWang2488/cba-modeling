@@ -41,6 +41,13 @@ desoto,liquidated damages or penalty,False,0,
 desoto,security instrument,False,0,
 desoto,specific performance or injunction,True,4,desoto-110; desoto-111; desoto-116; desoto-135
 desoto,fee shifting,False,0,
+elpaso,none or disclaimed,True,117,elpaso-027; elpaso-056; elpaso-108; elpaso-114; elpaso-115; elpaso-116; elpaso-117; elpaso-118; elpaso-119; elpaso-120; elpaso-121; elpaso-122; elpaso-123; elpaso-125; elpaso-129; elpaso-130; elpaso-131; elpaso-132; elpaso-133; elpaso-134; elpaso-139; elpaso-140; elpaso-141; elpaso-142; elpaso-143; elpaso-144; elpaso-145; elpaso-148; elpaso-149; elpaso-150; elpaso-151; elpaso-153; elpaso-155; elpaso-156; elpaso-157; elpaso-158; elpaso-170; elpaso-171; elpaso-192; elpaso-199; elpaso-210; elpaso-211; elpaso-213; elpaso-218; elpaso-222; elpaso-251; elpaso-276; elpaso-289; elpaso-295; elpaso-309; elpaso-310; elpaso-311; elpaso-312; elpaso-313; elpaso-314; elpaso-315; elpaso-316; elpaso-317; elpaso-318; elpaso-319; elpaso-320; elpaso-321; elpaso-323; elpaso-324; elpaso-326; elpaso-328; elpaso-329; elpaso-330; elpaso-331; elpaso-332; elpaso-333; elpaso-334; elpaso-337; elpaso-338; elpaso-339; elpaso-340; elpaso-341; elpaso-344; elpaso-345; elpaso-346; elpaso-347; elpaso-349; elpaso-350; elpaso-351; elpaso-354; elpaso-355; elpaso-356; elpaso-357; elpaso-368; elpaso-378; elpaso-381; elpaso-382; elpaso-391; elpaso-396; elpaso-442; elpaso-447; elpaso-448; elpaso-449; elpaso-450; elpaso-455; elpaso-457; elpaso-458; elpaso-461; elpaso-463; elpaso-465; elpaso-467; elpaso-468; elpaso-469; elpaso-470; elpaso-482; elpaso-483; elpaso-489; elpaso-499; elpaso-500; elpaso-502; elpaso-508; elpaso-512
+elpaso,meet and confer or mediation only,True,5,elpaso-214; elpaso-215; elpaso-394; elpaso-503; elpaso-504
+elpaso,cure period then termination,True,12,elpaso-126; elpaso-146; elpaso-147; elpaso-164; elpaso-325; elpaso-342; elpaso-343; elpaso-362; elpaso-456; elpaso-459; elpaso-460; elpaso-475
+elpaso,liquidated damages or penalty,True,3,elpaso-136; elpaso-336; elpaso-348
+elpaso,security instrument,False,0,
+elpaso,specific performance or injunction,True,8,elpaso-136; elpaso-146; elpaso-169; elpaso-336; elpaso-342; elpaso-367; elpaso-459; elpaso-481
+elpaso,fee shifting,False,0,
 festus,none or disclaimed,True,20,festus-013; festus-080; festus-081; festus-082; festus-083; festus-084; festus-086; festus-087; festus-088; festus-089; festus-092; festus-102; festus-123; festus-128; festus-129; festus-130; festus-131; festus-132; festus-133; festus-134
 festus,meet and confer or mediation only,True,3,festus-090; festus-091; festus-124
 festus,cure period then termination,False,0,

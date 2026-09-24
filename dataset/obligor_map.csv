@@ -111,3 +111,13 @@ Township,city,Township
 Village,city,Village
 Village and Developer,both,Village and Developer
 Village or Developer,both,Village or Developer
+unstated (OCR loss),none,unstated (OCR loss)
+non-prevailing Party,both,non-prevailing Party
+Party claiming Force Majeure,both,Party claiming Force Majeure
+"City Manager, or designee",city,"City Manager, or designee"
+breaching Party,both,breaching Party
+permitted assignee or successor,developer,permitted assignee or successor
+City Manager or authorized designee,city,City Manager or authorized designee
+"City, its agents and representatives",city,"City, its agents and representatives"
+Company or City,both,Company or City
+Party delayed by Force Majeure,both,Party delayed by Force Majeure

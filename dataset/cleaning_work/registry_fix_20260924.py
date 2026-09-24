@@ -2,7 +2,7 @@
 
 1. The 26 rows coded as project_id stlouis_ord come from a 2017 St. Louis TIF ordinance (Board Bill 286 CS), which had no
    registry row; stlouis_final (the TerraWatt final plan, news only) was wrongly marked as coded. Kept in the corpus by decision
-   of 24 Sept, flagged as outside the 2024-2026 window.
+   of 24 Sept; the 2024-2026 date range bounds the search, it does not exclude documents found.
 2. New column fas_indexed: how each row relates to the 10 agreements compared in FAS, "Before Breaking Ground" (Sept 2026).
 Idempotent. Prints every change.
 """
@@ -23,11 +23,11 @@ if 'stlouis_ord' not in set(r.project_id):
         'notes': 'source file sources/stlouis_final.pdf and pdftext/stlouis_final.txt (file name is misleading); 26 rows; not a data-center CBA'}])],
         ignore_index=True)
 
-if 'elpaso_wurldwide_380' not in set(r.project_id):
-    # found 24 Sept while checking FAS coverage; executed Dec 2023, so outside the 2024-2026 window (the 17 Sept screening
-    # had already excluded "Wurldwide El Paso 2023" as pre-2024). Text not fetched.
+if 'elpaso' not in set(r.project_id):
+    # found 24 Sept while checking FAS coverage; executed Dec 2023 (the 17 Sept screening had excluded it as pre-2024,
+    # reversed the same day: the date range bounds the search only). Coded 24 Sept from the three FAS copies.
     r = pd.concat([r, pd.DataFrame([{
-        'project_id': 'elpaso_wurldwide_380', 'project': 'Wurldwide LLC (Meta) "Project Seafox" Chapter 380 Economic Development Program Agreement',
+        'project_id': 'elpaso', 'project': 'Wurldwide LLC (Meta) "Project Seafox" Chapter 380 Economic Development Program Agreement',
         'jurisdiction': 'El Paso', 'state': 'TX', 'doc_date': '2023-12-04', 'instrument': 'Ch.380 economic development program agreement (+ Ch.312 tax abatement, Stan Roberts Ave development agreement)',
         'status': 'Executed (council approval 2023-12-04); OUTSIDE the 2024-2026 window', 'url': 'https://www.elpasotexas.gov/assets/Documents/CoEP/Data-Centers/Ex-Wurldwide-380-Agreement-Seafox.pdf',
         'text_available': 'not_fetched', 'clause_coded': 'no', 'tier': 'out-of-window', 'fas_indexed': 'yes (the El Paso agreement FAS used; FAS mirror also hosts it)',
@@ -47,7 +47,7 @@ FAS = {
     'pima_blue': 'yes', 'dekalb_vector': 'yes', 'festus': 'yes', 'lancaster': 'yes', 'warrenton': 'yes (FAS also had only the cost-benefit plan)',
     'stlouis': 'yes (FAS also used the term sheet plus conditional-use terms)',
     'frederick': 'yes (FAS calls it executed; county rejected it 2026-09-14)',
-    'elpaso_meta': 'same project; FAS used the 2023 Ch.380 agreement, see elpaso_wurldwide_380',
+    'elpaso_meta': 'same project; FAS used the 2023 Ch.380 agreement, see elpaso',
     'marysville_aws': 'unclear: FAS describes its Marysville document in terms closer to marysville_anadonna',
     'marysville_anadonna': 'unclear: possibly the Marysville document FAS used',
 }
@@ -55,6 +55,18 @@ if 'fas_indexed' not in r.columns:
     r.insert(r.columns.get_loc('source_round'), 'fas_indexed', '')
 for pid, v in FAS.items():
     r.loc[r.project_id.eq(pid), 'fas_indexed'] = v
+
+# Decision 2026-09-24 (later the same day): the 2024-2026 date range bounds the search, it is not an exclusion rule.
+# Older documents that are found are kept and coded like any other.
+WINDOW = {
+    'stlouis_ord': dict(status='Enacted 2017; kept in corpus (date range bounds the search, not inclusion)', tier='B'),
+    'elpaso': dict(status='Executed (council approval 2023-12-04); added to corpus 2026-09-24', tier='B',
+                   text_available='yes (380 and 312 OCR; road DA text layer)', clause_coded='yes (v1.3; 380 + 312 + road DA as one project)',
+                   url='https://fas.org/wp-content/uploads/2026/08/El-Paso-TX-Economic-Dev-Program-Agreement-MEMORANDUM-OF-UNDERSTANDING.pdf'),
+}
+for pid, vals in WINDOW.items():
+    for c, v in vals.items():
+        r.loc[r.project_id.eq(pid), c] = v
 
 j = r.index[r.project_id.eq('marysville_aws')][0]
 r.loc[j, 'notes'] = r.loc[j, 'notes'].replace('only FAS-index CBA we lack', 'FAS Marysville document unclear (see fas_indexed)')

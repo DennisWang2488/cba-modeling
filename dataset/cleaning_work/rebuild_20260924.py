@@ -68,6 +68,7 @@ subprocess.run([sys.executable, str(BASE / 'build_decision_variables.py')], chec
 # 4. changelog: every changed derived field, with the review that changed it
 old = pd.read_csv(BEFORE, dtype=str, keep_default_na=False).set_index('stmt_id')
 new = pd.read_csv(BASE / 'clauses_v1.1.csv', dtype=str, keep_default_na=False).set_index('stmt_id')
+new = new[new.project_id.isin(SOURCES)]  # documents added later (elpaso) are logged by their own script
 assert list(old.index) == list(new.index), 'row set changed'
 assert (old.statement_text == new.statement_text).all(), 'a quote changed'
 ov = pd.read_csv(BASE / 'label_overrides_v1.csv', dtype=str, keep_default_na=False, encoding='utf-8-sig').set_index('stmt_id')

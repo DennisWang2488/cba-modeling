@@ -3,7 +3,7 @@ alternative_path,development pause,0
 alternative_path,force majeure,0
 alternative_path,litigation,0
 alternative_path,non-appropriation,0
-alternative_path,other,52
+alternative_path,other,64
 alternative_path,regulatory change,0
 alternative_path,shortage,0
 baseline_reset,development pause,0
@@ -21,7 +21,7 @@ escrow_or_holdback,other,3
 escrow_or_holdback,regulatory change,0
 escrow_or_holdback,shortage,0
 force_majeure,development pause,0
-force_majeure,force majeure,24
+force_majeure,force majeure,29
 force_majeure,litigation,0
 force_majeure,non-appropriation,0
 force_majeure,other,8
@@ -31,8 +31,8 @@ other,development pause,1
 other,force majeure,3
 other,litigation,3
 other,non-appropriation,2
-other,other,189
-other,regulatory change,0
+other,other,204
+other,regulatory change,2
 other,shortage,0
 shortage_priority,development pause,0
 shortage_priority,force majeure,0
@@ -45,13 +45,13 @@ substitution,development pause,1
 substitution,force majeure,1
 substitution,litigation,0
 substitution,non-appropriation,0
-substitution,other,22
+substitution,other,23
 substitution,regulatory change,2
 substitution,shortage,0
 suspension,development pause,1
 suspension,force majeure,0
 suspension,litigation,1
 suspension,non-appropriation,0
-suspension,other,24
+suspension,other,25
 suspension,regulatory change,0
 suspension,shortage,0

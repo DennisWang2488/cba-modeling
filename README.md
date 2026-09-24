@@ -15,8 +15,8 @@ City-side model of US data-center community benefits agreements. All paths are r
 
 ## Dataset: current files
 
-- `clauses_v1.1.csv`: 2,450 coded statements from 20 documents (codebook v1.3).
-- `projects_registry_v1.csv`: 41 rows (39 found by the search, plus the 2017 St. Louis ordinance and El Paso's 2023 agreement, both outside the 2024–2026 window). Column `fas_indexed` maps rows to the 10 agreements in FAS, *Before Breaking Ground* (Sept 2026).
+- `clauses_v1.1.csv`: 2,963 coded statements from 21 documents (codebook v1.3), including El Paso (513 rows: Ch.380 agreement, Ch.312 tax abatement and road development agreement, coded as one project).
+- `projects_registry_v1.csv`: 41 rows (39 found by the search, plus the 2017 St. Louis ordinance and El Paso's 2023 agreement; the 2024–2026 range bounds the search, it does not exclude older documents we find). Column `fas_indexed` maps rows to the 10 agreements in FAS, *Before Breaking Ground* (Sept 2026).
 - `codebook_v1.3.json`, `label_overrides_v1.csv` (reviewed row labels), `changelog_v1.1.csv` (every field change), `decision_variables_v1.csv`, `money_terms.csv`, `money_secondary_amounts.csv`, `obligor_map.csv`.
 - `analysis_v1.1.md` and `analysis_tables/` (F1–F9), `CLEANING_REPORT_v1.1.md` (with addenda), `lancaster_menu_reconciliation_2026-09-23.md`.
 - `extract/` (raw extraction) and `extract_v1.1/` (cleaned extraction, the pipeline input).
@@ -26,7 +26,8 @@ City-side model of US data-center community benefits agreements. All paths are r
 Run from this folder:
 
 ```
-python dataset/cleaning_work/rebuild_20260924.py      # validate -> map_pass -> merge -> money table -> decision variables -> changelog
+python dataset/cleaning_work/rebuild_20260924.py      # validate -> map_pass -> merge -> money table -> decision variables -> changelog (20 documents)
+python dataset/cleaning_work/add_elpaso_20260924.py   # adds El Paso from dataset/extract/elpaso.jsonl and reruns the same steps for all 21
 python dataset/cleaning_work/f_analysis.py            # descriptive tables F1-F8 and analysis_v1.1.md
 python dataset/build_workbook.py                      # dataset/CBA_clause_data.xlsx
 python dataset/cleaning_work/registry_fix_20260924.py # registry corrections (idempotent)
