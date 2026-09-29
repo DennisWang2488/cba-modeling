@@ -1,19 +1,20 @@
 # 下载清单（配合 08_neighbor_lit.md）
 
-下载后放到 `sources/lit/`，文件名用 `第一作者_年份.pdf`。DOI 标 (d) 的是推算的，打不开就用题目在 Google Scholar 搜。读完后在"已读"列打勾，并核对 08 文件里对应条目的描述。
+下载后放到 `lit/`，文件名用 `第一作者年份.pdf`。DOI 标 (d) 的是推算的，打不开就用题目在 Google Scholar 搜。已读论文的笔记在 `09_reading_notes.md`。
 
-## 第一优先：直接决定论文结构和 v2 设计（先读这 8 篇）
+## 第一优先：直接决定论文结构和 v2 设计
 
 | 已读 | 文献 | 链接 | 读什么 |
 |---|---|---|---|
-| [ ] | Babich & Tang (2012), *MSOM* 14(2):301–314 | https://doi.org/10.1287/msom.1110.0366 | 延期付款 vs 检查的比较结果如何证明 |
-| [ ] | Chemama, Cohen, Lobel & Perakis (2019), *MS* 65(2):681–713 | https://doi.org/10.1287/mnsc.2017.2962 | 承诺 vs 灵活的两期结构，"承诺的价值"如何定义 |
-| [ ] | Taylor & Xiao (2014), *MS* 60(10):2461–2477 | https://doi.org/10.1287/mnsc.2014.1910 | 论文结构：基准结果 + 逐一放松假设 |
-| [ ] | Martin, Gupta & Natarajan (2020), *POMS* 29(11):2601–2620 | https://doi.org/10.1111/poms.13229 | 固定预算下为产能付款；数值研究如何校准 |
-| [ ] | Lappi (2020), *JEDC* 119:103987 | https://doi.org/10.1016/j.jedc.2020.103987 (d) | 保证金 + 私人成本的菜单合同 |
-| [ ] | White, Doole, Pannell & Florec (2012), *AJARE* 56(2):280–301 | https://doi.org/10.1111/j.1467-8489.2012.00591.x | 保证金规模的权衡，对应 e* |
-| [ ] | Privett & Erhun (2011), *MSOM* 13(4):471–488 | https://doi.org/10.1287/msom.1110.0345 | 自报失效、审计有效的证明思路 |
-| [ ] | Hamilton & Eynan (2023), *EJOR* 308(3):1344–1354 | https://www.sciencedirect.com/science/article/abs/pii/S0377221722009341 | 空间模型 + 普查数据校准 |
+| [x] | Babich & Tang (2012), *MSOM* 14(2):301–314 | https://doi.org/10.1287/msom.1110.0366 | 延期付款 vs 检查的比较结果如何证明 |
+| [x] | Chemama, Cohen, Lobel & Perakis (2019), *MS* 65(2):681–713 | https://doi.org/10.1287/mnsc.2017.2962 | 承诺 vs 灵活的两期结构，"承诺的价值"如何定义 |
+| [x] | Taylor & Xiao (2014), *MS* 60(10):2461–2477 | https://doi.org/10.1287/mnsc.2014.1910 | 论文结构：基准结果 + 逐一放松假设 |
+| [x] | Martin, Gupta & Natarajan (2020), *POMS* 29(11):2601–2620 | https://doi.org/10.1111/poms.13229 | 固定预算下为产能付款；数值研究如何校准 |
+| [x] | Lappi (2020), *Resour. Energy Econ.* 59:101126 | https://doi.org/10.1016/j.reseneeco.2019.101126 | 已读；这是完全信息的复垦监管论文，不是原先要找的信息不对称论文 |
+| [ ] | （待核）Lappi 关于信息不对称下复垦成本的论文，原记为 *JEDC* 119:103987 | Google Scholar 搜 "Lappi asymmetric information reclamation" | 保证金 + 私人成本的菜单合同；先确认是否存在 |
+| [ ] | White, Doole, Pannell & Florec (2012), *AJARE* 56(2):280–301 | https://doi.org/10.1111/j.1467-8489.2012.00591.x | 保证金规模的权衡，对应 e*（`lit/peterson2012.pdf` 是同期专刊导言，下错了） |
+| [x] | Privett & Erhun (2011), *MSOM* 13(4):471–488 | https://doi.org/10.1287/msom.1110.0345 | 自报失效、审计有效的证明思路 |
+| [x] | Hamilton & Eynan (2023), *EJOR* 308(3):1344–1354 | https://doi.org/10.1016/j.ejor.2022.12.007 | 空间模型 + 普查数据校准 |
 
 ## 第二优先：motivation 和假设依据
 
