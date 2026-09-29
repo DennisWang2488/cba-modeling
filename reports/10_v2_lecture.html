@@ -1,0 +1,741 @@
+<title>CBA 执行模型 v2 讲义</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+window.MathJax = {
+  tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] },
+  svg: { fontCache: 'global' },
+  startup: { typeset: true }
+};
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg-full.js"></script>
+<style>
+/* Layout: lecture notes. Sticky table of contents on the left at desktop width, one reading column, figures break out to a wider panel. */
+:root {
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --ink: #15191f;
+  --ink-2: #4a515c;
+  --ink-3: #7a828e;
+  --rule: #dde1e7;
+  --grid: #e8ebef;
+  --accent: #1f5f8b;
+  --accent-soft: #e4eef6;
+  --s1: #2a78d6;
+  --s2: #eb6834;
+  --s3: #1baf7a;
+  --s4: #4a3aa7;
+  --good: #1a7f4b;
+  --bad: #c0392b;
+  --f-display: "Newsreader", "Songti SC", "Noto Serif SC", Georgia, serif;
+  --f-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14171b; --panel: #1c2026; --ink: #eef1f5; --ink-2: #b7bec8; --ink-3: #8a929d;
+    --rule: #2e343c; --grid: #262b32; --accent: #7fb6de; --accent-soft: #1f2c38;
+    --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #9085e9; --good: #4cc38a; --bad: #ef7b6c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14171b; --panel: #1c2026; --ink: #eef1f5; --ink-2: #b7bec8; --ink-3: #8a929d;
+  --rule: #2e343c; --grid: #262b32; --accent: #7fb6de; --accent-soft: #1f2c38;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --s4: #9085e9; --good: #4cc38a; --bad: #ef7b6c;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--f-body); font-size: 16px; line-height: 1.75;
+  padding-inline: 16px; padding-block: 0 64px;
+}
+.wrap { max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; }
+nav.toc { position: sticky; top: env(safe-area-inset-top, 0px); align-self: start; padding-top: 40px; font-size: 13.5px; }
+nav.toc .label { font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+nav.toc ol { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 4px; }
+nav.toc a { color: var(--ink-2); text-decoration: none; display: grid; grid-template-columns: 28px 1fr; padding: 3px 0; }
+nav.toc a span { font-family: var(--f-mono); color: var(--ink-3); }
+nav.toc a:hover, nav.toc a:focus-visible { color: var(--accent); }
+main { min-width: 0; max-width: 760px; }
+header.top { padding-block: 44px 20px; border-bottom: 1px solid var(--rule); margin-bottom: 8px; }
+header.top .eyebrow { font-family: var(--f-mono); font-size: 12px; color: var(--ink-3); letter-spacing: .06em; }
+h1 { font-family: var(--f-display); font-weight: 600; font-size: clamp(30px, 5vw, 42px); line-height: 1.2; margin: 8px 0 12px; text-wrap: balance; }
+header.top p { color: var(--ink-2); margin: 0; max-width: 62ch; }
+section.lec { padding-block: 36px 8px; border-bottom: 1px solid var(--rule); }
+.lec-no { font-family: var(--f-mono); font-size: 12px; color: var(--accent); letter-spacing: .06em; }
+h2 { font-family: var(--f-display); font-weight: 600; font-size: 28px; line-height: 1.3; margin: 4px 0 16px; text-wrap: balance; }
+h3 { font-size: 17px; font-weight: 700; margin: 28px 0 8px; }
+p, li { max-width: 68ch; }
+p { margin: 10px 0; }
+ul, ol { padding-left: 1.4em; }
+strong { font-weight: 700; }
+code, .mono { font-family: var(--f-mono); font-size: .92em; }
+.prop { background: var(--accent-soft); border-left: 3px solid var(--accent); padding: 12px 16px; margin: 16px 0; border-radius: 0 6px 6px 0; }
+.prop .ptitle { font-weight: 700; color: var(--accent); font-size: 14.5px; }
+.note { color: var(--ink-2); font-size: 14.5px; border-top: 1px dashed var(--rule); padding-top: 8px; }
+.q { border: 1px solid var(--rule); background: var(--panel); border-radius: 6px; padding: 10px 14px; margin: 16px 0; }
+.q summary { cursor: pointer; font-weight: 500; }
+.q summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.table-wrap { overflow-x: auto; margin: 14px 0; }
+table { border-collapse: collapse; font-size: 14.5px; font-variant-numeric: tabular-nums; min-width: 100%; }
+th, td { border-bottom: 1px solid var(--rule); padding: 7px 12px; text-align: left; white-space: nowrap; }
+th { font-weight: 500; color: var(--ink-2); font-size: 13px; }
+td.num, th.num { text-align: right; font-family: var(--f-mono); }
+figure.viz { background: var(--panel); border: 1px solid var(--rule); border-radius: 8px; padding: 16px; margin: 22px 0; }
+figure.viz .ftitle { font-weight: 700; font-size: 15px; margin: 0 0 2px; }
+figure.viz .fsub { color: var(--ink-2); font-size: 13.5px; margin: 0 0 12px; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-bottom: 10px; align-items: center; }
+.ctl { display: flex; align-items: center; gap: 8px; font-size: 13.5px; color: var(--ink-2); }
+.ctl output { font-family: var(--f-mono); color: var(--ink); min-width: 3.4em; font-variant-numeric: tabular-nums; }
+.ctl input[type=range] { width: 130px; accent-color: var(--accent); }
+.ctl input[type=checkbox] { accent-color: var(--accent); width: 16px; height: 16px; }
+.charts2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.chart { position: relative; min-width: 0; }
+.chart svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .ctitle { font-size: 13px; color: var(--ink-2); margin-bottom: 2px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--ink-2); margin-top: 6px; }
+.legend i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 6px; }
+.readout { display: block; font-size: 13.5px; line-height: 2.1; margin-top: 10px; color: var(--ink-2); }
+.readout b { font-family: var(--f-mono); font-weight: 500; color: var(--ink); }
+.tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); font-size: 12px; font-family: var(--f-mono);
+  padding: 6px 8px; border-radius: 4px; line-height: 1.5; white-space: nowrap; transform: translate(-50%, calc(-100% - 10px)); }
+svg text { font-family: var(--f-mono); font-size: 11px; fill: var(--ink-3); }
+svg .axis { stroke: var(--rule); }
+svg .gridl { stroke: var(--grid); }
+svg .lbl { fill: var(--ink-2); font-size: 11.5px; }
+.pill { display: inline-block; font-family: var(--f-mono); font-size: 11.5px; padding: 1px 8px; border-radius: 10px; }
+.pill.ok { color: var(--good); border: 1px solid var(--good); }
+.pill.no { color: var(--bad); border: 1px solid var(--bad); }
+mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+@media (max-width: 860px) {
+  .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  nav.toc { position: static; padding-top: 24px; }
+  nav.toc ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .charts2 { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="wrap">
+<nav class="toc" aria-label="目录">
+  <div class="label">目录</div>
+  <ol>
+    <li><a href="#l1"><span>1</span>基准模型 v1</a></li>
+    <li><a href="#l2"><span>2</span>违约与检出</a></li>
+    <li><a href="#l3"><span>3</span>押金与 IC</a></li>
+    <li><a href="#l4"><span>4</span>流动性与押期</a></li>
+    <li><a href="#l5"><span>5</span>共用押金</a></li>
+    <li><a href="#l6"><span>6</span>核验</a></li>
+    <li><a href="#l7"><span>7</span>总结与文献</a></li>
+    <li><a href="#sym"><span>附</span>符号表</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="top">
+  <div class="eyebrow">CBA MODELING · VERSION 2 · 2026-09-29</div>
+  <h1>城市如何执行与数据中心开发商的 CBA</h1>
+  <p>这份讲义从 v1 的 Samuelson rule 和 transfer neutrality 出发，放松"开发商一定守约"（A7），引入押金、流动性上限和核验。每一讲按同样的顺序：问题，建模选择，推导，结论和直觉。图中的滑块可以改变参数，用来检查每个比较静态。</p>
+</header>
+
+<!-- ===================== L1 ===================== -->
+<section class="lec" id="l1">
+  <div class="lec-no">第 1 讲</div>
+  <h2>基准模型 v1，以及它为什么太干净</h2>
+
+  <h3>问题</h3>
+  <p>城市与开发商谈一份协议。协议有两类条款：<strong>标准类</strong>（噪声、用水、冷却方式），改善所有人的环境；<strong>付款类</strong>（社区基金、每年发给居民的现金）。在开发商能接受的范围内，钱应该多少花在标准上，多少直接发给居民？</p>
+
+  <h3>建模选择</h3>
+  <ul>
+    <li><strong>居民</strong>按离厂址的距离分成 $g=1,\dots,G$ 组，第 $g$ 组有 $n_g$ 人。按距离分组，是因为噪声和用水的损害主要取决于距离。</li>
+    <li><strong>Mitigation</strong> 先压缩成一个数 $m\ge 0$（A2）。它是非竞争性的：近处居民享受更安静的环境，不会让远处居民享受得更少，所以它是公共品。成本 $C(m)$ 严格凸（A9）：越往上做越贵。</li>
+    <li><strong>居民效用</strong> $U_g = -d_g + a_g m + t_g$。$d_g$ 是没有 mitigation 时每人的损害，$a_g$ 是每单位 $m$ 减少的损害，$t_g$ 是每人收到的现金。写成线性（A3）是为了让损害、收益、现金都用美元衡量，可以直接相加。</li>
+    <li><strong>开发商</strong>只接受总成本不超过 $K$ 的方案：$C(m)+\sum_g n_g t_g \le K$（A4）。我们关心城市怎样分配预算，而不是双方怎样谈出 $K$，所以用一个数概括开发商的底线。</li>
+  </ul>
+  $$\max_{m,\,t\ge 0}\ \sum_g n_g U_g \quad\text{s.t.}\quad C(m)+\sum_g n_g t_g \le K.$$
+
+  <h3>推导</h3>
+  <p><strong>第一步：预算一定用完。</strong>如果还剩 $s>0$，发给任意一组，福利就增加 $s$。所以 $\sum_g n_g t_g = K - C(m)$。</p>
+  <p><strong>第二步：代入目标函数</strong>，记 $A=\sum_g n_g a_g$，$D=\sum_g n_g d_g$：</p>
+  $$W(m) = A\,m - D + K - C(m).$$
+  <p>$t_g$ 已经从式子里消失了。<strong>第三步：对 $m$ 求导</strong>，得 $C'(m^\circ)=A$。</p>
+
+  <div class="prop"><div class="ptitle">v1 的两个结论</div>
+    <p><strong>Samuelson rule：</strong>mitigation 做到"边际成本 = 所有人边际收益之和"为止。$m$ 是公共品，每一单位同时惠及所有人，所以收益要加总。</p>
+    <p><strong>Transfer neutrality：</strong>现金在各组之间怎么分，不影响 $m$，也不影响总福利。因为在 $W(m)$ 里现金只以总额 $K-C(m)$ 出现。</p>
+  </div>
+
+  <h3>例子</h3>
+  <p>两组各 1 人。近处 $d_1=8,\ a_1=1$；远处 $d_2=0,\ a_2=3$。$C(m)=m^2$，$K=8$。则 $A=4$，$2m=4$，$m^\circ=2$，成本 4；剩下 4 发现金，怎么分都行；$W = 4\cdot 2 - 8 + 8 - 4 = 4$。</p>
+
+  <h3>为什么说它太干净</h3>
+  <p>在 v1 中，1 美元花在 mitigation 上和 1 美元发给居民，只是用途不同，执行上没有区别。原因是 A7（full compliance）：协议写了什么，开发商就做什么。但现实的 CBA 写满了押金、保函、检查和报告条款。如果开发商一定守约，这些条款都没有用。<strong>v2 的任务就是去掉 A7，看这些条款在做什么。</strong></p>
+</section>
+
+<!-- ===================== L2 ===================== -->
+<section class="lec" id="l2">
+  <div class="lec-no">第 2 讲</div>
+  <h2>开发商为什么会违约，以及一个建模陷阱</h2>
+
+  <h3>从一个标准拆成两个</h3>
+  <p>执行问题按标准逐项发生：噪声可以测，用水可以查水表，两者被发现的难度不同。所以把 $m$ 拆开：$i\in I=\{1,2\}$，1 = noise，2 = water。每项有 $m_i$、成本 $C_i(m_i)$，边际收益 $a_{gi}$，记 $A_i=\sum_g n_g a_{gi}$。v1 的基准变成每项各一个 Samuelson rule：$C_i'(m_i^\circ)=A_i$。</p>
+
+  <h3>陷阱：押金退还之后开发商为什么还守约？</h3>
+  <p>如果押金 $T$ 年后退还，而标准需要每年付成本（比如每年少抽水），那么第 $T+1$ 年开发商就没有理由继续遵守。任何有期限的押金都管不住每年都要付成本的义务。所以需要一个明确的假设：</p>
+  <div class="prop"><div class="ptitle">A7′（一次性投入，状态持续）</div>
+    <p>标准 $i$ 的合规在开工时一次决定，例如安装静音设备、闭式冷却系统。不合规就是不做这项投入，省下全部成本 $$\Delta_i = C_i(m_i).$$ 装好之后成本已经沉没，不会再拆。"没装"这个状态一直存在，每年都可能被发现。</p>
+  </div>
+  <p>这样选有两个好处。第一，激励问题只在开工时发生一次。第二，$\Delta_i=C_i(m_i)$ 把违约动机与 v1 的成本函数接起来：<strong>城市要求的标准越高，违约省的钱越多，需要的押金越大。</strong>后面所有结果都来自这一条。代价是持续运营类的标准不太符合这个假设，论文中要写成局限。</p>
+
+  <h3>检出</h3>
+  <p>违约状态每年独立地以概率 $p_i$ 被发现。每年不被发现的概率是 $1-p_i$，连续 $T$ 年不被发现是 $(1-p_i)^T$，所以 $T$ 年内至少被发现一次的概率是</p>
+  $$q_i(T) = 1-(1-p_i)^T.$$
+
+  <figure class="viz" aria-label="押期示意图">
+    <p class="ftitle">押金合同的时间线</p>
+    <p class="fsub">开工时交押金；押期内每年独立抽查一次；期满未发现违约就退还。</p>
+    <div class="chart" id="timeline"></div>
+  </figure>
+
+  <details class="q"><summary>课堂问题 1：$p=0.3$ 时，$q(1),q(2),q(3)$ 各是多少？每多一年增加多少？</summary>
+    <p>$q(1)=0.3$，$q(2)=1-0.49=0.51$，$q(3)=1-0.343=0.657$。每年的增量是 0.30、0.21、0.147，逐年递减。这正是第 3 讲 Lemma 1 成立的原因。</p>
+  </details>
+</section>
+
+<!-- ===================== L3 ===================== -->
+<section class="lec" id="l3">
+  <div class="lec-no">第 3 讲</div>
+  <h2>用押金让开发商守约</h2>
+
+  <h3>激励约束（IC）</h3>
+  <p>先看<strong>分项押金</strong>（separate）：每项标准有自己的押金 $e_i$ 和押期 $T_i$。开发商比较：遵守，花 $C_i(m_i)$，押金退还；违约，省下 $\Delta_i$，但以概率 $q_i(T_i)$ 失去 $e_i$。违约不划算的条件是</p>
+  $$e_i\,q_i(T_i) \ge \Delta_i.$$
+  <p class="note">开发商无差异时，假设选择遵守。这是标准做法，避免最优解取不到。</p>
+
+  <h3>押金的成本</h3>
+  <p>如果押金没有成本，把 $e_i$ 设得无限大就回到了 v1。所以要说清楚成本：押在那里的钱不能投资，每美元每年损失 $r$，<strong>持有成本</strong>为 $r\,e_i\,T_i$。它由开发商承担，但计入 $K$，最终由城市承担：押金每多花 1 美元，发给居民的现金就少 1 美元。</p>
+  $$\sum_i C_i(m_i) + \sum_g n_g t_g + \underbrace{r\sum_i e_i T_i}_{H} \le K.$$
+
+  <h3>最便宜的押金</h3>
+  <p>IC 取等号：$e_i=\Delta_i/q_i(T_i)$，持有成本 $r\,\Delta_i\,\varphi_i(T_i)$，其中 $\varphi_i(T)=T/q_i(T)$。</p>
+  <div class="prop"><div class="ptitle">Lemma 1</div>
+    <p>$\varphi_i(T)$ 随 $T$ 严格递增，所以流动性不紧时最优押期是 $T=1$。</p>
+    <p><em>证明。</em>$q_i(T)=\sum_{s=1}^T p_i(1-p_i)^{s-1}$，各项严格递减，所以 $q_i(T)/T$ 是递减数列前 $T$ 项的平均，随 $T$ 递减；它的倒数 $\varphi_i$ 随 $T$ 递增。$\square$</p>
+  </div>
+  <p><strong>直觉：</strong>押期每多一年，持有成本多出同样的 $r e$，但检出概率的增量越来越小。所以金额大、押期短最便宜。</p>
+
+  <figure class="viz" id="fig1">
+    <p class="ftitle">图 1　押期越长，押金越小，但持有成本越高</p>
+    <p class="fsub">$\Delta=\$1\text{M}$。左图是所需押金 $e=\Delta/q(T)$，右图是持有成本 $r\,e\,T$。虚线是流动性上限 $\bar e$，高于它的押期不可行。</p>
+    <div class="controls">
+      <label class="ctl" for="f1p">检出率 $p$ <input id="f1p" type="range" min="0.1" max="0.9" step="0.05" value="0.5"><output id="f1pv"></output></label>
+      <label class="ctl" for="f1r">资金成本 $r$ <input id="f1r" type="range" min="0.02" max="0.2" step="0.01" value="0.1"><output id="f1rv"></output></label>
+      <label class="ctl" for="f1e">上限 $\bar e$ <input id="f1e" type="range" min="1" max="4" step="0.1" value="1.5"><output id="f1ev"></output></label>
+    </div>
+    <div class="charts2">
+      <div class="chart" id="f1a"><div class="ctitle">所需押金 e（$M）</div></div>
+      <div class="chart" id="f1b"><div class="ctitle">持有成本 r·e·T（$M）</div></div>
+    </div>
+    <div class="readout" id="f1out"></div>
+  </figure>
+
+  <h3>回到城市问题：Samuelson rule 被改写</h3>
+  <p>取 $T_i=1$，$H=\sum_i r\,C_i(m_i)/p_i$。预算取等号后代入：</p>
+  $$W = \sum_i A_i m_i - D + K - \sum_i C_i(m_i)\Big(1+\frac{r}{p_i}\Big).$$
+  <div class="prop"><div class="ptitle">Proposition 1（带执行成本的 Samuelson rule）</div>
+    $$C_i'(m_i^*)\Big(1+\frac{r}{p_i}\Big) = A_i.$$
+    <p>所以 $m_i^*<m_i^\circ$；$m_i^*$ 随 $r$ 下降，随 $p_i$ 上升；$r\to 0$ 或 $p_i\to 1$ 时回到 v1。</p>
+  </div>
+  <p>左边是一单位 mitigation 的完整边际成本：$C_i'$ 是工程成本，$C_i'\cdot r/p_i$ 是为了让开发商真的去做而多押的钱的持有成本。每个扩展模型都应当能退回基准，这是检查推导的第一步。</p>
+
+  <figure class="viz" id="fig2">
+    <p class="ftitle">图 2　执行楔子把最优标准往下推</p>
+    <p class="fsub">第 1 讲的例子：$C(m)=m^2$，$A=4$，$K=D=8$。灰色水平线是总边际收益 $A$；蓝线是 v1 的边际成本 $C'(m)=2m$；橙线是 v2 的 $C'(m)(1+r/p)$。交点就是最优的 $m$。</p>
+    <div class="controls">
+      <label class="ctl" for="f2p">检出率 $p$ <input id="f2p" type="range" min="0.1" max="1" step="0.05" value="0.5"><output id="f2pv"></output></label>
+      <label class="ctl" for="f2r">资金成本 $r$ <input id="f2r" type="range" min="0" max="0.3" step="0.01" value="0.1"><output id="f2rv"></output></label>
+    </div>
+    <div class="chart" id="f2c"></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>v1：$C'(m)$</span><span><i style="background:var(--s2)"></i>v2：$C'(m)(1+r/p)$</span><span><i style="background:var(--ink-3)"></i>$A=4$</span></div>
+    <div class="readout" id="f2out"></div>
+  </figure>
+
+  <h3>Transfer neutrality 还剩多少</h3>
+  <ul>
+    <li><strong>组与组之间的中立性仍然成立。</strong>现金没有执行问题，A3 和 A5 也没变，所以怎么在各组之间分仍然无所谓。</li>
+    <li><strong>实物与现金之间的等价被打破。</strong>mitigation 每花 1 美元还要多付 $r/p_i$ 的执行成本，现金不需要，所以 v2 会把预算往现金方向推。</li>
+  </ul>
+  <p>这是 v2 引入的唯一摩擦：<strong>现金在签约时付清，可以直接执行；实物承诺要靠押金来执行。</strong></p>
+</section>
+
+<!-- ===================== L4 ===================== -->
+<section class="lec" id="l4">
+  <div class="lec-no">第 4 讲</div>
+  <h2>流动性上限与押期</h2>
+  <p>数据中心通常由单独的项目公司开发，它能押出的现金有限，记为 $\bar e$。加入约束 $\sum_i \Delta_i/q_i(T_i)\le \bar e$，乘子 $\mu\ge 0$ 表示流动性上限每放宽 1 美元城市福利增加多少。给定 $\mu$，每单位 $\Delta_i$ 的总成本是</p>
+  $$\psi_i(T;\mu) = \frac{rT+\mu}{q_i(T)}.$$
+  <p>分子中的 $rT$ 随 $T$ 增加（持有更久），分母 $q_i(T)$ 也随 $T$ 增加（押金更少）。$\mu=0$ 时回到 Lemma 1；$\mu$ 越大，越值得用更长的押期换更小的押金。</p>
+  <div class="prop"><div class="ptitle">Proposition 2（押期阈值）</div>
+    <p>从 $T=1$ 延长到 $T=2$ 更好，当且仅当 $$\mu > \mu_i(1) = \frac{r\,p_i}{1-p_i}.$$ 一般地，从 $T$ 到 $T+1$ 的阈值是 $\mu_i(T)=r\,\dfrac{q_i(T)-T[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}$。</p>
+    <p><em>推导。</em>$q(2)=p(2-p)$，所以 $\psi(2)<\psi(1)\iff 2r+\mu<(r+\mu)(2-p)\iff \mu(1-p)>rp$。$\square$</p>
+  </div>
+
+  <figure class="viz" id="fig3">
+    <p class="ftitle">图 3　流动性越紧，最优押期越长</p>
+    <p class="fsub">横轴是流动性的影子价格 $\mu$，纵轴是每美元 $\Delta$ 的总成本 $\psi(T;\mu)$。每个 $\mu$ 下最低的那条线就是最优押期；竖线是切换点。</p>
+    <div class="controls">
+      <label class="ctl" for="f3p">检出率 $p$ <input id="f3p" type="range" min="0.1" max="0.9" step="0.05" value="0.5"><output id="f3pv"></output></label>
+      <label class="ctl" for="f3r">资金成本 $r$ <input id="f3r" type="range" min="0.02" max="0.2" step="0.01" value="0.1"><output id="f3rv"></output></label>
+    </div>
+    <div class="chart" id="f3c"></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>T = 1</span><span><i style="background:var(--s2)"></i>T = 2</span><span><i style="background:var(--s3)"></i>T = 3</span><span><i style="background:var(--s4)"></i>T = 4</span></div>
+    <div class="readout" id="f3out"></div>
+  </figure>
+
+  <h3>对 mitigation 的影响</h3>
+  $$C_i'(m_i^*)\Big(1+\frac{rT_i^*+\mu}{q_i(T_i^*)}\Big) = A_i.$$
+  <p>楔子里多了 $\mu/q_i$：流动性越紧，标准定得越低。v1 中只要预算够，$m^*$ 与 $K$ 无关；v2 中 $m^*$ 与 $\bar e$ 有关，<strong>开发商手里的现金直接限制了城市能要求多高的标准。</strong></p>
+
+  <details class="q"><summary>课堂问题 2：水标准 $p=0.3$，$r=0.1$。$\mu_2(1)$ 是多少？哪项标准在更小的 $\mu$ 下就延长押期？</summary>
+    <p>$\mu_2(1)=0.1\times 0.3/0.7\approx 0.043<0.1$，水标准更早延长押期。$p$ 小时，第二年的检出增量 $p(1-p)$ 相对第一年的 $p$ 更大（$1-p=0.7$ 对比 $0.5$），延长押期对减少押金更有效。在图 3 中把 $p$ 调到 0.3 可以看到。</p>
+  </details>
+</section>
+
+<!-- ===================== L5 ===================== -->
+<section class="lec" id="l5">
+  <div class="lec-no">第 5 讲</div>
+  <h2>一笔押金同时担保两项标准</h2>
+  <p><strong>共用押金</strong>（shared）：只交一笔 $e$，押期 $T$，任何一项违约被发现就整笔没收。实际 CBA 中一份 letter of credit 担保整份协议就是这种形式。</p>
+
+  <h3>IC 变成了什么</h3>
+  <p>开发商可以违约任意非空子集 $S\subseteq\{1,2\}$：只违约噪声、只违约用水，或两项都违约。每种都要不划算：$e\,q_S(T)\ge \Delta_S$，其中 $\Delta_S=\sum_{i\in S}\Delta_i$，$q_S(T)=1-\prod_{i\in S}(1-p_i)^T$。所以</p>
+  $$e^{sh} = \max\Big\{\frac{\Delta_1}{q_1},\ \frac{\Delta_2}{q_2},\ \frac{\Delta_1+\Delta_2}{q_{12}}\Big\}.$$
+
+  <div class="prop"><div class="ptitle">Proposition 3（押金共用）</div>
+    <p>相同 $T$ 下，$e^{sh}\le \Delta_1/q_1+\Delta_2/q_2=e^{sep}$；两项 $\Delta_i$ 都为正时严格小于。</p>
+    <p><em>证明。</em>前两项显然不超过和。两项一起违约时被发现的概率至少和单独违约任何一项一样高，$q_{12}\ge q_i$，所以 $\Delta_i/q_{12}\le\Delta_i/q_i$，相加即可。$\square$</p>
+  </div>
+  <p><strong>直觉：</strong>分项押金中每 1 美元只担保一项；共用押金中同 1 美元同时担保两项，开发商只违约噪声，丢掉的也是整笔押金。<strong>推论：</strong>共用押金下 mitigation 的边际执行成本更低，所以 $m_i^*$ 不低于分项押金下的水平。</p>
+
+  <figure class="viz" id="fig4">
+    <p class="ftitle">图 4　分项押金与共用押金</p>
+    <p class="fsub">上面一条是分项押金，两段相加。下面一条是共用押金，等于三个 IC 比值中最大的一个；三条竖线标出这三个比值，实线是紧约束。勾选核验会把对应标准的 $p$ 提高到核验后的值。</p>
+    <div class="controls">
+      <label class="ctl" for="f4d1">$\Delta_1$ 噪声 <input id="f4d1" type="range" min="0.2" max="2" step="0.1" value="1"><output id="f4d1v"></output></label>
+      <label class="ctl" for="f4d2">$\Delta_2$ 用水 <input id="f4d2" type="range" min="0.2" max="2" step="0.1" value="0.6"><output id="f4d2v"></output></label>
+      <label class="ctl" for="f4T">押期 $T$ <input id="f4T" type="range" min="1" max="3" step="1" value="1"><output id="f4Tv"></output></label>
+      <label class="ctl" for="f4e">上限 $\bar e$ <input id="f4e" type="range" min="1" max="5" step="0.1" value="2.5"><output id="f4ev"></output></label>
+    </div>
+    <div class="controls">
+      <label class="ctl" for="f4v1"><input id="f4v1" type="checkbox">核验噪声（$p_1$: 0.5 → 0.8）</label>
+      <label class="ctl" for="f4v2"><input id="f4v2" type="checkbox">核验用水（$p_2$: 0.3 → 0.6）</label>
+    </div>
+    <div class="chart" id="f4c"></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>噪声押金 $\Delta_1/q_1$</span><span><i style="background:var(--s2)"></i>用水押金 $\Delta_2/q_2$</span><span><i style="background:var(--accent)"></i>共用押金 $e^{sh}$</span></div>
+    <div class="readout" id="f4out"></div>
+  </figure>
+
+  <h3>共用押金的两个问题</h3>
+  <ol>
+    <li><strong>比例性：</strong>只违约一项小标准就没收整笔押金，法院可能认为是 penalty 而不是 liquidated damages，不予执行。可以加约束 $e\le\beta\,\Delta_S$。</li>
+    <li><strong>依赖 A7′：</strong>在持续守约的模型中，押金被没收后另一项标准就没有约束了。</li>
+  </ol>
+
+  <details class="q"><summary>课堂问题 3（开放）：分项押金可以对两项用不同的 $T_i$。流动性很紧时，它有没有可能打败共用押金？</summary>
+    <p>提示：让一项 $p$ 很高、另一项 $p$ 很低，同时 $\bar e$ 很紧。分项押金可以只对低 $p$ 的那项延长押期；共用押金只能对两项用同一个 $T$，要么两项都付长押期的持有成本，要么押金放不下。用图 4 的滑块先找一组数字，再尝试写出条件。</p>
+  </details>
+</section>
+
+<!-- ===================== L6 ===================== -->
+<section class="lec" id="l6">
+  <div class="lec-no">第 6 讲</div>
+  <h2>核验</h2>
+  <p>报告、检查、审计条款的作用是提高检出概率。$v_i\in\{0,1\}$ 表示是否核验标准 $i$：核验时 $p_i$ 从 $p_i^0$ 提高到 $p_i^1$，成本 $\kappa_i$ 计入 $K$。</p>
+
+  <h3>分项押金下：押金与核验互补</h3>
+  <p>$T=1$ 时最小执行成本 $\Phi_i=r\Delta_i/p_i$，交叉偏导</p>
+  $$\frac{\partial^2\Phi_i}{\partial p_i\,\partial\Delta_i} = -\frac{r}{p_i^2} < 0.$$
+  <div class="prop"><div class="ptitle">Proposition 4</div>
+    <p>核验的边际价值随 $\Delta_i=C_i(m_i)$ 增加：标准越高，核验越值得做；做了核验，城市又会提高标准。流动性约束紧时，可行的最高标准 $m_i\le C_i^{-1}(\bar e_i q_i)$ 直接随 $p_i$ 放宽。</p>
+  </div>
+  <p>两个极端有助于理解"互补"：没有押金，核验毫无价值，发现了违约也没有后果；有押金但检出率很低，押金就要非常大。你之前算过：$p$ 从 0.5 提高到 0.8，$T=1$ 所需押金从 2 降到 1.25，在 $\bar e=1.5$ 下从不可行变为可行（图 1 中把 $p$ 调到 0.8 可以看到）。</p>
+
+  <h3>共用押金下：两项核验互为替代</h3>
+  <div class="prop"><div class="ptitle">Proposition 5</div>
+    <p>(a) 如果只有单项约束 $\{i\}$ 是紧的，核验另一项 $j$ 的价值为 0，核验应当针对 $\Delta/q$ 最大的那一项。</p>
+    <p>(b) 如果联合约束是紧的，$\partial q_{12}/\partial p_1 = 1-p_2$，随 $p_2$ 递减：已经核验了用水，再核验噪声的作用更小。两项核验互为替代。分项押金下两项核验的价值则相互独立，直接相加。</p>
+  </div>
+
+  <figure class="viz" id="fig5">
+    <p class="ftitle">图 5　核验组合与所需押金</p>
+    <p class="fsub">使用图 4 当前的 $\Delta_1,\Delta_2,T$。核验后 $p_1=0.8$，$p_2=0.6$。灰色括号内是相对"都不核验"节省的押金。</p>
+    <div class="chart" id="f5c"></div>
+    <div class="legend"><span><i style="background:var(--s1)"></i>分项押金</span><span><i style="background:var(--accent)"></i>共用押金</span></div>
+    <div class="table-wrap"><table id="f5t"></table></div>
+    <div class="readout" id="f5out"></div>
+  </figure>
+
+  <p>默认参数下，以"只核验噪声"为例：$q_{12}=1-0.2\times0.7=0.86$，三个比值为 $1.25,\ 2,\ 1.86$，取最大值 2。紧约束从联合约束变成了"只违约用水"，这时再核验噪声就不会降低押金，只有核验用水才有用，这就是 (a)。</p>
+
+  <details class="q"><summary>课堂问题 4：共用押金、都不核验，预算只够核验一项，选哪一项？</summary>
+    <p>默认参数下两者都把押金降到 2.00，押金上看没有差别。这时要比较核验成本 $\kappa_1,\kappa_2$，以及降低押金后城市会把哪一项的 $m_i$ 调高、调高多少。共用押金下核验对象的选择不能只看单一指标。</p>
+  </details>
+</section>
+
+<!-- ===================== L7 ===================== -->
+<section class="lec" id="l7">
+  <div class="lec-no">第 7 讲</div>
+  <h2>总结，以及这些结果是否是新的</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th></th><th>v1</th><th>v2</th></tr></thead>
+    <tbody>
+      <tr><td>合规</td><td>一定守约（A7）</td><td>靠押金执行（A7′）</td></tr>
+      <tr><td>Mitigation 规则</td><td>$C'=A$</td><td>$C_i'(1+\text{楔子})=A_i$</td></tr>
+      <tr><td>组间转移中立</td><td>成立</td><td>仍然成立</td></tr>
+      <tr><td>实物与现金等价</td><td>成立</td><td>失效，差 $r/p_i$ 或 $(rT+\mu)/q_i$</td></tr>
+      <tr><td>$m^*$ 受开发商现金影响</td><td>不受</td><td>受 $\bar e$ 影响</td></tr>
+      <tr><td>核验</td><td>没有作用</td><td>与押金互补；共用押金下各项核验互为替代</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>与两篇文献比较</h3>
+  <p><strong>Babich &amp; Tang (2012)：</strong>延期付款单独就能达到 first best，再加检验是多余的，因为他们的延期付款没有成本。v2 让押金有持有成本 $r$ 和流动性上限 $\bar e$，核验因此与押金互补（Prop 4）。他们只有一个质量维度，并指出多维度时结论可能不同；Prop 5 正是多维度下的结果。</p>
+  <p><strong>Privett &amp; Erhun (2011)：</strong>他们的问题是私人信息，惩罚不够时结果被截断。v2 的 $\bar e$ 起到惩罚上限的作用，但 v2 没有私人信息。把 $\Delta_i$ 设为开发商私人信息，就可以对接他们的框架。</p>
+
+  <h3>需要承认的地方</h3>
+  <ul>
+    <li>"检出概率与有界惩罚互补"是 Becker (1968) 以来的经典结论，Prop 4 本身不新。</li>
+    <li>一笔抵押担保多项义务，与多项目有限责任下的 cross-pledging 很接近，例如 Laux (2001, <em>RAND</em>)。这条出处尚待核实。</li>
+    <li>可能的贡献：(i) Prop 5，共用押金下核验对象的选择与跨标准替代；(ii) 执行成本怎样在公共品 $m$ 与现金 $t$ 之间重新分配 CBA 预算。下一步先查 multi-task enforcement 与 cross-pledging 文献，确认 Prop 5 是否已有人做过。</li>
+  </ul>
+</section>
+
+<!-- ===================== Symbols ===================== -->
+<section class="lec" id="sym">
+  <div class="lec-no">附录</div>
+  <h2>符号表</h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th>符号</th><th>含义</th></tr></thead>
+    <tbody>
+      <tr><td>$g,\ n_g$</td><td>居民组（按距离）及其人数</td></tr>
+      <tr><td>$d_g,\ D$</td><td>无 mitigation 时每人损害；总损害 $\sum_g n_g d_g$</td></tr>
+      <tr><td>$t_g$</td><td>每人现金转移，$\ge 0$</td></tr>
+      <tr><td>$K$</td><td>开发商可接受的总成本上限</td></tr>
+      <tr><td>$i,\ m_i,\ C_i$</td><td>标准（1 噪声，2 用水）、mitigation level、成本</td></tr>
+      <tr><td>$a_{gi},\ A_i$</td><td>第 $g$ 组每人边际收益；总边际收益 $\sum_g n_g a_{gi}$</td></tr>
+      <tr><td>$m_i^\circ,\ m_i^*$</td><td>v1 基准 $C_i'=A_i$；v2 最优</td></tr>
+      <tr><td>$x_i,\ \Delta_i$</td><td>是否遵守；违约所省 $=C_i(m_i)$</td></tr>
+      <tr><td>$p_i,\ q_i(T)$</td><td>每年检出率；$T$ 年内检出概率 $1-(1-p_i)^T$</td></tr>
+      <tr><td>$S,\ \Delta_S,\ q_S$</td><td>同时违约的集合；所省总额；至少一项被发现的概率</td></tr>
+      <tr><td>$e_i,T_i$ / $e,T$</td><td>分项押金 / 共用押金的金额与押期</td></tr>
+      <tr><td>$r,\ H$</td><td>每美元每年资金成本；持有成本</td></tr>
+      <tr><td>$\bar e,\ \mu$</td><td>流动性上限；其影子价格</td></tr>
+      <tr><td>$\varphi_i,\ \psi_i$</td><td>$T/q_i(T)$；$(rT+\mu)/q_i(T)$</td></tr>
+      <tr><td>$v_i,\ p_i^0,p_i^1,\ \kappa_i$</td><td>是否核验；核验前后检出率；核验成本</td></tr>
+      <tr><td>$\Phi_i$</td><td>分项、$T=1$ 时最小执行成本 $r\Delta_i/p_i$</td></tr>
+    </tbody>
+  </table></div>
+</section>
+</main>
+</div>
+
+<script>
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  const $ = id => document.getElementById(id);
+  const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+  const q = (p, T) => 1 - Math.pow(1 - p, T);
+  const f2 = x => (Math.round(x * 100) / 100).toFixed(2);
+  const f3 = x => (Math.round(x * 1000) / 1000).toFixed(3);
+
+  function el(tag, attrs, parent, text) {
+    const e = document.createElementNS(NS, tag);
+    for (const k in attrs) e.setAttribute(k, attrs[k]);
+    if (text !== undefined) e.textContent = text;
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function niceTicks(max, n) {
+    const raw = max / n, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1, 2, 2.5, 5, 10].map(s => s * mag).find(s => s >= raw);
+    const out = []; for (let v = 0; v <= max + 1e-9; v += step) out.push(+v.toFixed(6));
+    return out;
+  }
+  function frame(host, W, H, m) {
+    let svg = host.querySelector('svg');
+    if (svg) svg.remove();
+    svg = el('svg', { viewBox: `0 0 ${W} ${H}`, role: 'img' }, host);
+    return { svg, W, H, m, iw: W - m.l - m.r, ih: H - m.t - m.b };
+  }
+  function tipFor(host) {
+    let t = host.querySelector('.tip');
+    if (!t) { t = document.createElement('div'); t.className = 'tip'; t.hidden = true; host.appendChild(t); }
+    return t;
+  }
+  function showTip(host, svg, x, y, html) {
+    const t = tipFor(host), r = svg.getBoundingClientRect(), vb = svg.viewBox.baseVal;
+    const sx = r.width / vb.width, sy = r.height / vb.height;
+    const hr = host.getBoundingClientRect();
+    t.innerHTML = html; t.hidden = false;
+    t.style.left = (r.left - hr.left + x * sx) + 'px';
+    t.style.top = (r.top - hr.top + y * sy) + 'px';
+  }
+  function hideTip(host) { tipFor(host).hidden = true; }
+
+  /* ---------- Timeline ---------- */
+  function drawTimeline() {
+    const host = $('timeline');
+    const F = frame(host, 640, 120, { l: 20, r: 20, t: 20, b: 30 });
+    const g = F.svg, y = 60, x0 = 40, x1 = 600, T = 3, step = (x1 - x0) / (T + 0.6);
+    el('line', { x1: x0, x2: x1, y1: y, y2: y, stroke: css('--ink-3'), 'stroke-width': 1.5 }, g);
+    el('circle', { cx: x0, cy: y, r: 6, fill: css('--accent') }, g);
+    el('text', { x: x0, y: y - 16, 'text-anchor': 'start', class: 'lbl' }, g, 't = 0：交押金 e，决定是否投入');
+    for (let s = 1; s <= T; s++) {
+      const x = x0 + s * step;
+      el('line', { x1: x, x2: x, y1: y - 6, y2: y + 6, stroke: css('--ink-3'), 'stroke-width': 1.5 }, g);
+      el('text', { x, y: y + 22, 'text-anchor': 'middle' }, g, `第 ${s} 年抽查，概率 p`);
+    }
+    const xr = x0 + T * step;
+    el('rect', { x: xr + 12, y: y - 12, width: 12, height: 24, rx: 3, fill: css('--s3') }, g);
+    el('text', { x: xr + 30, y: y + 4, 'text-anchor': 'start', class: 'lbl' }, g, 'T 期满退还');
+  }
+
+  /* ---------- Figure 1 ---------- */
+  function barChart(host, data, opts) {
+    const F = frame(host, 320, 210, { l: 40, r: 10, t: 14, b: 30 });
+    const g = F.svg, n = data.length;
+    const ymax = Math.max(opts.ymax, ...data.map(d => d.v)) * 1.1;
+    const ys = v => F.m.t + F.ih - v / ymax * F.ih;
+    niceTicks(ymax, 4).forEach(t => {
+      el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: ys(t), y2: ys(t), class: 'gridl' }, g);
+      el('text', { x: F.m.l - 6, y: ys(t) + 4, 'text-anchor': 'end' }, g, t);
+    });
+    const bw = F.iw / n;
+    data.forEach((d, i) => {
+      const x = F.m.l + i * bw + bw * 0.22, w = bw * 0.56, y = ys(d.v), h = F.m.t + F.ih - y;
+      const rect = el('path', {
+        d: `M${x},${y + h} V${y + 4} Q${x},${y} ${x + 4},${y} H${x + w - 4} Q${x + w},${y} ${x + w},${y + 4} V${y + h} Z`,
+        fill: d.best ? css('--accent') : (d.ok ? css('--s1') : css('--grid')),
+        stroke: d.ok ? 'none' : css('--ink-3'), 'stroke-dasharray': d.ok ? '' : '3 3'
+      }, g);
+      el('text', { x: x + w / 2, y: F.H - 10, 'text-anchor': 'middle' }, g, 'T=' + d.T);
+      if (d.best) el('text', { x: x + w / 2, y: y - 5, 'text-anchor': 'middle', class: 'lbl' }, g, f2(d.v));
+      const hit = el('rect', { x: F.m.l + i * bw, y: F.m.t, width: bw, height: F.ih, fill: 'transparent' }, g);
+      hit.addEventListener('mousemove', () => showTip(host, g, x + w / 2, y, d.tip));
+      hit.addEventListener('mouseleave', () => hideTip(host));
+    });
+    if (opts.cap !== undefined) {
+      el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: ys(opts.cap), y2: ys(opts.cap), stroke: css('--bad'), 'stroke-dasharray': '5 4', 'stroke-width': 1.5 }, g);
+      el('text', { x: F.W - F.m.r, y: ys(opts.cap) - 5, 'text-anchor': 'end', fill: css('--bad') }, g, 'ē = ' + f2(opts.cap));
+    }
+    el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: F.m.t + F.ih, y2: F.m.t + F.ih, class: 'axis' }, g);
+  }
+  function fig1() {
+    const p = +$('f1p').value, r = +$('f1r').value, cap = +$('f1e').value;
+    $('f1pv').value = p.toFixed(2); $('f1rv').value = r.toFixed(2); $('f1ev').value = cap.toFixed(1);
+    const rows = [];
+    for (let T = 1; T <= 6; T++) { const e = 1 / q(p, T); rows.push({ T, e, h: r * e * T, ok: e <= cap + 1e-9 }); }
+    const feas = rows.filter(d => d.ok);
+    const best = feas.length ? feas.reduce((a, b) => b.h < a.h ? b : a) : null;
+    const tip = d => `T=${d.T}　q=${f3(1 - Math.pow(1 - p, d.T))}<br>e=${f2(d.e)}　成本=${f3(d.h)}<br>${d.ok ? '可行' : '超过上限'}`;
+    barChart($('f1a'), rows.map(d => ({ T: d.T, v: d.e, ok: d.ok, best: best && d.T === best.T, tip: tip(d) })), { ymax: cap, cap });
+    barChart($('f1b'), rows.map(d => ({ T: d.T, v: d.h, ok: d.ok, best: best && d.T === best.T, tip: tip(d) })), { ymax: 0 });
+    $('f1out').innerHTML = best
+      ? `最优押期 <b>T = ${best.T}</b>　押金 <b>${f2(best.e)}</b>　持有成本 <b>${f3(best.h)}</b>` + (best.T > 1 ? '　<span class="pill no">T=1 不可行，被迫延长押期</span>' : '　<span class="pill ok">T=1 可行，符合 Lemma 1</span>')
+      : `<span class="pill no">所有押期都超过上限</span>`;
+  }
+
+  /* ---------- Line chart helper ---------- */
+  function lineChart(host, o) {
+    const F = frame(host, 640, 290, { l: 48, r: 18, t: 16, b: 40 });
+    const g = F.svg;
+    const xs = x => F.m.l + (x - o.x0) / (o.x1 - o.x0) * F.iw;
+    const ys = y => F.m.t + F.ih - (y - o.y0) / (o.y1 - o.y0) * F.ih;
+    niceTicks(o.y1 - o.y0, 5).forEach(t => {
+      const v = o.y0 + t; if (v > o.y1 + 1e-9) return;
+      el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: ys(v), y2: ys(v), class: 'gridl' }, g);
+      el('text', { x: F.m.l - 6, y: ys(v) + 4, 'text-anchor': 'end' }, g, +v.toFixed(3));
+    });
+    niceTicks(o.x1 - o.x0, 6).forEach(t => {
+      const v = o.x0 + t; if (v > o.x1 + 1e-9) return;
+      el('text', { x: xs(v), y: F.m.t + F.ih + 16, 'text-anchor': 'middle' }, g, +v.toFixed(3));
+    });
+    el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: F.m.t + F.ih, y2: F.m.t + F.ih, class: 'axis' }, g);
+    el('text', { x: F.m.l + F.iw / 2, y: F.H - 4, 'text-anchor': 'middle', class: 'lbl' }, g, o.xLabel);
+    (o.vlines || []).forEach(v => {
+      if (v.x < o.x0 || v.x > o.x1) return;
+      el('line', { x1: xs(v.x), x2: xs(v.x), y1: F.m.t, y2: F.m.t + F.ih, stroke: v.color, 'stroke-dasharray': '4 4', 'stroke-width': 1.2 }, g);
+      if (v.label) el('text', { x: xs(v.x) + 4, y: F.m.t + 12 + (v.dy || 0), 'text-anchor': 'start', class: 'lbl' }, g, v.label);
+    });
+    o.series.forEach(s => {
+      const d = s.pts.filter(p => p[1] <= o.y1 * 1.02 && p[1] >= o.y0).map((p, i) => (i ? 'L' : 'M') + xs(p[0]).toFixed(1) + ',' + ys(p[1]).toFixed(1)).join('');
+      el('path', { d, fill: 'none', stroke: s.color, 'stroke-width': 2, 'stroke-dasharray': s.dash || '' }, g);
+    });
+    (o.points || []).forEach(p => {
+      el('circle', { cx: xs(p.x), cy: ys(p.y), r: 5, fill: p.color, stroke: css('--panel'), 'stroke-width': 2 }, g);
+      if (p.label) el('text', { x: xs(p.x) + (p.dx || 8), y: ys(p.y) + (p.dy || -8), 'text-anchor': p.anchor || 'start', class: 'lbl' }, g, p.label);
+    });
+    const cross = el('line', { x1: 0, x2: 0, y1: F.m.t, y2: F.m.t + F.ih, stroke: css('--ink-3'), 'stroke-width': 1, visibility: 'hidden' }, g);
+    const hit = el('rect', { x: F.m.l, y: F.m.t, width: F.iw, height: F.ih, fill: 'transparent' }, g);
+    hit.addEventListener('mousemove', ev => {
+      const r = g.getBoundingClientRect(), vx = (ev.clientX - r.left) * F.W / r.width;
+      const xv = o.x0 + (vx - F.m.l) / F.iw * (o.x1 - o.x0);
+      cross.setAttribute('x1', vx); cross.setAttribute('x2', vx); cross.setAttribute('visibility', 'visible');
+      showTip(host, g, vx, F.m.t + 10, o.tip(xv));
+    });
+    hit.addEventListener('mouseleave', () => { cross.setAttribute('visibility', 'hidden'); hideTip(host); });
+  }
+
+  /* ---------- Figure 2 ---------- */
+  function fig2() {
+    const p = +$('f2p').value, r = +$('f2r').value;
+    $('f2pv').value = p.toFixed(2); $('f2rv').value = r.toFixed(2);
+    const w = r / p, A = 4, mo = 2, ms = A / (2 * (1 + w));
+    const Wf = m => A * m - m * m * (1 + w);
+    const pts1 = [], pts2 = [];
+    for (let m = 0; m <= 3.001; m += 0.05) { pts1.push([m, 2 * m]); pts2.push([m, 2 * m * (1 + w)]); }
+    lineChart($('f2c'), {
+      x0: 0, x1: 3, y0: 0, y1: 8, xLabel: 'mitigation level m',
+      series: [
+        { pts: [[0, A], [3, A]], color: css('--ink-3'), dash: '6 4' },
+        { pts: pts1, color: css('--s1') }, { pts: pts2, color: css('--s2') }
+      ],
+      points: [
+        { x: mo, y: A, color: css('--s1'), label: 'm° = 2', dy: 22 },
+        { x: ms, y: A, color: css('--s2'), label: 'm* = ' + f2(ms), dx: -8, anchor: 'end', dy: -10 }
+      ],
+      tip: m => `m=${f2(m)}<br>v1 边际成本 ${f2(2 * m)}<br>v2 边际成本 ${f2(2 * m * (1 + w))}<br>A = 4`
+    });
+    const e = ms * ms / p, H = r * ms * ms / p;
+    $('f2out').innerHTML = `楔子 r/p = <b>${f3(w)}</b>　m* = <b>${f2(ms)}</b>　押金 e = <b>${f2(e)}</b>　持有成本 <b>${f3(H)}</b>　现金总额 <b>${f2(8 - ms * ms - H)}</b><br>` +
+      `W(m*) = <b>${f3(Wf(ms))}</b>　若仍按 v1 要求 m = 2：W = <b>${f3(Wf(mo))}</b>` +
+      (w > 0 ? `　<span class="pill no">忽略执行成本损失 ${f3(Wf(ms) - Wf(mo))}</span>` : `　<span class="pill ok">楔子为 0，回到 v1</span>`);
+  }
+
+  /* ---------- Figure 3 ---------- */
+  function fig3() {
+    const p = +$('f3p').value, r = +$('f3r').value;
+    $('f3pv').value = p.toFixed(2); $('f3rv').value = r.toFixed(2);
+    const colors = [css('--s1'), css('--s2'), css('--s3'), css('--s4')];
+    const psi = (T, mu) => (r * T + mu) / q(p, T);
+    const muT = T => r * (q(p, T) - T * (q(p, T + 1) - q(p, T))) / (q(p, T + 1) - q(p, T));
+    const muMax = Math.max(0.3, muT(3) * 1.4);
+    const series = [1, 2, 3, 4].map((T, i) => {
+      const pts = []; for (let k = 0; k <= 60; k++) { const mu = muMax * k / 60; pts.push([mu, psi(T, mu)]); }
+      return { pts, color: colors[i] };
+    });
+    const ymax = psi(1, muMax) * 1.05;
+    const th = [1, 2, 3].map(T => ({ x: muT(T), color: css('--ink-3'), label: `μ(${T}) = ${f3(muT(T))}`, dy: (T - 1) * 14 }));
+    lineChart($('f3c'), {
+      x0: 0, x1: muMax, y0: 0, y1: ymax, xLabel: '流动性影子价格 μ', series, vlines: th,
+      tip: mu => {
+        const vals = [1, 2, 3, 4].map(T => psi(T, mu));
+        const b = vals.indexOf(Math.min(...vals)) + 1;
+        return `μ=${f3(mu)}<br>` + vals.map((v, i) => `T=${i + 1}: ${f3(v)}${i + 1 === b ? ' ←最优' : ''}`).join('<br>');
+      }
+    });
+    $('f3out').innerHTML = `从 T=1 切换到 T=2 的阈值 μ(1) = r·p/(1−p) = <b>${f3(r * p / (1 - p))}</b>`;
+  }
+
+  /* ---------- Figures 4 & 5 ---------- */
+  const P0 = [0.5, 0.3], P1 = [0.8, 0.6];
+  function deposits(D1, D2, p1, p2, T) {
+    const q1 = q(p1, T), q2 = q(p2, T), q12 = 1 - Math.pow((1 - p1) * (1 - p2), T);
+    const ratios = [D1 / q1, D2 / q2, (D1 + D2) / q12];
+    const sh = Math.max(...ratios);
+    return { e1: D1 / q1, e2: D2 / q2, sep: D1 / q1 + D2 / q2, ratios, sh, bind: ratios.indexOf(sh) };
+  }
+  const RLAB = ['只违约噪声 Δ₁/q₁', '只违约用水 Δ₂/q₂', '都违约 (Δ₁+Δ₂)/q₁₂'];
+  function fig4() {
+    const D1 = +$('f4d1').value, D2 = +$('f4d2').value, T = +$('f4T').value, cap = +$('f4e').value;
+    $('f4d1v').value = D1.toFixed(1); $('f4d2v').value = D2.toFixed(1); $('f4Tv').value = T; $('f4ev').value = cap.toFixed(1);
+    const p1 = $('f4v1').checked ? P1[0] : P0[0], p2 = $('f4v2').checked ? P1[1] : P0[1];
+    const d = deposits(D1, D2, p1, p2, T);
+    const host = $('f4c');
+    const F = frame(host, 640, 206, { l: 70, r: 20, t: 34, b: 30 });
+    const g = F.svg, xmax = Math.max(d.sep, cap) * 1.1;
+    const xs = v => F.m.l + v / xmax * F.iw;
+    niceTicks(xmax, 6).forEach(t => {
+      el('line', { x1: xs(t), x2: xs(t), y1: F.m.t - 6, y2: F.m.t + F.ih, class: 'gridl' }, g);
+      el('text', { x: xs(t), y: F.H - 10, 'text-anchor': 'middle' }, g, t);
+    });
+    const y1 = F.m.t + 8, y2 = F.m.t + 78, bh = 30;
+    el('text', { x: F.m.l - 8, y: y1 + 20, 'text-anchor': 'end', class: 'lbl' }, g, '分项');
+    el('text', { x: F.m.l - 8, y: y2 + 20, 'text-anchor': 'end', class: 'lbl' }, g, '共用');
+    const seg = (x0, x1, y, fill, tip) => {
+      const r = el('rect', { x: xs(x0), y, width: Math.max(0, xs(x1) - xs(x0) - 2), height: bh, rx: 3, fill }, g);
+      r.addEventListener('mousemove', () => showTip(host, g, (xs(x0) + xs(x1)) / 2, y, tip));
+      r.addEventListener('mouseleave', () => hideTip(host));
+    };
+    seg(0, d.e1, y1, css('--s1'), `噪声押金 ${f2(d.e1)}`);
+    seg(d.e1, d.sep, y1, css('--s2'), `用水押金 ${f2(d.e2)}`);
+    el('text', { x: xs(d.sep) + 6, y: y1 + 20, 'text-anchor': 'start', class: 'lbl' }, g, f2(d.sep));
+    seg(0, d.sh, y2, css('--accent'), `共用押金 ${f2(d.sh)}<br>紧约束：${RLAB[d.bind]}`);
+    el('text', { x: xs(d.sh) + 6, y: y2 + 20, 'text-anchor': 'start', class: 'lbl' }, g, f2(d.sh));
+    d.ratios.forEach((v, i) => {
+      const bind = i === d.bind;
+      el('line', { x1: xs(v), x2: xs(v), y1: y2 - 8, y2: y2 + bh + 8, stroke: css('--ink'), 'stroke-width': bind ? 2 : 1, 'stroke-dasharray': bind ? '' : '3 3' }, g);
+      el('text', { x: xs(v), y: y2 + bh + 18 + (i === 2 ? 12 : 0), 'text-anchor': 'middle', fill: css('--ink-2') }, g, ['①', '②', '③'][i]);
+    });
+    el('line', { x1: xs(cap), x2: xs(cap), y1: F.m.t - 14, y2: F.m.t + F.ih, stroke: css('--bad'), 'stroke-dasharray': '5 4', 'stroke-width': 1.5 }, g);
+    el('text', { x: xs(cap), y: F.m.t - 18, 'text-anchor': 'middle', fill: css('--bad') }, g, 'ē = ' + f2(cap));
+    const ok = v => v <= cap + 1e-9 ? '<span class="pill ok">可行</span>' : '<span class="pill no">超过 ē</span>';
+    $('f4out').innerHTML =
+      `p₁ = <b>${p1}</b>　p₂ = <b>${p2}</b>　T = <b>${T}</b><br>` +
+      `① ${RLAB[0]} = <b>${f2(d.ratios[0])}</b>　② ${RLAB[1]} = <b>${f2(d.ratios[1])}</b>　③ ${RLAB[2]} = <b>${f2(d.ratios[2])}</b><br>` +
+      `分项 <b>${f2(d.sep)}</b> ${ok(d.sep)}　共用 <b>${f2(d.sh)}</b> ${ok(d.sh)}　紧约束：<b>${['①', '②', '③'][d.bind]}</b>　共用节省 <b>${f2(d.sep - d.sh)}</b>`;
+    fig5(D1, D2, T);
+  }
+  function fig5(D1, D2, T) {
+    const combos = [[0, 0, '都不核验'], [1, 0, '只核验噪声'], [0, 1, '只核验用水'], [1, 1, '两项都核验']];
+    const rows = combos.map(([a, b, name]) => {
+      const d = deposits(D1, D2, a ? P1[0] : P0[0], b ? P1[1] : P0[1], T);
+      return { name, sep: d.sep, sh: d.sh, bind: d.bind };
+    });
+    const host = $('f5c');
+    const F = frame(host, 640, 230, { l: 44, r: 12, t: 22, b: 34 });
+    const g = F.svg, ymax = rows[0].sep * 1.12;
+    const ys = v => F.m.t + F.ih - v / ymax * F.ih;
+    niceTicks(ymax, 4).forEach(t => {
+      el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: ys(t), y2: ys(t), class: 'gridl' }, g);
+      el('text', { x: F.m.l - 6, y: ys(t) + 4, 'text-anchor': 'end' }, g, t);
+    });
+    const gw = F.iw / 4;
+    rows.forEach((r, i) => {
+      [['sep', css('--s1')], ['sh', css('--accent')]].forEach(([k, c], j) => {
+        const w = gw * 0.28, x = F.m.l + i * gw + gw * 0.18 + j * (w + 4), y = ys(r[k]), h = F.m.t + F.ih - y;
+        const bar = el('path', { d: `M${x},${y + h} V${y + 4} Q${x},${y} ${x + 4},${y} H${x + w - 4} Q${x + w},${y} ${x + w},${y + 4} V${y + h} Z`, fill: c }, g);
+        el('text', { x: x + w / 2, y: y - 5, 'text-anchor': 'middle', class: 'lbl' }, g, f2(r[k]));
+        bar.addEventListener('mousemove', () => showTip(host, g, x + w / 2, y, `${r.name}<br>${k === 'sep' ? '分项' : '共用'} ${f2(r[k])}<br>节省 ${f2(rows[0][k] - r[k])}`));
+        bar.addEventListener('mouseleave', () => hideTip(host));
+      });
+      el('text', { x: F.m.l + i * gw + gw * 0.47, y: F.H - 12, 'text-anchor': 'middle', class: 'lbl' }, g, r.name);
+    });
+    el('line', { x1: F.m.l, x2: F.W - F.m.r, y1: F.m.t + F.ih, y2: F.m.t + F.ih, class: 'axis' }, g);
+    const sv = k => rows.map(r => rows[0][k] - r[k]);
+    const S = sv('sep'), H = sv('sh');
+    $('f5t').innerHTML = '<thead><tr><th>制度</th>' + rows.map(r => `<th class="num">${r.name}</th>`).join('') + '</tr></thead><tbody>' +
+      [['分项押金', 'sep', S], ['共用押金', 'sh', H]].map(([n, k, s]) =>
+        `<tr><td>${n}</td>` + rows.map((r, i) => `<td class="num">${f2(r[k])}${i ? ` <span style="color:var(--ink-3)">(−${f2(s[i])})</span>` : ''}</td>`).join('') + '</tr>').join('') + '</tbody>';
+    const incSep = S[3] - S[1], incSh = H[3] - H[1];
+    $('f5out').innerHTML =
+      `已核验噪声时，再核验用水的额外节省：分项 <b>${f2(incSep)}</b>（单独核验用水省 ${f2(S[2])}）　共用 <b>${f2(incSh)}</b>（单独核验用水省 ${f2(H[2])}）<br>` +
+      (Math.abs(incSep - S[2]) < 1e-9 ? '<span class="pill ok">分项：两项核验价值可加</span> ' : '') +
+      (incSh < H[2] - 1e-9 ? '<span class="pill no">共用：第二项核验价值变小，互为替代</span>' : '<span class="pill ok">共用：此参数下未出现替代</span>');
+  }
+
+  function all() { drawTimeline(); fig1(); fig2(); fig3(); fig4(); }
+  ['f1p', 'f1r', 'f1e'].forEach(id => $(id).addEventListener('input', fig1));
+  ['f2p', 'f2r'].forEach(id => $(id).addEventListener('input', fig2));
+  ['f3p', 'f3r'].forEach(id => $(id).addEventListener('input', fig3));
+  ['f4d1', 'f4d2', 'f4T', 'f4e', 'f4v1', 'f4v2'].forEach(id => $(id).addEventListener('input', fig4));
+  all();
+  if (window.matchMedia) window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', all);
+  new MutationObserver(all).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+})();
+</script>
