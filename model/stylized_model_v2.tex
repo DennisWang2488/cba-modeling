@@ -1,0 +1,269 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+
+\title{A stylized model of a city's data-center agreement\\ \large Version 2: enforcement with deposits, verification and private cost information}
+\author{}
+\date{30 September 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Version 1 assumed that the developer delivers whatever the agreement specifies. Under that assumption the optimal mitigation level follows the Samuelson rule and the split of cash among resident groups is irrelevant. Version 2 drops full compliance. Mitigation is a one-time investment the developer can skip; the city enforces it with a security deposit that is costly to hold and limited by the developer's liquidity, and it can buy verification that raises the probability of detecting a violation. Cash transfers are paid at signing and need no enforcement. This single friction breaks the equivalence between mitigation and cash while leaving the neutrality of the split across groups intact. We derive an enforcement-adjusted Samuelson rule, the optimal holding period, a comparison of one shared deposit with separate deposits per standard, and the interaction between deposits and verification. An extension with private information about the developer's compliance cost shows that the information rent must itself be backed by the deposit. Proofs are complete for the stated special cases; the general cases are open and marked as such.
+\end{abstract}
+
+\section{Version 1 in brief}
+
+Groups $g=1,\dots,G$ with $n_g$ residents; resident payoff $U_g=-d_g+a_g m+t_g$; the developer accepts any package with $C(m)+\sum_g n_g t_g\le K$. With $A=\sum_g n_g a_g$ and $D=\sum_g n_g d_g$, the budget binds and the city maximizes $W(m)=Am-D+K-C(m)$. Two results: (i) the Samuelson rule $C'(m^\circ)=A$ (when the budget does not bind on mitigation); (ii) transfer neutrality: $m^*$ does not depend on how $K-C(m^*)$ is split among groups. Assumption A7 (full compliance) is what makes one dollar of mitigation and one dollar of cash differ only in their use. Version 2 replaces A7.
+
+\section{Version 2: setup}
+
+\paragraph{Standards.} Standards $i\in I=\{1,2\}$ (1 = noise, 2 = water). Each has a level $m_i\ge 0$ with cost $C_i(m_i)$ satisfying A9 of Version 1, marginal benefit $a_{gi}$ to a resident of group $g$, and $A_i=\sum_g n_g a_{gi}$. Resident payoff is $U_g=-d_g+\sum_i a_{gi}m_i+t_g$. The Version 1 benchmark is $C_i'(m_i^\circ)=A_i$.
+
+\paragraph{Compliance (replaces A7).}
+\begin{enumerate}
+\item[A7$'$] (one-time investment) Compliance with standard $i$ is decided once, at the start of construction. Not complying means not making the investment, which saves $\Delta_i=C_i(m_i)$ and delivers no mitigation. Once made, the investment is sunk and is not reversed. Non-compliance is a persistent state.
+\end{enumerate}
+A7$'$ is needed because a deposit returned after $T$ years cannot deter a violation that costs money every year: after the deposit is returned the developer would stop complying. It fits installed equipment (quieter chillers, closed-loop cooling, generator type) better than operating limits (daily water use), which require a multi-period model.
+
+\paragraph{Detection.} A violation of standard $i$ is detected in each year independently with probability $p_i\in(0,1)$. The probability of detection within $T$ years is
+\[
+q_i(T)=1-(1-p_i)^T .
+\]
+For a set $S\subseteq I$ of violated standards, $\Delta_S=\sum_{i\in S}\Delta_i$ and $q_S(T)=1-\prod_{i\in S}(1-p_i)^T$.
+
+\paragraph{Deposits.} The developer posts a deposit at signing, held for $T\in\{1,2,\dots\}$ years, forfeited if a violation is detected in that period and returned otherwise. Holding a dollar costs $r>0$ per year, so a deposit $e$ held $T$ years costs $reT$. Two regimes:
+\begin{itemize}
+\item \emph{Separate:} one deposit $(e_i,T_i)$ per standard, forfeited only if standard $i$ is found violated.
+\item \emph{Shared:} one deposit $(e,T)$, forfeited in full if any violation is found.
+\end{itemize}
+The developer can post at most $\bar e$ in total (liquidity).
+
+\paragraph{Verification.} For each standard the city may buy verification $v_i\in\{0,1\}$ at cost $\kappa_i$, which raises the detection probability from $p_i^0$ to $p_i^1>p_i^0$.
+
+\paragraph{Cash.} Transfers $t_g$ are paid at signing and are enforceable in court; they need no deposit.
+
+\paragraph{Budget and city's problem.} The developer accepts any package with
+\begin{equation}
+\sum_i C_i(m_i)+\sum_g n_g t_g + H + \sum_i\kappa_i v_i \le K, \qquad
+H=\begin{cases} r\sum_i e_iT_i & \text{separate,}\\ reT & \text{shared.}\end{cases}
+\label{eq:budget2}
+\end{equation}
+The city maximizes $\sum_g n_g U_g$ subject to \eqref{eq:budget2}, the incentive constraints below and the liquidity cap. The Version 1 lemma still holds (slack can be paid out as cash), so
+\begin{equation}
+W=\sum_i A_i m_i - D + K - \sum_i C_i(m_i) - H^{\min}(m,v) - \sum_i \kappa_i v_i, \tag{P2}
+\end{equation}
+where $H^{\min}$ is the least holding cost that deters every violation. With $r=0$ and $\bar e=\infty$, $H^{\min}=0$ and (P2) is Version 1. We break the developer's indifference in favor of compliance.
+
+\section{Results}
+
+\subsection{Separate deposits}
+
+\paragraph{Incentive constraint.} Standard $i$ is complied with if and only if $e_i\,q_i(T_i)\ge\Delta_i$. At the optimum this binds: $e_i=\Delta_i/q_i(T_i)$, with holding cost $r\Delta_i\,\varphi_i(T_i)$, where $\varphi_i(T)=T/q_i(T)$.
+
+\begin{lemma}\label{lem:T}
+$\varphi_i(T)$ is strictly increasing in $T$. Without a binding liquidity cap, $T_i^*=1$.
+\end{lemma}
+\begin{proof}
+$q_i(T)=\sum_{s=1}^T p_i(1-p_i)^{s-1}$. The terms are strictly decreasing in $s$, so $q_i(T)/T$, their average, is strictly decreasing in $T$, and its reciprocal $\varphi_i$ is strictly increasing.
+\end{proof}
+
+Each extra year costs the same $re$ while adding a smaller increment to the detection probability, so a large deposit held briefly is cheapest.
+
+\begin{proposition}[enforcement-adjusted Samuelson rule]\label{prop:samuelson}
+Under separate deposits and a slack liquidity cap,
+\[
+C_i'(m_i^*)\Big(1+\frac{r}{p_i}\Big)=A_i .
+\]
+Hence $m_i^*<m_i^\circ$; $m_i^*$ decreases in $r$ and increases in $p_i$; and $m_i^*\to m_i^\circ$ as $r\to 0$ or $p_i\to 1$.
+\end{proposition}
+\begin{proof}
+By Lemma~\ref{lem:T}, $H^{\min}=\sum_i rC_i(m_i)/p_i$. Substituting into (P2), $\partial W/\partial m_i=A_i-C_i'(m_i)(1+r/p_i)$, and $W$ is strictly concave in $m_i$. Comparative statics follow from the implicit function theorem.
+\end{proof}
+
+Every dollar of mitigation creates a dollar of temptation to skip it, which must be matched by $1/p_i$ dollars of deposit held for one year.
+
+\begin{corollary}[what is left of transfer neutrality]
+(i) The split of cash across groups remains irrelevant. (ii) Mitigation and cash are no longer equivalent: each dollar of mitigation carries an extra enforcement cost $r/p_i$ that cash does not. The city shifts the budget toward cash relative to Version 1.
+\end{corollary}
+
+\paragraph{Liquidity and the holding period.} Add $\sum_i\Delta_i/q_i(T_i)\le\bar e$ with multiplier $\mu\ge 0$. For given $\mu$, standard $i$'s holding period minimizes $\psi_i(T;\mu)=(rT+\mu)/q_i(T)$.
+
+\begin{proposition}[holding period]\label{prop:T}
+Moving from $T$ to $T+1$ lowers $\psi_i$ if and only if
+\[
+\mu>\mu_i(T)=r\,\frac{q_i(T)-T\,[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}, \qquad \mu_i(1)=\frac{r\,p_i}{1-p_i}.
+\]
+The first-order condition for mitigation becomes $C_i'(m_i^*)\big(1+(rT_i^*+\mu)/q_i(T_i^*)\big)=A_i$, so $m_i^*$ depends on $\bar e$, whereas in Version 1 it did not depend on $K$ when the budget was slack.
+\end{proposition}
+\begin{proof}
+$\psi_i(T+1)<\psi_i(T)$ iff $(rT+\mu)q_i(T+1)>(rT+r+\mu)q_i(T)$; rearrange. For $T=1$ use $q_i(2)=p_i(2-p_i)$. The first-order condition is that of the Lagrangian of (P2) with the liquidity constraint.
+\end{proof}
+
+\subsection{Shared deposit}
+
+The developer may violate any nonempty $S\subseteq I$. The shared deposit deters all of them iff $e\,q_S(T)\ge\Delta_S$ for every $S$, so
+\[
+e^{sh}=\max\Big\{\frac{\Delta_1}{q_1},\ \frac{\Delta_2}{q_2},\ \frac{\Delta_1+\Delta_2}{q_{12}}\Big\}.
+\]
+
+\begin{proposition}[pooling]\label{prop:pool}
+For a common holding period $T$, $e^{sh}\le \Delta_1/q_1+\Delta_2/q_2=e^{sep}$, with strict inequality when $\Delta_1,\Delta_2>0$.
+\end{proposition}
+\begin{proof}
+The single-standard ratios are each at most the sum. Since $q_{12}>\max_i q_i$, $\Delta_i/q_{12}<\Delta_i/q_i$ for each $i$; add.
+\end{proof}
+
+\begin{corollary}
+With a slack liquidity cap and common $T$, the marginal enforcement cost of $m_i$ under a shared deposit lies in $\mathrm{conv}\{rT C_i'/q_S: S\ni i\}$, which is at most $rTC_i'/q_i$. Hence $m_i^*$ under a shared deposit is at least its level under separate deposits.
+\end{corollary}
+
+\begin{remark}
+Proposition~\ref{prop:pool} compares regimes at a common $T$. Separate deposits can use different $T_i$; whether they can then beat a shared deposit when the liquidity cap binds is open. Two further limits: courts may refuse to enforce full forfeiture for a minor violation as a penalty (a proportionality constraint $e\le\beta\Delta_S$ would capture this), and pooling relies on A7$'$.
+\end{remark}
+
+\subsection{Verification}
+
+\begin{proposition}[deposits and verification are complements]\label{prop:comp}
+Under separate deposits with $T=1$ and slack liquidity, the least enforcement cost of standard $i$ is $\Phi_i=r\Delta_i/p_i$ and $\partial^2\Phi_i/\partial p_i\partial\Delta_i=-r/p_i^2<0$. The saving from verification, $r\Delta_i(1/p_i^0-1/p_i^1)$, increases in $\Delta_i=C_i(m_i)$, so $(m_i,v_i)$ is supermodular in the city's objective: verification raises $m_i^*$, and higher standards make verification more valuable. When liquidity binds, the feasible set $m_i\le C_i^{-1}(\bar e_i p_i)$ expands with $p_i$.
+\end{proposition}
+\begin{proof}
+Direct differentiation, and Topkis's theorem for the supermodular objective $A_im_i-C_i(m_i)(1+r/p_i(v_i))-\kappa_iv_i$.
+\end{proof}
+
+Without a deposit, verification has no value (a detected violation has no consequence); with a low detection probability, the deposit must be large. This is the sense in which the two instruments are complements.
+
+\begin{proposition}[verification across standards under a shared deposit]\label{prop:subst}
+Under a shared deposit:
+\begin{enumerate}
+\item[(a)] If only the single-standard constraint of $i$ binds, verifying $j\ne i$ has zero marginal value.
+\item[(b)] If the joint constraint binds, $\partial q_{12}/\partial p_1=(1-p_2)^T\cdot T(1-p_1)^{T-1}$, which decreases in $p_2$: verifications of the two standards are substitutes.
+\end{enumerate}
+Under separate deposits the value of verifying one standard does not depend on the other (additivity).
+\end{proposition}
+\begin{proof}
+(a) $e^{sh}$ is a maximum of three terms; only the binding term moves it locally. (b) Differentiate $q_{12}=1-(1-p_1)^T(1-p_2)^T$. Additivity follows since $e^{sep}$ is a sum of terms each depending on one $p_i$.
+\end{proof}
+
+\paragraph{Numerical example.} $T=1$, $r=0.1$. Noise: $\Delta_1=\$1$M, $p_1^0=0.5$, $p_1^1=0.8$. Water: $\Delta_2=\$0.6$M, $p_2^0=0.3$, $p_2^1=0.6$. Required deposits (\$M):
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & no verification & noise only & water only & both \\
+\midrule
+Separate & 4.00 & 3.25 & 3.00 & 2.25 \\
+Shared & 2.46 & 2.00 & 2.00 & 1.74 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Under separate deposits the savings add ($0.75+1.00=1.75$). Under the shared deposit each verification alone saves $0.46$, both together $0.72$. With noise verified, the binding constraint becomes ``violate water only'' ($0.6/0.3=2$), so further noise verification has no value, as in (a).
+
+\section{Extension: private information about the compliance cost}
+
+This section follows the structure of Privett and Erhun (2011): the developer knows its cost type, the city does not, and we ask what the enforcement technology does to the screening problem. To keep it tractable we use one standard ($I=\{1\}$, drop the index), $T=1$ and a slack liquidity cap, and we make the developer's participation explicit instead of summarizing it by $K$.
+
+\paragraph{Setup.} The developer's cost of mitigation $m$ is $\theta C(m)$ with type $\theta\in\{\theta_L,\theta_H\}$, $\theta_L<\theta_H$, $\Pr(\theta_L)=\nu$; write $\delta=\theta_H-\theta_L$. The project is worth $V$ to the developer. The city offers a menu $\{(m_k,T_k,e_k)\}_{k=L,H}$, where $T_k$ is total cash to residents. A type-$\theta$ developer who picks package $k$ and complies gets $V-\theta C(m_k)-T_k-re_k$; if it does not comply, it gets $V-T_k-(r+p)e_k$. The city maximizes expected resident welfare $\mathbb E[A m_k+T_k]-D$ and wants both types to comply. Write $w=1+r/p$.
+
+\begin{proposition}[information rent must be collateralized]\label{prop:info}
+Suppose the solution satisfies $m_H^*\le m_L^*$ (verified below for the example). The optimal compliant menu has
+\[
+\theta_L\,w\,C'(m_L^*)=A, \qquad
+w\,C'(m_H^*)\Big[\theta_H+\frac{\nu}{1-\nu}\,\delta\Big]=A,
+\]
+deposits
+\[
+e_H=\frac{\theta_H C(m_H)}{p},\qquad e_L=\frac{\theta_L C(m_L)+\delta\,C(m_H)}{p},
+\]
+information rent $R_L=\delta C(m_H)$ for the low-cost type, and zero rent for the high-cost type.
+\end{proposition}
+\begin{proof}
+\emph{Constraints.} (i) Compliance on own package: $pe_k\ge\theta_kC(m_k)$. (ii) Participation: payoffs $\ge0$. (iii) No type prefers another package, whether it then complies or not.
+
+\emph{High type.} As usual, participation of $H$ binds: $T_H=V-\theta_HC(m_H)-re_H$, and $e_H=\theta_HC(m_H)/p$ (lowest compliant deposit), so $T_H=V-w\theta_HC(m_H)$.
+
+\emph{Low type mimicking high.} Complying on package $H$ gives $V-\theta_LC(m_H)-T_H-re_H=\delta C(m_H)$. Violating on package $H$ gives $V-T_H-(r+p)e_H=0$. So $L$'s rent is $R_L=\delta C(m_H)$, and the city sets $T_L$ so that $V-\theta_LC(m_L)-T_L-re_L=R_L$.
+
+\emph{High type mimicking low: the new constraint.} Violating on package $L$ gives $H$ the payoff $V-T_L-(r+p)e_L=\theta_LC(m_L)+R_L-pe_L$, using the previous line. Deterrence requires this to be at most $H$'s own payoff $0$:
+\[
+pe_L\ \ge\ \theta_LC(m_L)+R_L .
+\]
+This is stronger than $L$'s own compliance constraint, and since $e_L$ has holding cost $r$ it binds. Complying on package $L$ gives $H$ the payoff $\delta\,(C(m_H)-C(m_L))\le0$ when $m_H\le m_L$.
+
+\emph{Objective.} Then $T_L=V-\theta_LC(m_L)-\frac rp(\theta_LC(m_L)+R_L)-R_L=V-w\theta_LC(m_L)-w\,\delta C(m_H)$, and expected welfare is, up to constants,
+\[
+\nu\big[Am_L-w\theta_LC(m_L)\big]+(1-\nu)\big[Am_H-w\theta_HC(m_H)\big]-\nu\,w\,\delta\,C(m_H).
+\]
+It is strictly concave and separable in $(m_L,m_H)$; the first-order conditions are those stated.
+\end{proof}
+
+\paragraph{Interpretation.} The low-cost package carries the low type's rent. A high-cost developer could take that package, keep the rent, and skip the mitigation. To prevent this, the deposit on the low-cost package must cover the violation gain \emph{plus} the rent. Holding the rent as collateral costs $r/p$ per dollar, so the usual screening distortion of $m_H$ is multiplied by the enforcement wedge $w$. Without enforcement costs ($w=1$) this is the textbook two-type screening result.
+
+\begin{corollary}
+Verification is worth more under private information: raising $p$ lowers both the enforcement cost of mitigation and the cost of collateralizing the rent; the second saving is $(r/p^2)\,\nu\,\delta\,C(m_H)$ per unit increase in $p$.
+\end{corollary}
+
+\paragraph{Example.} $C(m)=m^2$, $A=4$, $p=0.5$, $r=0.1$ ($w=1.2$), $\theta_L=1$, $\theta_H=2$, $\nu=0.5$. Then $m_L^*=1.67$ and $m_H^*=0.56$ (full information with enforcement: $0.83$; screening without enforcement costs: $0.67$), so $m_H^*\le m_L^*$ holds. Deposits: $e_H=1.23$ and $e_L=6.17$, compared with $5.56$ if $e_L$ had to cover only the low type's own violation gain.
+
+\begin{remark}
+Beyond deterring mimic-and-violate, a larger deposit does not help separate the types, because its holding cost $r$ is the same for both. Deposits would acquire a screening role if the holding cost differed by type, for example if financially stronger developers face a lower $r$. The DeForest agreement allows developers with assets of \$500 million or more to self-insure instead of posting a decommissioning bond (\texttt{deforest-088}), which suggests exactly this. Modeling it is the natural link to Privett and Erhun's truncation result when penalties are bounded.
+\end{remark}
+
+\section{What the clause data say about Version 2}
+
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Variable (\texttt{decision\_variables\_v1.csv}) & rows / documents & Symbol in V2 \\
+\midrule
+DV01--DV06 standards & 221 / up to 14 & $m_i$, $\Delta_i=C_i(m_i)$ \\
+DV09, DV10 community payments & 64 / up to 10 & $\sum_g n_gt_g$ \\
+DV17 reporting duty & 156 / 16 & $p_i$ (verification) \\
+DV18 inspection, testing, audit & 77 / 16 & $p_i$, $v_i$ \\
+DV19 letter of credit, bond, escrow & 32 / 12 & $e$, $T$ \\
+DV16 payment trigger by phase & 72 / 14 & release schedule (Section 6) \\
+DV20--DV22 cure, penalty, termination & 310 / up to 17 & not yet \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Three observations bear directly on the model.
+\begin{enumerate}
+\item \textbf{Security is tied to specific obligations, not pooled.} Examples: a \$10M letter of credit backing Lancaster's Contingent Clean Energy Fund, reduced by \$2.5M as each building starts operating in compliance (\texttt{lancaster-030}, \texttt{-031}); Hermantown's security equal to 125\% of the public improvements, released at final completion (\texttt{hermantown-061}, \texttt{-062}); Piqua's escrow of \$675,728 for road design costs (\texttt{piqua-084}); DeForest's decommissioning bond (\texttt{deforest-087}). None of the 32 security rows pools several standards. Proposition~\ref{prop:pool} says pooling saves collateral, so the data pose a question the model must answer: which friction (proportionality of forfeiture, different beneficiaries or agencies, different horizons $T_i$) makes separate security optimal?
+\item \textbf{Security is released in steps.} Lancaster's step-down per building is a holding period that differs across tranches, which connects Proposition~\ref{prop:T} to the phase structure of Section~6.
+\item \textbf{Verification is rarely stated.} 2,685 of 2,963 coded rows state no verification mechanism, and few standard rows are linked to one (noise: 6 of 20 rows; water: 5 of 63). In the model, low $p_i$ makes enforcement expensive and pushes the city toward cash (Proposition~\ref{prop:samuelson}), which is consistent with agreements that rely mainly on payments.
+\end{enumerate}
+These are descriptive facts from 21 documents coded by one coder; they motivate assumptions and questions, not tests.
+
+\section{The alternative Version 2: phases and uncertain completion}
+
+The previous draft planned a different Version 2 that replaces A8 instead of A7: the city chooses $m$, a per-phase payment schedule $y_1,\dots,y_P$ and a deposit $e$; the number of completed phases $N$ is random; unpaid obligations are recovered from the deposit. Expected results were a newsvendor-type deposit, $\Pr(S(N)>e)=r\lambda/(1+\lambda)$ with $S(N)$ the shortfall, and near-optimality of affine per-phase schedules, with a robust variant (El Housni and Goyal, 2021). That model and the present one share the deposit $e$ and its holding cost $r$; they differ in what the deposit protects against (non-completion versus non-compliance). Which one should be the main model is an open decision.
+
+\section{Relation to the literature and open questions}
+
+\begin{itemize}
+\item \textbf{Babich and Tang (2012)} find that deferred payment alone achieves the first best and that adding inspection is redundant. In their model deferral is costless. Here the deposit has a holding cost and a liquidity cap, so verification and deposits are complements (Proposition~\ref{prop:comp}). They note that combined mechanisms may matter with several quality dimensions; Proposition~\ref{prop:subst} is a result for that case.
+\item \textbf{Privett and Erhun (2011)} study audits of privately known types with bounded penalties. Section~5 adds private information to our enforcement problem; the liquidity cap $\bar e$ plays the role of a bounded penalty.
+\item \textbf{Known results we must not claim.} Complementarity between detection probability and a bounded sanction goes back to Becker (1968). Pooling collateral across obligations resembles cross-pledging under limited liability (for example Laux, 2001; citation to be verified).
+\item \textbf{Possibly new.} (i) Proposition~\ref{prop:subst}: under a shared deposit, verification should target the weakest-deterred standard and verifications of different standards are substitutes. (ii) Proposition~\ref{prop:info}: the information rent must be collateralized, so enforcement costs amplify the screening distortion. (iii) How enforcement costs reallocate a CBA budget between a public good and cash.
+\item \textbf{Open.} Separate deposits with different $T_i$ under a binding cap; a multi-period model without A7$'$; type-dependent holding costs; the choice between this Version 2 and the phase model.
+\end{itemize}
+
+\section*{References}
+\begin{itemize}
+\item Babich, V.\ and Tang, C.\ S.\ (2012). Managing opportunistic supplier product adulteration: Deferred payments, inspection, and combined mechanisms. \emph{Manufacturing \& Service Operations Management} 14(2), 301--314.
+\item Becker, G.\ S.\ (1968). Crime and punishment: An economic approach. \emph{Journal of Political Economy} 76(2), 169--217.
+\item El Housni, O.\ and Goyal, V.\ (2021). On the optimality of affine policies for budgeted uncertainty sets. \emph{Mathematics of Operations Research} 46(2), 674--711.
+\item Laux, C.\ (2001). Limited-liability and incentive contracts with multiple projects. \emph{RAND Journal of Economics} 32(3), 514--526. (To be verified.)
+\item Privett, N.\ and Erhun, F.\ (2011). Efficient funding: Auditing in the nonprofit sector. \emph{Manufacturing \& Service Operations Management} 13(4), 471--488.
+\item Samuelson, P.\ A.\ (1954). The pure theory of public expenditure. \emph{Review of Economics and Statistics} 36(4), 387--389.
+\end{itemize}
+
+\end{document}
