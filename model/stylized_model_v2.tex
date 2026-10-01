@@ -142,12 +142,23 @@ Under the conditions of Proposition~\ref{prop:samuelson}:
 \begin{proposition}[holding period]\label{prop:T}
 Moving from $T$ to $T+1$ lowers $\psi_i$ if and only if
 \[
-\mu>\mu_i(T)=r\,\frac{q_i(T)-T\,[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}, \qquad \mu_i(1)=\frac{r\,p_i}{1-p_i}.
+\mu>\mu_i(T)=r\,\frac{q_i(T)-T\,[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}=r\Big[\frac{(1-p_i)^{-T}-1}{p_i}-T\Big],
 \]
-The first-order condition for mitigation becomes $C_i'(m_i^*)\big(1+(rT_i^*+\mu)/q_i(T_i^*)\big)=A_i$, so $m_i^*$ depends on $\bar e$, whereas in Version 1 it did not depend on $K$ when the budget was slack.
+with $\mu_i(1)=r\,p_i/(1-p_i)$.
+The threshold $\mu_i(T)$ is strictly increasing in $T$, with $\mu_i(T+1)-\mu_i(T)=r[(1-p_i)^{-(T+1)}-1]>0$, and $\mu_i(T)\to\infty$. Hence $\psi_i(\cdot;\mu)$ is unimodal and its smallest minimizer is
+\[
+T_i^*(\mu)=\min\{T\ge1:\ \mu\le\mu_i(T)\},
+\]
+which equals $1$ for $\mu\le rp_i/(1-p_i)$ and is nondecreasing in $\mu$: the tighter the liquidity cap, the longer the holding period. The first-order condition for mitigation becomes $C_i'(m_i^*)\big(1+(rT_i^*+\mu)/q_i(T_i^*)\big)=A_i$, so $m_i^*$ depends on $\bar e$, whereas in Version 1 it did not depend on $K$ when the budget was slack.
 \end{proposition}
 \begin{proof}
-$\psi_i(T+1)<\psi_i(T)$ iff $(rT+\mu)q_i(T+1)>(rT+r+\mu)q_i(T)$; rearrange. For $T=1$ use $q_i(2)=p_i(2-p_i)$. The first-order condition is that of the Lagrangian of (P2) with the liquidity constraint.
+\emph{Threshold.} $\psi_i(T+1)<\psi_i(T)$ iff $(rT+\mu)q_i(T+1)>(rT+r+\mu)q_i(T)$, i.e.\ $\mu\,[q_i(T+1)-q_i(T)]>r\,[q_i(T)-T(q_i(T+1)-q_i(T))]$; divide by $q_i(T+1)-q_i(T)>0$. For the closed form, $q_i(T+1)-q_i(T)=p_i(1-p_i)^T$ and $q_i(T)=1-(1-p_i)^T$, so $q_i(T)/[q_i(T+1)-q_i(T)]=((1-p_i)^{-T}-1)/p_i$. Setting $T=1$ gives $\mu_i(1)=r[(1/(1-p_i)-1)/p_i-1]=rp_i/(1-p_i)$.
+
+\emph{Monotonicity.} $\mu_i(T+1)-\mu_i(T)=r\big[(1-p_i)^{-T}\big((1-p_i)^{-1}-1\big)/p_i-1\big]=r\big[(1-p_i)^{-(T+1)}-1\big]>0$, since $0<1-p_i<1$. Because $(1-p_i)^{-T}\to\infty$ faster than $T$, $\mu_i(T)\to\infty$.
+
+\emph{Optimal $T$.} Let $\hat T=\min\{T:\mu\le\mu_i(T)\}$, which exists because $\mu_i(T)\to\infty$. For $T<\hat T$, $\mu>\mu_i(T)$ and $\psi_i(T+1)<\psi_i(T)$; for $T\ge\hat T$, $\mu\le\mu_i(T)$ by monotonicity and $\psi_i(T+1)\ge\psi_i(T)$. So $\psi_i$ strictly decreases up to $\hat T$ and weakly increases after it, and $\hat T$ is its smallest minimizer. Since $\mu_i$ is increasing, $\hat T$ is nondecreasing in $\mu$.
+
+\emph{Mitigation.} For fixed $T$, the liquidity constraint is convex in $m$ and the objective is concave, so the first-order condition of the Lagrangian of (P2) with multiplier $\mu$ characterizes $m_i^*$; the holding cost $rT_iC_i/q_i$ and the shadow cost $\mu C_i/q_i$ give the stated condition.
 \end{proof}
 
 \subsection{Shared deposit}
@@ -164,12 +175,43 @@ For a common holding period $T$, $e^{sh}\le \Delta_1/q_1+\Delta_2/q_2=e^{sep}$, 
 The single-standard ratios are each at most the sum. Since $q_{12}>\max_i q_i$, $\Delta_i/q_{12}<\Delta_i/q_i$ for each $i$; add.
 \end{proof}
 
-\begin{corollary}
-With a slack liquidity cap and common $T$, the marginal enforcement cost of $m_i$ under a shared deposit lies in $\mathrm{conv}\{rT C_i'/q_S: S\ni i\}$, which is at most $rTC_i'/q_i$. Hence $m_i^*$ under a shared deposit is at least its level under separate deposits.
+\begin{corollary}[mitigation under a shared deposit]\label{cor:shared}
+Suppose that in each regime the liquidity cap is slack and residual cash is nonnegative at the optimum, and let $m^{sep}$ be the optimum under separate deposits (Proposition~\ref{prop:samuelson}). Then:
+\begin{enumerate}
+\item[(a)] under a shared deposit, $T=1$ is optimal;
+\item[(b)] the optimum $m^{sh}$ under a shared deposit is unique and $m_i^{sh}\ge m_i^{sep}$ for each $i$, strictly if $m_i^{sep}>0$ and the constraint ``violate only $i$'' does not bind at $m^{sh}$.
+\end{enumerate}
 \end{corollary}
+\begin{proof}
+(a) For each nonempty $S$, $q_S(T)=1-(1-p_S)^T$ with $1-p_S=\prod_{i\in S}(1-p_i)$ and $p_S\in(0,1)$, so Lemma~\ref{lem:T} applied with $p_S$ shows that $T/q_S(T)$ is strictly increasing. The holding cost $re^{sh}T=r\max_S\Delta_S\,T/q_S(T)$ is a maximum of nondecreasing functions of $T$, hence nondecreasing, and is minimized at $T=1$, where $q_S=p_S$.
+
+(b) \emph{Existence and uniqueness.} With $T=1$,
+\[
+W^{sh}(m)=\text{const}+\sum_i[A_im_i-C_i(m_i)]-r\,h\big(C_1(m_1),C_2(m_2)\big),
+\]
+where
+\[
+h(x)=\max_{k\in\{1,2,12\}}\langle a^k,x\rangle,\qquad a^1=(1/p_1,0),\ a^2=(0,1/p_2),\ a^{12}=(1/p_{12},1/p_{12}).
+\]
+Each $\langle a^k,C(m)\rangle$ is convex in $m$ because $a^k\ge0$ and each $C_i$ is convex, so $h(C(m))$ is a maximum of convex functions and is convex. Hence $W^{sh}$ is strictly concave. It is continuous and tends to $-\infty$ as $\|m\|\to\infty$ (by A9 and $h\ge0$), so it has a unique maximizer $m^{sh}$ on $\mathbb R_+^2$.
+
+\emph{Optimality condition.} The subdifferential of a maximum of differentiable convex functions is the convex hull of the gradients of the active ones. So there are weights $\lambda_k\ge0$ on the pieces active at $C(m^{sh})$, summing to one, such that with $g=\sum_k\lambda_ka^k$,
+\[
+A_i-C_i'(m_i^{sh})(1+r g_i)\le 0,\quad\text{with equality if } m_i^{sh}>0 .
+\]
+Every $a^k_i$ is $0$, $1/p_i$ or $1/p_{12}$, and $p_{12}>p_i$, so $g_i\le 1/p_i$; if piece $i$ is not active, every active piece has $a^k_i<1/p_i$ and $g_i<1/p_i$.
+
+\emph{Comparison.} If $m_i^{sep}=0$ there is nothing to prove. Otherwise $C_i'(m_i^{sep})(1+r/p_i)=A_i$. If $m_i^{sh}=0$, then $A_i\le C_i'(0)(1+rg_i)\le C_i'(0)(1+r/p_i)<C_i'(m_i^{sep})(1+r/p_i)=A_i$, a contradiction; so $m_i^{sh}>0$ and
+\[
+C_i'(m_i^{sh})=\frac{A_i}{1+rg_i}\ \ge\ \frac{A_i}{1+r/p_i}=C_i'(m_i^{sep}),
+\]
+with strict inequality when $g_i<1/p_i$. Since $C_i'$ is strictly increasing, $m_i^{sh}\ge m_i^{sep}$, strictly in that case.
+\end{proof}
+
+The shared objective is not separable across standards, so the comparison cannot be made by looking at marginal costs at a common point. The argument instead uses the optimality condition at $m^{sh}$ together with the explicit solution under separate deposits.
 
 \begin{remark}
-Proposition~\ref{prop:pool} compares regimes at a common $T$. Separate deposits can use different $T_i$; whether they can then beat a shared deposit when the liquidity cap binds is open. Two further limits: courts may refuse to enforce full forfeiture for a minor violation as a penalty (a proportionality constraint $e\le\beta\Delta_S$ would capture this), and pooling relies on A7$'$.
+When liquidity is slack, both regimes use $T=1$ (Lemma~\ref{lem:T} and Corollary~\ref{cor:shared}(a)), so comparing them at a common $T$ loses nothing. When the cap binds, separate deposits can use different $T_i$; whether they can then beat a shared deposit is open. Two further limits: courts may refuse to enforce full forfeiture for a minor violation as a penalty (a proportionality constraint $e\le\beta\Delta_S$ would capture this), and pooling relies on A7$'$.
 \end{remark}
 
 \subsection{Verification}
@@ -215,11 +257,12 @@ This section follows the structure of Privett and Erhun (2011): the developer kn
 \paragraph{Setup.} The developer's cost of mitigation $m$ is $\theta C(m)$ with type $\theta\in\{\theta_L,\theta_H\}$, $\theta_L<\theta_H$, $\Pr(\theta_L)=\nu$; write $\delta=\theta_H-\theta_L$. The project is worth $V$ to the developer. The city offers a menu $\{(m_k,T_k,e_k)\}_{k=L,H}$, where $T_k$ is total cash to residents. A type-$\theta$ developer who picks package $k$ and complies gets $V-\theta C(m_k)-T_k-re_k$; if it does not comply, it gets $V-T_k-(r+p)e_k$. The city maximizes expected resident welfare $\mathbb E[A m_k+T_k]-D$ and wants both types to comply. Write $w=1+r/p$.
 
 \begin{proposition}[information rent must be collateralized]\label{prop:info}
-Suppose the solution satisfies $m_H^*\le m_L^*$ (verified below for the example). The optimal compliant menu has
+The optimal compliant menu has
 \[
 \theta_L\,w\,C'(m_L^*)=A, \qquad
 w\,C'(m_H^*)\Big[\theta_H+\frac{\nu}{1-\nu}\,\delta\Big]=A,
 \]
+with $m_k^*=0$ when the left-hand side is at least $A$ at $m=0$. It always satisfies $m_H^*\le m_L^*$, strictly when $m_L^*>0$. The menu has
 deposits
 \[
 e_H=\frac{\theta_H C(m_H)}{p},\qquad e_L=\frac{\theta_L C(m_L)+\delta\,C(m_H)}{p},
@@ -243,7 +286,11 @@ This is stronger than $L$'s own compliance constraint, and since $e_L$ has holdi
 \[
 \nu\big[Am_L-w\theta_LC(m_L)\big]+(1-\nu)\big[Am_H-w\theta_HC(m_H)\big]-\nu\,w\,\delta\,C(m_H).
 \]
-It is strictly concave and separable in $(m_L,m_H)$; the first-order conditions are those stated.
+It is strictly concave and separable in $(m_L,m_H)$; the first-order conditions are those stated, and by A9 each has a unique solution, or the corner $m_k^*=0$ when the derivative of the objective is already nonpositive at $0$.
+
+\emph{Ordering.} The coefficient on $C'(m_H)$ is $w[\theta_H+\frac{\nu}{1-\nu}\delta]>w\theta_L$, the coefficient on $C'(m_L)$. If $m_L^*=0$, then $w\theta_LC'(0)\ge A$, so the larger coefficient also gives $m_H^*=0$. If $m_L^*>0$ and $m_H^*>0$, then $C'(m_H^*)=A/(w[\theta_H+\frac{\nu}{1-\nu}\delta])<A/(w\theta_L)=C'(m_L^*)$, and since $C'$ is strictly increasing, $m_H^*<m_L^*$. If $m_H^*=0<m_L^*$, the ordering is immediate. So $m_H^*\le m_L^*$ always, and the condition used above for ``$H$ mimicking $L$ and complying'' is satisfied.
+
+\emph{Remaining constraints.} The menu was derived from the binding constraints; the others hold. $L$'s participation: $u_L=R_L\ge0$. $L$ mimicking $H$ and violating gives $0\le R_L$. $L$ violating on its own package gives $V-T_L-(r+p)e_L=\theta_LC(m_L)+R_L-pe_L=0\le R_L$. $H$ violating on its own package gives $0=u_H$, and ties are broken toward compliance. So the menu is feasible, and since every step either fixed a constraint that must bind or maximized the resulting objective, it is optimal.
 \end{proof}
 
 \paragraph{Interpretation.} The low-cost package carries the low type's rent. A high-cost developer could take that package, keep the rent, and skip the mitigation. To prevent this, the deposit on the low-cost package must cover the violation gain \emph{plus} the rent. Holding the rent as collateral costs $r/p$ per dollar, so the usual screening distortion of $m_H$ is multiplied by the enforcement wedge $w$. Without enforcement costs ($w=1$) this is the textbook two-type screening result.
@@ -252,7 +299,7 @@ It is strictly concave and separable in $(m_L,m_H)$; the first-order conditions 
 Verification is worth more under private information: raising $p$ lowers both the enforcement cost of mitigation and the cost of collateralizing the rent; the second saving is $(r/p^2)\,\nu\,\delta\,C(m_H)$ per unit increase in $p$.
 \end{corollary}
 
-\paragraph{Example.} $C(m)=m^2$, $A=4$, $p=0.5$, $r=0.1$ ($w=1.2$), $\theta_L=1$, $\theta_H=2$, $\nu=0.5$. Then $m_L^*=1.67$ and $m_H^*=0.56$ (full information with enforcement: $0.83$; screening without enforcement costs: $0.67$), so $m_H^*\le m_L^*$ holds. Deposits: $e_H=1.23$ and $e_L=6.17$, compared with $5.56$ if $e_L$ had to cover only the low type's own violation gain.
+\paragraph{Example.} $C(m)=m^2$, $A=4$, $p=0.5$, $r=0.1$ ($w=1.2$), $\theta_L=1$, $\theta_H=2$, $\nu=0.5$. Then $m_L^*=1.67$ and $m_H^*=0.56$ (full information with enforcement: $0.83$; screening without enforcement costs: $0.67$). Deposits: $e_H=1.23$ and $e_L=6.17$, compared with $5.56$ if $e_L$ had to cover only the low type's own violation gain.
 
 \begin{remark}
 Beyond deterring mimic-and-violate, a larger deposit does not help separate the types, because its holding cost $r$ is the same for both. Deposits would acquire a screening role if the holding cost differed by type, for example if financially stronger developers face a lower $r$. The DeForest agreement allows developers with assets of \$500 million or more to self-insure instead of posting a decommissioning bond (\texttt{deforest-088}), which suggests exactly this. Modeling it is the natural link to Privett and Erhun's truncation result when penalties are bounded.
