@@ -8,7 +8,7 @@ City-side model of US data-center community benefits agreements. All paths are r
 | `dataset/review/` | Human-review sheets: `spot_check_control_30.xlsx` (in progress), `spot_check_30.xlsx` (not started). |
 | `dataset/cleaning_work/` | Rebuild, cleaning and analysis scripts, the patch files they read, and their QA outputs cited in `CLEANING_REPORT_v1.1.md`. |
 | `model/` | Stylized model note (`stylized_model_v1.md`, `.tex`, `.pdf`). |
-| `notes/` | `dataset_guide_zh_2026-09-24.html`: study guide to the dataset and the model (Chinese, key terms in English). |
+| `notes/` | `dataset_guide_zh_2026-09-24.html`: study guide to the dataset and the model (Chinese, key terms in English). `v2_walkthrough_zh_2026-10-01.md`: step-by-step notes on v2 Propositions 2–4 and an extension on proportional forfeiture (shared vs separate deposits); numbers from `v2_proportionality_check.py`. |
 | `reports/` | Literature and theory reports (01–08) and the 2026-09-17 synthesis. `08_neighbor_lit.md` covers neighboring application areas (facility siting, reclamation bonds, incentive competition) and template papers in MS/OR/MSOM/POMS. |
 | `sources/` | Source PDFs; `sources/pdftext/` holds the page-marked text the pipeline reads. |
 | `_archive/` | Everything not needed to work forward: advisor emails and attachments (`advisor_2026-09/`), superseded dataset versions, cleaning audit helpers, old snapshots and notes, early exploration. `_archive/MANIFEST_2026-09-24.md` lists every move. |
