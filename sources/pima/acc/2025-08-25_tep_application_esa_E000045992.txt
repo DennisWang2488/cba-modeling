@@ -1,0 +1,2036 @@
+          II
+
+ORIGINAL                                         NEW APPLICATION                                               E00004599
+                                                                                                E-01933A-25-0187
+
+                               BEFORE THE ARIZONA CORPORATION COMMISSION
+      1
+               COMMISSIONERS
+     2
+      3        KEVIN THOMPSON- CHAIRMAN
+               NICK MYERS -VICE CHAIRMAN
+     4         LEA MARQUEZ PETERSON
+               RENELOPEZ
+      5        RACHEL WALDEN
+     6
+               IN THE MATTER OF THE APPLICATION OF ) DOCKET no.
+     7
+               TUCSON ELECTRIC POWER COMPANY FOR )
+                                                       REQUEST TO APPROVE
+      8        APPROVAL OF A SPECIAL AGREEMENT FOR )
+                                                       SPECIAL   AGREEMENT                                         FOR
+               ELECTRIC SERVICE WITH HUMPHREY'S PEAK )
+     9
+               POWER, LLC.                           ) ELECTRIC SERVICE
+                                                     )
+     10
+
+     11
+                       Tucson Electric Power Company ("TEP" Of "the Company"), by and through counsel, Snell
+     12
+     13        & Wilmer, LLP byMichael W. Patten and Company in-house counsel Meg an C. Hill, hereby
+
+     14        requests that the Commission approve the attached Energy Supply Agreement ("ESA") for electric
+
+     15        service to be provided by TEP to a planned data center site that will be developed by Beale
+
+     16        Infrastructure Group ("Beale") and its affiliate Humphrey's Peak Power, LLC ("Customer").
+
+     17        Approval of the Agreement will support economic development and job creation in the Tucson area,
+     18                                                                                   l
+               positively impact existing TEP customers and is in the public interest.
+     19
+
+     20
+     21
+     22
+     23
+
+     24
+
+     25
+               1 Because the executed Agreement contains Competitively Sensitive and Confidential Customer Information,
+     26        the copy of the Agreement attached as Exhibit A is a redacted copy. An unredacted version of the Agreement
+               will be provided the Arizona Corporation Commission ("ACC" or "Commission") Staff for their confidential
+     27        review pursuant to an executed Protective Agreement.
+
+
+                                                                   l
+                                                                        ACC - Docket Control - Received 8/25/20253:32 PM
+                                                                        ACC - Docket Control - Docketed 8/25/2025 3:48 PM
+              I.       Back round
+ 1
+
+ 2            Beale is developing a data center campus on a 290-acre parcel located in Pima County,
+
+ 3   Arizona. The Pima County Board of Supervisors approved the sale of the land to Beale in June
+
+ 4   2025. On July 22, 2025 ("Execution Date"), TEP entered into an Energy Supply Agreement
+
+ 5
+     ("ESA") to provide 286 megawatts ("MW") of capacity by 2028.2 The Customer is expected to
+ 6
+     begin taking service in May 2027 ("Commencement Date") and will ramp up to 286 MW of demand
+ 7
+     in 2028.       TEP will serve the Customer with resources that are already existing or under
+ 8
+     development
+ 9
+
+10
+              II.      Approval of the Agreement Is in the Public Interest
+11
+12            The ESA is designed to meet the specific power needs of the Customer while also ensuring
+13
+     that all other customers are protected from any cost or reliability impacts. Importantly, TEP plans
+14
+     to provide service under the ESA with existing and planned resources. The Customer's revenue
+15
+     contributions towards TEP's fixed system costs provides rate affordability benefits to all customers
+16
+     by spreading TEP's fixed costs across more retail electric sales. The Customer is taking service
+17
+
+18   under a Commission-approved tariff, and the rate reflects the full cost of service from TEP without
+
+19   financial incentives or discounts. Additionally, the ESA contains several important customer
+
+20   protections that are unique to the ESA and go above and beyond the provisions that apply to TEP's
+21
+     other existing large customers. These key ESA provisions include the following:
+22
+
+23
+
+24
+
+25
+     2 The ESA discussed herein pertains to the data center campus currently contemplated by the Customer. Consistent
+26   with any other large customer facility, expansions or developments to the site requiring additional electric service would
+     require separate agreements that would be subject to Commission approval.
+27   3 Resources currently under development were selected based on the results of the Company's 2023 Integrated Resource
+     Plan which was developed independent of, and prior to, the Agreement.
+
+                                                                 2
+                •   The ESA is a 10-year agreement that includes minimum monthly billing
+ l
+2                   requirements, which protects other customers in the event that the Customer's actual
+
+ 3                  electricity demand is less than the contracted capacity.
+4               .   Following the Commencement Date, the Customer can only terminate the ESA upon
+ 5
+                    multi-year notice, and the Customer is subject to a termination payment, which is
+6
+                    supported by financial security should the Customer fail to perform.
+ 7
+                .   The gradual increase in load over 18 months ensures safe and reliable service for all
+ 8
+9                   TEP customers.
+
+10              .   TEP will provide power to the Customer under the Company's Commission-
+11                  approved Large Power Service Time-of-Use High Voltage Rate including all taxes,
+12
+                    fees, riders and other applicable adjustments. Like the Company's other tariffs, this
+13
+                    rate is subject to Commission review and approval in future TEP rate case
+14
+                    proceedings.
+15
+16
+17          Very high load factor customers like data centers can provide operational and other
+18   economic benefits to TEP and the grid. Specifically, these customers can help reduce the overall
+19   cost for TEP to serve all its customers because they help flatten the overall system load profile and
+20
+     increase the utilization of assets, which, in turn, allows TEP to operate its generation fleet in a more
+21
+     optimal manner while spreading its fixed cost over a greater volume of energy.
+22
+            In addition, the Customer's data center campus will provide significant economic benefits.
+23
+24   The Chamber of Southern Arizona retained an independent 3rd party consultant to perform a study
+
+25   which calculated the following estimated direct economic benefits for the Customer's planned data
+
+26   center campus:
+
+27
+
+
+                                                        3
+                .     $3.6 billion of total capital investment planned over the multi-year construction
+ 1
+2                     period,
+
+ 3                    180 new full-time, permanent jobs created by 2029, with an average salary of
+
+4                     $64,000 per year, and
+ 5              .     3,000 direct construction jobs.
+6
+            In April 2025, Chairman Thompson opened a new docket related to datacenters and stated
+ 7
+ 8   the following:
+
+9                     "To date in Arizona, the data center industry is paying its fair share
+                      of expansion of power generation and infrastructure under existing
+10                    utility rate structures and Commission practices. As data centers
+                      continue to expand and contribute to our ever-growing demands on
+11                    Arizona's and the nation's power infrastructure with their unique and
+12                    large power needs, it's important t o balance t he economi c
+                      opportunities presented by data centers with the need to financially
+13                    protect other ratepayers to ensure they are not bearing the rising
+                      energy generation and transmission costs associated with this
+14                    burgeoning industry.""
+15
+            The proposed ESA is aligned with the Company's and Chairman's shared desire to balance
+16
+     economic opportunities with protecting other customers.        The Customer's planned data center
+17
+     campus represents a significant economic opportunity for Southern Arizona, and the proposed ESA
+18
+     provides substantial protection for customers. As noted above and as set forth in the ESA, the
+19
+20   Customer is subject to minimum billing requirements even if their actual usage falls below the
+
+21   monthly capacity commitments. The Customer is not receiving a discounted rate, rather, they are
+22   taking service under a Commission-approved tariff while also agreeing to contractual commitments
+23
+     to ensure that TEP's retail customers are neither subsidizing the power for the project nor assuming
+24
+     any risk if the project does not achieve its full anticipated load.
+25
+26
+27
+     4 https://docket.images.azcc.gov/E000042869.pdfl?i=l 753920088772
+                                                        4
+ 1          For the reasons described above, the ESA is in the public interest and TEP requests
+
+2    Commission approval of this special contract, attached hereto as Exhibit l.
+
+ 3          RESPECTFULLY SUBMITTED this 25 th day of August 2025.
+4                                         TUCSON ELECTRIC POWER COMPANY
+ 5
+                                          By s/Michael W. Patten
+6                                            Michael W. Patten
+                                            Snell & Wilmer, LLP
+ 7                                          One East Washington Street
+8                                           Suite 2700
+                                            Phoenix, AZ 85004
+9
+                                             s/ Megan C. Hill
+10                                            Megan C. Hill
+                                              Bradley S. Carroll
+11
+                                              Tucson Electric Power Company.
+12                                            88 East Broadway, MS HQE910
+                                              P.O. Box 711
+13                                            Tucson, Arizona 85702
+
+14                                            Attorneys for Tucson Electric Power Company
+
+15   eFiled this 25th day of August, 2025 with:
+16   Docket Control
+     Arizona Corporation Commission
+17   1200 West Washington Street
+     Phoenix, Arizona 85007
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+
+                                                     5
+EXHIBIT 1
+CONFIDENTIAL
+                                               Execution Version
+
+
+
+
+                 ENERGY SUPPLY AGREEMENT
+
+
+                          BETWEEN
+
+
+               TUCSON ELECTRIC POWER COMPANY
+
+
+                             AND
+
+
+                 HUMPHREY'S PEAK POWER, LLC
+
+
+                      DATED JULY 21, 2025
+CONFIDENTIAL
+
+
+
+                                        Table of Contents
+
+                                                                Page
+
+ARTICLE I       DEFINITIONS, INTERPRETATION                       2
+      1.1     Definitions                                         2
+      1.2     Interpretation                                      6
+ARTICLE II      EFFECTIVE DATE, TERM TERMINATION                  6
+     2.1      Effective Date                                      6
+     2.2      Commission Approval                                 7
+     2.3      Term                                                7
+     2.4      Customer Termination Rights                         8
+     2.5      Termination Payment                                 8
+     2.6      Termination for Cause                              10
+     2.7      Development Rights Contingency                     10
+ARTICLE III     ENERGY SUPPLY                                    10
+      3.1     Electric Service                                   10
+     3.2      Tariff Rate                                        11
+     3.3      Customer's Contract Capacity                       11
+     3.4      Additional Capacity                                11
+ARTICLE IV      CUSTOMER SECURITY                                12
+      4.1     Provision of Customer Security                     12
+     4.2      Customer Security                                  12
+      4.3     Reduced Security Requirements                      12
+     4.4      No Interest on Security                            13
+     4.5      Customer Security is Not a Limit on Liability      13
+ARTICLE v       OPERATIONAL MATTERS                              13
+     5.1      Notification                                       I3
+ARTICLE VI      REPRESENTATIONS AND WARRANTIES OF THE PARTIES    13
+     6.1      Organization, Authority, Binding Obligation        13
+     6.2      No Conflicts                                       14
+     6.3      Legal Proceedings                                  14
+
+                                               -i-
+CONFIDENTIAL
+     6.4      Compliance with Laws                             14
+ARTICLE VII     LIMITATION OF LIABILITY                        14
+     7.1      Limitation of Liability                          14
+ARTICLE VIH DISPUTE RESOLUTION; GOVERNING LAW; VENUE   wmwwwmw.15
+     8.1      Dispute Resolution                               15
+     8.2      Governing Law                                    15
+     8.3      Venue                                            15
+ARTICLE IX      MISCELLANEOUS                                  15
+     9.1      Confidentiality                                  15
+     9.2      Notices                                          16
+     9.3      Regulatory Authorities                           17
+     9.4      Entire Agreement, Scope of Agreement             17
+
+     9.5      Expenses                                         18
+     9.6      Waivers                                          18
+     9.7      Amendment                                        18
+     9.8      Assignment                                       18
+
+     9.9      No Third Party Beneficiary                       19
+     9.10     Headings                                         19
+     9.11     Recitals                                         19
+     9.12     Survival                                         19
+
+     9.13     Further Assurances                               20
+     9.14     Invalid Provisions                               20
+     9.15     Counterparts                                     20
+
+
+
+
+                                            ii
+CONFIDENTIAL
+
+                               ENERGY SUPPLY AGREEMENT
+
+        This ENERGY SUPPLY AGREEMENT (this "Agreement") is made and entered into as
+of July 21, 2025 (the "Execution Date"), by and between TUCSON ELECTRIC POWER
+COMPANY, an Arizona corporation ("Utility"), and Humphrey's Peak Power, LLC, a Delaware
+limited liability company ("Customer"). Utility and Customer are also referred to herein each as
+a "Party" and collectively as the "Parties."
+
+                                            RECITALS
+
+        A.     Utility is an electric utility engaged in the generation, transmission, and distribution
+of electric power and energy in Pima and Cochise Counties in the State of Arizona.
+
+         B.     Utility provides retail electric service to customers under the terms and conditions
+of its applicable rules and regulations on file with the Arizona Corporation Commission ("ACC"),
+which may be amended from time to time (the "Utility Rules and Regulations").
+
+       C.     Customer has requested 138 kV retail electric service from Utility to serve
+Custome1's planned "Bobcat" data center campus to be located and constructed in the vicinity of
+l 1100 S. Houghton Road, Pima County, Arizona with a parcel number 305-01-009B (as may be
+updated pursuant to this Agreement, "Customer's Facility").
+
+         D.    Customer desires to locate in Pima County and the City of Tucson due to the
+Utility's expanding portfolio of solar, battery storage, and wind resources, as well as Southern
+Arizona's strong potential for future growth in carbon-free energy.
+
+         E.      Utility has determined that certain new facilities (as more fully described in the
+Project Construction Agreement (as defined below), the "IX Facilities") are required to provide
+retail electric service to Customer's Facility.
+
+         F.     Utility and Humphrey's Peak Infrastructure, LLC (an Affiliate of Customer) have
+entered into that certain Project Construction Agreement, dated as of July 21, 2025 ("Project
+Construction Agreement"), pursuant to which Utility will design, engineer, procure, construct,
+install and place into service the IX Facilities.
+
+       G.      Utility requires that Customer provide Customer Security (as defined below) as a
+condition to providing the retail electric service to Customer pursuant hereto.
+
+       H.    The Parties desire to memorialize the terns and condition on which Utility will
+provide Customer the service, subject to and the terms and conditions provided herein.
+
+       NOW, THEREFORE, in consideration of the premises and the mutual representations,
+warranties, covenants and agreements set forth in this Agreement, and for other good and valuable
+consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as
+follows.
+
+
+                                                  -1-
+CONFIDENTIAL
+                                         AGREEMENT
+
+                                     ARTICLE I
+                            DEFINITIONS; INTERPRETATION
+
+       1.1    Definitions. Unless the context otherwise requires, capitalized terms used in this
+ Agreement will have the meanings assigned to them in this Section 1.1.
+
+       "ACC" has the meaning set forth in the Recitals to this Agreement and any successor
+thereto.
+
+       "Additional Capacitv" has the meaning set forth in Section 3.4.
+
+        "Affiliate" means, when used with reference to a specified Person, any other Person that
+directly, Ol indirectly through one or more intermediaries, controls, is controlled by or is under
+common control with the Person specified.
+
+       "Agreement" has the meaning set forth in the preamble to this Agreement.
+
+       "Applicable Law" means all applicable laws of any Governmental Authority having
+authority over the Electric Service, this Agreement or the Parties' other business, including the
+then effective rules and regulations promulgated by the ACC.
+
+      "Applicable Reliability Standards" means all requirements and guidelines that Utility
+determines are applicable to its system, including the North American Electric Reliability
+Corporation ("NERC") and the Western Electricity Coordinating Council ("WECC").
+
+       "Business Davs" means any day, other than Saturday, Sunday or any other day on which
+commercial banks located in the State of Arizona are required or authorized to be closed under
+applicable law.
+
+        "Commencement Date" means the date which is earlier of: (i) a date mutually agreed by
+Utility and Customer for the commencement of Electric Service hereunder as expeditiously as
+practicable for the Parties following Completion of Work (as defined in the Project Construction
+Agreement), and (ii) the Outside Start Date.
+
+       "Commission Approval" occurs when the issuance of a final order of the ACC approving
+       this Agreement is no longer subject to rehearing or appeal.
+
+       "Commission Approval Deadline" has the meaning set forth in Section 2.2.1.
+
+       "Commission Approval Termination Deadline" has the meaning set forth iii Section 2.2.4.
+
+       "Confidential Information" has the meaning set forth in Sectioh 9. l .
+
+       "Confidentialitv Agreement" has the meaning set forth iii Section 9.1.
+
+       "Contract Capacity" has the meaning set forth in Exhibit C, as such Contract Capacity may
+be increased in accordance with Section 3.3 and Section 3.4.
+                                                2
+CONFIDENTIAL
+       "Credit Re uirements" means: (i) Customer or its Guarantor has (A) a senior, unsecured
+long term debt rating (or corporate rating if such debt rating is unavailable) of: (a) 'A' or greater
+from S&P, or (b) 'A2' or greater from Moody's; provided that if such paNe is rated by botll S&P
+and Moody's and such ratings are split, then the lower of the two ratings must be at least 'A' from
+S&P or 'A2' from Moody's and (B) tangible net worth of not less than Fifty Billion Dollars
+($50,000,000,000.00), and (ii) Customer is not in default under this Agreement, and has not been
+in default at any time during the preceding twelve (12) mouths.
+
+       "Customer" has the meaning set forth in the preamble to this Agreement.
+
+        "Customer Securitv" means cash or a letter of credit issued by a Qualifying Institution in
+the fonn of Exhibit D or otherwise in fonn and substance reasonably acceptable to Utility which
+will secure Customer's obligations mlder this Agreement, in an amount determined in accordance
+with the terms of Section 4.2.
+
+      "Custolne1's Facility" has the meaning set forth i11 the Recitals to this Agreement, as may
+
+
+
+
+_
+be modified pursuant to Section 2.7.
+
+       "Development Period" has the meaning set forth in Section 2.5. 1.
+
+       "Develo men Rights Contingencv " means:
+
+
+
+
+                                                                                                (111)
+e xpiration of each Pallyls tenninatiou rights in Section 2.2.
+
+       "Effective Date" has the meaning set forth in Section 2. 1.
+
+       "Electric Service" has the meaning set forth in Section 3. l.
+
+       "Execution Date" has the meaning set forth in the preamble to this Agreement.
+
+
+
+
+1.11.
+       "Fitch" mealls Fitch Ratings Inc. or its successor.
+
+
+
+
+        "Good Utility Practice" means any of the practices, methods and acts engaged in or
+approved or recognized by a significant portion of the electric utility industry during the relevant
+time period, or any of the practices. methods and acts which, in the exercise ofreasonable judgment
+by those reasonably experienced in the industry in light of the facts known at the time the decision
+was made, would have been expected to accomplish the desired result at a reasonable cost
+consistent with good business practices, reliability, Applicable Law, safety and expedition. Good
+Utility Practice is not intended to be limited to the optimum practice, method, or act to the
+
+
+                                                  3
+CONFIDENTIAL
+exclusion of all others, but rather to be acceptable practices, methods, or acts generally accepted
+in the region.
+
+        "Governmental Authority" means any Federal, state, local, or other govennnental
+regulatory or administrative agency, court, commission, department, board, or other governmental
+subdivision, legislature, nllemaldng board. tribunal, or other governmental autbority having
+jurisdiction over the Parties, their respective facilities, or the respective services they provide, and
+exercising or entitled to exercise any administrative, executive, police, or to)dng authority or
+power; provided, however, that such tenn does not include Customer, Utility, or any of their
+respective Affiliates.
+
+        "Guarantor" means any party which is providing a guarantee of Customer's obligations
+under this Agreement, which guarantee shall be in the form of Exhibit E or other form in fonn and
+substance acceptable to Utility.
+
+      "IX Facilities" has the meaning set forth in the Recitals to this Agreement, as may be
+updated pursuant to those certain new facilities more fully described in any new project
+construction agreement entered into in accordance with Section 2.7.
+
+      "Load Rain Period" means the period of time commencing on the Commencement Date
+and continuing until the Contract Capacity reaches the Maximum Contract Capacity.
+
+        "Maximum Contract Capacity" means 286 MW. plus the Additional Capacity, if any.
+
+      "Minimum Billing Demand (kW )" means the minimum On-Peak billing demand
+(measured in kw) for such calendar month, determined in accordance with the Tariff as
+supplemented by Section 3.3.
+
+       "Minimum Billing Demand Charge (S/kW-MoY' means, as of the applicable date. the
+applicable Dollar per kilowatt per month demand charge for such calendar month from the Tariff.
+
+       "Minimum Billing Demand Chafee ($Y' means, as of the applicable date, the applicable
+Minimum Billing Demand (kW) multiplied by the Minimum Billing Demand Charge (S/kW-Mo)
+for such calendar month.
+
+        "Moody's" means Moody's Investors Service, Inc., or its successor.
+
+        "Outside Stan Date" means (a) if Customer is taking Electric Service at the original
+Cust o me r' sF aicl i t y , a d aet t hat IS t h             1 Hy(30)da ys a fto r Co m leti o n o f w ork ( as
+                                                e lat e r o f()thi
+defined in the Proect Constnlction Agreement). and (ii Ma l. 2027:
+                                                                               -
+        "Party" and "Parties" each has the meaning set forth in the preamble to this Agreement.
+
+          "Person" means any individual, partnership corporation, association, business trust, limited
+liability company, or other entity.
+
+
+                                                       4
+CONFIDENTIAL
+
+
+
+
+       "Point of Deliverv" means Utility's point of delivery for the Electric Service, as determined
+by the Utility Rules and Regulations.
+
+        "Prima Secuii Re uirements" means tlle security requirements described on Exhibit B.
+
+        "Project Construction Agreement" has the meaning set forth in the Recitals to this
+Agreement.
+
+        "Qualifving Institution" means a financial institution having an office in die United States,
+ with assets of at least Thiity Billion Dollars ($30,000,000.000) U.S. and whose lowest senior
+imsecured long-term debt rating from S&P, Moody's, or Fitch is at least "A-" (or its equivalent).
+
+        "Rate TILPSTHV" has the meaning set forth in Section 3. 1 .
+
+        "Reduced Security Requirements" means the security requirements described on Exhibit
+B.
+
+        "Replacement Facility" has the meaning set forth onExhibit G.
+
+        "S&P" means S&P Global Ratings (a division of S&P Global, Inc.) or its successor.
+
+        "Securitv Deteimination Date" has the meaning set forth in Section 4.2.
+
+         "Tangible Net Worth" of a Person means the value. determined in accordance w ith
+generally accepted accounting principles i11 tlle United States, of all of that Person's assets less the
+following: (i) assets that are reasonably likely to be restricted or potentially unavailable to settle a
+claim under this Agreement, net of any matching liabilities, to the extent that the result of that
+netting is a positive value: (ii) derivative assets, net of any matching liabilities, to the extent that
+the result of that netting is a positive value; (iii) the amount at which the liabilities of that Person
+would be shown OI] a balance sheet in accordance with generally accepted accounting principles
+in the United States, (iv) preferred stock; (v) you-controlling interests in another Person; and (vi)
+all of that Person's intangible assets (e.g., patents, trademarks. franchises, intellectual property,
+goodwill and any other assets not having a physical existence), in each case as shown 011 the most
+recent financial statements of such Person.
+
+        "Tariff" has the meaning set forth in Section 3.2.
+
+        "Term" has the meaning set forth in Section 2.3.
+
+        "Termination After Develo rent Period" has the meaning set forth in Section 2.4.2.
+
+        "Termination After Development Period Date"has the meaning set forth i11Section 2.4.2.
+
+        "Termination for Convenience"has the meaning set forth iii Section 2.4. 1.
+
+                                                   5
+CONFIDENTIAL
+      "Termination for Convenience Date" has the meaning set forth in Section 2.4.1.
+
+      "Termination Payment" has the meaning set forth in Section 2.5.1(ii).
+
+      "Utility" has the meaning set forth in the preamble to this Agreement.
+
+      "Utility Rules and Regulations" has the meaning set forth in the Recitals to this Agreement.
+
+        1.2     Interpretation. All references in this Agreement to an "Article," "Annex,"
+"Section," "Exhibit," or "Schedule" are to an Article, Annex, Section, Exhibit, or Schedule of this
+Agreement, unless the context requires otherwise. The Annexes, Exhibits, and Schedules of this
+Agreement are all hereby incorporated and made a part hereof and are an integral part of this
+Agreement. The article and section headings contained in this Agreement are solely for the
+purpose of reference, are not part of the agreement, and will not in any way affect the meaning or
+interpretation of this Agreement. The words "this Agreement," "hereunder," "hereby," "thereof,"
+"thereunder," or words of similar import refer to this Agreement as a whole and not to a particular
+Article, Section, subsection, clause, or other subdivision of this Agreement, unless the context
+requires otherwise. Whenever the context requires, the words used in this Agreement include the
+masculine, feminine, and neuter gender, and the singular and the plural. The words "include,"
+"includes," and "including" are illustrative, not exclusive. When calculating the period of time
+before which, within which, or following which any act is to be done or step taken pursuant to
+this Agreement, the date that is the reference date in calculating such period will be excluded. If
+the last day of such period is a non-Business Day, the period in question will end on the next
+Business Day. References to "day" means calendar days, unless Business Days are specified.
+References to Dollars or $ are to U.S. dollars. Subject to any applicable restrictions in this
+Agreement and unless specified otherwise, references to agreements or other contractual
+obligations refer to such agreements or contractual obligations as amended, supplemented,
+restated, or otherwise modified from time to time. The Parties have participated jointly in the
+negotiation and drafting of this Agreement, and, in the event an ambiguity or question of intent
+or interpretation arises, this Agreement will be construed as jointly drafted by the Parties and no
+presumption or burden of proof will arise favoring or disfavoring any Party by virtue of the
+authorship of any provision of this Agreement. In the event of any conflict between (a) the terms
+of this Agreement and (b) the Utility Rules and Regulations or Tariff, the terms of this Agreement
+shall control.
+
+                                  ARTICLE II
+                      EFFECTIVE DATE; TERM; TERMINATION
+
+         2.1    Effective Date. This Agreement will be effective when (a) it has been executed
+and delivered by both Parties and (b) each Palty's termination rights in Section 2.2 have expired
+or been waived by Utility or Customer, as applicable, pursuant thereto (such waiver to be in
+Utility's or Customer's respective sole discretion) (the "Effective Date"), provided that prior to
+the Effective Date those rights and obligations arising under Section 2.2, ARTICLE IX, and the
+defined terms in Section 1.1 used in the foregoing Sections and any other rights and obligations
+hereunder expressly arising upon the Execution Date will be effective as of the Execution Date.
+Utility will provide written notice to Customer of the Effective Date within five (5) Business Days
+of its occurrence.
+
+                                                6
+CONFIDENTIAL
+       2.2     Commission Approval.
+
+               2.2.1 Utility will use commercially reasonable efforts to file, within twenty five
+ (25) Business Days after the Execution Date, this Agreement with the ACC for the Commission
+ Approval, and Utility will use good faith efforts to ursue th e Commission A roverl. If
+ Comn ilSS1OIl
+          . A royal is not secured on ox before
+               W                                      i                             i
+                                            (the "Commission Approval Deadline"), then this
+ Agreement shall automatically terminate. The Commission Approval Deadline may be extended
+ _                          upon the written request of Customer.
+
+                2.2.2 If the ACC issues an order approving this Agreement on or before the
+ Commission Approval Deadline, but in form and substance where such order approving this
+ Agreement would materially affect the Utility's or Customer's respective business that is not
+ acceptable to Utility or Customer, as applicable, in Utility' s or Customer's reasonable discretion,
+ then such Party may terminate this Agreement in accordance with Section 2.2.3.
+
+                 2.2.3 Either Party,  _                      after the date the ACC issues an order
+ approving this Agreement, but in a form and substance not acceptable to Utility or Customer as
+ set forth in Section 2.2.2 (the "Commission Approval Termination Deadline"), can elect to
+ terminate this Agreement in accordance with Section 2.2.2, by providing the other Party written
+ notice thereof on or before the Commission Approval Termination Deadline, provided that each
+ o f Utlt
+       1I   an d Customer ma extend the Commission Approval Termination Deadline           _
+                                  by providing Customer or Utility, as applicable, written notice
+ thereof on or before the Commission Approval Termination Deadline if such Party providing
+ notice is actively pursuing good faith efforts to reach a resolution with the ACC acceptable to
+ Utility and Customer in their respective reasonable discretion, which resolution may include one
+ or more amendments to this Agreement, provided any required amendment must be mutually
+ acceptable to both Parties in their respective reasonable discretion. If this Agreement is
+ terminated pursuant to this Section 2.2, then all further obligations of the Parties under this
+ Agreement (other than the provisions which by their terms are intended to survive the
+ termination of this Agreement) will be terminated without further liability of either Party to the
+ other Party. Under no circumstances will either Party have any liability to the other Party due to
+ the failure to secure the Commission Approval by the Commission Approval Deadline or in form
+ and substance not acceptable to Utility or Customer as set forth in Section 2.2.2. If Utility or
+ Customer fails to terminate this Agreement pursuant to this Section 2.2 on or before the
+ Commission Approval Termination Deadline, as it may be extended as provided for above, then
+ both Party's termination right under this Section 2.2 will expire and be deemed waived as of
+ such applicable date, and be of rio further force and effect.
+
+       2.3     Term. Unless earlier terminated in accordance with the terms of Section 2.4,
+Section 2.5, Section 2.6, or Section 2.7, this Agreement will remain in effect for a period which
+commences on the Effective Date and continues until that date which is ten (10) years following
+the Commencement Date (the "Term"). The Term shall automatically be extended for successive
+one (1) year periods unless either Party gives written notice of termination no less than one (1)
+year prior to the end date of the Term, provided, that if Utility gives such written notice of
+termination, after the end of the Term, then Customer shall continue to have the right to receive
+
+
+                                                 7
+CONFIDENTIAL
+retail electric service from Utility in accordance with the Utility Rules and Regulations and then~
+applicable tariffs.
+
+      2.4    Customer Termination Rights. Without limiting any other termination right of
+Customer under this Agreement:
+
+                 2.4.1 Termination for Convenience After Commencement Date. After the
+    Commencement Date, Customer will have the right to terminate this Agreement for
+    convenience upon not less than three (3) years' prior written notice to Utility ("Termination
+    for Convenience"), which notice shall specif y the date on which Electric Service shall
+    terminate (such date the "Termination for Convenience Date"). Neither Party will have any
+    liability to the other Party as a result of such a termination, provided that during such three
+    (3)-year period this Agreement will remain in full force and effect and both Parties will remain
+    obligated to perform their respective obligations in accordance with the terms of this
+    Agreement. If Customer terminates this Agreement pursuant to this Section 2.4.1, then all
+    further obligations of the Parties under this Agreement (other than the provisions that by their
+    terms are intended to survive the termination of this Agreement) will be terminated as of the
+    Termination for Convenience Date without further liability of either Party to the other Party,
+    provided that nothing herein will relieve either Party from any liability hereunder incurred
+    prior to the Termination for Convenience Date.
+
+                     2.4.2 Termination After the Development Period and Prior to the
+    Commencement Date. After the Development Period and prior to the Commencement Date,
+    Customer will have the right to terminate this Agreement for convenience upon written notice
+    to Utility ("Termination After Development Period"). The effective date of Termination After
+    Development Period shall be the date of notice of termination to Utility ("Termination After
+    Development Period Date"). If this Agreement is terminated pursuant to this Section 2.4.2,
+    Customer will be liable to pay Utility the applicable Termination Payment set forth in Section
+    2.5. 1(ii)(b). If Customer terminates this Agreement pursuant to this Section 2.4.2, then all
+    further obligations of the Parties under this Agreement (other than the provisions that by their
+    terms are intended to survive the termination of this Agreement) will be terminated as of the
+    Termination After Development Period Date, provided that nothing herein will relieve either
+    Party from any liability hereunder incurred prior to the Termination After Development
+    Period Date.
+
+        2.5    Termination Payment.
+
+               2.5.1        The Termination Payment, if any, shall be paid on the date upon which
+the termination of this Agreement takes effect. Notwithstanding anything to the contrary contained
+in Rate TILPSTHV and the Utility Rules and Regulations but otherwise subject to the provisions
+of this Agreement, including Section 2.4 and Section 2.7, if after the Effective Date this
+Agreement:
+
+                             (i)    Is terminated due to a Termination for Convenience,
+pursuant to Section 2.4.1, there shall be no Termination Payment nor any other liability for
+termination of this Agreement (where the Parties acknowledge that Customer shall pay for Electric
+
+
+                                                8
+CONFIDENTIAL
+Service provided by Utility in accordance with the terms of this Agreement until the Termination
+for Convenience Date).
+
+                              (ii)   Is terminated pursuant to any reason other than Termination
+for Convenience in accordance with Section 2.4.1, or due to a material breach by the Utility in
+accordance with Section 2.6.2, Customer will be liable to pay Utility a termination payment equal
+to (in each case, a "Termination Pa ne11t"):
+
+                                    (a)     For the period commencing 011 the Execution Date
+       and continuing until Customer either (i) satisfies or waives the Development Rights
+       Contingency, or (ii) makes an election to transfer the Electric Service to a Replacement
+       Facility in accordance with Section 2.7 (such period, the "Development Peliod"), the
+       Termination Payment shall be Zero Dollars ($0.00),
+
+                                  After the Development Period and prior to the
+                                       (b)
+       Commencement Date, the Tenuination Payment shall be Forty Million Dollars
+       ($40,000,000.00), or
+
+                                         (c)      Upon the Commencement Date and continuing for
+       the remainder of the Tenn, the Termination Payment shall be an amount equal to the total
+       of all Minimum Billing Demand Charges ($) which would have been due (calculated based
+       11pon the Contract Capacity), from the date upon which the termination of this Agreement
+       takes effect, 1u1til the earlier of: (x) three (3) years after the date upon which the termination
+       of this Agreement takes effect, (y) three (3) years after the date Electric Service is
+       terminated in accordance with this Agreement, or (z) the expiration of the then-current
+       Term; provided, if such period includes any partial calendar month, then the Minimum
+       Billing Demand Charges ($) with respect to such partial month shall be prorated in
+       accordance with the number of days in such month: provided. however that any payments
+       for Demand Charges (as defined in Rate TILPSTHV) made by Customer to Utility for
+       Electric Service provided to Customer after the date of Utility's notice of temrination
+       pursuant Section 2.6.1 and prior to the date upon which such termination takes effect shall
+       be credited against any Termination Payments made pursuant to Section 2.5.1(ii)(b) or
+       Section 2.5.l(ii)(c).
+
+                  2.5.2 Illustrative and non-definitive examples of how Termination Payments
+    would be calculated under Section 2.5.1 are set forth in Exhibit A.
+                                                                !111111111111111_
+
+
+
+
+                    2.5.3 Each Party acknowledges and agrees that: (a) the damages Utility
+    would incur due to early termination of this Agreement are difficult Ol impossible to predict
+    with certainty, (b) it is impractical and difficult to assess actual damages in these
+    circumstances, and, therefore, (c) the Termination Payment as agreed to by the Parties is a
+    fair and reasonable calculation of damages and not a penalty. Notwithstanding anything in
+    this Agreement to tlle contrary, the aggregate liability of Customer to Utility for early
+    t     .
+     enuinat ion of this A gleement hs lal no fexcee d. IN larl aggrega fe. an amourTe Inal i tot l1e
+    a licable Tenniuation Pa     ent.
+
+
+
+
+                                                   9
+CONFIDENTIAL
+       2.6     Termination for Cause.
+
+                    2.6.1 This Agreement may be terminated for cause by Utility upon written
+    notice to Customer for any reason permitted under the Utility Rules and Regulations for
+    termination of the Electric Service, subject to any notice, cure or other due process rights set
+    forth in the Utility Rules and Regulations.
+
+                    2.6.2 This Agreement may be terminated by Customer if Utility is in material
+   breach of this Agreement and has not cured such breach within thirty (30) days of written
+   notice from Customer, provided that such thirty (30)-day period shall automatically be
+   extended if such breach cannot reasonably cured within such thirty (30)-day period and Utility
+   is diligently pursuing such cure. If Customer terminates this Agreement pursuant to this
+   Section 2.6.2, then all further obligations of the Parties under this Agreement (other than the
+   provisions that by their terms are intended to survive the termination of this Agreement) will
+   be terminated as of the date upon which termination of this Agreement takes effect without
+   further liability of either Party to the other Party, provided that nothing herein will relieve
+   either Party from any liability hereunder incured prior to the date upon which termination of
+   this Agreement takes effect.
+
+        2.7     Development Rights Contingency. Until the earlier of (a) satisfaction, or
+Customer's waiver of, the Development Rights Contingency and (b) April 30, 2026, Customer
+may elect, upon delivery of written notice to Utility to: (i) immediately terminate this Agreement
+without Termination Payment or other penalty, or (ii) transfer Electric Service hereunder to a
+Replacement Facility. In the event that Customer transfers Electric Service to a Replacement
+Facility in accordance with the previous sentence, then, at the election of Customer, if specified
+by Customer in the written notice of such election to transfer Electric Service, the Outside Start
+Date may be extended to a date no later than November l, 2027 at Customer's option and the
+Replacement Facility to which Electric Service is transferred shall become the Customer's
+Facility. If Customer has not delivered the written notice required under the first sentence of this
+Section 2.7 to Utility on or before April 30, 2026, then Customer's rights under this Section 2.7
+to terminate or relocate Electric Service shall immediately expire. For the avoidance of doubt, if
+service is transferred to a Replacement Facility, then Customer shall be responsible for all costs
+for physical upgrades required to provide service to those sites, which shall be documented in a
+separate project construction agreement in form and substance acceptable to Utility.
+
+                                        ARTICLE IIl
+                                      ENERGY SUPPLY
+
+        3.1     Electric Service. Subject to the other terms and conditions of this Agreement,
+starting on the Commencement Date, Utility will provide Customer with retail electric service to
+Customer's Facility in accordance with Utility's Large Power Service Time-of-Use - High
+Voltage Rate Schedule ("Rate TILPSTHV") and Utility's other Utility Rules and Regulations
+("Electric Service"). Electric Service shall be provided by two (2) separate l38kv Primary
+Service lines (as that term is defined in the Utility Rules and Regulations), to be installed and
+configured as set forth in the Project Construction Agreement. Electric Service under each 138
+kV Primary Service line referenced in the immediately preceding sentence shall be separately
+metered as set forth in Exhibit F, but coincident energy demand and energy consumption shall be
+
+                                                10
+CONFIDENTIAL
+totalized under a single account for billing purposes. Nothing in this Agreement shall limit
+Customer's ability to install generation and/or storage resources, including carbon-free generating
+resources and other similar Customer-identified resources, to facilitate the electricity demand
+requirements for Custouler's Facility to the extent permitted under the Utility Rules and
+Regulations.
+
+       3.2     Tariff Rate. Utility will bill Customer and Customer will pay Utility for Electric
+Service in accordance with the terns and conditions of the Bundled Standard Offer Service of
+
+
+
+
+t--i-ll
+Rate TILPSTHV (including all taxes, fees, riders and other cost adjustments applicable to
+Customer) (or a successor rate as set forth below) ("Tariff") and Utility Rules and Regulations,
+as such ten's and conditions ma be modified b this A eeinent.
+
+
+                             Electric Service hereunder may be changed to a different rate
+schedule that replaces the Rate TILPSTHV only upon the mutual agreement of Utility and
+Customer.
+
+      3.3    Customer's Contract Capacity. Subject to the other ten's arid conditions of this
+Agreement, during the Tenn, Utility will deliver to Customer such amounts of electric energy to
+the Point of Delivery as Customer requires to meet Customer's load requirements at Customer's
+Facility up to, but not in excess of the Contract Capacity. Solely for the purpose of calculating
+Custolne1's monthly On-Peak billing demand plusuant to the section titled "Billing Demand" of
+Rate TILPSTHV, Customer's "contract capacity" (as that term is used in such section) shall be
+deemed to be 75% of the Contract Capacity for the applicable billing period. Upon the mutual
+ written agreement of the Parties, the Contract Capacity during the Load Ramp Period may be
+increased 11p to the Maximum Contract Capacity. Customer shall submit requests to increase the
+Contract Capacity no less than one himdred eighty (180) days prior to the Customer's requested
+effective date for any increase i11 Contract Capacity and Utility shall conf mf whether Utility
+approves the requested increase to Contract Capacity within forty-five (45) days of Customer's
+request.
+
+       3.4      Additional Capacitv. During the period commencing on the Effective Date and
+continuing until the Commencement Date, Utility will use good faith efforts and collaborate with
+Customer to identify up to an additional sixty-four (64) MW of additional firm generation
+resources above the Contract Capacity that could be used to serve Customer's load, including
+carbon-Hee generation resources and other similar Customer-identified resources. If Utility
+identifies resources needed to provide such additional capacity, then the Parties will negotiate in
+good faith 011 the terns and conditions of an amendment to this Agreement to increase the
+Contract Capacity by the amount of such additional capacity (including any amended load ramp)
+sought by Customer (the amount of the increase in Contract Capacity mutually agreed by Utility
+and Customer hereafter the "Additional Capacity"). If both Parties agree, such agreement to be
+in their sole discretion, on the terns and conditions of the amendment, then the Parties will
+execute an amendment to this Agreement in accordance with Section 9.7 to memorialize such
+agreement of the Parties. Notwithstanding the foregoing, Customer reserves the right to request
+Electric Service iii addition to the Contract Capacity and the Additional Capacity in accordance
+ with the Utility Rules and Regulations.
+
+
+                                               11
+CONFIDENTIAL
+                                       ARTICLE IV
+                                   CUSTOMER SECURITY
+
+       4.1     Provision of Customer Security. Commencing fifteen (15) Business Days after
+the Effective Date and, thereafter, during the Term, Customer must provide and maintain
+Customer Security as required by this ARTICLE IV.
+
+        4.2     Customer Security. Except as otherwise permitted under the terms of Section 4.3
+below, during the Term of this Agreement, Customer shall continuously maintain Customer
+Security in the amounts described as "Primary Security Requirements" on Exhibit B. Customer
+shall update the amount of Customer Security provided to Utility to reflect the applicable Primary
+Security Requirements set forth in Exhibit B within ten (10) Business Days after each of the
+following: (i) completion of the milestones described in the Primary Security Requirements, (ii)
+the Commencement Date, and each anniversary thereof, (iii) upon any modification of the
+Contract Capacity (i.e., pursuant to Section       or Section 3.4 above), (iv) the date on which the
+financial institution that issues any Customer Security ceases to be a Qualifying Institution, (v)
+the date on which Customer qualifies for the Reduced Security Requirements, and (vi) during any
+period in which the Reduced Security Requirements are applicable, any date on which Customer
+(or Guarantor if Customer does not meet the Credit Requirement and has a Guarantor that
+provides a guaranty in favor of Utility) ceases to satisfy the Credit Requirements (each a "Security
+Determination Date"). For any period in which Customer is required under the terms of the
+Exhibit B to maintain Customer Security in an amount specified as equal to the Termination
+Payment as of the applicable date, the amount of such security shall be equal to the Termination
+Payment that was required as of the most recent Security Determination Date. Within ten (10)
+Business Days from receipt of a written request from Utility during the Tenn, Customer will
+provide to Utility all such financial information and records as Utility may reasonably request in
+order to verify that the financial institution issuing any Customer Security continues to be a
+Qualifying Institution. Utility will be entitled to draw upon the Customer Security for any
+amounts owing and not timely paid by Customer to Utility under this Agreement following
+Customer's failure to cure within ten (10) Business Days' notice from Utility of Customer's
+failure to make such payment. If of the expiration or early termination of this Agreement, no
+unpaid damages or other amounts are owed by Customer to Utility under this Agreement, then,
+within ten (10) Business Days of receipt of written request by Customer, Utility will return to
+Customer any Customer Security then held by Utility.
+
+       4.3     Reduced Security Requirements. If at any time after the third (3rd) anniversary of
+the Commencement Date, Utility determines Customer Ol Guarantor satisfies the Credit
+Requirements, then the Customer Security may be reduced to the amounts set forth under
+"Reduced Security Requirements" as set forth in Exhibit B, such that after such reduction, during
+the applicable period, the Reduced Security Requirement plus the maximum exposure (in Dollars)
+on any guaranty provided by Guarantor is equal to the Primary Security Requirement for the
+applicable period. Customer must thereafter provide all such financial information and records
+as Utility may reasonably request in order to verify Customer or Guarantor (as applicable)
+continues to satisfy the Credit Requirements: (i) within six (6) weeks after the end of each
+calendar quarter, and (ii) within ten (10) Business Days from receipt of a reasonable written
+request from Utility. If at any time after the Customer fails to satisfy the Credit Requirements
+and does not have a Guarantor that satisfies the Credit Requirements that is providing a guaranty
+
+                                                12
+CONFIDENTIAL
+in favor of Utility, then within ten (10) Business Days after the earlier of Customer's receipt of
+notice from (a) any source that Customer no longer satisfies the Credit Requirements or (b) Utility
+requesting the posting of Customer Security, Customer must provide to Utility and thereafter
+maintain Customer Security in accordance with the Primary Security Requirements until such
+time as Customer or Guarantor satisfies the Credit Requirement pursuant to this Section 4.3.
+
+      4.4    No Interest on Security. Customer will not earn Ol be entitled to any interest on
+any Customer Security provided pursuant to this ARTICLE IV
+
+        4.5      Customer Security is Not a Limit on Liability. The Customer Security
+contemplated under this ARTICLE IV constitutes security for, but is not a limitation of,
+Customer's obligations and liabilities under this Agreement and is not Utility's exclusive remedy
+for Customer's failure to perform in accordance with this Agreement. To the extent Utility draws
+on any Customer Security, Customer must, within thirty (30) days following such draw, replenish
+or reinstate the Customer Security to the full amount then required under this ARTICLE IV. If
+any Customer Security provided by Customer pursuant to this ARTICLE IV will terminate or
+expire by its terms within thirty (30) days and Customer has not delivered to Utility replacement
+Customer Security in such amount and form as is required pursuant to this ARTICLE IV, then
+Utility will be entitled to draw the full amount of the Customer Security and to hold such amount
+as Customer Security until such time as Customer delivers to Utility replacement Customer
+Security in such amount and form as is required pursuant to this ARTICLE IV.
+
+                                     ARTICLE v
+                                OPERATIONAL MATTERS
+
+         5.1    Notification. During the Term, Customer will not increase its consumption of
+electric power and energy in a manner that would exceed the Contract Capacity. On January 15
+and July 15 of each year during the Term, Customer shall provide Utility with a good faith
+estimate of Customer's load for the following year, in such format reasonably requested by
+Utility. Additionally, Customer will notify Utility not less than one hundred eighty (180) days
+prior to any significant anticipated change in load characteristics or installation of devices at
+Customer's Facility that could impact the operation of Utility's electric system or Customer's
+interaction with Utility's electric system, provided Utility shall cooperate with Customer and
+make commercially reasonable efforts to accommodate any such Customer changes submitted
+with less than one hundred eighty (180) days' notice. No such installation will be allowed without
+(a) the prior written approval of Utility, such approval not to be unreasonably withheld,
+conditioned or delayed, and (b) compliance by Customer with all requirements set forth in this
+Agreement and the Utility Rules and Regulations.
+
+                              ARTICLE VI
+             REPRESENTATIONS AND WARRANTIES OF THE PARTIES
+
+      Each Party represents and warrants to the other Party as of the Execution Date as follows:
+
+        6.1    Organization; Authoritv, Binding Obligation. Such Party is duly formed, validly
+existing and in good standing, as applicable, under the Applicable Laws of the jurisdiction of its
+formation. Such Party has the requisite entity power and authority to enter into this Agreement
+
+                                               13
+CONFIDENTIAL
+and to carry out its obligations under this Agreement. The execution and delivery by such Party
+of this Agreement and the performance by such Party of its obligations hereunder have been duly
+authorized by all requisite entity action on the part of such Party. This Agreement has been duly
+executed and delivered by such Party and, assuming due authorization, execution, and delivery
+by the other Party, this Agreement constitutes a legal, valid, and binding obligation of such Party,
+enforceable against it in accordance with its terms, subject to applicable bankruptcy, insolvency,
+fraudulent conveyance, reorganization, moratorium and similar Applicable Laws affecting
+creditors' rights generally and subject, as to enforceability, to general principles of equity.
+
+        6.2     No Conflicts. The execution and delivery of this Agreement by such Party does
+ not, and the performance by such Party of its obligations under this Agreement, will not:
+
+                              (i)     conflict with or result in a violation or breach of any of the
+terms, conditions or provisions of such Party's organizational documents,
+
+                             (ii)     result in a default (or give rise to any right of termination,
+cancellation or acceleration) under any of the terms, conditions or provisions of any material
+agreement (with or without notice or lapse of time or both) to which such Pa.rty is a party,
+
+                             (iii) conflict with or result in a violation or breach of any term or
+provision of any Applicable Law applicable to such Party, or
+
+                              (iv)   require the consent, authorization or approval of any Person
+(other than a Governmental Authority), except for such consents, authorizations and approvals as
+have been obtained as of the Execution Date,
+
+        6.3    Legal Proceedings. There is no action, suit or proceeding that is (a) outstanding
+Ol pending to which such Party or any of its Affiliates is a party or (b) to such Palty's knowledge,
+threatened in writing against such Panty or any of its Affiliates or any of its or their respective
+assets and properties, in each case, which challenge or seek to prevent, enjoin, or otherwise delay
+the performance by such Party of its obligations under this Agreement.
+
+        6.4    Compliance with Laws. Such Party is not in violation of or in default under any
+ Applicable Law where the effect of which to such Party, individually or in the aggregate, would
+ reasonably be expected to have a material adverse effect on such Party's ability to perform this
+ Agreement.
+
+                                    ARTICLE VII
+                                LINIITATION OF LIABILITY
+
+      7.1  Limitation of Liability. NOTWITHSTANDING ANY PROVISION OF THIS
+AGREEMENT TO THE CONTRARY, NO PARTY WILL, UNDER ANY CIRCUMSTANCES,
+BE LIABLE FOR SPECIAL, INDIRECT, CONSEQUENTIAL, INCIDENTAL, PUNITIVE OR
+EXEMPLARY DAMAGES, LOST PROFITS OR LOSS OF REVENUE, WHETHER BY
+STATUTE, IN TORT, COMMON LAW, STRICT LIABILITY OR CONTRACT OR
+OTI-IERWISE. THE PARTIES AGREE THAT ANY LIQUIDATED DAMAGES, OR OTHER
+SPECIFIED MEASURE OF DAMAGES EXPRESSLY PROVIDED FOR IN THIS
+ AGREEMENT, DO NOT REPRESENT SPECIAL, INDIRECT, CONSEQUENTIAL,
+                                                14
+CONFIDENTIAL
+INCIDENTAL, PUNITIVE OR EXEMPLARY DAMAGES AS CONTEMPLATED IN THIS
+SECTION 7.1.
+
+                               ARTICLE VIII
+                  DISPUTE RESOLUTION; GOVERNING LAW; VENUE
+
+         8.1      Dispute Resolution. In the event of any dispute or claim arising under this
+ Agreement Of related to the Electric Service, then each Party may exercise any right Ol remedy
+ available to it under this Agreement, the Utility Rules and Regulations or Applicable Law.
+
+      8.2  Governing Law.   THIS AGREEMENT AND THE RIGHTS AND
+ OBLIGATIONS OF THE PARTIES HEREUNDER WILL BE GOVERNED BY, ENFORCED
+ AND INTERPRETED IN ACCORDANCE WITH THE LAWS OF THE STATE OF ARIZONA
+ WITHOUT REGARD TO PRINCIPLES OF CONFLICTS OF LAW THAT WOULD APPLY
+ THE LAWS OF ANOTHER JURISDICTION.
+
+         8.3     Venue. Each of the Parties hereby irrevocably and unconditionally submits to the
+ exclusive jurisdiction of the federal and state courts located in Tucson, Arizona (or if no such
+ court will accept jurisdiction, in any state or federal court of general jurisdiction in the State of
+ Arizona, or if no such court will accept jurisdiction, in any court of competent jurisdiction in the
+ United States) with respect to any proceeding relating to this Agreement. Further, each of the
+ Parties hereby irrevocably and unconditionally waives any objection or defense that it may have
+ based on improper venue or forum non conventens to the conduct of any such proceeding in any
+ such courts. The Parties agree that either or both of them may file a copy of this paragraph with
+ any court as written evidence of the knowing, voluntary and bargained agreement between the
+ Parties irrevocably to waive any objections to venue or to convenience of forum. Each of the
+ Parties (on behalf of itself and its Affiliates) agrees that a final judgment in any such action or
+ proceeding will be conclusive and may be enforced in other jurisdictions by suit on the judgment
+ or in any other manner provided by Applicable Law.
+
+                                         ARTICLE IX
+                                       MISCELLANEOUS
+
+        9.1     Confidentiality.
+
+                             (i)   Confidential Information. In addition to the obligations of
+the Parties pursuant to the Confidentialit and No n -Dsclosure
+                                                      l        Agreement between Utility and
+Beale Infrastructure Group, LLC,                        (the "Confidentialitv Agreement"), the
+Parties will hold in confidence all information that has been or will be communicated or
+transmitted to each other in connection with the peifonnance of this Agreement that has been
+marked with an identifier signifying that is confidential, non-public or proprietary (the
+"Confidential Information"), and not disclose, distribute, or disseminate the Confidential
+Information in any way to any third party, except as provided in this Agreement. Each Party will
+not use the Confidential Information directly or indirectly for any purpose other than for
+performing under this Agreement. Each Party will not disclose any Confidential Information in
+any manner whatsoever, in whole or in part, without the prior written consent of the disclosing
+Party, provided, however, that a Party may disclose Confidential Information to individuals
+
+                                                 15
+CONFIDENTIAL
+confidentially bound to the receiving Party who need to know the Confidential Information in
+order to accomplish the purpose for which the Confidential Information was disclosed, who are
+informed of the confidential nature of the Confidential Information, and who agree to be bound by
+the terms of this Section 9. 1 , or are bound to the disclosing party under a confidentiality agreement
+containing substantially similar terms.
+
+                               (ii)    Exclusions. Confidential Information does not include
+information that (a) is or becomes generally available to the public other than as a result of a
+disclosure by either Party in contravention of this Agreement, (b) was known by the receiving
+Party on a non-confidential basis prior to its disclosure, (c) is received from a third party without
+breach of this Agreement, (d) is independently developed by a Party without reference to the other
+Palty's Confidential Information, Ol (e) is legally required to be disclosed, provided, however, that
+the disclosing Party will immediately inform the other Party of the need for such disclosure so that
+the other Party may seek a protective order or other appropriate mechanism, to maintain the
+confidentiality of such information. Notwithstanding anything to the contrary in the
+Confidentiality Agreement or this Section 9.1, (x) Customer acknowledges that Utility may file
+with the ACC or any other Governmental Authority infoimation set faith in this Agreement,
+including the Agreement itself, and Customer consents to such filing, provided Utility shall consult
+with Customer regarding appropriate redactions prior to such filings (and, in the event that Utility
+and Customer are unable to agree upon such redactions, provide Customer opportunity to seek an
+appropriate protective order), and (y) this Agreement, as redacted pursuant to the foregoing
+subsection (x) does not constitute Confidential Information for purposes of such tiling.
+
+                                (iii) Public Announcements. Neither Party will issue any press
+release or make any public announcement relating to the subject matter of this Agreement without
+the prior written approval of the other Party (which will not be unreasonably withheld, conditioned
+or delayed), provided, however, that either Party may make a public disclosure in conformity with
+Section 9. l(ii)(e).
+
+                                (iv) Survival. The confidentiality obligations in this Agreement
+will survive for a period of two (2) years after the expiration or early termination of this Agreement.
+
+         9.2         Notices.
+
+                                 (i)    Notice Addresses. Unless this Agreement specifically
+requires otherwise, any notice, demand or request provided for 111 this Agreement, OI served, given
+or made in connection with this Agreement, will be in writing and will be deemed properly served,
+given or made if delivered in person or sent by email, by registered or certified mail, postage
+prepaid, Ol by a nationally recognized overnight courier service that provides a receipt of delivery,
+in each case, to a Party at its address specified below:
+
+If to Utility, to:
+
+Tucson Electric Power Company
+88 East Broadway Boulevard
+Tucson, AZ 8570 l
+
+
+                                                  16
+CONFIDENTIAL
+_
+with a copy to:
+
+
+
+
+Q
+Tucson Electnc Power Company
+88 East Broadway Boulevard
+Tucson. AZ 85701
+
+
+
+If to Customer, to:
+
+Huulphrey's Peak Power, LLC
+
+
+
+
+                                                            _
+c/o Beale Infrastructure Group, LLC
+1 Embarcadero Center, Suite 1350
+San Francisco. CA 9-11 I 1
+
+
+
+
+with a copy to:
+
+
+
+
+                                (ii)    Effective Time. Notice given by personal delivery, mail or
+overnight courier pursuant to this Section 9.2 will be effective upon physical receipt. Notice given
+by email pursuant to this Section 9.2 will be effective as of (a) the date of delivery if delivered
+before 5:00 p.n1. local time on any Business Day, or (b) the next succeeding Business Day if
+delivery is after 5:00 p.1n. local time on any Business Day or during any non-Business Day.
+
+         9.3    Regulatorv Autliorities. This Agreement is subject to all Applicable Laws. The
+ Parties do not intend that the Parties' execution of this Agreement will serve to extend or expand
+ any Governmental Authority's jurisdiction or control over such Patty.
+
+         9.4     Entire Agreement; Scope of Agreement. This Agreement supersedes all prior
+ discussions and agreements between the Parties with respect to the subject matter hereof (other
+ than the Confidentiality Agreement), and, together with Rate TILPSTHV and the Utility Rules
+ and Regulations, contains the sole and entire agreement between the Parties hereto with respect
+ to the subject matter hereof. All obligations of and restrictions 011 Customer contained in this
+ Agreement are limited and only applicable to the Electric Service provided under this Agreement
+ (which, for the avoidance of doubt. is 11p to the Maximum Contract Capacity).
+
+
+                                                17
+CONFIDENTIAL
+         9.5    Expenses. Except as otherwise expressly provided in this Agreement, each Party
+ will pay its own costs and expenses incurred in connection with the negotiation, execution and
+ performance under this Agreement.
+
+        9.6     Waivers .
+
+                                 (i)     Grant of Waivers. Any term or condition of this Agreement
+may be waived at any time by the Party that is entitled to the benefit thereof, but no such waiver
+will be effective unless set forth in a written instrument duly executed by or on behalf of the Party
+waiving such term or condition. No waiver by any Party of any term or condition of this
+Agreement, in any one or more instances, will be deemed to be or construed as a waiver of the
+same or any other term or condition of this Agreement on any future occasion. All remedies, either
+under this Agreement or by Applicable Law or otherwise afforded, will be cumulative and not
+alterative.
+
+                                (ii)   Exercise of Remedies. No failure or delay of any Party, in
+any one or more instances, (a) in exercising any power, right or remedy (other than failure or
+unreasonable delay in giving notice of default) under this Agreement or (b) in insisting upon the
+strict performance by the other Party of such other Party's covenants, obligations or agreements
+under this Agreement, will operate as a waiver, discharge or invalidation thereof, nor will any
+single or partial exercise of any such right, power or remedy or insistence on strict performance,
+or any abandonment or discontinuance of steps to enforce such a right, power or remedy or to
+enforce strict performance, preclude any other or future exercise thereof or insistence thereupon
+or the exercise of any other right, power or remedy. The covenants, obligations and agreements
+of a defaulting Panty and the rights and remedies of the other Party upon a default will continue
+and remain in full force and effect with respect to any subsequent breach, act or omission.
+
+        9.7      Amendment. This Agreement may be amended, supplemented or modified only
+ by a written instrument duly executed by the Parties and approved by the ACC.
+
+        9.8     Assignment.
+
+                             (i)     In General. Except as set forth in this Section 9.8, neither
+this Agreement nor any right, interest, or obligation hereunder may be assigned or delegated by
+any Party without the prior written consent of the other Party, which consent will not be
+unreasonably withheld, conditioned or delayed. Any assignment of this Agreement in violation of
+the foregoing will be, at the option of the non-assigning Party, void. This Agreement is binding
+upon, inures to the benefit of, and is enforceable by the Parties and their respective successors and
+permitted assigns.
+
+                                (ii)     Assignment by Utility. Utility may, without the consent of
+Customer, transfer or assign this Agreement, or assign or delegate its rights and obligations under
+this Agreement, in whole or in part, (a) if such transfer, assignment or delegation is made to an
+Affiliate of Utility and such Affiliate enters into an assignment and assumption agreement, in form
+and substance reasonably satisfactory to Customer, pursuant to which such Affiliate assumes all
+of Utility's obligations hereunder and otherwise agrees to be bound by the terms of this Agreement,
+or (b) in connection with sale of all or substantially all of the assets of Utility or a transaction
+
+                                                 18
+CONFIDENTIAL
+resulting in a change of control of Utility. Utility will provide Customer with prompt written
+notice of any such transfer, assignment or delegation.
+
+                              (iii) Assignment by Customer. Customer may transfer O1 assign
+this A greemeut or assign or delegate its ii llts and obligations under this Agreement, in whole or
+Ill an :
+
+
+
+such transferee or assignee ellters into an assignment and assumption agreement, m form an
+substance reasonably satisfactory to Utility, pursuant to which such transferee or assignee assumes
+all of Customer's obligations hereunder and otherwise agrees to be bound by the terms of this
+Agreement, provided that the Customer Security remains in full force and effect in accordance
+with its ten's and without change due to such transfer Ol assignment (or new or replacement
+Customer Security is provided by such transferee or assignee). In addition to the foregoing, if, at
+the time of any transfer or assignment, the Customer Security is being provided M accordance with
+the Reduced Security Requirements. the transfer or assignment shall only be effective if either (a)
+the transferee or assignee satisfies the Credit Requirements, or (b) the transferee or assignee
+provides Customer Security in the amount required under the Primary Security Requirements.
+Customer will provide Utility with prompt written notice of any such transfer, assignment or
+delegation.
+
+                                (iv)  Liabili After Asst          ent. A Party's assignment or
+transfer of rights Ol obligations pursuant to and in accordance with this Section 9.8 will release
+such Party from any liability and financial responsibility for the performance theleof arising after
+(but not before) any such transfer or assignment, provided. however, that such release shall only
+be effective if in the case of Customer, the assignee meets all Primary Seciuity Requirements or
+Reduced Security Requirements, as applicable.
+
+        9.9      No Third Party Beneficiary. The ten's and provisions of this Agreement are
+ intended solely for the benefit of each Party hereto and dieir respective successors or permitted
+
+ other Person                                               i iiii
+ assigns, and it is not the intention of the Parties to confer third   benefici.
+
+
+       9.10 Headings. The headings used in this Agreement have been inserted for
+                                                                                  rig
+                                                                                   . hts u on an
+
+
+
+ convenience of reference only and do not de6ne or limit the provisions hereof
+
+        9. 11 Recitals. The Recitals set forth above are true and correct and incorporated into
+ this Agreement by reference.
+
+        9.12 Survival. After termination of this Agreement, those provisions that specifically
+ provide for survival beyond termination. and the provisions regarding limitation of liability, will
+ survive indefinitely or until the expiration of the time period specified elsewhere in this
+Agreement with respect to the provision in question. A11 payment obligations and liabilities of a
+Party incurred before the early termination or expiration of this Agreement will survive the early
+tenniuation or expiration of this Agreement.
+
+
+                                                19
+CONFIDENTIAL
+        9.13 Further Assurances. Each Party will, from time to time, take all such further
+actions and execute and deliver all such further instruments Of documents, as the other Party may
+reasonably request to carry out the provisions of this Agreement.
+
+         9. 14 Invalid Provisions. If any provision of this Agreement is held to be illegal, invalid
+or unenforceable under any present or future Applicable Law, and if the rights or obligations of
+any Party under this Agreement will not be materially and adversely affected thereby, (a) such
+provision will be fully severable, (b) this Agreement will be construed and enforced as if such
+illegal, invalid or unenforceable provision had never comprised a part hereof, (c) the remaining
+provisions of this Agreement will remain in full force and effect and will not be affected by the
+illegal, invalid or unenforceable provision or by its severance herefrom and (d) the Parties will
+negotiate an equitable adjustment in the provisions of this Agreement with a view toward
+effecting the purposes of this Agreement, and the validity and enforceability of the remaining
+provisions, or portions or applications thereof, will not be affected thereby.
+
+       9.15 Counterparts. This Agreement may be executed in any number of counterparts,
+each of which will be deemed an original, but all of which together will constitute one and the
+same instrument. A validly executed copy of this Agreement delivered by facsimile, e-mail
+or other means of electronic transmission will be deemed to have the same legal effect as
+delivery of an original validly executed copy of this Agreement.
+
+                                    [Signature page jbIIows.]
+
+
+
+
+                                                20
+       IN WITNESS WHEREOF, this Agreement has been executed by the Parties as of the
+Execution Date.
+
+
+                                    UTILITY:
+
+
+                                    TUCSON ELECTRIC POWER COMPANY,
+
+
+
+
+                                    _
+                                    an Arizona corporation
+
+
+
+
+                                    CUSTOMER:
+
+
+                                    HUMPHREY'S PEAK POWER, LLC,
+                                    a Delaware limited liability company
+
+
+                                    By:
+                                    Name:
+                                    Title: Authorized Signatory
+
+
+
+
+                         [Signature Page to Energy Supply Agreement]
+      IN WITNESS WHEREOF, this Agreement has been executed by the Patties as of the
+Execution Date.
+
+
+                                    UTILITY:
+
+
+                                    TUCSON ELECTRIC POWER COMPANY,
+                                    an Arizona coxporatiou
+
+
+
+
+                                    CUSTOMER:
+
+
+                                    HUMPHREY'S PEAK POWER, LLC,
+                                    a Delaware limited Liability company
+
+
+
+
+                                                                       '
+
+
+                         [Signature Page to Enelgv Supply Agreement]
+    Exhibit A
+Termination Payment
+
+
+
+
+   Exhibit A - 1
+Exhibit A - Termination Payment
+                                                                  Duration of Minimum Billing
+                                                                   Demand for Termination
+                                                                           Payment              Termination Paymentmmlal
+  Periodl44                         Monthly                                (Months)                      ($M)
+
+After the Development Period and prior to the Commencement Date              NlA                          $40
+
+              Presuming May 1, 2027 is the Commencement Date, then:
+      1                              May-27                                   36
+      2                              Jun-27                                   36
+      3                              Jul27                                    36
+      4                              Aug-27                                   36
+      5                              Sep-27                                   36
+      6                              Oct-27                                   36
+      7                              Nov-27                                   36
+      8                              Dec-27                                   36
+      9                              Jan-28                                   36
+      10                             Feb28                                    36
+     11                              Mar-28                                   36
+      12                             Apr-28                                   36
+      13                             May-28                                   36
+      14                             Jun-28                                   36
+      15                             Jul-28                                   36
+      16                             Aug-28                                   36
+      17                             Sep-28                                   36
+      18                             Oct-28                                   36
+      19                             Nov-28                                   36                         $184
+      20                             Dec-28                                   36                         $184
+     21                              Jan-29                                   36                         $184
+      22                             Feb-29                                   36                         $184
+     23                              Mar-29                                   36                         $184
+      24                             Apr-29                                   36                         $184
+      25                             May-29                                   36                         $184
+      26                             Jun-29                                   36                         $184
+      27                             Jul-29                                   36                         $184
+      28                             Aug-29                                   36                         $184
+      29                             Sep-29                                   36                         $184
+      30                             Oct-29                                   36                         $184
+     31                              Nov-29                                   36                         $184
+      32                             DeC-29                                   36                         $184
+      33                             Jan-30                                   36                         $184
+      34                             Feb-30                                   36                         $184
+      35                             Mar-30                                   36                         $184
+      36                             Apr-30                                   36                         $184
+      37                             May-30                                   36                         $184
+      38                             Jun-30                                   36                         $184
+      39                             Jul-30                                   36                         $184
+      40                             Aug-30                                   36                         $184
+     41                              Sep-30                                   36                         $184
+Exhibit A - Termination Payment
+                                   Duration of Minimum Billing
+                                    Demand for Termination
+                                            Payment              Termination Paymentmmlal
+  Period144             Month(5l            (Months)                      ($M)
+     42                  Oct-30                36                         $184
+     43                  Nov-30                36                         $184
+     44                  DeC-30                36                         $184
+     45                  Jan-31                36                         $184
+     46                  Feb-31                36                         $184
+     47                  Mar-31                36                         $184
+     48                  Apr-31                36                         $184
+     49                  May-31                36                         $184
+     50                  Jun-31                36                         $184
+    51                   Jul-31                36                         $184
+     52                  Aug-31                36                         $184
+     53                  Sep-31                36                         $184
+     54                  Oct-31                36                         $184
+     55                  Nov-31                36                         $184
+     56                  Dec-31                36                         $184
+     57                  Jan-32                36                         $184
+     58                  Feb-32                36                         $184
+     59                  Mar-32                36                         $184
+     60                  APr-32                36                         $184
+    61                   May-32                36                         $184
+    62                   Jun-32                36                         $184
+    63                   Jul32                 36                         $184
+     64                  Aug-32                36                         $184
+     65                  Sep-32                36                         $184
+     66                  Oct-32                36                         $184
+     67                  Nov-32                36                         $184
+     68                  Dec-32                36                         $184
+    69                   Jan-33                36                         $184
+     70                  Feb-33                36                         $184
+    71                   Mar-33                36                         $184
+     72                  Apr-33                36                         $184
+     73                  May-33                36                         $184
+     74                  Jun-33                36                         $184
+     75                  Jul-33                36                         $184
+     76                  Aug-33                36                         $184
+     77                  Sep-33                36                         $184
+     78                  Oct-33                36                         $184
+     79                  Nov-33                36                         $184
+     80                  Dec-33                36                         $184
+    81                   Jan-34                36                         $184
+     82                  Feb34                 36                         $184
+     83                  Mar-34                36                         $184
+     84                  Apr-34                36                         $184
+     85                  May-34                36                         $184
+Exhibit A - Termination Payment
+                                  Duration of Minimum Billing
+                                   Demand for Termination
+                                           Payment              Termination Paymentmmlal
+ Periodl44              Monthly            (Months)                      ($M)
+    86                   Jun-34               35                         $178
+    87                   Jul-34               34                         $172
+    88                   Aug-34               33                         $167
+    89                   Sep-34               32                         $161
+    90                   Oct-34               31                         $156
+    91                   Nov-34               30                         $151
+    92                   Dec-34               29                         $146
+    93                   Jan-35               28                         $141
+    94                   Feb35                27                         $137
+    95                   Mar-35               26                         $132
+    96                   Apr-35               25                         $127
+    97                   May-35               24                         $122
+    98                   Jun-35               23                         $117
+    99                   Jul35                22                         $111
+   100                   Aug-35               21                         $106
+   101                   Sep-35               20                         $100
+   102                   Oct-35               19                          $95
+   103                   Nov-35               18                          $90
+   104                   Dec-35               17                          $85
+   105                   Jan-36               16                          $80
+   106                   Feb36                15                          $75
+   107                   Mar-36               14                          $71
+   108                   Apr-36               13                          $66
+   109                   May-36               12                          $61
+   110                   Jun-36               11                          $56
+   111                   Jul36                10                          $50
+   112                   Aug-36               g                           $45
+   113                   Sep-36               8                           $39
+   114                   Oct-36               7                           $33
+   115                   Nov-36               6                           $29
+   116                   Dec-36               5                           $24
+   117                   Jan-37               4                           $19
+   118                   Feb-37               3                           $14
+   119                   Mar-37               2                           $10
+   120                   Apr-37               1                           $5
+Exhibit A - Termination Payment
+                                                        Duration of Minimum Billing
+                                                         Demand for Termination
+                                                                 Payment              Termination Payment""2""l
+ Periodl4l                    Month(5l                           (Months)                       ($M)
+
+ Notes:
+(1) Termination Payment shown for each month is the gross maximum liability possible (associated with the
+Contract Capacity and Minimum Billing Demand (kW) and does not reflect any credit for actual demand (see
+Additional Note on Termination for Convenience below).
+(2) Termination Payment shown is based upon the current Rate TILPSTHV, in effect as of the execution date,
+and will change based upon any changes to the Minimum Billing Demand Charge ($).
+(3) Termination Payment shown is based on current Contract Capacity, and is subject to change based upon
+updates to Contract Capacity.
+(4) This indicates each calendar month after the Commencement Date, with the first Period ("1")
+occurring the month of the Commencement Date.
+(5) This assumes a Commencement Date of May 1, 2027.    llllllllllllllll
+   Exhibit B
+Customer Securitv
+
+
+
+
+  Exhibit B - 1
+Exhibit B - Customer Security
+
+                                                                                                  Primary
+                                                                                                  Security
+
+
+
+                                                                                                       Illustration of
+                                                                                             Primary       Primary
+                                                                                            Security       Security
+                                                                                           Requirement Requirement
+      Milestonelmonthm                                   wl0nu\'°                            (sm)"'°'       csmmf"
+Milestone 1. expiratnon of each partys tefminahon rights in Section 2.2 of the Agreement       $20           $20
+Milestone 2: Sausfacum or Waver of Development Rights Contingent                               $40           so
+               1                                    May27
+               2                                    JUh27
+               3                                     JUl27
+               4                                    AUg27
+                5                                         se¢»27
+                6                                         OC(~27
+                7                                         Nov27
+                8                                         Dec27
+                9                                         J8n-28
+               10                                         Fe 28
+               11                                         Mar28
+               12                                         Apr-28
+               13                                         May-28                                TP           $177
+               14                                         Jun28                                 TP           $177
+               15                                         JLI28                                 TP          sm
+               16                                         AUg-28                                TP          sm
+               17                                         SeP28                                 TP          sm
+               18                                         Od28                                  TP          sm
+               19                                         NOv28                                 TP          sm
+               20                                         DeC28                                 TP          sm
+               21                                         Jan.2Q                                TP          sm
+               22                                         Feb29                                 TP          sm
+               23                                         Ma29                                  TP          sm
+               24                                         Apr29                                 TP          sm
+               25                                         May29                                 TP          $184
+               26                                         Jun.2g                                TP          $184
+               27                                         JU29                                  TP          $184
+               28                                         Aug29                                 TP          $184
+               29                                         SeP29                                 TP          $184
+               30                                         Od29                                  TP          $184
+               31                                         Nov29                                 TP          $184
+               32                                         DeC29                                 TP          $184
+               33                                         Jair30                                TP          $184
+               34                                         Feb30                                 TP          $184
+               35                                         Mar30                                 TP          $184
+               36                                         Apr30                                 TP          $184
+               37                                         May-30                                TP          $184
+               38                                         Jun-30                                TP          $184
+               39                                         Jd-30                                 TP          $184
+               40                                         Aug-30                                TP          $184
+               41                                         Sep30                                 TP          $184
+               42                                         OCt30                                 TP          $184
+               43                                         NOv30                                 TP          $184
+               44                                         DeC30                                 TP          $184
+               45                                         Jan-31                                TP          $184
+               46                                         Feb31                                 TP          $184
+               47                                         Ma31                                  TP          $184
+               48                                         APr-31                                TP          $184
+               49                                         May31                                 TP          $184
+               50                                         Jun-31                                TP          $184
+Exhibit B - Customer Security
+
+                                                 Primary
+                                                 Security
+
+
+
+                                                      Illustration of
+                                            Primary       Primary
+                                           Security       Security
+                                          Requirement Requirement
+    Milestonelldonthm           Months      (s~n"'°'       csmmt"
+           51                   JLI-31         TP           $184
+           52                   Aug-31         TP           $184
+           53                   Sep31          TP           $184
+           54                   OC!31          TP           $184
+           55                   Nov31          TP           $184
+           56                   DSC31          TP           $184
+           57                   Jarr32         TP           $184
+           58                   Feb32          TP           $184
+           59                   Mar32          TP           $184
+           60                   APr32          TP           $184
+           61                   MaY32          TP           $184
+           62                   Jufr32         TP           $184
+           63                   J ll3 2        TP           $184
+           64                   A1432          TP           $184
+           65                   Sep32          TP           $184
+           66                   Od 3 2         TP           $184
+           67                   NOv32          TP           $184
+           68                   Dec-32         TP           $184
+           69                   Jair33         TP           $184
+           70                   Feb-33         TP           $184
+           71                   Mar33          TP           $184
+           72                   Apr33          TP           $184
+           73                   May33          TP           $184
+           74                   Jun33          TP           $184
+           75                   Jd33           TP           $184
+           76                   Aug~33         TP           $184
+           77                   Sep33          TP           $184
+           78                   OCt33          TP           $184
+           79                   Nov33          TP           $184
+           80                   DeC33          TP           $184
+           81                   Jan34          TP           $184
+           82                   Feb34          TP           $184
+           83                   Mar34          TP           $184
+           84                   APf34          TP           $184
+           85                   May34          TP           $184
+           86                   Ju1r34         TP           $184
+           87                   J ll3 4        TP           $184
+           88                   Au934          TP           $184
+           89                   Sep-34         TP           $184
+           90                   Oc(34          TP           $184
+           91                   Nov-34         TP           $184
+           92                   Dec34          TP           $184
+           93                   Jan35          TP           $184
+           94                   Feb35          TP           $184
+           95                   Ma35           TP           $184
+           96                   APr35          TP          $184
+           97                   MaY35          TP          $122
+           98                   Jun35          TP          $122
+           99                   Jll~35         TP          $122
+          101                   Aug~35        TP           $122
+          101                   Sep35         TP           $122
+          102                   OC!-35        TP           $122
+Exhibit B - Customer Security
+
+                                                                                  Primary
+                                                                                  Security
+
+
+
+                                                                                        Illusion of
+                                                                             Prlrnary     Primary
+                                                                             Security     Security
+                                                                           Requirement Requirement
+     Milestonelidcnthm                        m°nm"'                         (sm)mX°'      com)(*'
+           103                                Nov35                            TP          $122
+           104                                Dec35                            TP          $122
+           105                                Jan-36                           TP          $122
+           106                                Feb36                            TP          $122
+           107                                Mar36                            TP          $122
+           108                                APr-36                           TP          $122
+           109                                MaY36                            TP          $61
+           110                                Jun-36                           TP           $61
+            111                               JUI~36                           TP           $61
+           112                                AUg36                            TP           $61
+           113                                SeP36                            TP           $61
+           114                                Od 3 6                           TP           $61
+           115                                Nov36                            TP           $61
+           116                                Dec36                            TP           $61
+           117                                Jan-37                           TP           $61
+           118                                 Feb-37                          TP           $61
+           119                                 Mar37                           TP           $61
+           120                                 Apr37                           TP           $61
+
+ Notes:
+ (1) Reduced Security Requirement subject to Customer meeting Credit Requirements in accordance with Section 4.2 of the Agreement.
+ (2) The amount listed in this column is for illustrative purposes only, and is based upon a commencement date of May 1, 2027, the current Rate
+ TILPSTHV, and the current Minimum Billing Demand Charges ($).
+ (3) The amount of Reduced Security Requirement shall be equal to the Minimum Demand Charges ($) for the period of months indicated in this
+ column.
+ (4) The amount of the guaranty provided by a Guarantor must be greater than or equal to the Primary Security Requirement less the Redueed
+ Security Requirement.
+ (5) In accordance with Section 4.2 of the Agreement periods designated as TP shall have a Primary Security Requirement equal to the
+ Termination Payment as of the most recent Security Determination Date
+ (6) This assumes a Commencement Date of May 1, 2027,
+ _
+ (7) This indicates each calendar month after the Commencement Date, with the first Month ("1') occuring the month of the Commencement Date.
+ (8) The amounts shown in this column are the total amount required and not cumulative from prior Milestones / Months
+   Exhibit C
+Contract Capacity
+
+
+
+
+  Exhibit C - 1
+Exhibit C - Contract Capacity
+
+
+                              [A] Customer Requested Capacity =
+                                       Contract Capacity
+  Period12l      Monthl3)                    (kW)
+
+
+Presuming May 1, 2027 is the Commencement Date then:
+     1           May~27
+     2           Jun-27
+     3            Jul-27
+     4           Aug-27
+     5           Sep-27
+     6           Oct-27
+     7           Nov-27
+     8           Dec-27
+     g           Jan-28
+     10          Feb-28
+     11          Mar-28
+     12          Apr-28
+     13          May-28
+     14          Jun-28
+     15           Jul-28
+     16          Aug-28
+     17          Sep-28
+     18          Oct-28
+     19          Nov-28                     286,000
+     20          Dec-28                     286,000
+     21          Jan-29                     286,000
+     22          Feb-29                     286,000
+     23          Mar-29                     286,000
+     24          Apr-29                     286,000
+     25          May-29                     286,000
+     26          Jun-29                     286,000
+     27           Jul-29                    286,000
+     28          Aug-29                     286,000
+     29          Sep-29                     286,000
+     30          Oct-29                     286,000
+     31          Nov-29                     286,000
+     32          Dec-29                     286,000
+     33          Jan-30                     286,000
+     34          Feb-30                     286,000
+     35          Mar-30                     286,000
+     36          Apr-30                     286,000
+     37          May-30                     286,000
+Exhibit C - Contract Capacity
+
+
+                      [A] Customer Requested Capacity =
+                               Contract Capacity
+ Periodlz)   Months                 (kW)
+    38       Jun-30               286,000
+    39       Jul-30               286,000
+    40       Aug-30               286,000
+    41       Sep-30               286,000
+    42       Oct-30               286,000
+    43       Nov-30               286,000
+    44       Dec-30               286,000
+    45       Jan-31               286,000
+    46       Feb-31               286,000
+    47       Mar-31               286,000
+    48       Apr-31               286,000
+    49       May-31               286,000
+    50       Jun-31               286,000
+    51       Jul-31               286,000
+    52       Aug-31               286,000
+    53       Sep-31               286,000
+    54       Oct-31               286,000
+    55       Nov-31               286,000
+    56       Dec-31               286,000
+    57       Jan-32               286,000
+    58       Feb-32               286,000
+    59       Mar-32               286,000
+    60       Apr-32               286,000
+    61       May-32               286,000
+    62       Jun-32               286,000
+    63       Jul-32               286,000
+    64       Aug-32               286,000
+    65       Sep-32               286,000
+    66       Oct-32               286,000
+    67       Nov-32               286,000
+    68       Dec-32               286,000
+    69       Jan-33               286,000
+    70       Feb-33               286,000
+    71       Mar-33               286,000
+    72       Apr-33               286,000
+    73       May-33               286,000
+    74       Jun-33               286,000
+    75       Jul-33               286,000
+    76       Aug-33               286,000
+Exhibit C - Contract Capacity
+
+
+                      [A] Customer Requested Capacity =
+                               Contract Capacity
+ Periodlz)   Months                 (kW)
+    77       Sep-33               286,000
+    78       Oct-33               286,000
+    79       Nov-33               286,000
+    80       Dec-33               286,000
+    81       Jan-34               286,000
+    82       Feb-34               286,000
+    83       Mar-34               286,000
+    84       Apr-34               286,000
+    85       May-34               286,000
+    86       Jun-34               286,000
+    87       Jul-34               286,000
+    88       Aug-34               286,000
+    89       Sep-34               286,000
+    90       Oct-34               286,000
+    91       Nov-34               286,000
+    92       Dec-34               286,000
+    93       Jan-35               286,000
+    94       Feb-35               286,000
+    95       Mar-35               286,000
+    96       Apr-35               286,000
+    97       May-35               286,000
+    98       Jun-35               286,000
+    99       Jul-35               286,000
+   100       Aug-35               286,000
+   101       Sep-35               286,000
+   102       Oct-35               286,000
+   103       Nov-35               286,000
+   104       Dec-35               286,000
+   105       Jan-36               286,000
+   106       Feb-36               286,000
+   107       Mar-36               286,000
+   108       Apr-36               286,000
+   109       May-36               286,000
+   110       Jun-36               286,000
+   111       Jul-36               286,000
+   112       Aug-36               286,000
+   113       Sep-36               286,000
+   114       Oct-36               286,000
+   115       Nov-36               286,000
+Exhibit C - Contract Capacity
+
+
+                           [A] Customer Requested Capacity =
+                                    Contract Capacity
+ Periodlz)    Mo nths                    (kW)
+   116         Dec-36                  286,000
+   117         Jan-37                  286,000
+   118         Feb-37                  286,000
+   119         Mar-37                  286,000
+   120         Apr-37                  286,000
+
+ Notes:
+ (1) The Minimum Billing Demand Charge ($/kW-Mo) [C]
+ reflects the Rate TILPSTHV in effect as of the Execution
+ Date of the Agreement.
+ (2) Period commences on Commencement Date and
+ denotes each month of service thereafter.
+ (3) This assumes a Commencement Date of May 1, 2027.
+ lllllllllllllllll
+ llllllllllllllllllllll
+            Form of Letter of Credit
+
+
+
+_
+_
+llllllllllllllllll
+lllll.......ll
+_                                      !
+
+
+     - - - - - - I
+
+
+
+
+ll1l....1r---'
+l
+1111111111111111.
+-              |
+lllllF....p
+
+llllllllll
+llllllllllllllllllllllllll
+.
+
+1111111111-
+.p!!!!!!!L_
+-
+_
+_
+
+
+    Exhibit D - 3
+lllllllllllllll
+_
+_
+ -
+lllllllllllllllllllllllllll.
+
+
+
+
+II!!!
+.
+--            iiiiiiil
+
+IIIIIIIK
+  IIIIIIIIIIIIIII
+_
+_
+1
+F
+l-
+
+     Exhibit D - 5
+   Exhibit E
+
+Form of Guarantee
+
+
+
+
+  Exhibit E - 1
+         Exhibit E
+
+    FORM OF GUARANTEE
+
+
+
+
+-
+-
+_
+CONFIDENTIAL
+CONFIDENTIAL
+
+
+
+
+llilllllllll
+
+
+
+lllllllllll
+-.gilllliil
+llllllllllllllllllllllllllll
+               Exhibit E - 4
+CONFIDENTIAL
+_
+_
+_
+1
+_
+-_
+-l
+
+               Exhibit E - 5
+CONFIDENTIAL
+
+
+
+
+               Exhibit E - 6
+Exhibit F - 1
+-
+iiiiiiiiiiiiiiiii
+
+
+
+
+_
+
+       Exhibit G - 1
+

@@ -1,0 +1,792 @@
+       M
+
+ORIGINAL                                                                                                    E000048509
+
+
+
+
+  1        KRISTIN K. MAYES
+           ATTORNEY GENERAL
+  2        Firm State Bar No. 14000
+  3
+           Kirsten H. Engel (No. 040614)
+  4        Anthony C. Proano (No. 037848)
+  5
+           Office of the Arizona Attorney General
+           2005 N. Central Avenue
+  6        Phoenix, AZ 85004-1592
+           (480) 952-5904
+  7        Kirsten.En,<;el@azag.,<;ov
+  8        Anthonv.Proano@aza,<;.gov
+
+  9        Attorneys for the State of Arizona
+  10
+ 11                       BEFORE THE ARIZONA CORPORATION COMMISSION
+  12
+ 13        COMMISSIONERS
+           KEVIN THOMPSON- CHAIRMAN
+  14       NICK MYERS
+  15       LEA MARQUEZ PETERSON
+           RACHEL WALDEN
+  16       RENE LOPEZ
+  17
+  18              IN THE      MATTER OF THE                   Docket No. E-01933A-25-0187
+                  APPLICATION     OF   TUCSON
+  19              ELECTRIC POWER COMPANY FOR                  CORRECTED STATE OF ARIZONA'S
+ 20               APPROVAL     OF   A  SPECIAL                REQUEST    FOR     REl-lEARING OF
+                  AGREEMENT     FOR   ELECTRIC                DECISION NO. 81587
+ 21               SERVICE WITH HUMPHREY'S PEAK
+                  POWER, LLC.
+ 22
+ 23
+
+ 24           Pursuant to A.R.S. § 40-253(A) and A.A.C. R14-3-111, the State of Arizona ("State") submits
+
+ 25        its Application for Rehearing in the above-captioned matter to the Arizona Corporation
+ 26
+ 27        Commission ("Commission"). The Commission's December 10, 2025 Decision No. 815871 ("the
+
+ 28
+           l Filed on December 10, 2025,
+           (https://docket.ima;zes.azcc.gov/0000215738.pdf?i=l767119515518).
+
+
+                                                                     ACC Docket Control Received 1/5/2026 11 :53 AM
+                                                                    ACC - Docket Control Docketed: 1/5/2026 12:06 PM
+ 1   Decision") violates the Arizona Constitution by delegating its exclusive ratemaking authority to
+
+ 2   private parties, thereby increasing the risk of discriminatory rates.
+ 3
+           I.     INTRODUCTION
+ 4
+ 5         Arizona has become a preferred destination for the national data center boom. Drawn by
+ 6     .             .     .                               .      .               .                    .
+     Ar1zona'stax incentives, cheap land, low natural disaster risk and a strategic Western US location,
+ 7
+     as of December 2025 Arizona had 16 operating data centers and 22 planned projects
+ 8
+ 9         While data centers can provide crucial digital infrastructure, they are also resource intensive,
+
+10   especially as to their energy needs. Occupying a current capacity of 1,607 Megawatts ("MW") and
+
+11   another 3,871 MW for those in the queue,3 data centers in Arizona are a case in point. In light of
+12
+     such high energy demands, it should come as no surprise that data centers represent an attractive
+13
+     customer to electric utilities, They can help stabilize the grid, invest in grid modernization and
+14
+15   upgrades and, given they consume large amounts of electricity on a consistent, around-the-clock
+
+16   basis, they can provide utilities many millions of dollars in energy supply pa     rents.4
+17         It is precisely because of the attractiveness of data centers and other large load customers to
+18     ...                              .       . .             . .     .
+     utilities that the Arizona Corporation Commission must be vigilant in carrying out the role created
+19
+     for it by Arizona's founders: that of safeguarding consumers from exploitation by powerful
+20
+21   corporations.5 The Commission must ensure that the State's monopoly utilities are prohibited from
+
+22   cutting special deals with such customers that ultimately work to the detriment of the utilities'
+23
+24
+     2 See Cleanview, Data Centers in Arizona: https://cleanview.co/public/data-centers/arizona.
+25   3 ld.
+     4 David Chemicoff, Utilities Race to Meet Surging Data Center Demand with New Power
+26   Models, Data Center Frontier (Oct. 6, 2025).
+     5 State V. Tucson Gas, Elec. Light & Power Co., 15 Ariz. 294, 308 (1914) ("... [T]he people in
+27
+     their fundamental law created the Corporation Commission, and clothed it with the full power to
+28   investigate, hear, and determine disputes and controversies between public utility companies and
+     the general public. This was done primarily for the interest of the consumer.").
+
+
+
+                                                       2
+ 1   existing and future ratepayers and that the claimed benefits of such large load customers are real
+
+ 2   and capable of coming to fruition. The stakes are high: deals whereby a data center or large load
+ 3
+     customer does not pay its fair share can result in the shifting of their significant costs to other
+ 4
+     ratepayers, discouraging growth and distorting markets in the process. Deals whereby ratepayers
+ 5
+ 6   are not protected against sudden or unexpected changes in a data center's operations can leave the
+
+ 7   utility's other ratepayers holding the proverbial "bag" in the form of stranded assets. And deals
+
+ 8   that ignore important aspects of grid design can result in voltage fluctuations that can threaten grid
+ 9
+     infrastructure and risk cascading power outages.6
+10
+        Arizona's founders granted the Commission powerful tools to critically examine public utility
+11
+12   company proposals that harbor risks of shifting industrial customer costs unto other customer
+
+13   classes.7 It is vital the Commission's exercise of these to scrutinize the rosy projections provided
+
+14   by data centers and their promoters. In addition to its plenary ratemaking authority, the
+15
+     Commission has the authority to require evidentiary hearings in which the asserted benefits of an
+16
+     energy supply contract with a large customer, such as a data center, can be tested and vetted. Ariz.
+17
+18   Const. art. 15, § 3 ("The corporation commission shall have full power to, and shall, prescribe just
+
+19   and reasonable classifications to be used and just and reasonable rates and charges to be made and
+
+20   collected, by public service corporations within the state for service rendered therein, and make
+21
+     reasonable mies, regulations, and orders, by which such corporations shall be governed."). The
+22
+     Commission may furthermore investigate the affairs of any public service corporation, A.R.S. §
+23
+24
+     6 See Tim McLaughlin, Big Tech 's data center boom poses new risk to US grid operators,
+25   Reuters, Mar 19, 2025, Big Tech's data center boom poses new risk to US grid operators
+     Reuters (reporting risks to grid occasioned by sudden disconnection of data centers from the grid
+26   and the resulting surge in excess electricity).
+     7 State V. Tucson Gas, Elec. Light & Power Co., 15 Ariz. 294, 308 (1914) ("... [T]he people in
+27
+     their fundamental law created the Corporation Commission, and clothed it with the full power to
+28   investigate, hear, and determine disputes and controversies between public utility companies and
+     the general public. This was done primarily for the interest of the consumer.").
+
+
+
+                                                       3
+ 1   40-241, hold evidentiary hearings on its own motion, A.R.S. §40-246(A), and "do all things" that
+ 2   are considered "necessary and convenient" in the exercise of its powers. A.R.S. §40-202(A).
+ 3
+         The special agreement between Tucson Electric Power ("TEP") and Humphrey's Peak Power,
+ 4
+     LLC to supply Beale Infrastructure Group ("Beale") and its affiliate Humphrey's Peak Power LLC
+ 5
+ 6   ("Humphrey's" or "Customer") 286 MW of power (approximately 10 - 15 percent of TEP's
+
+ 7   current capacity) for the first phase of the operation of a major data center in Pima County is
+
+ 8   precisely the type of deal warranting the Commission's use of the full panop lyof its povers in
+ 9
+     order to ensure the Agreement is in the public interest and results in just, reasonable and
+10
+     nondiscriminatory rates. During the Commission's December 2025 Open Meeting, TEP
+11
+12   representatives proffered numerous assertions regarding the purported advantages of TEP and
+
+13   Beale/Humphrey's Electric Service Agreement ("ESA" or "Agreement"). However, a member of
+14   the Commission, Commissioner Rachel Walden, along with a significant number of TEP
+15
+     ratepayers, raised substantial inquiries concerning the veracity of these assertions. In her dissent
+16
+     to the Commission's approval of the TEP and Beale/Humphrey's ESA, Commissioner Rachel
+17
+18   Walden stated her concern that the Agreement obligates TEP to acquire additional generating
+
+19   capacity to ensure TEP maintains a reliable 15 percent margin and that such additional generating
+20   capacity will need to be purchased at a higher incremental cost to existing rate-payers, "costs that
+21
+     current ratepayers would not otherwise bear until years in the future when it would be
+22
+     incrementally added as their IRP [Integated Resource Plan] forecasted.998 She and numerous
+23
+24   commenters expressed concern that the construction of the new switchyard necessitated by the
+
+25   deal will bring forward costs that will be spread among TEP's ratepayers years ahead of schedule.°
+
+26
+     8 Tucson Electric Power Company Proposed Order in the Matter of the Application of Tucson
+27
+     Electric Power Company for Approval of a Special Agreement for Electric Service with
+28   Humphrey's Peak Power LLC (E-01933A-25-0187) (Walden, Commissioner, dissenting).
+     9 Id.
+
+
+
+                                                      4
+ 1      Nevertheless, far from employing its plenary powers to ensure a full vetting of the TEP and
+
+ 2   Beale/I-Iumphrey's ESA, the Commission rubber-stamped it. On December 10th, 2025, the
+ 3
+     Commission approved the proposed contract without change and without holding an evidentiary
+ 4
+     hearing that would have enabled interested parties, the public, and the Commission itself to verify
+ 5
+ 6   the claims by TEP, Beale and, Humphrey's Peak concerning the merits of the Agreement. The
+
+ 7   record of the Commission's consideration of the ESA is scant, especially for an agreement of this
+
+ 8   nature presenting issues of first impression. While the Commission opened a public docket on the
+ 9
+     ESA, the background documents and studies completed on the project and the ESA were not
+10
+     entered in the docket or available to the public. While the ESA itself is available from the docket,
+11
+12   it is heavily redacted, including the particularly critical Section 3.2 of the ESA that governs the
+
+13   Tariff rate to be paid by Beale/Humphrey's to TEP. Persons were allowed to submit written
+
+14   comments to the Commission docket, but only a limited number of persons were allowed to
+15
+     provide a short oral comment at an Open Meeting held on December 3, 2025. No other procedures
+16
+     were provided.
+17
+18      An especially egregious example of the Commission's failure to provide adequate procedural
+
+19   due process to interested parties concerns its treatment of the City of Tucson ("City"), one ofTEP's
+
+20   largest governmental customers and an entity that could be substantially impacted should the
+21
+     benefits of the proposed data center not play out as planned. The Commission never responded to
+22
+     the City's Request to Open Proceeding and Motion to Intervene filed November 25, 2025, and
+23
+24   although the City requested the opportunity to speak at the Commission's December 3, 2025 Open
+
+25   Meeting, its request was ignored by the Commission. In doing so, the Commission failed to
+26   provide the City with any due process. Like the State, the City has likewise requested a rehearing
+27
+28
+
+
+
+
+                                                      5
+ 1   of Decision No. 8 1587 and the State supports the City's request. City of Tucson's Application for
+
+ 2   Rehearing, Docket No. E-01933A-25-0187 (filed Dec. 29, 2025).
+ 3
+        The issue of whether and under what circumstances a public service corporation such as TEP
+ 4
+     may enter into a side agreement to provide power to a large load customer such as a data center is
+ 5
+ 6   an issue of statewide importance. As more and more data centers seek to site in Arizona and
+
+ 7   demand large quantities of power from the state's utilities, it is doubly important that the
+ 8   Commission not only itself scrutinizes any special side agreements to provide these massive
+ 9
+     entities with large amounts of power, but that intervening parties are able to do so as well.
+10
+     Provision of opportunities for such scrutiny is required to fulfill the substantive due process rights
+11
+12   of ratepayers and fully within the authority and mandate of the Commission.
+
+13      Had adequate procedures been followed by the Commission when considering TEP's
+14   Application, the focus of the State's rehearing request - the ESA's unconstitutional inclusion of a
+15
+     provision enabling TEP and the Customer to set their own rates -- could have been addressed. This
+16
+     "choose your own rate" provision is found in Section 3.2 of the Agreement which authorizes TEP
+17
+18   and Customer to modify the existing tariff, the Utility's Large Power Service Time-of-Use - High
+
+19   voltage Rate Schedule ("TILPSTHV Rate"), for the Customer at any point in the future. It is
+
+20   unclear whether such departures from the TILPSTHV rate is subj ect to review or approval by the
+21
+     Commission. In approving an Agreement between a utility and its customer that contains a
+22
+     provision allowing the parties to "choose their own rate," the Commission abdicated its
+23
+24   constitutional and statutory authority and its duty to protect ratepayers.
+
+25      Accordingly, the State respectfully requests the Commission grant this Application for
+
+26   Rehearing and vacate its Decision No. 81587 approving TEP's Request to Approve Special
+27
+     Agreement for Electric Service. The State furthermore requests that the Commission schedule a
+28
+
+
+
+
+                                                      6
+ 1   full evidentiary hearing and grant intervention to the City of Tucson and the State, providing the
+ 2   City and State with the full procedural rights afforded to interveners, including, but not limited to,
+ 3
+     the right to pre-hearing discovery, the opportunity to present oral and written evidence, to cross-
+ 4
+     examine witnesses under oath, and to subpoena witnesses in order to fully vet the factual and legal
+ 5
+ 6   basis of the ESA.
+
+ 7       II.      IN APPROVING THE ESA THAT PERMITS TEP AND CUSTOMER TO
+                  ESTABLISH A UNIQUE TARIFF FOR CUSTOMER, THE COMMISSION
+8                 DELEGATED ITS EXCLUSIVE RATEMAKING AUTHORITY TO PRIVATE
+ 9                PARTIES IN VIOLATION OF ART. 15, SECTION 3 OF THE ARIZONA
+                  CONSTITUTION.
+10
+
+        The Arizona Corporation Commission's ratemaking authority is plenary and exclusive. The
+12
+     Arizona Constitution provides:
+13
+14             The corporation commission shall have Jill] power to, and shall, prescribe just and
+15             reasonable classifications to be used and just and reasonable rates and charges to be made
+               and collected, by public service corporations within the state for service rendered therein,
+16
+               and make reasonable rules, regulations, and orders, by which such corporations shall be
+17             governed in the transaction of business within the state, and may prescribe the forms of
+               contracts and the systems of keeping accounts to be used by such corporations in
+18
+               transacting such business, and make and enforce reasonable rules, regulations, and orders
+19             for the convenience, comfort, and safety, and the preservation of the health, of the
+20             employees and patrons of such corporations ... (emphasis added).
+
+21   Art. 15, § 3. The Court has interpreted the Constitution's grant of "full power" to the Commission
+22
+     over ratemaking to render ratemaking the exclusive duty of the Commission. Johnson Utilities v.
+23
+24   Arizona Corporation Commission, 249 Ariz. 215, 221 (2020) ("the Arizona Constitution, by its
+
+25   terms, makes ratemaking the exclusive responsibility of the Commission"), id at 222
+26   ("Commission's ratemaking authority is plenary and (except as to towns and cities) exclusive").
+27   See also Arizona E. R.R. Co. v. State, 19 Ariz. 409, 413-14 (1918) ("stating that "[t]o prescribe
+28
+
+
+
+                                                        7
+ 1   classifications, rates and charges of [PSCs] is the duty, and the exclusive duty, of the Corporation
+
+ 2   Commission").
+ 3
+            Consonant with its holding that raternaking is the Commission's exclusive responsibility,
+ 4
+     the Court has stated that the Commission is barred from delegating this ratemaking authority to
+ 5
+ 6   others. In Johnson Utilities, the Court stated that the Commission could not delegate ratemaking
+
+ 7   to "another agency or branch of government" save incorporated cities and towns. 249 Ariz. at 221 .
+
+ 8   An excellent example of a court's enforcement of the nondelegation principle of Article 15,
+ 9
+     Section 3 is found in Phelps Dodge v. Arizona Electric Power Co-op., Inc., 207 Ariz. 95 (App.
+10
+     2004). In that case, the Arizona Court of Appeals barred the Commission from promulgating
+11
+12   regulations deeming market determined rates to meet the ratemaking standard of "just and
+
+13   reasonable" rates. The Court held that because the Commission's ratemaking function is exclusive,
+
+14   the Commission could not abdicate its constitutional responsibility to set just and reasonable rates
+15
+     by adopting whatever rate would be dictated by competitive market forces. Id. at 585 1132.
+16
+            Nevertheless, in approving the STEP-Customer ESA, the Commission has done precisely
+17
+18   what the Arizona Constitution and the Supreme Court has prohibited it from doing: it has delegated
+
+19   its ratemaking authority to private parties. Section 3.2 of the ESA provides that the Tariff Rate for
+
+20   the Customer is the TILPSTHV rate, but then adds "as such terns and conditions may be modified
+21
+     by this Agreement." This language is followed by redacted text such that the public is precluded
+22
+     from knowing whether the Agreement modifies the TILPSTHV rate. Furthermore, the last
+23
+24   sentence of Section 3.2 states that "Electric Service hereunder may be changed to a different rate
+
+25   schedule that replaces the Rate TILPSTHV only upon the mutual agreement of Utility and
+
+26   Customer."!° As mentioned above, nothing in the Agreement specifies that modifications by TEP
+27
+28   10 The full text of Section 3.2 of the ESA is as follows:
+
+
+
+
+                                                      8
+ 1   and Customer of the TILPSTHV rate are to be reviewed and approved by the Commission. The
+
+ 2   plain text of Section 3.2 of the ESA thus provides that TEP and the Customer can modify the
+ 3
+     otherwise-applicable Tariff rate that would apply to Customer to a different rate of their own
+ 4
+ 5   choosing. Due to the redacted language, the State is unable to tell whether that different rate was
+
+ 6   established when the ESA was executed on JulY22, 2025, but re8aidless, the Commission has
+
+ 7   herein approved the delegation of its nondelegable constitutional authority over ratemaldng to TEP
+
+ 8   and its Customer. The deleg ation is essentially unbounded, the angua ge does not limit when or
+ 9
+     how TEP and Customer can modify the otherwise applicable Tariff. According to the language of
+10
+11   the Agreernent, a Tariff of any amount would bepennissible so lon gas it meets the condition that
+
+12   it reflects the mutual agreement of TEP and Customer.
+
+13          Such a delegation, and especially such a boundless delegation, is not permitted by the
+14   Arizona Constitution and must be voided. The delegation is especially egregious because it shifts
+                                                         Y
+
+
+
+15
+     the ability to set the Customer's rate to twoprivate arties,
+                                                          p       the utilit yand its customer, each of
+16
+17   which may have an incentive to adopt unfairly low rates for the Customer. The utility has such an
+
+18   incentive in a bid to bring on the Customer as a ratepaying customer, and the Customer to save
+
+19   money and obtain an advantag e over coinpetitors. The dan gor is that such delegations can result
+20
+21
+            Tariff Rate. Utility will bill Customer and Customer will pay Utility for Electric Service
+22          in accordance with the terms and conditions of the Bundled Standard Offer Service of
+            Rate TILPSTHV (including all taxes, fees, riders and other cost adjustments applicable to
+23          Customer) (or a successor rate as set forth below) ("Tariff") and Utility Rules and
+            Regulations as such terms and conditions may be modified by this Agreement
+24
+25
+26
+27
+28
+                                                                                ==r
+                                                                                 Electric Servic
+            hereunder may be changed to a different rate schedule that replaces the Rate TILPSTHV
+            only upon the mutual agreement of Utility and Customer.
+
+
+
+                                                     9
+ 1   in discriminatory rates, or rates that constitute a "sweetheart" deal for the Customer but are
+ 2   disadvantageous to other ratepayers. It is worth noting that it was a similar concern with the
+ 3
+     delegation of regulatory authority to private parties that prompted the U.S. Supreme Court to
+ 4
+     invalidate a cornerstone of the President Roosevelt's New Deal, Section 3 of the National
+ 5
+ 6   Industrial Recovery Act in the famous case of A.L.A. Schecter Poultry v. United States, 295 U.S.
+
+ 7   495 (1935). Despite the federal nondelegation doctrine being largely dormant since 1935, the
+
+ 8   principle against the delegation of regulatory authority to private persons continues to be cited.
+
+ 9   See, e.g., Dep 'f Q/Transportation v. Ass'n 0fAm. Railroads, 575 U.S. 43, 62 (2015) ("By any
+10
+     measure, handing off regulatory power to a private entity is 'legislative delegation in its most
+11
+12   obnoxious form"') (Alito, J. concurring).
+
+13       III.      THE DECISlON'S CURSORY "FAIR VALUE IMPLICATIONS"
+                   DISCUSSION LIKELY FAILS TO M E E T TH E CONSTITUTIONAL
+14                 REQUIREMENTS FOR ISSUING JUST AND REASONABLE RATES.
+15
+                Unquestionably, the Commission has plenary authority when it comes to rates and
+16
+     ratemaking. Ariz. Const. art. 15, § 3. Nevertheless, the Conlmission's ratemaking authority is not
+17
+18   unlimited but must conform to the Arizona Constitution which dictates the circumstances under
+
+19   which rates will be considered "just and reasonable." According to the Constitution and to
+
+20   precedent, to develop rates meeting this standard the Commission must first ascertain the fair value
+21
+     of the utility's in-state property. Ariz. Const. alt. 15, § 14. It is that fair value that constitutes the
+22
+     rate base to which the Commission applies the applicable rate of return to generate just and
+23
+24   reasonable rates. See Arizona Corp. Commission v. Arizona Public Service, l 13 Ariz. 368, 370
+
+25   (1976). This process follows from the theory of utility regulation, which considers rates just and
+
+26   reasonable if they provide investors with a fair rate of return after all expenses are accounted for.
+27
+     Scores v. Arizona Corporation Commission, l 18 Ariz. 531, 534-35 (1978) ("The general theory of
+28
+
+
+
+                                                         10
+ 1   utility regulation is that the total revenue, including income from rates and charges, should be
+ 2   sufficient to meet a utility's operating costs and to give the utility and its stockholders a reasonable
+ 3
+     rate of return on the utility's investment."),
+ 4
+             While the Commission generally determines the fair value of a utility's property in the
+ 5
+ 6   context of a rate case, that is not necessary SO long as the Commission uses a reliable method for
+
+ 7   determining the utility's fair value. Residential Utility Consumer O]§'ice v. Arizona Corporation
+ 8   Commission, 240 Ariz. 108, l 12 (2016) ("RUCO") (holding a full rate case to be one permissible
+
+ 9   method for determining fair value but is not constitutionally mandated). In RUCO, the Court
+10
+     upheld the system improvement benefit ("SIB") mechanism for increasing utility rates after
+11
+12   finding that the SIB mechanism used the fair value determination made in the previous case and
+
+13   adds the value of the infrastructure improvements to the rate base to update the fair value rate base
+
+14   on an ongoing basis. ld at 113. ("By supplementing and updating the fair value determination from
+15
+     a previous rate case, the SIB satisfies the constitutional mandate that the Commission determine
+16
+     fair value to aid it in setting rates.").
+17
+18           The Court has also recognized two exceptions to the requirement that the Commission
+
+19   determine the fair value of the utility's property in determining rates: the determination of a rate
+
+20   on an interim basis and the automatic adjustment of rates in response to fluctuations in certain
+21
+     narrowly defined operating expenses. In the former, courts allow the Commission to skip the
+22
+     determination of the utility's fair value under an understanding that the rates are temporary, used
+23
+24   only in limited situations where an emergency exists and a bond is posted guaranteeing a refund
+
+25   to the utility's subscribers if any payments are made in excess of the permanent rates eventually
+
+26   determined by the Commission. Scales, 118 Ariz. at 535. In the latter, the Commission can
+27
+28
+
+
+
+                                                        11
+ 1   authorize rate increases that reflect changes in specific operating costs, such as the wholesale cost
+
+ 2   of gas or electricity. ld.
+ 3
+             As discussed previously in Part II., the ESA authorizes TEP and the Customer to establish
+ 4
+     a tariffrate for the Customer different from the TILPSTHV Rate otherwise applicable to Customer
+ 5
+ 6   as a result of its status as a large load customer. Energy Supply Agreement Between Tucson
+
+ 7   Electric Power company and Humphrey's Peak Power, LLC, July 21, 2025 at Section 3.2. As a
+
+ 8   result, unless the rate-making falls within the exceptions for interim, or emergency ratemaking or
+ 9
+     automatic adjustment rates (the Commission has contended neither), to ensure the rates established
+10
+     under the ESA are "just and reasonable," the Commission was required to determine the fair value
+11
+12   of the utility's in-state property and use this value as the rate base for the rates established in the
+
+13   ESA.
+
+14           Rather than proceed to determine the fair value of TEP's in-state property, however, the
+15
+     Commission, in approving the ESA, provided only a one-paragraph "Fair Value Implications"
+16
+     discussion. Here the Commission attempts to satisfy the rigorous fair value determination required
+17
+18   by the Arizona Constitution and legal precedent with conclusory statements lacking any
+
+19   evidentiary basis. While the Commission accurately states that, in the last TEP ratemaking
+20   proceeding, the Commission determined the fair value of TEP's jurisdictional rate base to be
+21
+     $5.193 billion, the Commission, in a hand-waving fashion, concludes its analysis by simply
+22
+     stating, "Compared to TEP's total revenues, any revenue impact from the Special Contract would
+23
+24   be de minibus and any impact on TEP's fair value rate base and rate of return would also be de
+
+25   minimus."
+
+26           Because the Commission chose not to hold an evidentiary hearing on the Agreement, it is
+27
+     impossible to determine whether the Commission's analysis passes constitutional muster. We do
+28
+
+
+
+
+                                                       12
+ l   not know what the Commission considered when concluding the implications of the Agreement
+
+ 2   were de minimus for purposes of determining the fair value of TEP's rate base, nor do we know
+ 3
+     enough to determine whether its "de minimus" conclusion is correct.
+ 4
+              Moreover, by approving TEP and Customer's ability to establish a modified rate different
+ 5
+ 6   from the tariff rate otherwise applicable to a data center, the ESA makes it impossible to detcnnine
+
+ 7   whether the rate so established meets the constitutional standard of a "just and reasonable" rate. In
+
+ 8   short, we do not know what rate TEP and Customer may adopt, only that the Commission has
+
+ 9   approved their ability to do so with restrictions whatsoever.
+10
+              In sum, because the Customer tariff established under the STEP-Customer ESA does not
+11
+12   rest upon required findings and nor do they fit within an exception, the tariff rates permitted under
+
+13   the ESA cannot be considered to meet the constitutional requirement of just and reasonable rates.
+
+14
+15      Iv.      THE COMMISSION'S APPROVAL OF THE ESA WILL POTENTIALLY
+                 ALLOW DISCRIMINATORY RATES IN VIOLATION OF THE ARIZONA
+16               CONSTITUTION AND STATUTE.
+17
+18            Regardless of how rates for a given customer are established, the Commission has an
+
+19   obligation to ensure that the resulting rates do not discriminate against different ratepayers within
+
+20   the same rate classification. According to the Arizona Constitution, "no discrimination in charges,
+21
+     service, or facilities shall be made between persons or places for rendering a like and
+22
+     contemporaneous service." Ariz. Const. art. 15, § 12. This nondiscrimination principle is likewise
+23
+24   found in A.R.S. § 40-334(A), which provides "A public service corporation shall not, as to rates,
+
+25   charges, service, facilities or in any other respect, make or grant any preference or advantage to
+
+26   any person or subj ect any person to any prejudice or disadvantage." See Application of Trice
+27
+28
+
+
+
+
+                                                      13
+ 1   Electric Cooperative, Inc., 92 Ariz. 373, 385-86 (1962) (nondiscrimination principle of Article 15,
+
+ 2   Section 12 of the Arizona Constitution is embodied in A.R.S. §40-334(A)).
+ 3
+             As applied to public service corporations, the principle against discrimination has been
+ 4
+     held to mean that "[t]he charges must be equal to all for the same service under like circumstances."
+ 5
+ 6   Wiekenburg v. Sabin, 68 Ariz. 75, 77 (1948), quoting 4 Eugene McQuillan, Mun. Corps. § 1829
+
+ 7   (2d. ed. 1937). See also Sun City Homeowners Assoc. v. Arizona Corporation Commission, 252
+ 8   Ariz. 1, 7 al 26 (2021).
+ 9
+             While authorizing TEP and the Customer to establish the Customer's own unique tariff
+10
+     rate, the ESA fails to include any measures to ensure that the rates so established will not
+11
+12   discriminate against other customers within the same class. As noted above in Parts II and III,
+
+13   Section 3.2 of the ESA states that the Customer shall be subject to the standard rate for large-load
+
+14   customers, the TILPSTHV rate, but then, in the very same provision, allows that this rate can be
+15
+     modified by the ESA. The inclusion of redacted language following this permission begs the
+16
+     question whether the ESA as written permits a discriminatory rate. Section 3.2 furthermore opens
+17
+18   the door for the parties to impose discriminatory rates in the future when it states that "Electric
+
+19   Service hereunder may be changed to a different rate schedule that replaces the TILPSTHV Rate
+
+20   only upon the mutual agreement of Utility and Customer." The ESA appears to authorize
+21
+     arrangements that raise concerns for the State, specifically those involving ancillary agreements
+22
+     between public utilities and large load customers. Such agreements may constitute preferential
+23
+24   treatment, resulting in the transfer of the financial burden associated with power provision for these
+
+25   substantial entities onto the utility's other ratepayers.
+26           The ESA contains no measures to ensure any unique rate established by TEP and the
+27
+     Customer for the Customer is not discriminatory as to other TEP ratepayers in the same class. To
+28
+
+
+
+                                                        14
+ 1   avoid this outcome, such special contracts between a utility and a customer must (1) publicize the
+
+ 2   rate applicable to the customer, and (2) establish the customer rate only amer an evidentiary
+ 3
+     hearing. Compliance with these two requirements are the absolute minimum that a special contract
+ 4
+ 5   that establishes a rate for a large load customer must include to safeguard the utility's ratepayers
+
+ 6   against the imposition of a discriminatory rate that benefits the large load customer.
+
+ 7          v. CONCLUSION
+
+ 8      For all of the reasons stated above, the State respectfully requests the Commission grant this
+ 9
+     application for a rehearing of its December 10, 2025 Decision No. 81587 approving the TEP~
+10
+     Beale/Humphrey's ESA. The State furthermore requests that the Commission vacate Decision No.
+II
+12   81587 and proceed to hold an evidentiary hearing on the TEP application and grant intervention
+
+13   to the City of Tucson and the State, providing the City and State the full procedural rights afforded
+
+14   to interveners, including, but not limited to, the right to pre-hearing discovery, the opportunity to
+15
+     present oral and written evidence, to cross-examine witnesses under oath, and to subpoena
+16
+     witnesses in order to fully vet the factual and legal basis of the Application.
+17
+18          RESPECTFULLY SUBMITTED this 5th day of January, 2026.
+
+19                                                          KRISTIN K. MAYES
+                                                            Attorney General
+20
+21                                                          /s/ Kirsten Engel
+                                                            KIRSTEN H. ENGEL
+22                                                          ANTHONY c. PROANO
+                                                            Attorneys for the State of Arizona
+23
+24
+25
+26
+27
+28
+
+
+
+
+                                                       15
+ l
+ 2
+ 3
+     ORIGINAL of the foregoing electronically filed
+ 4   this 5th day of January, 2026, with:
+ 5   Arizona Corporation Commission
+ 6   https://efiling.azcc.gov/
+
+ 7   COPIES of the foregoing transmitted via Email
+     this 5th day of January, 2026, to:
+8
+ 9   Thomas Van Flein
+     Office of General Counsel
+10   Arizona Corporation Commission
+     1200 W. Washington St.
+11   Phoenix, Arizona 85007
+12   utildivservicebvemail@azcc.gov
+     o c azcc. OV
+13
+     Michael Patten
+14   SNELL & WILMER
+15   One East Washington Street
+     Suite 2700
+16   Phoenix, Arizona 85004
+     mpatten@swlaw.corn
+17
+18   Megan Hill
+     UNS Energy Corporation
+19   Tucson Electric Power Company
+     88 E Broadway Boulevard
+20   HQE9l0
+21   Tucson, Arizona 85701
+     megan.hill@tep.com
+22
+     By: /s/ Paul F. Randall
+23   Senior Paralegal
+24
+25
+26
+27
+28
+
+
+
+
+                                                 16
+

@@ -1,0 +1,180 @@
+                                                                                                                E000047799
+ORIGINAL
+                                      Tucson electric Fower
+                  88 East Broadway Blvd. I Post Office Box 711 I HQE91 o I Tucson, AZ 857021702
+
+
+
+
+                                                 November 25, 2025
+
+
+
+
+    Commissioner Lea M8rquez Peterson
+    Arizona Corporation Commission
+    1200 West Washington Street
+    Phoenix, AZ 85007
+
+    RE:     In the matter of the application ofTucson Electric Power Company for approval of a special
+            agreement for electric service with Humphrey's Peak Power, LLC.
+            Docket No. E-01933A-25-0187
+
+    Dear Commissioner Marquez Peterson:
+
+    Tucson Electric Power ("TEP," or "Company") has reviewed your letter dated November 24,
+    2025, in the above-referenced docket. I We appreciate the opportunity to respond to your questions.
+
+    TEP filed an application on August 25, 2025, in this docket requesting that the Commission
+    approve an Energy Supply Agreement ("ESA") for electric service to be provided by TEP to a
+    planned data center site ("Project") that will be developed by Beale Infrastructure Group and its
+    affiliate Humphrey's Peak Power, LLC ("Customer"). The ESA covers 286 megawatts ("MW")
+    of capacity for the initial phase of the Project.
+
+    Q. Is this special contract specific to a geographical location or parcel of land? If so, please
+        identify the location or parcel.
+
+    A. The ESA is specific to Pima County Assessor parcel number 305-01-009B (located at II 100
+        S. Houghton Road). In accordance with Section 2.7 of the ESA, prior to the commencement
+        of electric service under the ESA, and subject to certain conditions, the Customer has a one-
+        time right to transfer the service to other specified locations in Pima County as defined in the
+        ESA.
+
+    Q. Does TEP have knowledge of the cooling technology proposed for the project? Is TEP
+       confident that it can supply all additional load which may be required to serve an air
+       cooled project?
+
+    A. TEP does not have specific knowledge of the cooling technology proposed for the Project other
+        than that it will be air-cooled. The ESA is contracted for 286 MW regardless of the cooling
+        tecluiologgy.
+
+
+
+
+    I https://docket. images.azcc. 2ov/E000047762 .pdf?i=17640 124 19283
+
+                                                            1
+
+                                                                           ACC - Docket Control Received 11/25/2025 10:51 AM
+                                                                             ACC - Docket Control Docketed 11/25/2025 11 :09
+Q. Please identify the ownership of the entity which executes the letter of credit referenced
+   in the special contract. Has Tucson Electric Power investigated whether the entity has
+   the financial capability to secure the letter of credit and provide protections if the Project
+   is not constructed"
+
+A. The ESA requires that the Customer obtain a letter of credit from a financial institution having
+    an office in the United States, with assets of at least $30 billion and whose lowest senior
+    unsecured long-term debt rating from S&P, Moody's, or Fitch is at least "A-" (or its
+    equivalent). TEP is not relying upon any assumptions about the Customer's ability to obtain
+    the letter of credit. Instead, the Company is protected by the requirement that the letter of credit
+    be delivered promptly following ACC approval of the ESA and by its ability to terminate the
+    agreement prior to commencement of service if the Customer fails to deliver the letter of credit.
+
+Q. Please provide assurance that any new or incremental electrical infrastructure such as,
+   but not limited to substations, transmission lines and distribution lines required to serve
+   the Customer will be paid for by the Customer, will not be included in rate base, and will
+   not burden residential customers. Please provide an estimate of the construction costs
+   related to the project.
+
+A. The Customer will pay TEP directly for the cost of two new transmission lines that will be
+    dedicated to the Project's exclusive use. The estimated cost is approximately $4 million.
+
+    TEP also will build a switchyard that will help serve the Project. Because this switchyard will
+    contribute to the reliability ofTEp's regional electric grid, it will be considered a transmission
+    network upgrade under Federal Energy Regulatory Commission ("FERC") mies. For this
+    reason, longstanding FERC policy dictates that the switchyard be included in TEP's FERC-
+    jurisdictional rate base so that its costs can be recovered from wholesale and retail customers
+    through rates.2 The total amount to be included in the Company's FERC rate base is estimated
+    to be $23 million upon completion of the project. The incremental transmission-related
+    revenues paid by the Customer will exceed $10 million annually, more than four times the
+    approximately $2.5 million of annual cost of the switchyard included in rates. In fact, adjusting
+    TEP's current FERC transmission rate for the cost of the substation and the Project's energy
+    use will result in an overall decrease in the rate for all customers, ensuring that no costs are
+    shifted to other customers.
+
+Q. To follow up with one of Commissioner Myers' questions from his letter, I am also aware
+   that Beale Infrastructure issued a press release on November 6, 2025, committing to
+    "accelerate the development of new renewable energy resources for TEP '5 grid that produce
+    enough energy to match 100% of the data center's energy consumption-at the data center's
+    cost. While these newprojects are coming online, the commitment to 100% renewable energy
+    will be.fulfilled with purchases of renewable energy credits (RECs). " Will the customer be
+    purchasing RECs through the existing TEP Rider-23 Green Tariff program Option C to
+    accomplish this? If so, please elaborate on how this will be memorialized as part of this
+    special contract. If not, please explain how this commitment will be memorialized.
+
+2 TEP's FERC transmission rate is recovered from retail customers through the Company's Commission-approved
+Transmission Cost Adjustor.
+
+                                                     2
+A. TEP is unaware of the Customer's plans to purchase RECs. A contract under Green Tariff
+    Option C would require a separate agreement for approval by the Commission.
+
+Q. To follow up with one of Commissioner Walden's inquiries, please explain how and when
+   the costs of the new substation constructed to serve the Customer will be paid by the
+   Customer. Would this substation be necessary but for the interconnection to the
+   Customer" I understand a substation as a major infrastructure feature could be useful
+   for other parties now and in the future, but if it would be necessary, I would expect that
+   it would be in your transmission plans. Please identify where this substation is referenced
+   in your most recent transmission plans.
+
+A. The switchyard was not identified in TEP's 10-year transmission plan, however, the
+    switchyard was identified in TEP's 2018 Saturation Study. This study evaluated the service
+   area at full build-out with a timeframe beyond a 10-year horizon. The switchyard is being
+   accelerated to provide service to the Customer and will support long-term reliability and future
+   growth in the region.
+
+Q. To ensure full understanding with the terms of the proposed special contract, I seek
+   clarification of some of the contract terms relating to Energy Supply. Please verify that
+   in the Definition Section "Maximum Contract Capacity" means 286 MW, plus the
+   "Additio na l Capacity", if any." Section 3.4 of the Special contract relates to "Additional
+   Capacity".
+
+    Summarized in pertinent part, Section 3.4 states that TEP will use good faith efforts and
+    collaborate with Customer fo identify up to an additional sixty-four (64) MW of additional
+   firm generation resources above the Contract Capacity          that could be used to serve
+    Customer's load, including carbon-free generation resources and other similar Customer
+    idenfyied resources. If TEP identyies resources needed to provide such additional capacity,
+    then the Parties will negotiate in good faith the terms and conditions off amendment to
+   this Agreement to increase the Confraet Capacity
+
+A. You have correctly defined Maximum Contract Capacity as 286 MW and that Additional
+   Capacity is up to 64 MW. As noted below, sewing the Additional Capacity would require an
+   amendment to the ESA and approval by the Commission.
+
+Q. Please clarify if "Additional Capacity" is limited to sixty-four (64) MW and if additional
+   resources beyond the 64 MW are necessary to provide for this load whether an
+   amendment to the contract would be submitted to the Commission?
+
+   I ask because Section 3.4 also states that: "Notwithstanding the foregoing, Customer
+   reserves the right to request Electric Service in addition to the Contract Capacity and the
+   Additional Capacity in accordance with the Utility Rules and Regulations. "
+
+   Please clarify the meaning of this phrase as it relates to any further Commission
+   submissions and related actions which are contemplated.
+
+
+                                                3
+A. The Additional Capacity is limited to 64 MW. If TEP can provide the Additional Capacity
+   under mutually agreeable terms and conditions with the Customer, an amendment to the ESA
+   would be tiled for Commission review and approval.
+
+We respectfully request Commission approval of the ESA. The agreement includes numerous
+protections, including a multi-year notice requirement subject to a termination fee, minimum
+monthly bills to protect other customers in the event its actual energy demand is less than it
+requested, and generating enough revenue to provide affordability benefits to all customers.
+
+Thank you for the opportunity to address your questions and concerns.
+
+Sincerely,
+
+/s/ Erik Bakken
+
+Erik Bakken,
+Senior Vice President and Chief Administrative Officer
+Tucson Electric Power Company
+
+
+
+
+                                              4
+

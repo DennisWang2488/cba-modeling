@@ -1,0 +1,750 @@
+                                                                                                         E000047688
+ORIGINAL
+                                        OPEN MEETING
+                                        MEMORANDUM
+
+
+    TO:            THE COMMISSION
+
+    FROM:          Utilities Division
+
+    DATE :         November 19, 2025
+
+    RE:            IN THE MATTER OF THE APPLICATION OF TUCSON ELECTRIC POWER
+                   COMPANY FOR APPROVAL OF A SPECIAL AGREEMENT FOR ELECTRIC
+                   SERVICE WITH HUMPHREY'S PEAK POWER, LLC. (DOCKET no. E-
+                   01933A-25-0187)
+
+
+
+            The enclosed is a Staff recommendation to the Commission, it has not yet become an order
+    of the Commission. The Commission may decide to accept, amend, or reject Staffs Proposed
+    Order.
+
+            You may file comments to the recommendation(s) of the proposed order by efiling at
+    https://efiling.azcc.gov/ or by filing with the Commission's Docket Control in accordance with the
+    Filing Requirements available at https://www.azcc.gov/hearing/filing-requirements, on or before:
+    November 28, 2025.
+
+         This matter may be scheduled for Commission deliberation at its Open Meeting scheduled
+    December 3, 2025.
+
+          If you have any questions about this matter, please contact Taylor Schell of Staff at (602)
+    542-7269
+
+    BACKGROUND
+
+             On August 25, 2025, Tucson Electric Power Company ("TEP" or "Company") filed an
+    application with the Arizona Corporation Commission ("Commission") for approval for an Energy
+    Supply Agreement ("ESA" or "Special Contract") for electrical service to be provided by TEP to
+    a planned data center site that will be developed by Beale Infrastructure Group ("Beale") and its
+    affiliate Humphrey's Peak Power, LLC ("Humphrey's Peak" or "Customer"). A copy of the
+    Special Contract is attached to the application as Appendix A, with certain terms redacted due to
+    the propriety and commercially sensitive nature of the information. On September 5, 2025, TEP
+    filed waiver of the 30-day timeframe for processing the application. TEP provided Commission
+    Utilities Division Staff ("Staff') with an unredacted copy of the ESA under the temps and
+    conditions of a Protective Agreement.
+
+
+
+
+                                                                ACC - Docket Control - Received 11/19/2025 4:52 PM
+                                                                ACC - Docket Control - Docketed 11/19/2025 4:59 PM
+THE COMMISSION
+November 19, 2025
+Page 2
+
+
+APPLICATION
+
+       According to the application, TEP states that the ESA is designed to meet the specific
+power needs of Humphrey's Peak while also ensuring that all other customers are protected from
+any costs or reliability issues. Humphrey's Peak's revenue contributions toward TEP's fixed
+system costs provides rate affordability benefits to all customers by spreading TEP's fixed costs
+across more retail electric sales. Humphrey's Peak will be taking service under TEP's
+Commission-approved Large Power Service Time-of-Use High Voltage ("TILPSTHV") Rate
+Schedule.
+
+       Additionally, the ESA contains several important customer protections that are unique to
+the ESA and go above and beyond the provisions that apply to TEP's other existing large
+commercial customers. Key ESA provisions include the following:
+
+       l.     The ESA is a 10-year agreement that includes minimum monthly billing
+              requirements, which protect TEP's other customers in the event that the Customer's
+              actual electricity demand is less than the contracted capacity.
+
+       2.     Following the Commencement Date, the customer can only terminate the ESA
+              upon multi-year notice, and the customer is subject to a termination payment, which
+              is supported by financial security should the customer fail to perform.
+
+       3.     The gradual increase in load over 18 months ensures safe and reliable service for
+              all TEP customers.
+
+       4.     TEP will provide power to the customer under the Company's Commission-
+              approved TILPSTHV Rate Schedule including all taxes, fees, riders and other
+              applicable adjustments. Like the Company's other tariffs, this rate is subject to
+              Commission review and approval in future TEP rate case proceedings.
+
+      In its application, TEP states that the proposed data center will provide significant
+economic benefits. The Chamber of Southern Arizona retained an independent third-party
+consultant to perform a study which calculated the following estimated direct economic benefits
+for Humphrey's Peak's planned data center campus :
+
+       1.     $3.6 billion of total capital investment planned over the multi-year construction
+              period,
+
+       2.     180 new full-time, permanent jobs created by 2029, with an average salary of
+              $64,000 per year, and
+
+       3.     3,000 direct construction jobs.
+THE COMMISSION
+November 19, 2025
+Page 3
+
+
+       In addition, TEP states that Humphrey's Peak planned data center campus and the proposed
+ESA campus represents a significant economic opportunity for Southern Arizona, and the
+proposed ESA provides substantial protection for customers. As noted above and set forth in the
+ESA, the customer is subject to minimum billing requirements even if the actual usage falls below
+the monthly capacity commitments. The customer is not receiving a discounted rate, rather, they
+are taking service under a Commission-approved tariff while also agreeing to contractual
+commitments to ensure that TEP's retail customers are neither subsidizing the power for the
+project nor assuming any risk if the project does not achieve its full anticipated load.
+
+Energy Supply Agreement z
+
+       The rates and charges proposed in the Special Contract are in accordance with the terms
+and conditions of the Bundled Standard Offer Service of TEP's TILPSTHV Rate Schedule,
+including all taxes, fees, riders and other cost adjustments applicable to the Customer. Rate
+Schedule TILPSTHV is applicable power service where TEP specifies service at a nominal
+transmission system voltage of 138,000 volts or higher, and the Company determines that facilities
+of adequate capacity are available and adjacent to the premises to be served.
+
+       Humphrey's Peak's contract capacity shall be deemed to be 75 percent of the Contract
+Capacity for the applicable billing period. Upon mutual written agreement of the parties with
+adequate notice as set in the ESA and during the Load Ramp Period, the Customer can request to
+increase the Contract Capacity to the Maximum Contract Capacity.
+
+        Section 2.3 of the proposed ESA states that this Special Contract will remain in effect for
+a period of 10 years following the Commencement Date which shall automatically be extended for
+successive one-year periods unless either Party gives written notice of termination.
+
+        After the Commencement Date, Humphrey's Peak will have the right to terminate the
+Special Contract upon not less than three years' prior written notice to TEP, which notice shall
+specify the date on which electric service shall terminate. After the Development Period and prior
+to the Commencement Date, the Termination Cost shall be $40 million. Exhibit A in the
+application shows the Termination Plan. The Termination Plan consists of the next 10 years, the
+duration of minimum billing demand for the termination payment, along with the corresponding
+termination payment for each month over the following decade. TEP ensures that the Security
+provisions in the contract ensure that the Termination Fee will be paid.
+
+        The proposed Special Contract outlines the proposed Customer's Contract Capacity.
+Starting on the Commencement Date, TEP proposes to provide the customer with retail electric
+service to the Customer's Facility in accordance with TEPIs TILPSTHV Rate Schedule. Electric
+Service shall be provided by two separate 138 kilovolt ("kV") Primary Service lines, which will
+be installed and configured as set forth in the Project Construction Agreement.
+
+        The two new 138 kV lines will be required to connect the Humphrey's Peak facility to the
+future South Houghton 138 kV substation. Humphrey's Peak will be responsible for paying the
+THE COMMISSION
+November 19, 2025
+Page 4
+
+
+total cost of the new 138 kV lines. In addition, no generation resources will be solely dedicated to
+Humphrey's Peak and at this time TEP has not indicated a need for acquiring generation resources
+specific to serve this Customer. TEP will propose that the cost of the South Houghton Switchyard
+("Switchyard") be included in costs recovered through the TEP Federal Energy Regulatory
+Commission ("FERC") Open Access Transmission Tariff ("OATT"). TEP indicates that
+incremental transmission revenue from the Humphrey's Peak contract is sufficient to ensure that
+no costs are shifted to other customers.
+
+       Under the Project Construction Agreement, TEP proposes to construct the 138 kV
+Switchyard to be located to the southeast of the intersection of Interstate 10 and Houghton Rd.
+TEP states that the site was chosen due to its proximity to city and county economic development
+sites as well as previous area study work within the 2018 Saturation Study. Humphrey's Peak will
+be served initially via two 138 kV lines from the proposed Switchyard (the "Line Extension").
+TEP states that the total estimated cost of those such capital investments is approximately $40
+million, including the Line Extension. TEP will not be recovering the costs associated with any
+of the stated potential capital investments from ratepayers, as the customer will pay for the Line
+Extension directly. However, the costs of the 138 kV Switchyard will be included in the TEP
+transmission revenue requirement as the Switchyard will provide system benefits beyond just
+sewing the Customer. TEP will acquire necessary right for, and own, the line extensions at
+Humphrey Peak's cost.
+
+       TEP has indicated that other customers will be served from the TEP-owned South
+Houghton Switchyard, during the contract period. TEP states that it plans to install two 138/13.8
+kV distribution transformers at the substation to serve local customers. The Switchyard is also
+designed to support the Pima County Southeastern Economic Logistic Center and City of Tucson
+H2K economic development zones. TEP and Humphrey's Peak have operating procedures in
+place which will ensure any outage on their facility will be isolated from other customers.
+
+MARGINAL COSTS
+
+        Staff has reviewed the proposed rates and charges included in the proposed Special
+Contract and the projected energy and capacity costs associated with TEP providing service to the
+Humphrey's Peak site. In addition, Staff has reviewed information from TEP pertaining to
+marginal costs associated with service to the customer. Because Humphrey's Peak's will be
+responsible for the costs associated with the proposed transmission lines, TEP will not be
+recovering those charges from other customers. The costs associated with serving the customer
+are based on the energy and demand rates approved by the Commission for TEP's approved
+schedule TILPSTHV. Staff has determined that the proposed Special Contract rates and charges
+will cover TEP's marginal costs during the timeframe in which the proposed Special Contract is
+in effect.
+THE COMMISSION
+November 19, 2025
+Page 5
+
+
+FAIR VALUE IMPLICATIONS
+
+        Staff has reviewed the application in terms of whether there are fair value implications. In
+Decision No. 79065 (August 25, 2023), the Commission determined the fair value of TEP's
+jurisdictional rate base to be $5.193 billion. That determination is appropriate for the purposes of
+this analysis. Compared to TEP's total revenues, any revenue impact from the Special Contract
+would be de minimus, and any impact on TEP's fair value rate base and rate of return would also
+be de minimus.
+
+STAFF ANALYSIS AND RECOMMENDATIONS
+
+        TEP, as a public service corporation, has the obligation to serve all those in its designated
+service territory without discrimination:
+
+       "A public utility is cz person, co/poration or other association carrying on an enterprise
+./Or the accommodation of the public, the members of which as such are entitled as of right to LlS€
+its/acilities. It carries with it the duty 0/"one attempting to./Urnish the service to serve the public
+and treat all persons alike without discrimination. In other words, a public utility is a person,
+corporation or association engaged in a business affected with a public interest and there/ore must
+serve everyone in the area where it operates who applies jOr service. It cannot refuse such
+service. " Trice v. Corp. Comm., 86 Ariz. 27, 339 P.2d 1046 (1959) (internal citations omitted).
+
+        Further, pursuant to Arizona Revised Statute ("A.R.S.") § 40-32l(B), "The commission
+shall prescribe regulations for the performance of any service or the furnishing of any commodity,
+and upon proper demand and tender of rates, the public service corporation shall furnish the
+commodity or render the service within the time and upon the conditions prescribed."
+
+       Based on TEP's obligation to serve, Staff evaluated the reliability implications and cost
+implications of the proposed Special Contract. With regard to reliability implications, Staff
+reviewed the System Impact Study ("SIS") and the responses provided by TEP and finds no
+adverse impacts to system reliability from serving the Customer's load. The new 138 kV
+Switchyard will serve both the Customer's facilities and interconnect to nearby distribution
+substations, which could improve system redundancy and may reduce outage and reliability
+concerns by creating an additional resource and path for sewing load in the region.
+
+        While the Switchyard itself is not included in the most recent Biennial Transmission
+Assessment ("BTA"), the associated 138 kV transmission facilities are included which supports
+these upgrades and are consistent with planned system development. Based on the Staffs review
+of the SIS and TEP's responses to Staff data requests, Staffbelieves that the project will not impact
+TEP's ability to maintain reliable service to other customers and could improve the reliability and
+safety of the grid.
+
+        With regard to cost implications, the costs associated with the new 138 kV transmission
+lines to connect will be paid by the Customer. The costs associated with the Switchyard will flow
+rl IE COMMISSION
+November 10, 2025
+Page 6
+
+
+
+through ll."Pls FFRC (.)A1"1. Those costs within the llIp ()Al"l are allocated based upon each
+Customer Class's proportion of transmission load (the costs arc allocated between wholesale and
+retail customers). Given the Switchyard will he interconnected to other distribution substations.
+there are retail customer benefits derived lrom the new Switehyard.
+
+          Another consideration with regard to cost implications is the structure of"the charges in the
+Special Contract. Pursuant to the Protective Agreement. StalT has reviewed the unredacted
+proposed Special Contract. The rates and charges included in the proposed Special Contract are
+based on the C`ommission-approved Rate Schedule lll.pslllv. The Customer will also be
+responsible for a minimum billing requirement in addition to the speeilicd rates under rate schedule
+T l L p s l l iv. Stall believes the proposed Special Contract is appropriate.
+
+        Additionally. the proposed FSA has Special Termination Clauses in ellecl which are not
+at the expense olothcr llP customers and the proposed Special Contract provides an economic
+development opportunity. Stalll believes that the proposed Special Contract between ll"P and
+llumphreyls Peak is in the public interest and recommends approval.
+
+      Stall` fUrther recommends that Commission approval does not guarantee any luture
+ratemaking treatment olthe proposed Special Contract between TFP and llumphreyls Peak.
+
+
+
+
+ Qcwwlla 8f1fao€4frw'
+Renelle S. Paladino
+Briton A. Baxter
+Utilities l)ivision Co-Directors
+
+RSP BAl3:lns:ka\l2G
+
+oluolnAloR: Taylor Schell
+ll in COMMISSION
+November 19, 2025
+Page 7
+
+
+On this l0"1 day oINovembcr. 2()25. the fOregoing document was filed with Docket Control us a
+Utilities Division Memorandum & Proposed Order. and copies of the foregoing were mailed on
+behalllolthe Utilities Division to the liillowing who have not consented to email service. ()n this
+date or as soon as possible thereafter. the C`ommissionls el)ocket program will automatically email
+a link to the fOregoing to the following who have consented lo email service.
+
+
+Megan lull
+lJNS lncrgy Corporation/lucson electric Power Company
+88 Fast Broadway Boulevard
+liQi<)10
+Tucson. Arizona 8570 I
+megan.hill@tep.com
+Consented to Service by Email
+
+Michael Patten
+Snell & Wilmer
+One If ast Washington Street
+Suite 27()()
+Phoenix, Arizona 85004
+mpatten@swlaw.com
+Consented to Service by Email
+
+Thomas Van Flcin, General Counsel
+Olliee of General Counsel
+Arizona Corporation Commission
+I 2()() West Washington Street
+Phoenix. Arizona 85007
+OGC@azcc.gov
+utildivserviccbyemail@azcc.gov
+Consented to Service by Email
+
+
+
+
+By:   Do/ ii.         L        4911.4
+       Kimberly Anthony           ,
+       Administrative Support Specialist
+ 1                    BEFORE THE ARIZONA CORPORATION COMMISSION
+ 2   KEVIN THOMPSON
+        Chair
+ 3   NICK MYERS
+        Vice Chair
+ 4   LEA MARQUEZ PETERSON
+        Commissioner
+ 5   RACHEL WALDEN
+        Commissioner
+ 6   RENE LOPEZ
+        Commissioner
+ 7
+     IN THE MATTER OF THE APPLICATION                     DOCKET no. E-01933A-25-0187
+ 8   OF   TUCSON    ELECTRIC    POWER
+     COMPANY FOR APPROVAL OF A                            DECISION NO.
+ 9   SPECIAL AGREEMENT FOR ELECTRIC                       ORDER
+10   SERVICE WITH HUMPHREY'S PEAK
+     POWER, LLC.
+11
+12   Open Meeting
+     December 3, 2025
+13   Phoenix, Arizona
+14   BY THE COMMISSION:
+is                                          FINDINGS OF FACT
+16   BACKGROUND
+17          1.      On August 25, 2025, Tucson Electric Power Company ("TEP" or "Company") filed
+18   an application with the Arizona Corporation Commission ("Commission") for approval for an
+19   Energy Supply Agreement ("ESA" or "Special Contract") for electrical service to be provided by
+20   TEP to a planned data center site that will be developed by Beale Infrastnlcture Group ("Beale")
+21   and its affiliate Humphrey's Peak Power, LLC ("Humphrey's Peak" or "Customer"). A copy of the
+22   Special Contract is attached to the application as Appendix A, with certain terms redacted due to the
+
+23   propriety and commercially sensitive nature of the information. On September 5, 2025, TEP filed
+24   waiver of the 30-day timeframe for processing the application. TEP provided Commission Utilities
+25   Division Staff ("Staff') with an unredacted copy of the ESA under the terms and conditions of a
+26   Protective Agreement.
+27
+
+28
+     Page 2                                                          Docket No. E-01933A-25-0187
+
+ 1   APPLICATION
+
+2             2.    According to the application, TEP states that the ESA is designed to meet the specific
+
+ 3   power needs of Humphrey's Peak while also ensuring that all other customers are protected from
+ 4   any costs or reliability issues. Humphrey's Peak's revenue contributions toward TEP's fixed system
+ 5   costs provides rate affordability benefits to all customers by spreading TEP's fixed costs across more
+
+ 6   retail electric sales. Humphrey's Peak will be taking service under TEP's Commission-approved
+ 7   Large Power Service Time-of-Use High Voltage ("TILPSTHV") Rate Schedule.
+ 8            3.    Additionally, the ESA contains several important customer protections that are
+ 9   unique to the ESA and go above and beyond the provisions that apply to TEP's other existing large
+10   commercial customers. Key ESA provisions include the following:
+11                  a.      The ESA is a I0-year agreement that includes minimum monthly billing
+12                          requirements, which protect TEP's other customers in the event that the
+13                          Customer's actual electricity demand is less than the contracted capacity.
+14                  b.     Following the Commencement Date, the customer can only terminate the
+15                         ESA upon multi-year notice, and the customer is subject to a termination
+16                          payment, which is supported by financial security should the customer fail to
+17                          perform.
+18                  c.      The gradual increase in load over 18 months ensures safe and reliable service
+19                         for all TEP customers.
+20                  d.     TEP will provide power to the customer under the Company's Commission-
+21                         approved TILPSTHV Rate Schedule including all taxes, fees, riders and other
+22                          applicable adj ustments. Like the Company's other tariffs, this rate is subject
+23                          to Commission review and approval in future TEP rate case proceedings.
+24            4.    in its application, TEP states that the proposed data center will provide significant
+25   economic benefits.    The Chamber of Southern Arizona retained an independent third-party
+26   consultant to perform a study which calculated the following estimated direct economic benefits for
+
+27   Humphrey's Peak's planned data center campus:
+28
+
+                                                                          Decision No.
+     Page 3                                                           Docket No. E-01933A-25-0187
+
+ 1                  a.      $3.6 billion of total capital investment planned over the multi-year
+ 2                          construction period,
+ 3                  b.      180 new full-time, permanent jobs created by 2029, with an average salary of
+
+ 4                          $64,000 per year, and
+ 5                  C.      3,000 direct construction jobs.
+ 6            5.    In addition, TEP states that Humphrey's Peak planned data center campus represents
+
+ 7   a significant economic opportunity for Southern Arizona, and the proposed ESA provides substantial
+
+ 8   protection for customers. As noted above and set forth in the ESA, the Customer is subject to
+ 9   minimum billing requirements even if the actual usage falls below the monthly capacity
+10   commitments. The Customer is not receiving a discounted rate, rather, they are taking service under
+
+11   a Commission-approved tariff while also agreeing to contractual commitments to ensure that TEP's
+12   retail customers are neither subsidizing the power for the project nor assuming any risk if the project
+13   does not achieve its full anticipated load.
+14   Energy Supply Agreement
+
+15            6.    The rates and charges proposed in the Special Contract are in accordance with the
+16   terms and conditions of the Bundled Standard Offer Service of TEP's TILPSTHV Rate Schedule,
+17   including all taxes, fees, riders and other cost adjustments applicable to the customer. Rate Schedule
+18   TILPSTHV is applicable power service where TEP specifies service at a nominal transmission
+19   system voltage of 138,000 volts or higher, and the Company determines that facilities of adequate
+20   capacity are available and adjacent to the premises to be served.
+21            7.    Humphrey's Peak's contract capacity shall be deemed to be 75 percent of the
+22   Contract Capacity for the applicable billing period. Upon mutual written agreement of the parties
+23   with adequate notice as set in the ESA and during the Load Ramp Period, the customer can request
+
+24   to increase the Contract Capacity to the Maximum Contract Capacity.
+25            8.    Section 2.3 of the proposed ESA states that this Special Contract will remain in effect
+26   for a period of ten years following the Commencement Date which shall automatically be extended
+27   for successive one-year periods unless either Party gives written notice of termination.
+28
+
+                                                                          Decision No.
+     Page 4                                                          Docket No. E-01933A-25-0187
+
+ 1            9.    After the Commencement Date, Humphrey's Peak will have the right to terminate
+2    the Special Contract upon not less than three years' prior written notice to TEP, which notice shall
+ 3   specify the date on which electric service shall terminate. After the Development Period and prior
+ 4   to the Commencement Date, the Termination Cost shall be $40 million. Exhibit A in the application
+
+ 5   shows the Termination Plan. The Termination Plan consists of the next 10 years, the duration of
+ 6   minimum billing demand for the termination payment, along with the corresponding termination
+ 7   payment for each month over the following decade. TEP ensures that the Security provisions in the
+
+ 8   contract ensure that the Termination Fee will be paid.
+ 9            10.   The proposed Special Contract outlines the proposed Customer's Contract Capacity.
+10   Starting on the Commencement Date, TEP proposes to provide the customer with retail electric
+11   service to the Customer's Facility in accordance with TEP's TILPSTHV Rate Schedule. Electric
+12   Service shall be provided by two separate 138 kilovolt ("kV") Primary Service lines, which will be
+13   installed and configured as set forth in the Project Construction Agreement.
+14            II.   The two new 138 kV lines will be required to connect the Humphrey's Peak facility
+15   to the future South Houghton 138 kV substation. Humphrey's Peak will be responsible for paying
+16   the total cost of the new 138 kV lines. in addition, no generation resources will be solely dedicated
+17   to Humphrey's Peak and at this time TEP has not indicated a need for acquiring generation resources
+18   specific to serve this Customer. TEP will propose that the cost of the South Houghton Switchyard
+19   ("Switchyard") be included in costs recovered through the TEP Federal Energy Regulatory
+20   Commission ("FERC") Open Access Transmission Tariff ("OATT").                   TEP indicates that
+21   incremental transmission revenue from the Humphrey's Peak contract is sufficient to ensure that no
+22   costs are shifted to other customers.
+23            12.   Under the Project Construction Agreement, TEP proposes to construct the 138 kV
+24   Switchyard to be located to the southeast of the intersection of Interstate 10 and Houghton Rd. TEP
+25   states that the site was chosen due to its proximity to city and county economic development sites
+26   as well as previous area study work within the 2018 Saturation Study. Humphrey's Peak will be
+27   served initially via two 138 kV lines from the proposed Switchyard (the "Line Extension"). TEP
+28   states that the total estimated costs of those such capital investments are approximately $40 million,
+
+                                                                          Decision No.
+     Page 5                                                         Docket No. E-01933A-25-0187
+
+ 1   including the Line Extension. TEP will not be recovering the costs associated with any of the stated
+2    potential capital investments from ratepayers, as the Customer will pay for the Line Extension
+ 3   directly. However, the costs of the 138 kV Switchyard will be included in the TEP transmission
+ 4   revenue requirement as the Switchyard will provide system benefits beyond just serving the
+ 5   Customer. TEP will acquire necessary right for, and own, the line extensions at Humphrey Peak's
+ 6   cost.
+
+ 7            13.   TEP has indicated that other customers will be served from the TEP-owned South
+
+ 8   Houghton Switchyard, during the contract period. TEP states that it plans to install two 138/13.8
+ 9   kV distribution transformers at the substation to serve local customers. The Switchyard is also
+10   designed to support the Pima County Southeastern Economic Logistic Center and City of Tucson
+11   H2K economic development zones. TEP and Humphrey's Peak have operating procedures in place
+12   which will ensure any outage on their facility will be isolated from other customers.
+13   MARGINAL COSTS
+
+14            14.   Staff has reviewed the proposed rates and charges included in the proposed Special
+15   Contract and the projected energy and capacity costs associated with TEP providing service to
+16   Humphrey's Peak site. In addition, Staff has reviewed information from TEP pertaining to marginal
+
+17   costs associated with service to the customer. Because Humphrey's Peak's will be responsible for
+18   the costs associated with the proposed transmission lines, TEP will not be recovering those charges
+19   from other customers. The costs associated with serving the customer are based on the energy and
+
+20   demand rates approved by the Commission for TEP's approved schedule TILPSTHV. Staff has
+21   determined that the proposed Special Contract rates and charges will cover TEP's marginal costs
+22   during the timeframe in which the proposed Special Contract is in effect.
+
+23   FAIR VALUE IMPLICATIONS
+
+24            15.   Staff has reviewed the application in terns of whether there are fair value
+25   implications. In Decision No. 79065 (August 25, 2023), the Commission determined the fair value
+
+26   of TEP's jurisdictional rate base to be $5.193 billion. That determination is appropriate for the
+27   purposes of this analysis. Compared to TEP's total revenues, any revenue impact from the Special
+
+28
+
+                                                                         Decision No.
+     Page 6                                                            Docket No. E-01933A-25-0187
+
+
+ 1            16.    Contract would be de minimus, and any impact on TEP's fair value rate base and rate
+
+ 2   of return would also be de minimus.
+
+ 3   STAFF ANALYSIS AND RECOMMENDATIONS
+ 4            17.    TEP, as a public service corporation, has the obligation to serve all those in its
+
+ 5   designated service territory without discrimination:
+
+ 6                   "A public utility is a person, corporation or other association carrying on an
+
+ 7            enteiprisejOr the accommodation of the public, the members of which as such are entitled
+
+ 8            as of righf to LlS€ its/acilities. It carries with it the duty of one attempting to./Urnish the
+
+ 9            service to serve the public and treat all persons alike without discrimination. In other words,
+
+10            a public utility is a person, colporation or association engaged in a business affected with a
+
+II            public interest and therefOre must serve everyone in the area where it operates who applies
+
+12          ./Or service. It cannot refiise such service. " Trico V. Corp. Comm., 86 Ariz. 27, 339 P.2d
+
+13            1046 (1959) (internal citations omitted).
+
+14            18.    Further, pursuant to Arizona Revised Statute ("A.R.S.") § 40-32 l(B), "The
+15   commission shall prescribe regulations for the performance of any service or the furnishing of any
+
+16   commodity, and upon proper demand and tender of rates, the public service corporation shall furnish
+
+17   the commodity or render the service within the time and upon the conditions prescribed."
+
+18            19.    Based on TEP's obligation to serve, Staff evaluated the reliability implications and
+
+19   cost implications of the proposed Special Contract.
+
+20            20.    With regard to reliability implications, Staff reviewed the System Impact Study
+
+21   ("SIS") and the responses provided by TEP and finds no adverse impacts to system reliability from
+
+22   serving the Customer's load. The new 138 kV Switchyard will serve both the Customer's facilities
+
+23   and interconnect to nearby distribution substations, which could improve system redundancy and
+
+24   may reduce outage and reliability concerns by creating an additional resource and path for serving
+
+25   load in the region.
+
+26            21.    While the Switchyard itself is not included in the most recent Biennial Transmission
+
+27   Assessment ("BTA"), the associated 138 kV transmission facilities are included which supports
+
+28   these upgrades and are consistent with planned system development. Based on the Staff's review
+
+                                                                           Decision No.
+     Page 7                                                           Docket No. E-01933A-25-0187
+
+ 1   of the SIS and TEP's responses to Staff data requests, Staff believes that the project will not impact
+2    TEP's ability to maintain reliable service to other customers and could improve the reliability and
+ 3   safety of the grid.
+ 4            22.    With regard to cost implications, the costs associated with the new 138 kV
+ 5   transmission lines will be paid by the Customer. The costs associated with the Switchyard will flow
+ 6   through TEP's FERC OATT. Those costs within the TEP OATT are allocated based upon each
+ 7   Customer Class's proportion of transmission load (the costs are allocated between wholesale and
+ 8   retail customers). Given the Switchyard will be interconnected to other distribution substations,
+ 9   there are retail customer benefits derived from the new Switchyard.
+10            23.    Another consideration with regard to cost implications is the structure of the charges
+11   in the Special Contract. Pursuant to the Protective Agreement, Staff has reviewed the unredacted
+12   proposed Special Contract. The rates and charges included in the proposed Special Contract are
+13   based on the Commission-approved Rate Schedule TILPSTHV. The Customer will also be
+
+14   responsible for a minimum billing requirement in addition to the specified rates under rate schedule
+15   TILPSTHV. Staff believes the proposed Special Contract is appropriate.
+16            24.    Additionally, the proposed ESA has Special Termination Clauses in effect which are
+17   not at the expense of other TEP customers and the proposed Special Contract provides an economic
+18   development opportunity. Staff believes that the proposed Special Contract between TEP and
+19   Humphrey's Peak is in the public interest and recommends approval.
+20            25.   Staff further recommends that Commission approval does not guarantee any future
+21   ratemaking treatment of the proposed Special Contract between TEP and Humphrey's Peak.
+
+22                                        CONCLUSIONS OF LAW
+23            1.    Tucson Electric Power Company is a public service corporation within the meaning
+24   of Article XV, Section 2, of the Arizona Constitution.
+25            2.     The Commission has jurisdiction over Tucson Electric Power Company and the
+26   subject matter of the application.
+27
+28
+
+                                                                          Decision No.
+     Page 8                                                    Docket No. E-01933A-25-0187
+
+ 1            3.    The Commission, having reviewed Staffs memorandum concludes that it is in the
+
+2    public interest to approve the Tucson Electric Power Company Special Contract with Beale
+ 3   Infrastructure Group, as discussed herein.
+
+ 4                                                ORDER
+
+ 5            IT IS THEREFORE ORDERED that Tucson Electric Power Company Energy Supply
+ 6   Agreement with Humphrey's Peak Power, LLC, is hereby approved, as discussed herein.
+
+ 7   ...
+
+ 8   ...
+
+ 9   ...
+10   ...
+
+II   ...
+12   ...
+
+13   ...
+
+14   ...
+
+15   ...
+
+16   ...
+
+17   ...
+18   ...
+19   ...
+
+20   ...
+21   ...
+22   ...
+23   ...
+24   ...
+25   ...
+26   ...
+27   ...
+28   ...
+                                                                   Decision No.
+     Page 9                                                        Docket No. E-01933A-25-0187
+
+ 1            IT IS FURTHER ORDERED that approval of the Tucson Electric Power Company. Energy
+
+2    Supply Agreement with Hulnphrey's Peak Power, LLC does not guarantee any future ratemaking
+
+ 3   treatment of the Special Contract
+
+ 4            IT IS FURTHER ORDERED that this Decision shall become effective immediately.
+ 5
+
+ 6              BY THE ORDER OF THE ARIZONA CORPORATION COMMISSION
+ 7
+
+ 8
+                          CHAIR THOMPSON                   VICE CHAIR MYERS
+ 9
+10
+
+l1   COMMISSIONER MARQUEZ PETERSON COMMISSIONER WALDEN COMMISSIONER LOPEZ
+12
+
+13                                       IN WITNESS WHEREOF, I, DOUGLAS R. CLARK,
+                                         Executive Director of the Arizona Corporation Commission,
+14                                       have hereunto, set my hand and caused the official seal of this
+                                         Commission to be affixed at the Capitol, in the City of
+15                                       Phoenix, this         day of                          , 2025.
+16
+
+17
+
+18                                       DOUGLAS R. CLARK
+                                         EXECUTIVE DIRECTOR
+19
+
+20   DISSENT:
+21
+22   DISSENT:
+
+23 RSP BAB:TNS:ka/EG
+24
+
+25
+
+26
+
+27
+
+28
+
+                                                                        Decision No.
+     Page 10                                                Docket No. E-01933A-25-0187
+
+ 1   Tucson Electric Power Company
+     Docket No. E-01933A-25-0187
+2
+     Megan Hill
+ 3
+     UNS Energy Corporation/Tucson Electric Power Company
+ 4   88 East Broadway Boulevard
+     HQE9l0
+ 5   Tucson, Arizona 85701
+     megan.hill@tep.com
+ 6   Consented to Service by Email
+ 7
+     Michael Patten
+ 8   Snell & Wilmer
+     One East Washington Street
+ 9   Suite 2700
+     Phoenix, Arizona 85004
+10   mpatten@swlaw.com
+11   Consented to Service by Email
+
+12   Thomas Van Flein, General Counsel
+     Office of General Counsel
+13   Arizona Corporation Commission
+     1200 West Washington Street
+14   Phoenix, Arizona 85007
+15   OGC@azcc.gov
+     utildivservicebyemail@azcc.gov
+16   Consented to Service b Email
+
+17
+
+18
+
+19
+
+20
+21
+22
+23
+
+24
+
+25
+
+26
+27
+
+28
+
+                                                               Decision No.
+
