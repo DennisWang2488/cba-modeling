@@ -211,8 +211,79 @@ with strict inequality when $g_i<1/p_i$. Since $C_i'$ is strictly increasing, $m
 The shared objective is not separable across standards, so the comparison cannot be made by looking at marginal costs at a common point. The argument instead uses the optimality condition at $m^{sh}$ together with the explicit solution under separate deposits.
 
 \begin{remark}
-When liquidity is slack, both regimes use $T=1$ (Lemma~\ref{lem:T} and Corollary~\ref{cor:shared}(a)), so comparing them at a common $T$ loses nothing. When the cap binds, separate deposits can use different $T_i$; whether they can then beat a shared deposit is open. Two further limits: courts may refuse to enforce full forfeiture for a minor violation as a penalty (a proportionality constraint $e\le\beta\Delta_S$ would capture this), and pooling relies on A7$'$.
+When liquidity is slack, both regimes use $T=1$ (Lemma~\ref{lem:T} and Corollary~\ref{cor:shared}(a)), so comparing them at a common $T$ loses nothing. When the cap binds, separate deposits can use different $T_i$; whether they can then beat a shared deposit is open. Pooling also relies on A7$'$. The next subsection shows that a limit on forfeiture reverses Proposition~\ref{prop:pool}.
 \end{remark}
+
+\subsection{Proportional forfeiture}\label{sec:prop}
+
+\paragraph{Why.} Proposition~\ref{prop:pool} predicts that the city should back the whole agreement with one deposit. None of the 32 security clauses in the data does so (Section~\ref{sec:data}). The unconstrained model also implies large forfeitures: with $T=1$, $e_i=\Delta_i/p_i$ is forfeited in full, which is $1/p_i$ times the developer's gain from the violation (2 times for noise and 3.3 times for water in the example). US courts enforce liquidated damages that are a reasonable estimate of the loss but generally refuse to enforce a penalty. The security clauses in the data are written accordingly: Lancaster may draw on its letter of credit only ``in the amount of'' the unperformed obligation (\texttt{lancaster-204}); Hermantown's security is 125\% of the estimated cost of the improvements (\texttt{hermantown-061}); Piqua's escrow pays eligible costs and the balance is returned (\texttt{piqua-095}, \texttt{-103}); DeForest's decommissioning bond is the amount reasonably needed to remove the buildings (\texttt{deforest-087}). These correspond to forfeiture limits between 1 and 1.25 times the cost of the obligation.
+
+\paragraph{Assumption.}
+\begin{enumerate}
+\item[A11] (proportional forfeiture) If the set of violations detected during the holding period is $D\ne\emptyset$, the city may keep at most $\beta\Delta_D$ of the deposit backing them, with $\beta\ge1$ a constant. Under separate deposits the forfeiture is $\sum_{i\in D}\min(e_i,\beta\Delta_i)$; under a shared deposit it is $\min(e,\beta\Delta_D)$.
+\end{enumerate}
+The limit applies to \emph{detected} violations because only those can be proved. Detection is independent across standards, as in the definition of $q_S$. With $\beta=\infty$ the model is the one above.
+
+\begin{proposition}[minimum holding period]\label{prop:Tmin}
+Under A11 and either regime, the developer is deterred from violating only standard $i$ only if
+\[
+q_i(T)\ \ge\ \frac1\beta ,
+\]
+whatever the size of the deposit. Hence:
+\begin{enumerate}
+\item[(a)] if $\beta=1$, no deposit with finite $T$ deters a violation of standard $i$;
+\item[(b)] if $\beta>1$, let $T_i^{\min}=\big\lceil \ln(1-1/\beta)/\ln(1-p_i)\big\rceil$, the least $T$ with $q_i(T)\ge1/\beta$. Under separate deposits and slack liquidity, the optimal holding period is $T_i^*=T_i^{\min}$, the deposit is $e_i=\Delta_i/q_i(T_i^{\min})\le\beta\Delta_i$, and the least enforcement cost is $r\Delta_iT_i^{\min}/q_i(T_i^{\min})$;
+\item[(c)] $T_i^{\min}$ is nonincreasing in $p_i$ and in $\beta$.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+If only $i$ is violated, the forfeiture is at most $\beta\Delta_i$ and occurs with probability $q_i(T)$, so the expected forfeiture is at most $q_i(T)\beta\Delta_i$. Deterrence requires it to be at least $\Delta_i$; divide by $\Delta_i>0$. (a) $q_i(T)<1$ for every finite $T$. (b) For $T\ge T_i^{\min}$, $e_i=\Delta_i/q_i(T)\le\beta\Delta_i$, so the limit does not bind and the deposit deters exactly as in the unconstrained model; for $T<T_i^{\min}$ no deposit deters. The cost $r\Delta_iT/q_i(T)$ is increasing in $T$ (Lemma~\ref{lem:T}), so the least feasible $T$ is optimal. (c) $q_i(T)$ increases in $p_i$, and $1/\beta$ decreases in $\beta$.
+\end{proof}
+
+Without A11 a large deposit held briefly is cheapest; with A11 the size of the deposit no longer adds deterrence beyond $\beta\Delta_i$, and the detection probability must be raised instead, by holding longer or by verification. Part~(a) is Becker's (1968) observation that sanctions equal to the harm under-deter when detection is uncertain. The new point is (b): the limit fixes a minimum holding period that differs across standards, longer for standards that are hard to detect.
+
+\begin{proposition}[pooling at a common holding period]\label{prop:poolA11}
+Under A11, fix $T$ with $\beta q_i(T)\ge1$ for $i=1,2$. The least shared deposit at $T$ is at most $e^{sep}(T)=\sum_i\Delta_i/q_i(T)$. The saving can be zero: if $\beta q_i(T)=1$ for both $i$, the two are equal.
+\end{proposition}
+\begin{proof}
+Let $e_i=\Delta_i/q_i(T)$, so $e_i\le\beta\Delta_i$, and take the shared deposit $e=e_1+e_2$. In every detection state the shared forfeiture is at least the separate one: if $D=\{i\}$, $\min(e_1+e_2,\beta\Delta_i)\ge e_i=\min(e_i,\beta\Delta_i)$; if $D=\{1,2\}$, $\min(e_1+e_2,\beta(\Delta_1+\Delta_2))=e_1+e_2$. Separate deposits deter every violation set, so the shared deposit does too, and the least shared deposit is at most $e_1+e_2$. For the equality case, $e_i=\beta\Delta_i$. If both standards are violated, the shared deposit's expected forfeiture is at most $\sum_{i\ne j}\beta\Delta_i\,q_i(1-q_j)+q_1q_2\min(e,\beta\Delta_{12})$, and deterrence needs this to be at least $\Delta_1+\Delta_2$. With $\beta q_i=1$ the condition reduces to $\min(e,\beta\Delta_{12})\ge\beta\Delta_{12}$, so $e\ge e_1+e_2$.
+\end{proof}
+
+Holding $T$ fixed, the limit only shrinks the advantage of pooling, because that advantage comes from the states in which one violation is detected and the city keeps more than that violation's own deposit. In the example with $T=1$ and $\beta=1/p_2=3.33$, the shared deposit rises from 2.46 to 2.60 while separate deposits stay at 4.00. What reverses Proposition~\ref{prop:pool} is the holding period.
+
+\begin{proposition}[separate deposits under proportional forfeiture]\label{prop:sepwins}
+Under A11 with $\beta>1$ and slack liquidity, label the standards so that $T_1^{\min}\le T_2^{\min}$, and write $q_i^\circ=q_i(T_i^{\min})$. A shared deposit must use $T\ge T_2^{\min}$, and its least enforcement cost is at least $rT_2^{\min}(\Delta_1+\Delta_2)$. Separate deposits are strictly cheaper if
+\[
+\Delta_1\Big[T_2^{\min}-\frac{T_1^{\min}}{q_1^\circ}\Big]\ >\ \Delta_2\,T_2^{\min}\Big[\frac1{q_2^\circ}-1\Big].
+\]
+\end{proposition}
+\begin{proof}
+By Proposition~\ref{prop:Tmin} the shared deposit must satisfy $q_i(T)\ge1/\beta$ for both $i$, so $T\ge T_2^{\min}$. If both standards are violated, the forfeiture never exceeds $e$, so deterrence requires $e\ge\Delta_1+\Delta_2$, and the cost $reT$ is at least $rT(\Delta_1+\Delta_2)\ge rT_2^{\min}(\Delta_1+\Delta_2)$. The cost of separate deposits is $r\sum_i\Delta_iT_i^{\min}/q_i^\circ$ by Proposition~\ref{prop:Tmin}(b). Subtract and rearrange.
+\end{proof}
+
+Two forces combine. A shared deposit has one holding period and must be held as long as the hardest-to-detect standard requires, so the easier standard's collateral is locked up longer. And at that long holding period detection is nearly certain, so the saving from pooling, which comes from uncertainty about detection, has mostly disappeared: with the joint constraint binding it is $\Delta_1(1/q_1-1/q_{12})+\Delta_2(1/q_2-1/q_{12})$, which tends to zero as the $q$'s tend to one.
+
+\begin{corollary}[near-compensatory forfeiture]\label{cor:beta1}
+If $p_1>p_2$, separate deposits are strictly cheaper than a shared deposit for all $\beta>1$ close enough to one.
+\end{corollary}
+\begin{proof}
+Write $\varepsilon=\beta-1$ and $L=\ln(1-1/\beta)=-\ln(\beta/\varepsilon)\to-\infty$. Then $T_i^{\min}=L/\ln(1-p_i)+O(1)$, so $T_2^{\min}-T_1^{\min}=|L|\big(1/|\ln(1-p_2)|-1/|\ln(1-p_1)|\big)+O(1)\to\infty$ because $p_1>p_2$. Since $q_i^\circ\ge1/\beta$, the left side of the condition in Proposition~\ref{prop:sepwins} is at least $\Delta_1[T_2^{\min}-T_1^{\min}-\varepsilon T_1^{\min}]$, and $\varepsilon T_1^{\min}=O(\varepsilon|L|)\to0$, so the left side tends to infinity. The right side is at most $\Delta_2T_2^{\min}\varepsilon=O(\varepsilon|L|)\to0$.
+\end{proof}
+
+\paragraph{Example.} The parameters of the numerical example below ($T$ now chosen), $r=0.1$, $\Delta=(1,0.6)$, $p=(0.5,0.3)$, least enforcement cost (\$M):
+\begin{center}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+$\beta$ & $\infty$ & 2 & 1.6 & 1.25 & 1.1 \\
+\midrule
+Separate & 0.400 & 0.435 & 0.541 & 0.703 & 0.884 \\
+Shared & 0.246 & 0.386 & 0.543 & 0.854 & 1.157 \\
+\bottomrule
+\end{tabular}
+\end{center}
+With $\beta=1.25$: $T_1^{\min}=3$ ($q_1=0.875$), $T_2^{\min}=5$ ($q_2=0.832$); separate deposits $1.143$ for 3 years and $0.721$ for 5 years, cost $0.343+0.361=0.703$; the shared deposit is $1.709$ for 5 years, cost $0.854$. The switch occurs near $\beta=1.61$; the clauses in the data have $\beta\in[1,1.25]$. Because $T$ is an integer, the ranking need not be monotone in $\beta$ for other parameters, so Proposition~\ref{prop:sepwins} is a sufficient condition only. If $p_1=p_2$, the minimum holding periods coincide, Proposition~\ref{prop:sepwins} has no force, and by Proposition~\ref{prop:poolA11} the shared deposit is never worse. The table is reproduced by \texttt{notes/v2\_proportionality\_check.py}.
+
+\paragraph{Obligations detected with certainty.} Completion of public improvements, payments and pre-operation certifications are verified with certainty on a known date $\tau_i$: $q_i(T)=1$ for $T\ge\tau_i$. Then A11 does not bind even with $\beta=1$, the least deposit in either regime is $\Delta_1+\Delta_2$, pooling saves nothing, and only the holding periods differ: separate deposits cost $r\sum_i\Delta_i\tau_i$, a shared deposit $r(\Delta_1+\Delta_2)\max_i\tau_i$. A shared security released obligation by obligation, as in Lancaster's step-down of \$2.5M per building, is economically a set of separate deposits.
 
 \subsection{Verification}
 
@@ -305,7 +376,7 @@ Verification is worth more under private information: raising $p$ lowers both th
 Beyond deterring mimic-and-violate, a larger deposit does not help separate the types, because its holding cost $r$ is the same for both. Deposits would acquire a screening role if the holding cost differed by type, for example if financially stronger developers face a lower $r$. The DeForest agreement allows developers with assets of \$500 million or more to self-insure instead of posting a decommissioning bond (\texttt{deforest-088}), which suggests exactly this. Modeling it is the natural link to Privett and Erhun's truncation result when penalties are bounded.
 \end{remark}
 
-\section{What the clause data say about Version 2}
+\section{What the clause data say about Version 2}\label{sec:data}
 
 \begin{center}
 \begin{tabular}{@{}lll@{}}
@@ -325,7 +396,7 @@ DV20--DV22 cure, penalty, termination & 310 / up to 17 & not yet \\
 
 Three observations bear directly on the model.
 \begin{enumerate}
-\item \textbf{Security is tied to specific obligations, not pooled.} Examples: a \$10M letter of credit backing Lancaster's Contingent Clean Energy Fund, reduced by \$2.5M as each building starts operating in compliance (\texttt{lancaster-030}, \texttt{-031}); Hermantown's security equal to 125\% of the public improvements, released at final completion (\texttt{hermantown-061}, \texttt{-062}); Piqua's escrow of \$675,728 for road design costs (\texttt{piqua-084}); DeForest's decommissioning bond (\texttt{deforest-087}). None of the 32 security rows pools several standards. Proposition~\ref{prop:pool} says pooling saves collateral, so the data pose a question the model must answer: which friction (proportionality of forfeiture, different beneficiaries or agencies, different horizons $T_i$) makes separate security optimal?
+\item \textbf{Security is tied to specific obligations, not pooled.} Examples: a \$10M letter of credit backing Lancaster's Contingent Clean Energy Fund, reduced by \$2.5M as each building starts operating in compliance (\texttt{lancaster-030}, \texttt{-031}); Hermantown's security equal to 125\% of the public improvements, released at final completion (\texttt{hermantown-061}, \texttt{-062}); Piqua's escrow of \$675,728 for road design costs (\texttt{piqua-084}); DeForest's decommissioning bond (\texttt{deforest-087}). None of the 32 security rows pools several standards, and none backs a noise or water standard. Proposition~\ref{prop:pool} says pooling saves collateral; Section~\ref{sec:prop} resolves the conflict. Under proportional forfeiture with $\beta$ near one, deposits cannot deter hard-to-detect violations (Proposition~\ref{prop:Tmin}), which fits the absence of security for noise and water standards; security is useful for obligations verified with certainty, where pooling saves nothing; and when minimum holding periods differ, separate deposits are strictly cheaper (Proposition~\ref{prop:sepwins}, Corollary~\ref{cor:beta1}). Other frictions (different beneficiaries or agencies) are not modeled.
 \item \textbf{Security is released in steps.} Lancaster's step-down per building is a holding period that differs across tranches, which connects Proposition~\ref{prop:T} to the phase structure of Section~6.
 \item \textbf{Verification is rarely stated.} 2,685 of 2,963 coded rows state no verification mechanism, and few standard rows are linked to one (noise: 6 of 20 rows; water: 5 of 63). In the model, low $p_i$ makes enforcement expensive and lowers the mitigation the city asks for (Proposition~\ref{prop:samuelson}), which is consistent with agreements that rely mainly on payments.
 \end{enumerate}
@@ -340,18 +411,20 @@ The previous draft planned a different Version 2 that replaces A8 instead of A7:
 \begin{itemize}
 \item \textbf{Babich and Tang (2012)} find that deferred payment alone achieves the first best and that adding inspection is redundant. In their model deferral is costless. Here the deposit has a holding cost and a liquidity cap, so verification and deposits are complements (Proposition~\ref{prop:comp}). They note that combined mechanisms may matter with several quality dimensions; Proposition~\ref{prop:subst} is a result for that case.
 \item \textbf{Privett and Erhun (2011)} study audits of privately known types with bounded penalties. Section~5 adds private information to our enforcement problem; the liquidity cap $\bar e$ plays the role of a bounded penalty.
-\item \textbf{Known results we must not claim.} Complementarity between detection probability and a bounded sanction goes back to Becker (1968). Pooling collateral across obligations resembles cross-pledging under limited liability (for example Laux, 2001; citation to be verified).
-\item \textbf{Possibly new.} (i) Proposition~\ref{prop:subst}: under a shared deposit, verification should target the weakest-deterred standard and verifications of different standards are substitutes. (ii) Proposition~\ref{prop:info}: the information rent must be collateralized, so enforcement costs amplify the screening distortion. (iii) How enforcement costs reallocate a CBA budget between a public good and cash.
-\item \textbf{Open.} Separate deposits with different $T_i$ under a binding cap; a multi-period model without A7$'$; type-dependent holding costs; the choice between this Version 2 and the phase model.
+\item \textbf{Known results we must not claim.} Complementarity between detection probability and a bounded sanction goes back to Becker (1968), as does the under-deterrence of purely compensatory sanctions (Proposition~\ref{prop:Tmin}(a)). The penalty doctrine and its economics have their own literature (for example Goetz and Scott, 1977; to be verified). Pooling collateral across obligations resembles cross-pledging under limited liability (for example Laux, 2001; citation to be verified), where pooling is beneficial; under proportional forfeiture it is not.
+\item \textbf{Possibly new.} (i) Propositions~\ref{prop:Tmin}--\ref{prop:sepwins}: a proportionality limit on forfeiture sets a minimum holding period per obligation, and differences in these periods make separate security optimal, which explains why security in the data is tied to individual obligations. (ii) Proposition~\ref{prop:subst}: under a shared deposit, verification should target the weakest-deterred standard and verifications of different standards are substitutes. (iii) Proposition~\ref{prop:info}: the information rent must be collateralized, so enforcement costs amplify the screening distortion. (iv) How enforcement costs reallocate a CBA budget between a public good and cash.
+\item \textbf{Open.} Separate deposits with different $T_i$ under a binding cap; A11 together with a binding liquidity cap; the effect of A11 on the optimal mitigation levels and on the value of verification (verification now also shortens $T_i^{\min}$); the city using forfeited deposits to provide the mitigation itself (a judgment-proof setting, Shavell 1986); $\beta$ as a choice; a multi-period model without A7$'$; type-dependent holding costs; the choice between this Version 2 and the phase model.
 \end{itemize}
 
 \section*{References}
 \begin{itemize}
 \item Babich, V.\ and Tang, C.\ S.\ (2012). Managing opportunistic supplier product adulteration: Deferred payments, inspection, and combined mechanisms. \emph{Manufacturing \& Service Operations Management} 14(2), 301--314.
 \item Becker, G.\ S.\ (1968). Crime and punishment: An economic approach. \emph{Journal of Political Economy} 76(2), 169--217.
+\item Goetz, C.\ J.\ and Scott, R.\ E.\ (1977). Liquidated damages, penalties and the just compensation principle. \emph{Columbia Law Review} 77(4), 554--594. (To be verified.)
 \item El Housni, O.\ and Goyal, V.\ (2021). On the optimality of affine policies for budgeted uncertainty sets. \emph{Mathematics of Operations Research} 46(2), 674--711.
 \item Laux, C.\ (2001). Limited-liability and incentive contracts with multiple projects. \emph{RAND Journal of Economics} 32(3), 514--526. (To be verified.)
 \item Privett, N.\ and Erhun, F.\ (2011). Efficient funding: Auditing in the nonprofit sector. \emph{Manufacturing \& Service Operations Management} 13(4), 471--488.
+\item Shavell, S.\ (1986). The judgment proof problem. \emph{International Review of Law and Economics} 6(2), 45--58.
 \item Samuelson, P.\ A.\ (1954). The pure theory of public expenditure. \emph{Review of Economics and Statistics} 36(4), 387--389.
 \end{itemize}
 
