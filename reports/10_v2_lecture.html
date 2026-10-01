@@ -249,7 +249,7 @@ mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   $$W = \sum_i A_i m_i - D + K - \sum_i C_i(m_i)\Big(1+\frac{r}{p_i}\Big).$$
   <div class="prop"><div class="ptitle">Proposition 1（带执行成本的 Samuelson rule）</div>
     $$C_i'(m_i^*)\Big(1+\frac{r}{p_i}\Big) = A_i.$$
-    <p>所以 $m_i^*<m_i^\circ$；$m_i^*$ 随 $r$ 下降，随 $p_i$ 上升；$r\to 0$ 或 $p_i\to 1$ 时回到 v1。</p>
+    <p>所以 $m_i^*<m_i^\circ$；$m_i^*$ 随 $r$ 下降，随 $p_i$ 上升；$r\to 0$ 时回到 v1。注意 $p_i\to 1$ 时并不回到 v1：$m_i^*\to (C_i')^{-1}(A_i/(1+r))<m_i^\circ$，因为即使必然发现，押金仍要持有一年，每美元成本为 $r$。</p>
   </div>
   <p>左边是一单位 mitigation 的完整边际成本：$C_i'$ 是工程成本，$C_i'\cdot r/p_i$ 是为了让开发商真的去做而多押的钱的持有成本。每个扩展模型都应当能退回基准，这是检查推导的第一步。</p>
 
@@ -281,7 +281,7 @@ mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
   $$\psi_i(T;\mu) = \frac{rT+\mu}{q_i(T)}.$$
   <p>分子中的 $rT$ 随 $T$ 增加（持有更久），分母 $q_i(T)$ 也随 $T$ 增加（押金更少）。$\mu=0$ 时回到 Lemma 1；$\mu$ 越大，越值得用更长的押期换更小的押金。</p>
   <div class="prop"><div class="ptitle">Proposition 2（押期阈值）</div>
-    <p>从 $T=1$ 延长到 $T=2$ 更好，当且仅当 $$\mu > \mu_i(1) = \frac{r\,p_i}{1-p_i}.$$ 一般地，从 $T$ 到 $T+1$ 的阈值是 $\mu_i(T)=r\,\dfrac{q_i(T)-T[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}$。</p>
+    <p>从 $T=1$ 延长到 $T=2$ 更好，当且仅当 $$\mu > \mu_i(1) = \frac{r\,p_i}{1-p_i}.$$ 一般地，从 $T$ 到 $T+1$ 的阈值是 $\mu_i(T)=r\,\dfrac{q_i(T)-T[q_i(T+1)-q_i(T)]}{q_i(T+1)-q_i(T)}=r\Big[\dfrac{(1-p_i)^{-T}-1}{p_i}-T\Big]$。它随 $T$ 严格递增（$\mu_i(T+1)-\mu_i(T)=r[(1-p_i)^{-(T+1)}-1]>0$），所以最优押期是满足 $\mu\le\mu_i(T)$ 的最小 $T$，并且 $\mu$ 越大（流动性越紧），押期越长。</p>
     <p><em>推导。</em>$q(2)=p(2-p)$，所以 $\psi(2)<\psi(1)\iff 2r+\mu<(r+\mu)(2-p)\iff \mu(1-p)>rp$。$\square$</p>
   </div>
 
