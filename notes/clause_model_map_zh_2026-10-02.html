@@ -1,0 +1,289 @@
+<title>Clause Model Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<script>
+  window.MathJax = {
+    tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+    svg: { fontCache: 'global' }
+  };
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" defer></script>
+<style>
+  /* Layout: one reading column; five category sections share one card grammar (role, formula, two clauses from the corpus). */
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --fg: #1d2421;
+    --muted: #5d6863;
+    --rule: #d9dfdb;
+    --accent: #2f6f5e;
+    --direct: #2f6f5e;
+    --direct-soft: #e3efea;
+    --enforce: #8a5a1f;
+    --enforce-soft: #f4ebdd;
+    --gov: #4f5a8a;
+    --gov-soft: #e7e9f3;
+    --font-display: "Noto Serif SC", "Songti SC", "SimSun", serif;
+    --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141917; --surface: #1c2220; --fg: #e3e8e5; --muted: #9aa6a0; --rule: #2f3834;
+      --accent: #7cc4ad; --direct: #7cc4ad; --direct-soft: #1f2e29;
+      --enforce: #e0b072; --enforce-soft: #2e2619; --gov: #a8b2e6; --gov-soft: #23263a;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141917; --surface: #1c2220; --fg: #e3e8e5; --muted: #9aa6a0; --rule: #2f3834;
+    --accent: #7cc4ad; --direct: #7cc4ad; --direct-soft: #1f2e29;
+    --enforce: #e0b072; --enforce-soft: #2e2619; --gov: #a8b2e6; --gov-soft: #23263a;
+    color-scheme: dark;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.75;
+    padding-inline: 16px;
+    padding-block: 40px 64px;
+  }
+  main { max-width: 760px; margin-inline: auto; display: flex; flex-direction: column; gap: 48px; }
+  h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; line-height: 1.35; margin: 0; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 1.4rem; }
+  h3 { font-size: 1.05rem; font-family: var(--font-body); font-weight: 700; }
+  p { margin: 0; }
+  .stack { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .eyebrow { font-family: var(--font-mono); font-size: 0.78rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .lede { color: var(--muted); max-width: 65ch; }
+  code, .mono { font-family: var(--font-mono); font-size: 0.86em; }
+
+  /* chain overview */
+  .chain { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
+  .node { border-radius: 6px; padding: 12px 14px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .node b { font-size: 0.95rem; }
+  .node span { font-size: 0.82rem; color: var(--muted); line-height: 1.5; }
+  .node.direct { background: var(--direct-soft); border-top: 3px solid var(--direct); }
+  .node.enforce { background: var(--enforce-soft); border-top: 3px solid var(--enforce); }
+  .node.gov { background: var(--gov-soft); border-top: 3px solid var(--gov); }
+  .legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 0.85rem; color: var(--muted); }
+  .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: baseline; }
+
+  /* category section */
+  .cat { display: flex; flex-direction: column; gap: 18px; padding-top: 28px; border-top: 1px solid var(--rule); }
+  .cat-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 14px; }
+  .tag { font-family: var(--font-mono); font-size: 0.75rem; padding: 2px 8px; border-radius: 3px; }
+  .tag.direct { color: var(--direct); background: var(--direct-soft); }
+  .tag.enforce { color: var(--enforce); background: var(--enforce-soft); }
+  .tag.gov { color: var(--gov); background: var(--gov-soft); }
+  .count { font-family: var(--font-mono); font-size: 0.82rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .formula { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 16px; overflow-x: auto; }
+  .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+  .ex { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+  .ex .src { font-family: var(--font-mono); font-size: 0.76rem; color: var(--muted); }
+  .ex blockquote { margin: 0; font-size: 0.9rem; line-height: 1.6; color: var(--fg); border-left: 2px solid var(--rule); padding-left: 10px; }
+  .ex p { font-size: 0.9rem; line-height: 1.65; }
+  .note { font-size: 0.92rem; color: var(--muted); }
+
+  ul { margin: 0; padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+
+  /* table */
+  .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 6px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: 0.9rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--rule); }
+  tr:last-child td { border-bottom: 0; }
+  th { font-weight: 500; color: var(--muted); font-size: 0.8rem; letter-spacing: 0.04em; }
+  td:first-child { white-space: nowrap; }
+
+  .summary { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  footer { font-size: 0.82rem; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 16px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<main>
+  <header class="stack">
+    <div class="eyebrow">CBA modeling · 工作笔记 · 2026-10-02</div>
+    <h1>把条款写进模型</h1>
+    <p class="lede">这一页只回答一个问题：数据中心协议里的每一类条款，在一个抽象模型里是什么对象，进入谁的效用。这里不设定博弈，也不求均衡，只是整理。条款分类沿用编码数据集 <code>clauses_v1.1.csv</code> 的 5 个大类，共 2,963 条；每类挑两条原文 clause 作为例子。</p>
+  </header>
+
+  <section class="stack" aria-labelledby="overview">
+    <h2 id="overview">五类条款的关系</h2>
+    <div class="chain">
+      <div class="node direct"><b>Standard</b><span>约束开发商的行为 \(\bar x\)</span></div>
+      <div class="node direct"><b>Payment</b><span>开发商付出的转移 \(\tau\)</span></div>
+      <div class="node enforce"><b>Verification</b><span>违约被发现的概率 \(p\)</span></div>
+      <div class="node enforce"><b>Consequence</b><span>发现后的损失 \(\min\{F,b\}\)</span></div>
+      <div class="node gov"><b>Governance</b><span>谁来选哪个变量</span></div>
+    </div>
+    <div class="legend">
+      <span><i style="background: var(--direct)"></i>直接进入效用</span>
+      <span><i style="background: var(--enforce)"></i>决定前两类是否兑现</span>
+      <span><i style="background: var(--gov)"></i>决定变量由谁选择</span>
+    </div>
+    <p>参与方先只写两类：居民组 \(g\)，到场址的距离为 \(d_g\)；开发商 \(D\)。政府的目标是居民效用的某种加权，权重属于模型设定，这里不写。</p>
+  </section>
+
+  <!-- 1 Standard -->
+  <section class="cat" aria-labelledby="c1">
+    <div class="cat-head">
+      <h2 id="c1">1. Standard</h2>
+      <span class="tag direct">直接进入效用</span>
+      <span class="count">464 条</span>
+    </div>
+    <p><b>抽象形式：</b>开发商有一个行为变量 \(x\)（排放的噪声、用水量等），standard 规定 \(x\le \bar x\)。开发商为此承担成本 \(c(\bar x)\)：标准越严，成本越高。居民组 \(g\) 承受损害 \(h(\bar x;\,d_g)\)，它随 \(\bar x\) 递增；对有空间衰减的标准，还随距离 \(d_g\) 递减。</p>
+    <div class="formula">\[ U_g \ni -\,h(\bar x;\, d_g), \qquad U_D \ni -\,c(\bar x) \]</div>
+    <div class="examples">
+      <div class="ex">
+        <div class="src">loudoun_crossmill-045 · Loudoun Proffer III.E</div>
+        <blockquote>“The maximum allowable sound emitted from a data center … as measured at the lot line of any contiguous lot that permits a single-family dwelling … shall be 55 dB(A).”</blockquote>
+        <p>损害 \(h(\bar x; d_g)\) 依赖位置，离得越近损害越大。</p>
+      </div>
+      <div class="ex">
+        <div class="src">Lancaster CBA §3.4</div>
+        <blockquote>市政用水每个园区每天不超过 20,000 gallons。</blockquote>
+        <p>损害 \(h(\bar x)\) 不依赖位置：流域内所有用户承受相同的损害。</p>
+      </div>
+    </div>
+    <p class="note">和 v1 的关系：v1 里的 \(a_g m\) 就是这个形式的线性版本。噪声标准对应 \(a_g\) 随距离递减，用水标准对应所有组的 \(a_g\) 相同。</p>
+  </section>
+
+  <!-- 2 Payment -->
+  <section class="cat" aria-labelledby="c2">
+    <div class="cat-head">
+      <h2 id="c2">2. Payment</h2>
+      <span class="tag direct">直接进入效用</span>
+      <span class="count">520 条</span>
+    </div>
+    <p><b>抽象形式：</b>一笔从开发商到某个接收方的转移，用三个属性描述：金额（固定部分 \(\tau_0\) 加上按项目规模 \(q\) 计算的部分）、触发事件 \(E\)、接收方 \(R\)。开发商的成本要乘以 \(E\) 发生的概率并贴现。</p>
+    <div class="formula">\[ \tau = \tau_0 + \pi\, q, \qquad U_D \ni -\,\delta^{t_E}\Pr(E)\,\tau, \qquad U_R \ni +\,\delta^{t_E}\Pr(E)\,\tau \]</div>
+    <div class="examples">
+      <div class="ex">
+        <div class="src">loudoun_crossmill-131 · Loudoun Proffer VII.A</div>
+        <blockquote>“a one-time cash contribution prior to approval of each zoning permit … Twenty-Eight Cents ($0.28) per gross square foot of building area …”</blockquote>
+        <p>按面积计算（\(\pi>0\)），在审批<b>之前</b>支付。</p>
+      </div>
+      <div class="ex">
+        <div class="src">lancaster-087 · Lancaster CBA §8.1</div>
+        <blockquote>“Within thirty (30) calendar days of the commencement of data center operations … a contribution of $2,500,000.00 to the Lancaster County Community Foundation …”</blockquote>
+        <p>固定金额（\(\pi=0\)），在开始运营<b>之后</b>支付。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 Verification -->
+  <section class="cat" aria-labelledby="c3">
+    <div class="cat-head">
+      <h2 id="c3">3. Verification</h2>
+      <span class="tag enforce">决定是否兑现</span>
+      <span class="count">380 条</span>
+    </div>
+    <p><b>抽象形式：</b>产生一个关于开发商是否遵守的信号。违约时，信号显示违约的概率是 \(p\)，它取决于谁来测、测的频率、什么情况会触发检测。检测成本 \(\kappa\) 由某一方承担。verification 不直接进入任何人的效用，它只决定 consequence 会不会被触发。</p>
+    <div class="formula">\[ p = p(\text{谁来测},\ \text{频率},\ \text{触发方式}), \qquad \text{成本 } \kappa \]</div>
+    <div class="examples">
+      <div class="ex">
+        <div class="src">loudoun_crossmill-052, -055 · Loudoun Proffer III.E</div>
+        <blockquote>每栋楼取得 CO 后做 Post-Construction Noise Study；超过 55 dB(A) 必须采取缓解措施，并在 60 天内做 follow-up study。</blockquote>
+        <p>一次性检测，绑定在 CO 上。</p>
+      </div>
+      <div class="ex">
+        <div class="src">pima_blue-009 · Pima MOA §3(b)</div>
+        <blockquote>“On an annual basis … Beale will engage an independent and qualified third-party verifier mutually agreeable to the Parties …”</blockquote>
+        <p>每年一次，由第三方执行。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 Consequence -->
+  <section class="cat" aria-labelledby="c4">
+    <div class="cat-head">
+      <h2 id="c4">4. Consequence</h2>
+      <span class="tag enforce">决定是否兑现</span>
+      <span class="count">484 条</span>
+    </div>
+    <p><b>抽象形式：</b>违约被发现后开发商损失 \(\min\{F,b\}\)。\(F\) 是合同规定的损失，可以是固定数额、按缺口计算的数额，或者是失去下一个审批。\(b\) 是能够真正拿到手的上限，例如担保额或赔偿上限。consequence 和 verification 总是成对起作用。</p>
+    <div class="formula">\[ U_D \ni -\,p\cdot \min\{F,\ b\} \]</div>
+    <div class="examples">
+      <div class="ex">
+        <div class="src">Pima Acquisition Agreement §17.6.3</div>
+        <blockquote>每缺一个 FTE 岗位赔 $12,500；每 6 个月最多 $250,000，整个报告期最多 $1,000,000；这是 County 唯一的救济。</blockquote>
+        <p>\(F\) 按缺口计算，\(b\) 是合同规定的赔偿上限。</p>
+      </div>
+      <div class="ex">
+        <div class="src">lancaster-030, -204 · Lancaster CBA §3.3.5, §9.2.2</div>
+        <blockquote>开发商在建设贷款成交时提交 $10,000,000 的 Letter of Credit；违约时 “City’s sole remedy shall be to draw down on the Letter of Credit”。</blockquote>
+        <p>\(b\) 是一笔实际提交的担保。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Governance -->
+  <section class="cat" aria-labelledby="c5">
+    <div class="cat-head">
+      <h2 id="c5">5. Governance / scope</h2>
+      <span class="tag gov">决定由谁选择</span>
+      <span class="count">1,115 条</span>
+    </div>
+    <p><b>抽象形式：</b>不新增变量，而是规定某个变量由谁选，以及选择时用谁的目标函数。最常见的是分配规则：付款 \(\tau\) 怎样拆分给各居民组，由参与方 \(j\) 决定。同一类型的还有期限 \(T\)（求和到哪一年为止）和转让（义务由谁承担）。</p>
+    <div class="formula">\[ t_g = \mathcal{A}_j(\tau), \qquad j \in \{\text{政府},\ \text{开发商},\ \text{委员会}\} \]</div>
+    <div class="examples">
+      <div class="ex">
+        <div class="src">lancaster-090 · Lancaster CBA §8.1.3(a)</div>
+        <blockquote>基金用途由一个委员会决定，成员包括 City 的规划局长、两位业主的代表，以及县经济发展机构的成员。</blockquote>
+        <p>\(j\) 是一个开发商也在其中的委员会。</p>
+      </div>
+      <div class="ex">
+        <div class="src">Pima MOA §4(a)</div>
+        <blockquote>“Beale will consult with the County … but any decisions on distributions shall be at Beale’s sole discretion.”</blockquote>
+        <p>\(j\) 是开发商本身。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stack" aria-labelledby="together">
+    <h2 id="together">五类合在一起</h2>
+    <div class="summary">
+      <div class="formula" style="border: 0; padding: 0;">\[ U_g = -\,h(\bar x;\, d_g) + t_g, \qquad U_D = V - c(\bar x) - \tau - p\cdot \min\{F,\ b\} \]</div>
+      <ul>
+        <li>standard 决定 \(\bar x\)，payment 决定 \(\tau\)：直接进入效用。</li>
+        <li>verification 决定 \(p\)，consequence 决定 \(\min\{F,b\}\)：决定前两项是否兑现。</li>
+        <li>governance 决定 \(t_g=\mathcal A_j(\tau)\) 由谁来选。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="stack" aria-labelledby="dvmap">
+    <h2 id="dvmap">24 个 decision variables 的归属</h2>
+    <p>DV 编号来自 <code>dataset/decision_variables_v1.csv</code>。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>抽象对象</th><th>对应的 DV</th></tr></thead>
+        <tbody>
+          <tr><td>\(\bar x\) 和 \(h(\cdot; d_g)\)</td><td>DV01 用水 · DV02 噪声 · DV03 冷却技术 · DV04 清洁能源 · DV05 备用发电机 · DV06 缓冲与遮挡 · DV07 就业 · DV08 投资规模</td></tr>
+          <tr><td>\(\tau\)</td><td>DV09 社区基金 · DV10 每年付款 · DV11 按规模计费 · DV14 减税（方向相反） · DV15 PILOT 与费用 · DV16 付款触发事件</td></tr>
+          <tr><td>\(p\)</td><td>DV17 报告 · DV18 检查与审计</td></tr>
+          <tr><td>\(\min\{F, b\}\)</td><td>DV19 担保 · DV20 cure period · DV21 违约金与 clawback · DV22 终止与救济</td></tr>
+          <tr><td>控制权与范围</td><td>DV13 谁来分配 · DV23 期限 · DV24 转让</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">两个特殊情况。DV12（in-lieu payment）跨 standard 和 payment 两类：开发商自己在“遵守 \(\bar x\)”和“付 \(\tau\)”之间选，成本是 \(\min\{c(\bar x),\tau\}\)。DV07（就业）名义上是 standard，但对居民是收益，\(h\) 的符号相反。</p>
+  </section>
+
+  <section class="stack" aria-labelledby="next">
+    <h2 id="next">还没决定的事</h2>
+    <ul>
+      <li>把 24 个 DV 逐个写成一行：抽象对象、进入谁的效用、关键属性（是否依赖距离、是否随规模变化、触发事件）。</li>
+      <li>政府的目标函数怎么加权居民各组和自身预算。</li>
+      <li>是否需要把电力用户（ratepayers）作为单独的一方。目前只有 Pima 的 ESA 和 Loudoun 的峰值功率上限涉及他们。</li>
+    </ul>
+  </section>
+
+  <footer>引文出自 <code>sources/pdftext/</code> 和 <code>sources/pima/</code> 中的原文；中文是对原文的转述，英文引号内是原文。</footer>
+</main>
