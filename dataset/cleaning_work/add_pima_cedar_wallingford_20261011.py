@@ -100,7 +100,7 @@ assert not bad, 'validation failure'
 map_pass.main([str(dest / f'{pid}.jsonl.validated.jsonl') for pid in NEW])
 
 # 3. merge, money table, decision variables
-subprocess.run([sys.executable, str(BASE / 'merge.py'), '--extract-dir', str(dest), '--output', str(BASE / 'clauses_v1.1.csv'), '--codebook-version', 'v1.3'],
+subprocess.run([sys.executable, str(BASE / 'merge.py'), '--extract-dir', str(dest), '--output', str(BASE / 'clauses_v1.1.csv'), '--codebook-version', 'v1.4'],
                check=True, stdout=subprocess.DEVNULL)
 print('money rows', build_money_table(dest, BASE / 'money_terms.csv'))
 subprocess.run([sys.executable, str(BASE / 'build_decision_variables.py')], check=True, stdout=subprocess.DEVNULL)

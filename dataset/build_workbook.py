@@ -6,7 +6,7 @@ from pathlib import Path
 base = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
 parser.add_argument('--clauses', type=Path, default=base/'clauses_v1.1.csv')
-parser.add_argument('--codebook', type=Path, default=base/'codebook_v1.3.json')
+parser.add_argument('--codebook', type=Path, default=base/'codebook_v1.4.json')
 parser.add_argument('--output', type=Path, default=base/'CBA_clause_data.xlsx')
 parser.add_argument('--cleaning-summary', type=Path)
 args=parser.parse_args()

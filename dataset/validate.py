@@ -15,7 +15,7 @@ QSTATUS = {"stated", "absent", "ambiguous", "cross_ref"}
 QUNIT = {"USD", "gallons/day", "dB", "dB (LEQ)", "percent", "jobs", "acres", "days", "years", "months", "hours", "MW", "MGD", "feet", "count", "square feet", "sqft", "ratio", "plans", "trees", "copy", "buildings", "year", "properties", "trips", "gpm", "minutes", "factor", "multiplier", "miles", "poles", "racks", "mills", "inches", "other"}
 QDENOMINATOR = {"total", "per_year", "per_phase", "per_building", "per_sqft", "per_MW", "per_event", "per_campus", "per_tenant", "other"}
 TFREQUENCY = {"annual", "monthly", "quarterly", "per_phase", "one_time", "per_event"}
-VERIF = {"self_report", "third_party", "city_inspection", "none_stated"}
+VERIF = {"self_report", "third_party", "city_inspection", "plan_approval", "none_stated"}
 REQUIRED = ["stmt_id", "project_id", "page", "locator", "statement_text", "ig_type", "obligor", "obligor_type", "deontic", "aim",
             "activation_condition", "quantity", "time", "verification", "remedy", "role_L1"]
 BOILER = re.compile(r"notice|governing law|counterpart|severab|entire agreement|waiver|headings|recital|whereas|construed|venue|jurisdiction", re.I)
