@@ -1,0 +1,994 @@
+{
+  "sections": [
+    {
+      "locator": "1.3",
+      "title": "Defined terms - Purchase Price",
+      "rows": [
+        "pima_acquisition-001"
+      ]
+    },
+    {
+      "locator": "1.4",
+      "title": "Defined terms - Earnest Money",
+      "rows": [
+        "pima_acquisition-002"
+      ]
+    },
+    {
+      "locator": "1.5",
+      "title": "Defined terms - Due Diligence Period",
+      "rows": [
+        "pima_acquisition-003"
+      ]
+    },
+    {
+      "locator": "1.8",
+      "title": "Defined terms - Property",
+      "rows": [
+        "pima_acquisition-004"
+      ]
+    },
+    {
+      "locator": "1.13",
+      "title": "Defined terms - Project",
+      "rows": [
+        "pima_acquisition-005"
+      ]
+    },
+    {
+      "locator": "1.14",
+      "title": "Defined terms - Future Zoning",
+      "rows": [
+        "pima_acquisition-006"
+      ]
+    },
+    {
+      "locator": "3",
+      "title": "Purchase of Property - mutual agreement to acquire/convey (incl. 3.1 fee interest)",
+      "rows": [
+        "pima_acquisition-007",
+        "pima_acquisition-008"
+      ]
+    },
+    {
+      "locator": "3.2",
+      "title": "Purchase - pre-closing right of entry",
+      "rows": [
+        "pima_acquisition-009"
+      ]
+    },
+    {
+      "locator": "3.3",
+      "title": "Purchase - driveway grades",
+      "rows": [
+        "pima_acquisition-010"
+      ]
+    },
+    {
+      "locator": "3.4",
+      "title": "Purchase - parcel split",
+      "rows": [
+        "pima_acquisition-011"
+      ]
+    },
+    {
+      "locator": "4.1",
+      "title": "Earnest Money - payment, credit, nonrefundable amounts",
+      "rows": [
+        "pima_acquisition-012",
+        "pima_acquisition-013",
+        "pima_acquisition-014",
+        "pima_acquisition-015"
+      ]
+    },
+    {
+      "locator": "4.2",
+      "title": "Earnest Money - refundability",
+      "rows": [
+        "pima_acquisition-016"
+      ]
+    },
+    {
+      "locator": "5",
+      "title": "Access and Investigation",
+      "rows": [
+        "pima_acquisition-017",
+        "pima_acquisition-018"
+      ]
+    },
+    {
+      "locator": "5.1",
+      "title": "Access - repair, restoration, trash; pre-existing conditions",
+      "rows": [
+        "pima_acquisition-019",
+        "pima_acquisition-020",
+        "pima_acquisition-021"
+      ]
+    },
+    {
+      "locator": "5.2",
+      "title": "Access - investigations, invasive testing notice, permits",
+      "rows": [
+        "pima_acquisition-022",
+        "pima_acquisition-023",
+        "pima_acquisition-024"
+      ]
+    },
+    {
+      "locator": "5.3",
+      "title": "Access - Buyer indemnity",
+      "rows": [
+        "pima_acquisition-025"
+      ]
+    },
+    {
+      "locator": "5.4",
+      "title": "Access - insurance",
+      "rows": [
+        "pima_acquisition-026",
+        "pima_acquisition-027"
+      ]
+    },
+    {
+      "locator": "5.5",
+      "title": "Access - coordination; cultural resources (Policy C 3.17)",
+      "rows": [
+        "pima_acquisition-028",
+        "pima_acquisition-029"
+      ]
+    },
+    {
+      "locator": "5(Seller cooperation)",
+      "title": "Access - Seller cooperation (unnumbered paragraph after 5.5)",
+      "rows": [
+        "pima_acquisition-030"
+      ]
+    },
+    {
+      "locator": "6.1",
+      "title": "Seller warranties - statutory authority / Board economic-welfare finding",
+      "rows": [
+        "pima_acquisition-031"
+      ]
+    },
+    {
+      "locator": "6.4",
+      "title": "Seller warranties - wells and water rights; transfer",
+      "rows": [
+        "pima_acquisition-032",
+        "pima_acquisition-033",
+        "pima_acquisition-034"
+      ]
+    },
+    {
+      "locator": "6(change in warranties)",
+      "title": "Seller warranties - change in circumstances (unnumbered paragraph after 6.8)",
+      "rows": [
+        "pima_acquisition-035",
+        "pima_acquisition-036",
+        "pima_acquisition-037"
+      ]
+    },
+    {
+      "locator": "7.1.1",
+      "title": "Closing costs - escrow and recording fees",
+      "rows": [
+        "pima_acquisition-038",
+        "pima_acquisition-039"
+      ]
+    },
+    {
+      "locator": "7.1.2",
+      "title": "Closing costs - title insurance",
+      "rows": [
+        "pima_acquisition-040",
+        "pima_acquisition-041"
+      ]
+    },
+    {
+      "locator": "7.1.3",
+      "title": "Closing costs - releases",
+      "rows": [
+        "pima_acquisition-042"
+      ]
+    },
+    {
+      "locator": "7.1.4",
+      "title": "Closing costs - other fees",
+      "rows": [
+        "pima_acquisition-043"
+      ]
+    },
+    {
+      "locator": "7.2",
+      "title": "Prorations",
+      "rows": [
+        "pima_acquisition-044"
+      ]
+    },
+    {
+      "locator": "8.1",
+      "title": "Escrow",
+      "rows": [
+        "pima_acquisition-045"
+      ]
+    },
+    {
+      "locator": "8.2",
+      "title": "Title Commitment, Title Notice, Mandatory Cure Items",
+      "rows": [
+        "pima_acquisition-046",
+        "pima_acquisition-047",
+        "pima_acquisition-048",
+        "pima_acquisition-049",
+        "pima_acquisition-050",
+        "pima_acquisition-051",
+        "pima_acquisition-052",
+        "pima_acquisition-053",
+        "pima_acquisition-054",
+        "pima_acquisition-055"
+      ]
+    },
+    {
+      "locator": "8.3",
+      "title": "Amended Commitment",
+      "rows": [
+        "pima_acquisition-056",
+        "pima_acquisition-057",
+        "pima_acquisition-058",
+        "pima_acquisition-059"
+      ]
+    },
+    {
+      "locator": "8.4",
+      "title": "Title policy as condition to Closing; Approved Exceptions",
+      "rows": [
+        "pima_acquisition-060",
+        "pima_acquisition-061",
+        "pima_acquisition-062"
+      ]
+    },
+    {
+      "locator": "8.5",
+      "title": "Seller's title obligation",
+      "rows": [
+        "pima_acquisition-063"
+      ]
+    },
+    {
+      "locator": "9.1",
+      "title": "Closing Date; outside date",
+      "rows": [
+        "pima_acquisition-064",
+        "pima_acquisition-065",
+        "pima_acquisition-066"
+      ]
+    },
+    {
+      "locator": "9.2.1",
+      "title": "Buyer deliveries - Purchase Price and Additional Consideration",
+      "rows": [
+        "pima_acquisition-067"
+      ]
+    },
+    {
+      "locator": "9.2.3",
+      "title": "Buyer deliveries - parcel legal descriptions",
+      "rows": [
+        "pima_acquisition-068"
+      ]
+    },
+    {
+      "locator": "9.3.1",
+      "title": "Seller deliveries - Lot Split Deed",
+      "rows": [
+        "pima_acquisition-069"
+      ]
+    },
+    {
+      "locator": "9.3.2",
+      "title": "Seller deliveries - Special Warranty Deed",
+      "rows": [
+        "pima_acquisition-070"
+      ]
+    },
+    {
+      "locator": "9.3.3",
+      "title": "Seller deliveries - water rights assignments",
+      "rows": [
+        "pima_acquisition-071"
+      ]
+    },
+    {
+      "locator": "9.4",
+      "title": "Delivery of possession",
+      "rows": [
+        "pima_acquisition-072"
+      ]
+    },
+    {
+      "locator": "9.5",
+      "title": "Security interests / Lienholders",
+      "rows": [
+        "pima_acquisition-073",
+        "pima_acquisition-074"
+      ]
+    },
+    {
+      "locator": "9.6",
+      "title": "Closing Conditions (intro)",
+      "rows": [
+        "pima_acquisition-075"
+      ]
+    },
+    {
+      "locator": "9.6.1",
+      "title": "Closing Conditions - entitlements",
+      "rows": [
+        "pima_acquisition-076"
+      ]
+    },
+    {
+      "locator": "9.6.2",
+      "title": "Closing Conditions - annexation",
+      "rows": [
+        "pima_acquisition-077"
+      ]
+    },
+    {
+      "locator": "9.6.3",
+      "title": "Closing Conditions - utilities (power, water, discharge)",
+      "rows": [
+        "pima_acquisition-078"
+      ]
+    },
+    {
+      "locator": "9.6.4",
+      "title": "Closing Conditions - Trap and Skeet closure",
+      "rows": [
+        "pima_acquisition-079"
+      ]
+    },
+    {
+      "locator": "9.6.5",
+      "title": "Closing - recording order; instruction letter",
+      "rows": [
+        "pima_acquisition-080"
+      ]
+    },
+    {
+      "locator": "9.6(termination)",
+      "title": "Closing Conditions - termination right (unnumbered paragraph after 9.6.5)",
+      "rows": [
+        "pima_acquisition-081"
+      ]
+    },
+    {
+      "locator": "10.1",
+      "title": "Seller covenants - no personal property",
+      "rows": [
+        "pima_acquisition-082"
+      ]
+    },
+    {
+      "locator": "10.2",
+      "title": "Seller covenants - no salvage / degradation",
+      "rows": [
+        "pima_acquisition-083",
+        "pima_acquisition-084"
+      ]
+    },
+    {
+      "locator": "10.3",
+      "title": "Seller covenants - risk of loss",
+      "rows": [
+        "pima_acquisition-085"
+      ]
+    },
+    {
+      "locator": "10.4",
+      "title": "Seller covenants - government approvals",
+      "rows": [
+        "pima_acquisition-086"
+      ]
+    },
+    {
+      "locator": "10.5",
+      "title": "Seller covenants - use and maintenance",
+      "rows": [
+        "pima_acquisition-087",
+        "pima_acquisition-088"
+      ]
+    },
+    {
+      "locator": "10.6",
+      "title": "Seller covenants - no encumbrances / sale",
+      "rows": [
+        "pima_acquisition-089",
+        "pima_acquisition-090",
+        "pima_acquisition-091",
+        "pima_acquisition-092"
+      ]
+    },
+    {
+      "locator": "10.7",
+      "title": "Seller covenants - reports",
+      "rows": [
+        "pima_acquisition-093",
+        "pima_acquisition-094"
+      ]
+    },
+    {
+      "locator": "10.8",
+      "title": "Seller covenants - entitlement cooperation",
+      "rows": [
+        "pima_acquisition-095",
+        "pima_acquisition-096"
+      ]
+    },
+    {
+      "locator": "10.9",
+      "title": "Seller covenants - no occupancy agreements",
+      "rows": [
+        "pima_acquisition-097"
+      ]
+    },
+    {
+      "locator": "10.10",
+      "title": "Seller covenants - no programs / tax abatement / PILOT",
+      "rows": [
+        "pima_acquisition-098"
+      ]
+    },
+    {
+      "locator": "11.1",
+      "title": "Environmental representations",
+      "rows": [
+        "pima_acquisition-099",
+        "pima_acquisition-100",
+        "pima_acquisition-101"
+      ]
+    },
+    {
+      "locator": "11.2.1",
+      "title": "Environmental inspection rights; closing extension",
+      "rows": [
+        "pima_acquisition-102",
+        "pima_acquisition-103"
+      ]
+    },
+    {
+      "locator": "11.2.2",
+      "title": "Environmental objection, cure, termination",
+      "rows": [
+        "pima_acquisition-104",
+        "pima_acquisition-105",
+        "pima_acquisition-106"
+      ]
+    },
+    {
+      "locator": "13.1",
+      "title": "Buyer's default",
+      "rows": [
+        "pima_acquisition-107",
+        "pima_acquisition-108",
+        "pima_acquisition-109"
+      ]
+    },
+    {
+      "locator": "13.2",
+      "title": "Seller's default",
+      "rows": [
+        "pima_acquisition-110",
+        "pima_acquisition-111"
+      ]
+    },
+    {
+      "locator": "14",
+      "title": "Exhibits - incorporation and later attachment",
+      "rows": [
+        "pima_acquisition-112"
+      ]
+    },
+    {
+      "locator": "15.8",
+      "title": "Attorney's fees and costs",
+      "rows": [
+        "pima_acquisition-113"
+      ]
+    },
+    {
+      "locator": "15.10",
+      "title": "No third-party beneficiaries",
+      "rows": [
+        "pima_acquisition-114"
+      ]
+    },
+    {
+      "locator": "15.15",
+      "title": "Conflict of interest (A.R.S. 38-511)",
+      "rows": [
+        "pima_acquisition-115"
+      ]
+    },
+    {
+      "locator": "15.16",
+      "title": "Assignment",
+      "rows": [
+        "pima_acquisition-116",
+        "pima_acquisition-117"
+      ]
+    },
+    {
+      "locator": "15.17",
+      "title": "Exclusivity",
+      "rows": [
+        "pima_acquisition-118"
+      ]
+    },
+    {
+      "locator": "16.1",
+      "title": "Trap and Skeet - Additional Consideration, Estimate, Reconciliation Period",
+      "rows": [
+        "pima_acquisition-119",
+        "pima_acquisition-120",
+        "pima_acquisition-121",
+        "pima_acquisition-122",
+        "pima_acquisition-123",
+        "pima_acquisition-124",
+        "pima_acquisition-125",
+        "pima_acquisition-126"
+      ]
+    },
+    {
+      "locator": "16.2",
+      "title": "Trap and Skeet - Closure Notice, Inventory",
+      "rows": [
+        "pima_acquisition-127",
+        "pima_acquisition-128",
+        "pima_acquisition-129",
+        "pima_acquisition-130",
+        "pima_acquisition-131",
+        "pima_acquisition-132",
+        "pima_acquisition-133"
+      ]
+    },
+    {
+      "locator": "16.3",
+      "title": "Trap and Skeet - $100,000 partial release",
+      "rows": [
+        "pima_acquisition-134"
+      ]
+    },
+    {
+      "locator": "16.4",
+      "title": "No reduction of Purchase Price / Additional Consideration",
+      "rows": [
+        "pima_acquisition-135"
+      ]
+    },
+    {
+      "locator": "17",
+      "title": "Construction of Improvements - Phase 1 obligation",
+      "rows": [
+        "pima_acquisition-136"
+      ]
+    },
+    {
+      "locator": "17.1",
+      "title": "Plans and specifications approval",
+      "rows": [
+        "pima_acquisition-137",
+        "pima_acquisition-138",
+        "pima_acquisition-139"
+      ]
+    },
+    {
+      "locator": "17.2",
+      "title": "Construction Start Date; Force Majeure",
+      "rows": [
+        "pima_acquisition-140",
+        "pima_acquisition-141",
+        "pima_acquisition-142",
+        "pima_acquisition-143"
+      ]
+    },
+    {
+      "locator": "17.3",
+      "title": "Construction Completion Date; extensions",
+      "rows": [
+        "pima_acquisition-144",
+        "pima_acquisition-145",
+        "pima_acquisition-146",
+        "pima_acquisition-147"
+      ]
+    },
+    {
+      "locator": "17.4",
+      "title": "Construction, generally",
+      "rows": [
+        "pima_acquisition-148",
+        "pima_acquisition-149",
+        "pima_acquisition-150",
+        "pima_acquisition-151",
+        "pima_acquisition-152"
+      ]
+    },
+    {
+      "locator": "17.5",
+      "title": "Construction phases (intro)",
+      "rows": [
+        "pima_acquisition-153"
+      ]
+    },
+    {
+      "locator": "17.5.1",
+      "title": "Phase 1 Improvements",
+      "rows": [
+        "pima_acquisition-154"
+      ]
+    },
+    {
+      "locator": "17.5.2",
+      "title": "Phase 2 Improvements",
+      "rows": [
+        "pima_acquisition-155"
+      ]
+    },
+    {
+      "locator": "17.5.3",
+      "title": "Phase 3 Improvements",
+      "rows": [
+        "pima_acquisition-156"
+      ]
+    },
+    {
+      "locator": "17.6.1",
+      "title": "Economic Performance - Employees & Salaries",
+      "rows": [
+        "pima_acquisition-157",
+        "pima_acquisition-158",
+        "pima_acquisition-159",
+        "pima_acquisition-160"
+      ]
+    },
+    {
+      "locator": "17.6.2",
+      "title": "Economic Performance - Reporting",
+      "rows": [
+        "pima_acquisition-161",
+        "pima_acquisition-162",
+        "pima_acquisition-163"
+      ]
+    },
+    {
+      "locator": "17.6.3",
+      "title": "Economic Performance - Default, cure, damages, caps",
+      "rows": [
+        "pima_acquisition-164",
+        "pima_acquisition-165",
+        "pima_acquisition-166",
+        "pima_acquisition-167",
+        "pima_acquisition-168",
+        "pima_acquisition-169",
+        "pima_acquisition-170"
+      ]
+    },
+    {
+      "locator": "17.7.1",
+      "title": "County Parcel 1 Option",
+      "rows": [
+        "pima_acquisition-171",
+        "pima_acquisition-172"
+      ]
+    },
+    {
+      "locator": "17.7.2",
+      "title": "County Parcel 2 Option",
+      "rows": [
+        "pima_acquisition-173",
+        "pima_acquisition-174"
+      ]
+    },
+    {
+      "locator": "17.8",
+      "title": "Restrictions on Project and Property",
+      "rows": [
+        "pima_acquisition-175",
+        "pima_acquisition-176",
+        "pima_acquisition-177",
+        "pima_acquisition-178"
+      ]
+    },
+    {
+      "locator": "18",
+      "title": "Early Commencement",
+      "rows": [
+        "pima_acquisition-179",
+        "pima_acquisition-180"
+      ]
+    },
+    {
+      "locator": "Exhibit D",
+      "title": "Form of Special Warranty Deed - repurchase right",
+      "rows": [
+        "pima_acquisition-181"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "cover-pages-1-3",
+      "reason": "other: Board of Supervisors agenda item report, contract routing form and location map (pages 1-3) are not part of the operative agreement. Note: page 1 restates terms (75 direct FTE jobs at $75,000; penalties up to $1,000,000; $500,000 earnest money with up to $200,000 nonrefundable; $5.5M/$6.5M Additional Consideration; $100,000 release) and also cites an EIS estimate of 180 jobs at $64,000 average salary, which is not a commitment in this agreement"
+    },
+    {
+      "locator": "title-block",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "1",
+      "reason": "other: lead-in to defined terms"
+    },
+    {
+      "locator": "1.1",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.2",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.6",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "1.7",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.9",
+      "reason": "other: pointer to 17.5.1 (coded there)"
+    },
+    {
+      "locator": "1.10",
+      "reason": "other: pointer to 17.5.2 (coded there)"
+    },
+    {
+      "locator": "1.11",
+      "reason": "other: pointer to 17.5.3 (coded there)"
+    },
+    {
+      "locator": "1.12",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.15",
+      "reason": "definition_without_threshold"
+    },
+    {
+      "locator": "1.16",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "1.17",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "3.1",
+      "reason": "duplicate_of:pima_acquisition-008"
+    },
+    {
+      "locator": "4",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "6",
+      "reason": "other: lead-in to Seller warranties (warranties remade at Closing)"
+    },
+    {
+      "locator": "6.2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "6.3",
+      "reason": "other: Seller representation of present fact (no forward obligation, no threshold); breach handled by 6(change in warranties) and 13.2"
+    },
+    {
+      "locator": "6.5",
+      "reason": "other: Seller representation of present fact (no forward obligation, no threshold); breach handled by 6(change in warranties) and 13.2; Exhibit C '[To be attached]'"
+    },
+    {
+      "locator": "6.6",
+      "reason": "other: Seller representation of present fact (no forward obligation, no threshold); breach handled by 6(change in warranties) and 13.2"
+    },
+    {
+      "locator": "6.7",
+      "reason": "other: Seller representation of present fact (no forward obligation, no threshold); breach handled by 6(change in warranties) and 13.2"
+    },
+    {
+      "locator": "6.8",
+      "reason": "other: Seller representation of present fact (no forward obligation, no threshold); breach handled by 6(change in warranties) and 13.2"
+    },
+    {
+      "locator": "7",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "7.1",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "7.3",
+      "reason": "other: RESERVED"
+    },
+    {
+      "locator": "8",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "9",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "9.2",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "9.2.2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "9.3",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "9.3.4",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "10",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "11",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "11.2",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "12",
+      "reason": "other: broker disclosure (CBRE for Buyer); no obligation"
+    },
+    {
+      "locator": "13",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "14-exhibit-list",
+      "reason": "other: list of exhibit titles"
+    },
+    {
+      "locator": "15",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "15.1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.1.1",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.1.2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.2",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.3",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.4",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.5",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.6",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.7",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.9",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.11",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.12",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.13",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15.14",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "16",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "17.6",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "17.7",
+      "reason": "other: heading only; operative text is in coded subsections"
+    },
+    {
+      "locator": "19",
+      "reason": "other: Reserved"
+    },
+    {
+      "locator": "signature-block",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Exhibit A",
+      "reason": "other: metes-and-bounds legal description of the Property (incl. State mineral reservation); no obligation"
+    },
+    {
+      "locator": "Exhibit A-1",
+      "reason": "other: map depiction; no text in source"
+    },
+    {
+      "locator": "Exhibit A-2",
+      "reason": "other: Parcel 1/Parcel 2 depiction; no text in source, so Parcel 2 acreage is unknown"
+    },
+    {
+      "locator": "Exhibit A-3",
+      "reason": "other: legal description of Parcels 1 & 2; title only, no text in source"
+    },
+    {
+      "locator": "Exhibit B",
+      "reason": "other: Seller disclosure of water rights '[To be attached]'; no content"
+    },
+    {
+      "locator": "Exhibit C",
+      "reason": "other: Seller disclosure of underground improvements '[To be attached]'; no content"
+    },
+    {
+      "locator": "Exhibit D-other",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Exhibit E",
+      "reason": "other: County Lot Split Deed; title only, no text in source"
+    }
+  ],
+  "notes": {
+    "source": "sources/pima/acquisition_agreement_CT2500000038.txt: Pima County Real Property Acquisition Agreement CT2500000038 (Seller Pima County; Buyer Humphrey's Peak Properties, LLC; 'Project Blue' data center campus, contractor Beale Infrastructure), Board meeting 06/17/2025. Pages 1-3 BOS agenda item report and routing form; pages 4-24 agreement and signature page; pages 25-33 Exhibits A-E. Row page = source page (no offset). Codebook v1.2 extraction fields (v1.3 labels not filled).",
+    "partial_sections": "Unnumbered paragraphs are given locators '5(Seller cooperation)', '6(change in warranties)', '9.6(termination)'. 10.1 first sentence (no personal property transferred) and 10.7 first sentence (Seller has made Investigation Materials available) are representations not coded. 11.1 remaining warranties (no tanks, compliance, no legal action) are covered only by the coded first warranty clause. 15.8 trailing 'set by a judge and not by a jury' clause not coded. 14 exhibit list skipped. Exhibit D: only the repurchase-right sentence is coded.",
+    "ocr": "OCR artifacts kept verbatim in quotes: 'Phase |' (= Phase 1), 'Phase Il', '84t*' (= 84th), '|f' (= If), 'ona', 'onthe', 'Lot Spilt Deed', 'in_Section'. 8.2 defined term after '(collectively, herein' is missing (read as Mandatory Cure Items)."
+  }
+}

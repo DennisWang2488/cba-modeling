@@ -1,0 +1,66 @@
+{
+  "project_id": "pima_acquisition",
+  "rows": 181,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.653,
+  "uncovered_obligation_sentences": 17,
+  "uncovered_examples": [
+    "board of supervisors agenda item report awards / contracts / grants ct awad = @ ~g i ward contract grant requested board meeting date: 06/17/2025 * = mandatory, information must be provided or procure",
+    "the purpose of the psa is to sell the property to the purchaser who will develop a data center technology campus.",
+    "the sale of the property will generate sale proceeds, and the development of the property will allow for the creation of new a source of employment, generate significant capital investment, and will g",
+    "the pima county trap & skeet facility currently located on the property and managed by the parks department will need to be relocated as part of the project, with the total expense for the relocation ",
+    "*procurement method: exempt pursuant to pima county code 11.04.020 *program goals/predicted outcomes: pima county will enter into a psa for the sale of 290.31 acres of pima county-owned land within th",
+    "*public benefit: when specific benchmarks are met the development of the entire 290.31 acres will create an estimated minimum of 180 jobs at an average salary of $64,000.00 us dollars/year (direct emp",
+    "the psa includes an earnest money deposit in the amount of $500,000.00 that will be credited to the amount of the purchase, with up to $200,000.00 of the earnest money being nonrefundable and consider",
+    "from the additional consideration a total of $100,000.00 will be released to the county as a non-refundable amount upon the effective date of the psa for use by the parks department to engage in the p",
+    "*retroactive: no epee (ey qar eso) vor com, wen location map attached yenso a pas: co os the applicable section(s) below must be completed click or tap the boxes to enter text.",
+    "the following terms will be used as defined terms in this acquisition agreement and have the meaning set forth below (\"agreement\"): 1.1 seller: pima county, a political subdivision of the state of ari",
+    "this agreement is entered into between seller and buyer and shall be effective on the effective date.",
+    "seller hereby warrants and represents to buyer as follows (which warranties and representations shall be deemed to be remade by seller to buyer as of the closing date): 6.1 authority: seller has autho",
+    "6.2 due execution: this agreement is, and all other documents to be delivered by seller pursuant to this agreement (\"seller closing documents\") shall be, when executed by seller, binding on and enforc",
+    "seller warrants (i) that there are no oral or written leases on all or any portion of the property, (ii) there are no tenants or other parties in possession of any part of the property, (iii) that no ",
+    "any action to be brought under this agreement must be filed and maintained in a court in pima county, arizona."
+  ],
+  "roles": {
+    "R9_definitions_scope": 19,
+    "R8_governance": 55,
+    "R6_security_remedy": 38,
+    "R4_fiscal_cost_sharing": 16,
+    "R5_information_verification": 19,
+    "R1_physical_mitigation": 5,
+    "R7_contingent_adaptation": 22,
+    "R2_performance_limit": 7
+  },
+  "deontic": {
+    "none": 51,
+    "shall": 80,
+    "may": 32,
+    "shall_not": 14,
+    "reasonable_efforts": 4
+  },
+  "obligor_type": {
+    "none": 38,
+    "developer": 68,
+    "city": 58,
+    "both": 14,
+    "third_party": 3
+  },
+  "verification": {
+    "none_stated": 171,
+    "self_report": 7,
+    "third_party": 1,
+    "city_inspection": 2
+  },
+  "quantity_status": {
+    "stated": 48,
+    "absent": 117,
+    "cross_ref": 16
+  },
+  "ledger": {
+    "sections_listed": 156,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

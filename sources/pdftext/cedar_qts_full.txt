@@ -1,146 +1,2298 @@
 =====PAGE 1=====
-
+Execution Version
+AMENDED AND RESTATED
+DEVELOPMENTAGREEMENT
+By and among
+THE CITY OF CEDAR RAPIDS, IOWA ("CITY"),
+QTS CEDAR RAPIDS I, LLC
+("DEVELOPER"),
+QTS CEDAR RAPMS IDC1, LLC
+("DC1 PROPERTY OWNER"),
+QTS CEDAR RAPIDSIDC2, LLC
+("DC2 PROPERTY OWNER"),
+QTS CEDAR RAPIDSIDC3,LLC
+("DC3 PROPERTY OWNER"),
+QTS CEDAR RAPMS IDC4, LLC
+("DC4 PROPERTY OWNER"),
+QTS CEDAR RAPIDS I DC5, LLC
+("DC5 PROPERTY OWNER"),
+QTS CEDAR RAPMS IDC6, LLC
+("DC6 PROPERTY OWNER"),
+QTS CEDAR RAPIDS IDC7, LLC
+("DC7 PROPERTY OWNER"),
+QTS CEDAR RAPIDS IWEST, LLC
+("LOT A FIRST ADDITION PROPERTY OWNER"),
+QTS CEDAR RAPMS IEAST, LLC
+("LOT A SECOND ADDITION PROPERTY OWNER"),
+QTS CEDAR RAPIDS INFRASTRUCTURE I WEST, LLC
+("LOT B FIRST ADDITION PROPERTY OWNER"),
+And
+QTS CEDAR RAPIDS INFRASTRUCTURE IEAST, LLC
+("LOT B SECOND ADDITION PROPERTY OWNER")
 =====PAGE 2=====
-
+AMENDEDANDRESTATED
+DEVELOPMENTAGREEMENT
+TABLE OF CONTENTS
+ARTICLEI DEFINITIONS
+Section 1.1 Definitions 6
+ARTICLE ⅡI REPRESENTATIONSANDWARRANTTES
+Section 2.1 Representations and Warranties of the City 13
+Section 2.2 Representations and Warranties of Company 13
+ARTICLE II I CONSTRUCTION OF PROJECT
+Section 3.1 Construction of Project. 15
+Section 3.2 Plans 15
+Section 3.3 Commencement and Completion of Construction 16
+Section 3.4 Certificate of Completion 16
+Section 3.5 Notice of Delays 16
+Section 3.6 Additional Phases 16
+ARTICLE IV CONSTRUCTION OFPUBLICIMPROVEMENTSBY CITY
+Section 4.1 Conditions to Construction 17
+Section 4.2 Design of the Public Improvements; No Special Rights 18
+Section 4.3 Construction of the Public Improvements 18
+ARTICLE V COVENANTSOFEACHPROPERTYOWNER
+Section 5.1 Covenants of each Property Owner 18
+Section 5.2 Employment 19
+Section 5.3 Annual Certification 19
+Section 5.4 Annual Meeting 20
+Section 5.5 RISE Grant and Other Programs 20
+ARTICLE VI FINANCIALINCENTIVES
+Section 6.1 Economic Development Grants 20
+Section 6.2 Conditions Precedent 26
+Section 6.3 Annual Appropriation 27
+Section 6.4 Use of Other Tax Increments 28
+Section 6.5 Reduction of Grant Payments 28
+Section 6.6 Reserved 28
+Section 6.7 Economic Development Rebates 28
+Section 6.8 Non Appropriation/Limited Source of Funding 29
+Section 6.9 Nonpayment of Economic Development Rebate Payments 30
+Section 6.10 Community Betterment Fund 30
+ARTICLE VII Dedication of Right-of-Way
+Section 7.1 Dedication of Right-of-Way 30
+ARTICLEVIIIINDEMNIFICATION
+Section 8.1 Release and Indemnification Covenants 31
+ARTICLEIXASSIGNMENTORTRANSFER
+Section'9.1 Status of the Company; No Transfer or Assignment 32
+Section 9.2 Attorney's Fees for Transfer or Assignment 32
 =====PAGE 3=====
-
+Section 9.3 Prohibition Against Use as Non-Taxable or Centrally Assessed Property 32.
+ARTICLE X REMEDIES
+Section 10.1 Events of Default Defined 33
+Section 10.2 Remedies on Default 33
+Section 10.3 No Remedy Exclusive 34
+Section 10.4 No Implied Waiver 34
+Section 10.5 Agreement to Pay Attorneys' Fees and Expenses 34
+Section 10.6 Option to Terminate 34
+Section 10.7 Effect of Termination 35
+ARTICLE XI IMISCELLANEOUS
+Section 11.1 Conflict of Interest 35
+Section 11.2 Notices and Demands 35
+Section 11.3 Memorandum of Agreement 35
+Section 11.4 Titles of Articles and Sections 36
+Section 11.5 Counterparts 36
+Section 11.6 Governing Law 36
+Section 11.7 Entire Agreement 36
+Section 11.8 Successors and Assigns 36
+Section 11.9 Survival 36
+Section 11.10  Termination Date 36
+Section 11.11 Authority 36
+Section 11.12 Amendment; Waiver 36
+Section 11.13  Performance by City 36
+Section 11.14 No Third-Party Beneficiaries 36
+Section 11.15 Severability 36
+Section 11.16 Consequential Damages 37
+Section 11.17 Confidentiality 37
+Section 11.18 Good Faith Obligation 37
+Section 11.19 No Joint and Several Liability 37
+EXHIBITS
+Exhibit 1.1 Legal Description of Development Property
+Exhibit 1.1-1 Identification of Project Parcels
+Exhibit 3.1 Description of Project
+Exhibit 3.4 Form of Certificate of Completion
+Exhibit 4.1 Public Improvements
+Exhibit 11.3 Form of Memorandum of Amended and Restated Agreement
 =====PAGE 4=====
-
+AMENDEDANDRESTATEDDEVELOPMENT
+AGREEMENT
+THISAMENDEDANDRESTATED DEVELOPMENTAGREEMENT(the
+“Agreement”) is made effective as of the [2nd ] day of [December 2025 ]("Effective Date”) by and among
+the CITY OF CEDAR RAPIDS, IOWA, a municipality having an office for the transaction of business at 101
+actingundertheauthorizationof Chapters15A and403,asamended,oftheCodeofIowa,2025,QTSCEDAR
+RAPIDS I, LLC, a Delaware limited liability company (the “Developer"), QTS CEDAR RAPIDS I DC1, LLC,
+a Delaware limited liability company (the “DC1 Property Owner"), QTS CEDAR RAPIDS I DC2, LLC, a
+Delaware limited liability company (the “DC2 Property Owner"), QTS CEDAR RAPIDS I DC3, LLC, a
+Delaware limited liability company (the “DC3 Property Owner”), QTS CEDAR RAPIDS I DC4, LLC, a
+Delaware limited liability company (the “DC4 Property Owner), QTS CEDAR RADPIS I DC5, LLC, a
+Delaware limited liability company (the “DC5 Property Owner"), QTS CEDAR RAPIDS I DC6, LLC, a
+Delaware limited liability company (the “DC6 Property Owner"), QTS CEDAR RAPMS I DC7, LLC, a
+Delaware limited liability company (the “DC7 Property Owner”), QTS CEDAR RAPIDS I WEST, LLC, a
+Delaware limited liability company (the“Lot A First Addition Property Owner"), QTS CEDAR RAPIDS I
+EAST, LLC, a Delaware limited liability company (the “Lot A Second Addition Property Owner"), QTS
+First Addition Property Owner"), and QTS CEDAR RAPIDS INFRASTRUCTURE I EAST, LLC, a
+Delaware limited liability company (the “Lot B Second Addition Property Owner"). The Developer, the DC1
+Owner,theDC6Property Owner,theDC7Property Owner,theLot A FirstAdditionProperty Owner,theLot A
+Second Addition Property Owner, the Lot B First Addition Property Owner, and the Lot B Second Addition
+Owners”.Each ofthe City, the Developer, the DC1 Property Owner, the DC2 Property Owner, the DC3 Property
+Owner, the DC4 Property Owner, the DC5 Property Owner, the DC6 Property Owner, the DC7 Property Owner,
+the Lot A First Addition Property Owner, the Lot A Second Addition Property Owner, the Lot B First Addition
+Property Owner, and the Lot B Second Addition Property Owner may be referred to herein as a “Party” and
+together,the“Parties".
+WITNESSETH:
+WHEREAS,infurtheranceof theobjectivesof theUrbanRenewal Law,the Cityhasundertakena
+programforfacilitatingandsupportingeconomicdevelopmentactivitiesthatincludesjobretention/creation,
+urbanrenewalprojectactivitiesinareasknownas theBigCedarWestUrbanRenewalArea(the"WestUrban
+Renewal Area"), the Big CedarEast #1 Urban Renewal Area(the“East #1 Urban Renewal Area"), the Big
+CedarEast #2UrbanRenewal Area(the“East#2UrbanRenewalArea”),theBig CedarEast #3UrbanRenewal
+Area(the“East#3UrbanRenewalArea"),and theBigCedarEast#4UrbanRenewalArea(the“East#4Urban
+Renewal Area"),which areas are described in the UrbanRenewal Plans approved for such areas by Resolution
+No.1584-11-24(WestUrbanRenewalArea)onNovember19,2024,ResolutionNo.1585-11-24(East #1Urban
+Renewal Area) on November 19, 2024 (as amended by Resolution No. 1405-12-25 on December 2,2025,
+ResolutionNo.1406-12-25 (East #2 Urban Renewal Area)on December2,2025, Resolution No.1407-12-25 (East
+#3UrbanRenewalArea)onDecember2,2025,andResolutionNo.1408-12-25(East #4UrbanRenewalArea)
+onDecember2,2025,as suchPlansmayfrom time to timebe amended,in accordancewith theUrbanRenewal
+Law (together, the“Urban Renewal Plans"); and
+WHEREAS, a copy of each of the foregoing Urban Renewal Plans, has been or will be recorded among
+the landrecordsin the office oftheRecorder of Linn County,Iowa;and
+WHEREAS, the Developer acquired certain real property, which real property is located within the West
+-4-
 =====PAGE 5=====
-
+and which property is described in Exhibit 1.1 (hereinafter referred to as the "West Development Property");
+and
+WHEREAS, the Developer acquired certain real property, which real property is located within the East
+#1 Urban Renewal Area established by the City pursuant to Urban Renewal Law and which property is described
+in Exhibit 1.1 (hereinafter referred to as the “East #1 Development Property"); and
+·WHEREAS, the Developer acquired certain real property, which real property is located within the East.
+#2 Urban Renewal Area established by the City pursuant to Urban Renewal Law and which property is described
+in Exhibit 1.1 (hereinafter referred to as the “East #2 Development Property"); and
+WHEREAS, the Developer acquired certain real property, which real property is located within the East
+#3 Urban Renewal Area established by the City pursuant to Urban Renewal Law and which property is described
+in Exhibit. 1.1 (hereinafter referred to as the "East #3 Development Property"); and
+WHEREAS, the Developer acquired certain real property, which real property is located within the East
+#4 Urban Renewal Area established by the City pursuant to Urban Renewal Law and which property is described
+in Exhibit 1.1 (hereinafter referred to as the “East #4 Development Property” and, collectively with the West
+Development Property, the "Development Property"); and
+WHEREAS, the Developer and the other Property Owners are willing to construct a new Data Center
+campus on the Development Property in accordance with this Agreement, which will result in a substantial capital
+investment and the creation of new jobs in the City; and
+the City and the Developer dated as of·January 28, 2025 (the “Original Agreement"); and
+WHEREAS, the Developer has transferred portions of the Development Property to the Property Owners,
+each an Affiliate of the Developer; and
+WHEREAS, the Developer and the other Property Owners entered into that certain Assignment and
+Assumption of Obligations under Development Agreement, effective as of July 16, 2025, pursuant to which the
+Developer assigned, and each Property Owner assumed, the obligations of the Developer under the Original
+WHEREAS, the City believes that the planned development as described herein pursuant to this
+Agreement, and the fulfillment generally of this Agreement, are in the vital and best interests of the City and in
+accord with the public purposes and provisions of the applicable State and local laws and requirements under
+which the foregoing development is being undertaken and assisted, and has determined to enter into this
+Agreement as to induce the construction of the project, all to the advantage of the City as a whole; and
+WHEREAS, the Parties desire to amend and restate the Original Agreement to (a) incorporate the Property
+Owners as Parties to the Agreement; (b) authorize five additional Project Phases, (c) provide for Economic
+Development Grants for each of such additional Project Phases and (d) make certain other changes to the Original
+Agreement as the Parties agree are necessary or desirable to account for the plan of development for such additional
+Project Phases;
+WHEREAS, the Parties believe that amendment and restatement of the Original Agreement forth herein
+will not adversely affect the public purposes underlying the Original Agreement.
+NOW, THEREFORE, in consideration of the premises and the mutual obligations of the parties hereto,
+-5-
 =====PAGE 6=====
-
+each of them does hereby covenant and agree with the other as follows:
+ARTICLEI
+DEFINITIONS
+Section 1.1. Definitions. In addition to other definitions set forth in this Agreement, all capitalized terms used
+and not otherwise defined herein shall have the following meanings:
+(1) Affiliate means an entity that directly or indirectly controls the Developer, is controlled by the Developer, or
+is under common control with the Developer. “Control includes majority ownership, operational or other
+functional control, or both.
+(2) Agreement means this Agreement and all exhibits hereto, as the same may be from time to time modified,
+amended or supplemented.
+(3) Annual Certification means the certification provided by the Developer to the City under Section 5.3
+which documents the Developer's compliance with the reporting requirements outlined in this Agreement.
+(4) Certificate of Occupancy means, for each Data Center building, the final certificate issued by the City
+evidencing the right to occupy the building.
+(5) City means the City of Cedar Rapids, Iowa, or any successor to its functions.
+(6) Company means collectively Developer and all Property Owners. Notwithstanding the collective definition
+of Company, Property Owners are not liable for any obligation or debt of another Property Owner.
+(7) Confidential Information means all strategic, functional, technical, financial, and other information
+(including all related know-how, implementation, operational methods and procedures) related to the
+business of a Party, which is disclosed by one Party to the other Party, to the extent that such information is
+     s e   , s  no   ()
+disclosing Party as confidential and/or proprietary before, during, or promptly after presentation or
+communication, or (e) disclosed in a manner in which the disclosing Party reasonably communicated that
+the disclosure should be treated as confidential under the Iowa Open Records Law, whether or not the
+specific designation “confidential" or any similar designation is used, but excluding information that (a) is
+obligation to keep it confidential, or (c) becomes generally available to the public other than by breach of this
+Agreement. Disclosure of Confidential Information is subject to the Iowa Open Records Law and Section
+11.17.
+(8) County means the County of Linn, Iowa.
+(9) Cumulative Maximum Amount of Grants means the maximum amount of the Economic Development
+Grants that may be paid to the Developer on an aggregate basis for all Project Phases under this Agreement
+pursuant to Section 6.1.
+(10) Data Center means each separate industrial structure constructed by the Company on the Development
+Property which meets the definition under Iowa Code Section 423.3(95)(e)(1).
+(11) Data Center Campus First Addition Plat means the Final Plat Data Center Campus First Addition to the
+City of Cedar Rapids, Linn County, Iowa, recorded May 8, 2025, as Instrument Number 2025-011406.
+(12) Data Center Campus Second Addition Plat means the Final Plat Data Center Campus Second Addition to
+the City of Cedar Rapids, Linn County, Iowa, recorded May 16, 2025, as Instrument Number 2025-012416.
+- 6-
 =====PAGE 7=====
-
+(13）  DC1 Property Owner means QTS Cedar Rapids I DC1, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC1, LLC, is the Property Owner
+oftheWestProjectPhase1 Parcel.
+(14) DC2 Property Owner means QTS Cedar Rapids IDC2, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC2, LLC, is the Property Owner
+of the West Project Phase 2 Parcel.
+(15）  DC3 Property Owner means QTS Cedar Rapids I DC3, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC3, LLC, is the Property Owner
+of the West Project Phase 3 Parcel.
+(16）  DC4 Property Owner means QTS Cedar Rapids I DC4, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC4, LLC, is the Property Owner
+of the East #1 Project Phase Parcel.
+(17) DC5 Property Owner means QTS Cedar Rapids I DC5, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC5, LLC, is the Property Owner
+of the East #2 Project Phase Parcel.
+(18)  DC6 Property Owner means QTS Cedar Rapids I DC6, LLC, a Delaware limited liability company, and its
+successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC6, LLC, is the Property Owner
+of the East #3 Project Phase Parcel.
+(19) DC7 Property Owner means QTC Cedar Rapids I DC7, LLC, a Delaware limited liability company, and
+its successors and assigns. As of the Effective Date, QTS Cedar Rapids I DC7, LLC, is the Property Owner
+of the East #4 Project Phase Parcel.
+(20) Developer means QTS Cedar Rapids I, LLC, a Delaware limited liability company, and its successors and
+assigns.
+(21) Development Property means the West Development Property, the East #1 Development Property, the East
+(22)
+Property” in Exhibit 1.1 attached hereto.
+(23) East #1 Project Phase means construction of the Project Phase on the East #1 Project Phase Parcel.
+(24)
+the Developer from the East #1 Project Phase Tax Increments under the terms and conditions described in
+Article VI.
+(25)
+identified as “East #1 Project Phase Parcel" in Exhibit 1.1-1 and upon which the East #1 Project Phase is
+to be constructed.
+(26) East #1 Project Phase Tax Increments means the tax increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the East #1 URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the.East #1 Project Phase Parcel and the East #1
+Project Phase to be constructed thereon (to the extent subject to ad valorem taxes).
+-7-
 =====PAGE 8=====
-
+(27) East #1 URA Project Ordinance means the ordinance of the City under which the taxes levied on the East
+#1 Development Property shall be divided and a portion paid into East #1 URA Project TIF Account.
+(28) East #1 URA Project TIF Account means a separate account within the East #1 URA Tax Increment
+(29) East #1 URA Tax Increment Revenue Fund means the special fund of the City created under the authority
+of Section 403.19(2) of the Iowa Code, which fund was created in order to pay the principal of and interest
+on loans, monies advanced to or indebtedness, whether funded, refunded, assumed or otherwise, including
+bonds or other obligations issued under the authority of Section 403.9 or 403.12 of the Iowa Code, incurred
+by the City to finance or refinance in whole or in part projects undertaken pursuant to the East #1 Urban
+Renewal Plan for the East #1 Urban Renewal Area.
+(30) East #1 Urban Renewal Area means the Big Cedar East Urban Renewal Area, which area is described in
+the Urban Renewal Plan approved by Resolution No. 1585-11-24 on November 19, 2024, and as amended
+by Resolution No. 1405-12-25 on December 2, 2025, as such urban renewal plan may from time to time be
+further amended, in accordance with the Urban Renewal Law.
+(31) East #2 Development Property means the property legally described and identified as “East #2 Development
+Property" in Exhibit 1.1 attached hereto.
+(32) East #2 Project Phase means construction of the Project Phase on the East #2 Project Phase Parcel.
+(33) East #2 Project Phase Economic Development Grants means the annual payments made by the City to the
+Developer from the East #2 Project Phase Tax Increments under the terms and conditions described in Article
+VI.
+(34) East #2 Project Phase Parcel means the Project Parcel derived from the East #2 Development Property and
+identified as "East #2 Project Phase Parcel" in Exhibit 1.1-1 and upon which the East #2 Project Phase is
+to be constructed.
+(35) East #2 Project Phase Tax Increments means the tax increment revenues collected by the City under the
+division of the taxes under Section 403.19 with respect to the East #2 Project Phase Parcel and the East #2
+Project Phase to be constructed thereon (to the extent subject to ad valorem taxes).
+(36) East #2 URA Project Ordinance means the ordinance of the City under which the taxes levied on the East
+#2 Development Property shall be divided and a portion paid into East #2 URA Project TIF Account.
+(37) East #2 URA Project TIF Account means a separate account within the East #2 URA Tax Increment
+Revenue Fund of the City, in which there shall be deposited the East #2 Project Phase Tax Increments.
+(38) East #2 URA Tax Increment Revenue Fund means the special fund of the City created under the authority
+of Section 403.19(2) of the Iowa Code, which fund was created in order to pay the principal of and interest
+on loans, monies advanced to or indebtedness, whether funded, refunded, assumed, or otherwise, including
+bonds or other obligations issued under the authority of Section 403.9 or 403.12 of the Iowa Code, incurred
+by the City to finance or refinance in whole or in part projects undertaken pursuant to the urban renewal
+plan for the East #2 Urban Renewal Area.
+(39) East #2 Urban Renewal Area means the Big Cedar East #2 Urban Renewal Area, which area is described
+in the urban renewal plan approved for such area by Resolution No. 1406-12-25 on December 2, 2025, as
+such urban renewal plan may from time to time be amended, in accordance with the Urban Renewal Law.
+- 8-
 =====PAGE 9=====
-
+(40) East #3 Development Property means the property legally described and identified as "East #3 Development
+Property" in Exhibit 1.1 attached hereto.
+(41) East #3 Project Phase means construction of the Project Phase on the East #3 Project Phase Parcel.
+(42) East #3 Project Phase Economic Development Grants means the annual payments made by the City to the
+Developer from the East #3 Project Phase Tax Increments under the terms and conditions described in Article
+VI.
+(43) East #3 Project Phase Parcel means the Project Parcel derived from the East #3 Development Property and
+identified as "East #3 Project Phase Parcel" in Exhibit 1.1-1 and upon which the East #3 Project Phase is
+tobeconstructed.
+(44) East #3 Project Phase Tax Increments means the tax increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the East #3 URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the East #3 Project Phase Parcel and the East #3
+Project Phase to be constructed thereon (to the extent subject to ad valorem taxes).
+(45) East #3 URA Project Ordinance means the ordinance of the City under which the taxes levied on the East
+#3 Development Property shall be divided and a portion paid into East #3 URA Project TIF Account.
+(46)
+Revenue Fund of the City, in which there shall be deposited the East #3 Project Phase Tax Increments.
+(47) East #3 URA Tax Increment Revenue Fund means the special fund of the City created under the authority
+of Section 403.19(2) of the Iowa Code, which fund was created in order to pay the principal of and interest
+on loans, monies advanced to or indebtedness, whether funded, refunded, assumed, or otherwise, including
+bonds or other obligations issued under the authority of Section 403.9 or 403.12 of the Iowa Code, incurred
+by the City to finance or refinance in whole or in part projects undertaken pursuant to the urban renewal
+plan for the East #3 Urban Renewal Area.
+(48) East #3 Urban Renewal Area means the Big Cedar East #3 Urban Renewal Area, which area is described
+in the urban renewal plan approved for such area by Resolution No. 1407-12-25 on December 2, 2025, as
+such urban renewal plan may from time to time be amended, in accordance with the Urban Renewal Law.
+(49) East #4 Development Property means the property legally described and identified as "East #4 Development
+Property" in Exhibit 1.1 attached hereto.
+(50)
+(51) East #4 Project Phase Economic Development Grants means the annual payments made by the City to the
+Developer from the East #4 Project Phase Tax Increments under the terms and conditions described in Article
+VI.
+(52) East #4 Project Phase Parcel means the Project Parcel derived from the East #4 Development Property and
+identified as “East #4 Project Phase Parcel" in Exhibit 1.1-1 and upon which the East #4 Project Phase is
+to be constructed.
+(53) East #4 Project Phase Tax Increments means the tax increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the East #4 URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the East #4 Project Phase Parcel and the East #4
+Project Phase to be constructed thereon (to the extent subject to ad valorem taxes).
+- 9-
 =====PAGE 10=====
-
+(54) East #4 URA Project Ordinance means the ordinance of the City under which the taxes levied on the East
+#4 Development Property shall be divided and a portion paid into East #4 URA Project TIF Account.
+(55)                 s
+Revenue Fund of the City, in which there shall be deposited the East #4 Project Phase Tax Increments.
+(56) East #4 URA Tax Increment Revenue Fund means the special fund of the City created under the authority
+of Section 403.19(2) of the Iowa Code, which fund was created in order to pay the principal of and interest
+on loans, monies advanced to or indebtedness, whether funded, refunded, assumed, or otherwise, including
+bonds or other obligations issued under the authority of Section 403.9 or 403.12 of the Iowa Code, incurred
+by the City to finance or refinance in whole or in part projects undertaken pursuant to the urban renewal
+plan for the East #4 Urban Renewal Area.
+(57) East #4 Urban Renewal Area means the Big Cedar East #4 Urban Renewal Area, which area is described
+in the urban renewal plan approved for such area by Resolution No. 1408-12-25 on December 2, 2025, as
+such urban renewal plan may from time to time be amended, in accordance with the Urban Renewal Law.
+(58） Economic Development Grants means the annual payments made by the City to the Developer from the
+various Tax Increments under the terms and conditions described in Article VI, including the West Project
+Phase 1 Economic Development Grants, the West Project Phase 2 Economic Development Grants, the
+West Project Phase 3 Economic Development Grants, the. East #1 Project Phase Economic Development
+Grants, the East #2 Project Phase Economic Development Grants, the East #3 Project Phase Economic
+Development Grants and the East #4 Project Phase Economic Development Grants.
+(59) Economic Development Rebates means the franchise fee rebates provided by the City to the Developer
+pursuant to Section 6.7.
+(60) Effective Date means the date this Agreement is executed by and on behalf of the City and the Developer.
+(61) Event of Default means any of the events described in Section 10. 1 of this Agreement.
+(62) Full Time Employees means employees who work at least 30 hours per week or 1,560 hours per year and
+are paid at or above the applicable qualifying wage threshold in accordance with the labor shed wages as
+completed, as evidenced by a Certificate of Occupancy, shall be the year for determining the applicable
+qualifying wage threshold for the employees working in that Data Center.
+(63) Iowa Code means the Code of Iowa, 2025, as amended.
+(64) Lot A First Addition Property Owner means QTS Cedar Rapids I West, LLC, a Delaware limited liability
+company, and its successors and assigns. As of the Effective Date, QTS Cedar Rapids I West, LLC, is the
+Property Owner of Lot A depicted in the Data Center Campus First Addition Plat.
+(65)  Lot A Second Addition Property Owner means QTS Cedar Rapids I East, LLC, a Delaware limited liability
+  (  e   s     p    g o 
+depicted in the Data Center Campus First Addition Plat.
+(66)  Lot B First Addition Property Owner means QTS Cedar Rapids Infrastructure I West, LLC, a Delaware
+Infrastructure I West, LLC, is the Property Owner of Lot B depicted in the Data Center Campus First
+AdditionPlat.
+- 10 -
 =====PAGE 11=====
-
+(67) Lot B Second Addition Property Owner means QTS Cedar Rapids Infrastructure I East, LLC, a Delaware
+limited liability company, and its successor and assigns. As of the Effective Date, QTS Cedar Rapids
+Infrastructure I East, LLC, is the Property Owner of Lot B depicted in the Data Center Campus Second
+Addition Plat.
+(68) Minimum Improvements means the West Project Phase 1 and the East #1 Project Phase.
+(69) Minimum Investment means investment of no less than Two Hundred and Fifty Million U.s. Dollars
+($250,000,0o0) in a Project Phase, including acquisition of real property; construction of buildings and
+other structures; equipment; public improvements laid, installed or constructed by Developer; and related
+site improvements.
+(70) Mortgage means any mortgage or security agreement in which the respective Property Owner or any of the
+portion of Development Property owned by the respective Property Owner, or any portion or parcel thereof,
+and any improvements constructed thereon.
+(71) Plans means the plans, specifications, drawings and related documents reflecting the engineered site
+improvements and construction of a Data Center and related buildings by the Company on the Development
+Property, described in Section 3.2 hereof.
+(72) Project means the construction of a new data center campus over seven Project Phases on the Development
+Property.
+(73) Project Parcel means that portion of the Development Property platted or subdivided into a separate parcel
+and upon which a Project Phase is completed. East #1 Project Phase Parcel, East #2 Project Phase Parcel,
+East #3 Project Phase Parcel, East #4 Project Phase Parcel, West Project Phase 1 Parcel, West Project Phase
+2 Parcel and West Project Phase 3 Parcel shall each constitute a separate Project Parcel for purposes of this
+Agreement.
+(74) Project Phase means the construction of one or more Data Centers, each at least 300,000 square feet in size,
+which Project Phase shall require a Minimum Investment and be constructed on a particular Project Parcel.
+East #1 Project Phase, East #2 Project Phase, East #3 Project Phase, East #4 Project Phase, West Project Phase
+1, West Project Phase 2 and West Project Phase 3 shall each constitute a separate Project Phase for purposes
+of this Agreement.
+(75) Property Owner means each ofthe Developer, the DC1 Property Owner, the DC2 Property Owner, the DC3
+Property Owner, the DC4 Property Owner, the DC5 Property Owner, the DC6 Property Owner, the DC7
+Property Owner, the Lot A First Addition Property Owner, the Lot A Second Addition Property Owner,
+the Lot B First Addition Property Owner, the Lot B Second Addition Property Owner.
+(76) Public Improvements means the infrastructure improvements to be completed by the City in the Urban
+depicted in Exhibit 4.1; and paving 76th Avenue to urban cross section standards from Edgewood Road
+SW west to the City limits as depicted in Exhibit 4.2
+(77) State means the State of Iowa.
+(78) Tax Increments means, collectively or individually, as applicable, the East #1 Project Phase Tax
+Increments, the East #2 Project Phase Tax Increments, the East #3 Project Phase Tax Increments, the East
+#4 Project Phase Tax Increments, the West Project Phase 1 Tax Increments, the West Project Phase 2 Tax
+Increments and the West Project Phase 3 Tax Increments.
+- 11 -
 =====PAGE 12=====
-
+(79) Termination Date shall have the meaning ascribed to such term in Section 1l.10.
+(80)
+claiming the delay including but not limited to storms, floods, fires, explosions or other casualty losses;
+strikes, boycotts, lockouts or other labor disputes; war, terrorism, insurrection, civil or military disturbance,
+nuclear or natural catastrophes, delays in transportation or delivery of material or equipment, pandemics,
+or epidemics; litigation commenced by third parties; the acts of any federal, State or local governmental
+unit (other than the City); or failure or refusal by the applicable utility company or other electrical service
+provider to enter into, or deliver electrical service in accordance with, a definitive electrical service
+agreement(s) for critical power delivery for any Project Phase.
+(81) Urban Renewal Law means Chapter 403 of the Iowa Code.
+(82) Urban Renewal Plans means, collectively, the urban renewal plans approved for the West Urban Renewal
+Area, the East #1 Urban Renewal Area, the East #2 Urban Renewal Area, the East #3 Urban Renewal Area
+and the East #4 Urban Renewal Area by Resolutions Nos. 1584-11-24 (West Urban Renewal Area) and
+1585-11-24 (East #1 Urban Renewal Area) on November 19, 2024 (as amended by Resolution No. 1405-
+12-25, adopted on December 2, 2025), and Resolution Nos. 1406-12-25 (East #2 Urban Renewal Area),
+1407-12-25 (East #3 Urban Renewal Area), and 1408-12-25 (East #4 Urban Renewal Area) on December
+2, 2025, as such plans may from time to time be amended, in accordance with the Urban Renewal Law.
+(83) West Development Property means the properties legally described and identified as "West Development
+Property"' in Exhibit 1.1 attached hereto.
+(84) West Project Phase I means construction of the Project Phase on the West Project Phase 1 Parcel.
+(85) West Project Phase 1 Economic Development Grants means the annual payments made by the City to the
+Developer from the West Project Phase 1 Tax Increments under the terms and conditions described in Article
+VI.
+(86) West Project Phase 1 Parcel means the Project Parcel derived from the West Development Property and
+identified as “West Project Phase 1 Parcel in Exhibit 1.1-1 and upon which the West Project Phase 1 is to
+be constructed.
+(87) West Project Phase 1 Tax Increments means the tax. increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the West URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the West Project Phase 1 Parcel and the West
+(88) West Project Phase 2 means construction of the Project Phase on the West Project Phase 2 Parcel.
+(89) West Project Phase 2 Economic Development Grants means the annual payments made by the City to the
+Developer from the West Project Phase 2 Tax Increments under the terms and conditions described in Article
+VI.
+(90) West Project Phase 2 Parcel means the Project Parcel derived from the West Development Property and
+identified as "West Project Phase 2 Parcel in Exhibit 1.1-1 and upon which the West Project Phase 2 is to
+be constructed.
+(91) West Project Phase 2 Tax Increments means the tax increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the West URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the West Project Phase 2 Parcel and the West
+Project Phase 2 to be constructed thereon (to the extent subject to ad valorem taxes).
+-12 -
 =====PAGE 13=====
-
+(92) West Project Phase 3 means construction of the Project Phase on the West Project Phase 3 Parcel.
+(93) West Project Phase 3 Economic Development Grants means the annual payments made by the City to the
+Developer from the West Project Phase 3 Tax Increments under the terms and conditions described in Article
+VI.
+(94) West Project Phase 3 Parcel means the Project Parcel derived from the West Development Property and
+identified as "West Project Phase 3 Parcel" in Exhibit 1.1-1 and upon which the West Project Phase 3 is to
+be constructed.
+(95) West Project Phase 3 Tax Increments means the tax increment revenues collected by the City under the
+authority of Section 403.19 of the Iowa Code and the West URA Project Ordinance implementing the
+division of the taxes under Section 403.19 with respect to the West Project Phase 3 Parcel and the West
+Project Phase 3 to be constructed thereon (to the extent subject to ad valorem taxes).
+(96) West URA Project Ordinance means the ordinance of the City under which the taxes levied on the West
+(97) West URA Project Phases means, collectively, the West Project Phase 1, the West Project Phase 2 and the
+WestProjectPhase 3.
+(98) West URA Project TIF Account means a separate account within the West URA Tax Increment Revenue
+Fund of the City, in which there shall be deposited the West Project Phase 1 Tax Increments, the West
+Project Phase 2 Tax Increments and the West Project Phase 3 Tax Increments.
+(99) West URA Tax Increment Revenue Fund means the special fund of the City created under the authority of
+Section 403.19(2) of the Iowa Code, which fund was created in order to pay the principal of and interest
+on loans, monies advanced to or indebtedness, whether funded, refunded, assumed or otherwise, including
+bonds or other obligations issued under the authority of Section 403.9 or 403.12 of the Iowa Code, incurred
+by the City to finance or refinance in whole or in part projects undertaken pursuant to the West Urban
+Renewal Plan for the West Urban Renewal Area.
+ARTICLE ⅡI
+REPRESENTATIONSANDWARRANTIES
+Section 2.1. Representations and Warranties of the City. The City makes the following representations and
+warranties:
+Constitution and the laws of the State and has the power to enter into this Agreement and carry out its
+obligations hereunder.
+(b) The execution and delivery of this Agreement, the consummation ofthe transactions contemplated hereby,
+and the fulfillment of or compliance with the terms and conditions of this Agreement are not prevented
+by, limited by, in conflict with, or result in a breach of, the terms, conditions or provisions of any
+contractual restriction, evidence of indebtedness, agreement or instrument of whatever nature to which
+the City is now a party or by which it is bound, nor do they constitute a default under any of the foregoing.
+Section 2.2. Representations and Warranties of the Company. The Company makes the following representations
+and warranties as of the date of execution of this Agreement:
+(a) The Developer is duly organized, validly existing and in good standing under the laws of the State of
+- 13 -
 =====PAGE 14=====
-
+Delaware, is qualified to do business in the State of Iowa and has all requisite power and authority to own
+and operate the Project, to carry on business as now conducted and as presently proposed to be conducted,
+and to enter into and perform the obligations under the Agreement.
+(b) Each Property Owner is duly organized, validly existing and in good standing under the laws of the State
+of its formation, qualified to do business in the State of Iowa and has all ofthe requisite power and authority
+to own, in whole or in part, and operate the Project, to carry on business as now conducted and as presently
+proposed to be conducted, and to enter into and perform the obligations under this Agreement.
+(c) This Agreement has been duly and validly authorized, executed and delivered by the Company and,
+assuming due authorization, execution and delivery by the City, is in full force and effect and is a valid
+and legally binding instrument of the Company enforceable in accordance with its terms, except as the
+same may be limited by bankruptcy, insolvency, reorganization or other laws relating to or affecting
+creditors' rights generally.
+(d) The execution and delivery of this Agreement, the consummation of the transactions contemplated hereby,
+and the fulfillment of or compliance with the terms and conditions of this Agreement are not prevented
+by, limited by, in conflict with, or result in a violation or breach of, the terms, conditions or provisions of
+the certificate of organization or operating agreement of the Company or of any contractual restriction,
+evidence of indebtedness, agreement or instrument of whatever nature to which the Company is now a
+party or by which it or the Development Property is bound, nor do they constitute a default under any of
+the foregoing.
+(e) There are no actions, suits or proceedings pending or threatened against or affecting the Company in any
+court or before any arbitrator or before or by any governmental body in which there is a reasonable
+possibility of an adverse decision which could materially adversely affect the business (present or
+prospective), financial position or results of operations of the Company or which in any manner raises
+any questions affecting the validity of the Agreement or the Company's ability to perform respective
+obligations under this Agreement.
+ The Company has not received any notice from any local, State or federal official that the activities of the
+Company with respect to the Development Property may or will be in violation of any environmental law
+or regulation (other than those notices, if any, of which the City has previously been notified in writing).
+d      d    p    g a o nu si  
+relating to any violation of any local, State or federal environmental law, regulation or review procedure
+applicable to the Development Property, and the Company is not currently aware of any violation of any
+local, State or federal environmental law, regulation or review procedure which would give any person a
+valid claim under any State or federal environmental statute with respect thereto.
+(g) The respective Property Owner has, or will have prior to completion of construction of each Project Phase,
+firm financing or capital commitment sufficient to complete and operate the Project Phase in accordance
+with this Agreement.
+(h) The Company will cooperate fully with the City in the prompt resolution of any traffic, parking, trash
+removal, public safety and workplace safety, state or federal safety or labor matters, or any other problems
+that may arise in connection with the construction and operation of the Project. The Company will obtain
+from the City any temporary construction easements and parking agreements, if necessary.
+(i)  But for the consideration being made by the City to the Developer pursuant to this. Agreement, including
+the Economic Development Grants and Economic Development Rebates, the Company would not
+undertake theProject under this Agreement.
+(j)  The Company reasonably expects that the construction of the Project on the Development Property will
+- 14 -
 =====PAGE 15=====
-
+result in the creation and retention of jobs, both during the construction phase and thereafter until the
+Termination Date.
+(k) The Developer reasonably expects that the construction of the Project will result in the total capital
+investment of not less than Seven Hundred Fifty Million Dollars ($750,0o0,000).
+ARTICLE II
+CONSTRUCTION OFPROJECT
+Section 3.1. Construction of Project.
+(a) Company agrees to cause the Project to be constructed on the Development Property in conformance with
+all applicable federal, State, and local laws, ordinances, and regulations, including any City permit and/or
+building requirements.
+         n s  s   s  
+than the scope and scale of the Project as detailed and outlined in this Agreement, including the description
+in Exhibit 3.1.
+(c) Company agrees that they shall permit designated representatives of the City, upon reasonable notice
+(which does not have to be written), to enter upon the Development Property during the construction of
+the Project to inspect such construction and the progress thereof, subject to reasonable rules and
+regulations for the construction site.
+Section 3.2. Plans.
+(a) The respective Property Owner(s) shall have Plans for each Project Phase submitted to the City before
+construction of any portion of the Project Phase has commenced, consistent with the normal process for
+obtaining a building permit in the City. The City may review the Plans to determine that such Plans are
+consistent with this Agreement. If the City objects to any of the Plans, it must notify the respective
+Property Owner within fifteen (15) business days of the City's receipt of such Plans of City's objections,
+specifying in detail the reasons for City's objections. If the City does not notify the respective Property
+Owner during this period, then it is deemed that the City has accepted the Plans for purposes of this
+Agreement.
+(b) The Plans must:
+(i)  conform to the terms and conditions of this Agreement; and
+(ii) conform to all applicable federal, State and local laws, ordinances, rules and regulations and City
+permit requirements.
+(c) Any such approval of the Plans pursuant to this Section 3.2 shall constitute approval for the purposes of
+this Agreement only and shall not be deemed to constitute approval or waiver by the City with respect to
+any building, fire, zoning or other ordinances or regulations of the City, and shall not be deemed to be
+sufficient plans to serve as the basis for the issuance of a building permit. The site development plans
+submitted for the Development Property on behalf of the respective Property Owner to the Development
+Services Department of the City shall be adequate to serve as Plans, if such site plans are approved by the
+(d) Approval of the Plans by the City shall not relieve the respective Property Owner of any obligation to
+comply with the terms and provisions of this Agreement, or the provision of applicable federal, State and
+local laws, ordinances and regulations, nor shall approval of the Plans by the City be deemed to constitute
+a waiver of any Event of Default.
+- 15 -
 =====PAGE 16=====
-
+(e) Approval of Plans hereunder is solely for purposes of this Agreement and shall not constitute approval
+for any other City purpose nor subject the City to any liability for the Project as constructed.
+(f)Plans may be amended and resubmitted to the City for approval as set forth in this Section 3.2.
+Section 3.3. Commencement and Completion of Construction
+(a) Subject to Unavoidable Delays, the Company shall cause construction of the West Project Phase 1 to
+commence no later than three (3) years from the Effective Date of this Agreement and be completed no
+later than thirty (30) months from the commencement of construction of the West Project Phase 1, or by
+such other dates as the Parties agree upon in this Agreement.
+(b) Subject to Unavoidable Delays, the Company shall cause construction of the East #1 Project Phase to
+commence within three (3) years of completion of the West Project Phase 1 and be completed no later
+. than three (3) years from the commencement of construction, or by such other dates as the Parties agree
+upon in this Agreement.
+(c) For purposes of this Section 3.3 and Sections 3.6 and 5.2, construction shall be deemed to have
+commenced when vertical construction pursuant to a building permit has begun on the Project Phase and
+the Data Center in the Project Phase.
+(d) Time lost as a result of Unavoidable Delays shall be added to extend the anticipated commencement date
+or completion date by a number of days equal to the number of days lost as a result of Unavoidable Delays.
+All work with respect to a Project Phase shall be in conformity with the Plans approved by the City or
+any amendments thereto as may be approved by the City.
+Section 3.4. Certificate of Completion.
+(a)  Upon written request of the respective Property Owner, submitted in its sole discretion, after issuance by
+respective Property Owner with a Certificate of Completion for the Data Center, the form of which is
+attached hereto as Exhibit 3.4, in recordable form. Such Certificates of Completion shall be a conclusive
+determination of satisfactory completion and termination of the covenants and conditions of this
+Agreement with respect to all of the obligations of the respective Property Owner under this Agreement
+to construct the Project Phase owned by the Property Owner. The Certificates of Completion shall be
+recorded in the office of the Linn County, Iowa Recorder.
+(b)If the City shall refuse or fail to provide a written statement in accordance with the provisions of this
+Section 3.4, the City shall, within ten (10) days after written request for a Certificate of Completion by
+the respective Property Owner, furnish the respective Property Owner with a written statement that shall
+to take or perform in order to obtain the requested Certificate of Completion.
+Section 3.5. Notice of Delays. Until construction of a particular Project Phase has been completed, the Developer
+and respective Property Owner shall give prompt notice in writing to the City of any adverse development which
+would materially affect or delay the commencement or completion of that Project Phase.
+Section 3.6. Additional Phases. The Company has determined to complete five (5) Project Phases in addition to
+the West Project Phase 1 and the East #1 Project Phase. To be eligible for any incentives under this Agreement
+for each additional Project Phase, the Company must:
+-16 -
 =====PAGE 17=====
-
+(a) Commence construction of each of the West Project Phase 2 and the West Project Phase 3 consistent with
+the terms this Article IlI within two (2) years of the completion of the West Project Phase 1 and complete
+construction no later than three (3) years from the commencement of construction of the applicable
+additional Project Phase, and these deadlines shall not be extended for any reason, including Unavoidable
+in accordance with a definitive electrical service agreement(s) for critical power delivery for any Project
+Phase), without written agreement of the City.
+(b) Complete construction of each of the East #2 Project Phase, the East #3 Project Phase and the East #4 Project
+Phase consistent with the terms of this Article IlI by the earlier of: (i) the date that is fifteen (15) years after
+the Effective Date of this Agreement; or (ii) three (3) years from the commencement of construction of
+the applicable additional Project Phase, and these deadlines shall not be extended for any reason, including
+Unavoidable Delays (other than delays caused by a failure of an electrical service provider to provide
+electrical service in accordance with a definitive electrical service agreement(s) for critical power delivery
+for any Project Phase), without written agreement of the City.
+(c) Comply with the terms of Article V with respect to the operation of each additional Project Phase.
+ARTICLEIV
+CONSTRUCTION OF PUBLIC IMPROVEMENTS BY CITY
+Section 4.1. Conditions to Construction. Contingent on Company's compliance with the terms of this Agreement,
+and contingent upon satisfaction of the conditions precedent set forth below in this Section 4.1, the City has caused
+or intends to cause the construction of certain Public Improvements to support the Project. The City's obligation
+satisfaction of all conditions and procedures required by law (in the judgment of any counsel for the City) for the
+planning, designing, letting, constructing, inspecting, and funding of the Public Improvements, including but not
+limited to the requirements of Iowa Code Chapters 26, 384, 403, and 573, and including the holding of all required
+ d   n r n      si n     si 
+obligations described in this Agreement with respect to construction of the Public Improvements is subject to
+to each of the following conditions precedent:
+(a)The City shall have completed all applicable public bidding requirements for the Public Improvements in
+the City's sole discretion and shall have awarded contract(s) for the Public Improvements acceptable to
+the City in its sole discretion; and
+(b) The Company providing all necessary public utility easements and right of way for the Public
+Improvements, if any, over and through the Development Property with no compensation to Developer,
+as required by Article VIl; and
+(c) The completion and satisfaction of certain separate City Council actions and all required legal proceedings
+relating to the issuance the bonds, notes or other indebtedness necessary for the construction of the Public
+Improvements, if any, (in the sole judgment of bond counsel for the City); and
+(d) The City shall have secured financing for the construction of the Public Improvements, on such terms and
+conditions as it shall deem necessary or desirable in its sole discretion; and
+(e) There has not been a substantial change for the worse in the financial resources and the ability of the
+Company, or a substantial decrease in the financing commitment secured by Developer for construction
+of the West Project Phase 1, which changes make the Company unable to fulfill its covenants and
+obligations under this Agreement; and
+- 17 -
 =====PAGE 18=====
-
+Section 4.2. Design of the Public Improvements: No Special Rights. The design of the Public Improvements shall
+be the City's responsibility. The Public Improvements shall be constructed by the City at no additional cost to the
+Company other than through the payment of property taxes and other taxes and fees applicable to similarly situated
+businesses. Company recognizes and agrees that the Public Improvements shall be owned and maintained by the
+City and that nothing in this Agreement grants Company any special legal entitlements or other rights not held by
+Parties agree that the City and other Indemnified Parties described in Article Vlll are not responsible for and will
+have no liability to Company associated with the specifications, design, plans, quality of construction, or
+Section 4.3. Construction of the Public Improvements. Contingent on Company's compliance with the terms of
+City (a) acknowledges it has completed construction of the water and sanitary sewer improvements comprising a
+portion of the Public Improvements and (b) shall fund and then construct the 76th Avenue improvements
+comprising the remaining portion of the Public Improvements by no later than the date the last Project Phase on
+the Development Property is completed. The City's obligation to construct the Public Improvements as described
+in this Article shall be subject in all respects to Unavoidable Delays, the provisions of this Article, and to the
+satisfaction of all conditions and procedures required (in the judgment of bond counsel for the City) by Chapters
+384 and 403 of the Iowa Code including the holding of all required public hearings relating to the same. Time lost
+as a result of Unavoidable Delays shall be added to extend this date by a number of days equal to the number of
+days lost as a result of Unavoidable Delays.
+ARTICLEV
+COVENANTS OFEACHPROPERTY OWNER
+Section 5.1. Covenants of each Property Owner. Following the completion of the first Project Phase and until the
+Termination Date set forth in Section 11.10 hereof, each Property Owner, solely on its own behalf, agrees with
+the City as follows:
+(a) Maintenance of Property. The Property Owner will maintain, preserve and keep its portion of the
+Development Property and any improvements thereon (whether owned in fee or a leasehold interest) in
+good repair and working order, ordinary wear and tear excepted, and from time to time will make all
+necessary repairs, replacements, renewals and additions in its sole and absolute discretion.
+which full, true and correct entries will be made of all material dealings and transactions of or in relation
+to the business and affairs of the Property Owner related to this Agreement in accordance with generally
+accepted accounting principles, consistently applied throughout the period involved, and the Property
+Owner will provide reasonable protection against loss or damage of such books of record and account.
+(c) Compliance with Laws. In the construction, use, and occupancy of the Project, the Property Owner will
+comply with all laws, rules and regulations relating to its business.
+(d) Non-Discrimination. In its construction, use, and occupancy of the Project, the Property Owner shall not
+discriminate against any employee or applicant for employment because of race, creed, color, sex,
+that applicants for employment are considered, and that employees are treated during employment,
+without regard to their race, creed, color, sex, national origin, age or disability:
+(e) Real Estate Taxes. The Property Owner shall pay, or cause to be paid, when due, all real property taxes
+-18-
 =====PAGE 19=====
-
+Property Owner. The Property Owner agrees that, while this Agreement remains in force and effect, it
+will not seek and shall not be eligible for any tax deferral, reimbursement, or exemption, either presently
+or prospectively authorized under Iowa Code Chapter 15, 403, 404, or 427B, except as expressly
+provided for herein or in any amendment hereto. Notwithstanding anything to the contrary herein, the
+Development Property will be eligible for the property tax exclusion allowed by Iowa Code Section
+403.6(18) during the construction of any Project Phase as and to the extent set forth in the Urban Renewal
+Plans.
+(f) Unemployment Insurance. Except as otherwise provided by law, the Property Owner shall only utilize
+workers on the Project that have unemployment insurance coverage provided by the contractor or
+subcontractor by which the worker is employed. The Property Owner is required, upon request from the
+City, to provide proof of the State statutory required unemployment insurance coverage for all workers
+on the Project from all contractors and subcontractors.
+(g) Workers? Compensation Insurance. Except as otherwise provided by law, the Property Owner shall only
+utilize workers on the Project that have workers' compensation coverage provided by the contractor or
+subcontractor by which the worker is employed. The Property Owner is required, upon request from the
+the Project from all contractors and subcontractors.
+(h) Subcontractors. The Property Owner is required, upon request from the City, to provide a list of all
+subcontractors performing work on the Project.
+(i) Completion Guarantee. By signing this Agreement, the Property Owner hereby agrees to comply with
+all the terms and provision of this Agreement pertaining to the obligations with respect to the construction
+of the Project. Without limiting the generality of the foregoing, the Property Owner agrees that: (a)
+construction of the Project shall commence and be completed within the time limits set forth herein; (b)
+the Project shall be constructed and completed in accordance with any approved site plans or Plans; (c)
+the Project shall be constructed and completed free and clear of any mechanic's liens, materialman's
+liens, and equitable liens; (d) the Project shall be constructed in accordance with all applicable City,
+State, and federal laws and regulations pertaining to workplace safety and applicable labor standards;
+and (e) all costs of constructing the Project shall be paid when due. Notwithstanding the foregoing, the
+Property Owner may contest liens and obligations on the basis of quality of work or materials, timeliness
+of completion of work, or other recognized reasons to challenge the entitlement of any party to payment
+for work or materials provided.
+Section 5.2. Employment.
+(a) Beginning no later than 12 months following completion of each Project Phase (the *“Employment Date")
+and continuing through the Termination Date, the Company and their respective contractors, tenants, and
+Affiliates, shall employ no less than 15 Full Time Employees at the completed Project Phase.
+(b) Failure by the Company to comply fully with the provisions of this Section 5.2 shall be governed
+exclusively by Sections 6.5 and 6.9 hereof and shall not constitute an Event of Default under Section 10.1.
+Section 5.3. Annual Certification. To assist the City in monitoring the performance of the Company hereunder,
+until the Termination Date, a duly authorized officer ofthe Company shall annually certify to the City the average
+monthly number of Full Time Employees and their respective wage rates at each completed Project Phase for the
+preceding twelve (12) month period. The certification required in this Section 5.3 shall not disclose names of
+employees, tenants or other personally identifiable information.
+Section 5.4. Annual Meeting. While this Agreement remains in force and effect, the City and Developer shall
+19-
 =====PAGE 20=====
-
+meet, virtually or in person, on an annual basis to mutually provide development updates. The updates may
+include, but are not limited to, development and infrastructure planning, market barriers and trends, and other
+updates as necessary for the Parties to remain abreast of issues pertaining to local economic conditions and
+development of the Development Property. Outside of the annual meeting, the City and Developer may meet on
+an ad-hoc basis to discuss the timing and development of any forthcoming additional Project Phase, or
+infrastructure projects being undertaken by the City which may impact the Development Property or the Project.
+The first annual meeting shall occur in August 2025 and shall thereafter continue annually on or about the
+anniversary of the first meeting.
+for, and remaining qualified for, other supplementary state programs used to finance public improvements to
+support the development of the Development Property, including the Revitalize Iowa's Sound Economy ("RISE")
+information on created and/or retained jobs in connection with the Project.
+ARTICLE VI
+FINANCIAL INCENTIVES
+Section 6.1. Economic Development Grants. For and in consideration of the obligations being assumed by
+Company hereunder, and in furtherance of the goals and objectives of the Urban Renewal Plans for the Urban
+Renewal Areas and the Urban Renewal Law, the City agrees, subject to the Developer and respective Property
+Owners being and remaining in compliance with this Agreement, to make annual payments of Economic
+Development Grants to Developer under the following terms and conditions.
+(a)Amount of Grants.
+(i) West Proiect Phase 1 Economic Development Grants. Subject to completion of the West Project
+Phase 1 and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up
+to twenty (20) consecutive, annual West Project Phase 1 Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives West Project Phase 1 Tax
+Increments derived from the West Project Phase 1 Parcel and the West Project Phase 1, and
+continuing each September 1 thereafter until the earlier of: (i) twenty (20) West Project Phase 1
+Economic Development Grants have been paid; (i) the Cumulative Maximum Amount of Grants
+has been paid; or (i) this Agreement is terminated as to the West Project Phase 1. Each West Project
+Phase 1 Economic Development Grant shall come solely and only from incremental taxes received
+by the City under Iowa Code Section 403.19 from levies upon the West Project Phase 1 and West
+Project Phase 1 Parcel. Each annual West Project Phase 1 Economic Development Grant shall be
+equal in amount to 70% of the West Project Phase 1 Tax Increments that may be collected by the
+City with respect to the West Project Phase 1 and West Project Phase 1 Parcel under the terms of the
+West URA Project Ordinance and deposited into the West URA Project TIF Account (without regard
+to any averaging that may otherwise be utilized under Section 403.19 and excluding any interest that
+may accrue thereon prior to payment to Developer) during the preceding twelve-month period, but
+: subject to limitation and adjustment as provided in this Article. The West Project Phase 1 Economic
+Development Grants shall not be payable in any manner by other tax increment revenues, other than
+those derived from the West Project Phase 1 Parcel and development thereon, or by general taxation
+may be received under Chapter 441.21A shall not be included in the calculation to determine the
+amount of West Project Phase 1 Economic Development Grants for which Developer is eligible, and
+any monies received back under Chapter 426C relating to the Business Property Tax Credit shall not
+be included in the calculation to determine the amount of West Project Phase 1 Economic
+Development Grants for which Developer is eligible.
+(i) West Project Phase 2 Economic Development Grants. Subject to completion of the West Project
+-20-
 =====PAGE 21=====
-
+Phase 2 and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up
+to twenty (20) consecutive, annual West Project Phase 2 Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives West Project Phase 2 Tax
+Increments, and continuing each September 1 thereafter until the earlier of: (i) twenty (20) West
+Project Phase 2 Economic Development Grants have been paid; (ii) the City's ability to receive West
+Project Phase 2 Tax Increments has terminated; (ii) the Cumulative Maximum Amount of Grants
+has been paid; or (iv) this Agreement is terminated as to the West Project Phase 2. Each West Project
+Phase 2 Economic Development Grant shall come solely and only from incremental taxes received
+by the City under Iowa Code Section 403.19 from levies upon the West Project Phase 2 and West
+Project Phase 2 Parcel. Eachi annual West Project Phase 2 Economic Development Grant shall be
+equal in amount to 70% of the West Project Phase 2 Tax Increments that may be collected by the
+City with respect to the West Project Phase 2 and West Project Phase 2 Parcel under the terms of the
+West URA Project Ordinance and deposited into the West URA Project TIF Account (without regard
+to any averaging that may otherwise be utilized under Section 403.19 and excluding any interest that
+may accrue thereon prior to payment to Developer) during the preceding twelve-month period, but
+subject to limitation and adjustment as provided in this Article. The West Project Phase 2 Economic
+Development Grants shall not be payable in any manner by other tax increment revenues, other than
+those derived from the West Project Phase 2 Parcel and development thereon, or by general taxation
+or from any other City funds. Any commercial and industrial property tax replacement monies that
+may be received under Chapter 441.21A shall not be included in the calculation to determine the
+amount of West Project Phase 2 Economic Development Grants for which Developer is eligible, and
+any monies received back under Chapter 426C relating to the Business Property Tax Credit shall not
+be included in the calculation to determine the amount of West Project Phase 2 Economic
+Development Grants for which Developer is eligible.
+(ili) West Project Phase 3 Economic Development Grants. Subject to completion of the West Project
+Phase 3 and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up
+to twenty (20) consecutive, annual West Project Phase 3 Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives West Project Phase 3 Tax
+Increments, and continuing each September 1 thereafter until the earlier of: (i) twenty (20) West
+Project Phase 3 Economic Development Grants have been paid; (i) the City's ability to receive West
+Project Phase 3 Tax Increments has terminated; (iii) the Cumulative Maximum Amount of Grants
+has been paid; or (iv) this Agreement is terminated as to the West Project Phase 3. Each West Project
+Phase 3 Economic Development Grant shall come solely and only from incremental taxes received
+by the City under Iowa Code Section 403.19 from levies upon the West Project Phase 3 and West
+Project Phase 3 Parcel. Each annual West Project Phase 3 Economic Development Grant shall be
+equal in amount to 70% of the West Project Phase 3 Tax Increments that may be collected by the
+City with respect to the West Project Phase 3 and West Project Phase 3 Parcel under the terms of the
+West URA Project Ordinance and deposited into the West URA Project TIF Account (without regard
+to any averaging that may otherwise be utilized under Section 403.19 and excluding any interest that
+subject to limitation and adjustment as provided in this Article. The West Project Phase 3 Economic
+Development Grants shall not be payable in any manner by other tax increment revenues, other than
+those derived from the West Project Phase 3 Parcel and development thereon, or by general taxation
+or from any other City funds. Any commercial and industrial property tax replacement monies that
+may be received under Chapter 441.21A shall not be included in the calculation to determine the
+amount of West Project Phase 3 Economic Development Grants for which Developer is eligible, and
+any monies received back under Chapter 426C relating to the Business Property Tax Credit shall not
+be included in the calculation to determine the amount of West Project Phase 3 Economic
+Development Grants for which Developer is eligible.
+Phase and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up to
+-21
 =====PAGE 22=====
-
+twenty (20) consecutive, annual East #1 Project Phase Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives East #1 Project Phase Tax
+Increments, and continuing each September 1. thereafter until the earlier of: (i) twenty (20) East #1
+Project Phase Economic Development Grants have been paid; (ii) the Cumulative Maximum Amount
+of Grants has been paid; or (iii) this Agreement is terminated as to the East #1 Project Phase. Each
+East #1 Project Phase Economic Development Grant shall come solely and only from incremental
+taxes received by the City under Iowa Code Section 403.19 from levies upon the East #1 Project
+Phase and East #1 Project Phase Parcel. Each annual East #1 Project Phase Economic Development
+Grant shall be equal in amount to 70% of the East #1 Project Phase Tax Increments that may be
+collected by the City with respect to the East #1 Project Phase and East #1 Project Phase Parcel under
+the terms of the East #1 URA Project Ordinance and deposited into the East #1 URA Project TIF
+Account (without regard to any averaging that may otherwise be utilized under Section 403.19 and
+excluding any interest that may accrue thereon prior to payment to Developer) during the preceding
+twelve-month period, but subject to limitation and adjustment as provided in this Article. The East
+#1 Project Phase Economic Development Grants shall not be payable in any manner by other tax
+increment revenues, other than those derived from the East #1 Project Phase Parcel and development
+thereon, or by general taxation or from any other City funds. Any commercial and industrial property
+tax replacement monies that may be received under Chapter 441.21A shall not be included in the
+calculation to determine the amount of East #1 Project Phase Economic Development Grants for
+which Developer is eligible, and any monies received back under Chapter 426C relating to the
+Business Property Tax Credit shall not be included in the calculation to determine the amount of East
+#1 Project Phase Economic Development Grants for which Developer is eligible.
+V East #2 Project Phase Economic Development Grants. Subject to completion of the East #2 Project
+Phase and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up to
+twenty (20) consecutive, annual East #2 Project Phase Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives East #2 Project Phase Tax
+Increments, and continuing each September I thereafter until the earlier of: (i) twenty (20) East #2
+Project Phase Economic Development Grants have been paid; (ii) the Cumulative Maximum Amount
+of Grants has been paid; or (i) this Agreement is terminated as to the East #2 Project Phase. Each
+East #2 Project Phase Economic Development Grant shall come solely and only from incremental
+taxes received by the City under Iowa Code Section 403.19 from levies upon the East #2 Project
+Phase and East #2 Project Phase Parcel. Each annual East #2 Project Phase Economic Development
+Grant shall be equal in amount to 70% of the East. #2 Project Phase Tax Increments that may be
+collected by the City with respect to the East #2 Project Phase and East #2 Project Phase Parcel under
+Account (without regard to any averaging that may otherwise be utilized under Section 403.19 and
+excluding any interest that may accrue thereon prior to payment to Developer) during the preceding
+twelve-month period, but subject to limitation and adjustment as provided in this Article. The East
+#2 Project Phase Economic Development Grants shall not be payable in any manner by other tax
+increment revenues, other than those derived from the East #2 Project Phase Parcel and development
+tax replacement monies that may be received under Chapter 441.21A shall not be included in the
+calculation to determine the amount of East #2 Project Phase Economic Development Grants for
+which Developer is eligible, and any monies received back under Chapter 426C relating to the
+Business Property Tax Credit shall not be included in the calculation to determine the amount of East
+#2 Project Phase Economic Development Grants for which Developer is eligible.
+(vi) East #3 Project Phase Economic Development Grants. Subject to completion of the East #3 Project
+Phase and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up to
+twenty (20) consecutive, annual East #3 Project Phase Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives East #3 Project Phase Tax
+Increments, and continuing each September 1 thereafter until the earlier of: (i) twenty (20) East #3
+22-
 =====PAGE 23=====
-
+Project Phase Economic Development Grants have been paid; (ii) the Cumulative Maximum Amount
+of Grants has been paid; or (i)-this Agreement is terminated as to the East #3 Project Phase. Each
+East #3 Project Phase Economic Development Grant shall come solely and only from incremental
+taxes received by the City under Iowa Code Section 403.19 from levies upon the East #3 Project
+Phase and East #3 Project Phase Parcel. Each annual East #3 Project Phase Economic Development
+Grant shall be equal in amount to 7o% of the East #3 Project Phase Tax Increments that may be
+the terms of the East #3 URA Project Ordinance and deposited into the East #3 URA Project TIF
+Account (without regard to any averaging that may otherwise be utilized under Section 403.19 and
+excluding any interest that may accrue thereon prior to payment to Developer) during the preceding
+twelve-month period, but subject to limitation and adjustment as provided in this Article. The East
+#3 Project Phase Economic Development Grants shall not be payable in any manner by other tax
+increment revenues, other than those derived from the East #3 Project Phase Parcel and development
+thereon, or by general taxation or from any other City funds. Any commercial and industrial property
+tax replacement monies that may be received under Chapter 441.21A shall not be included in the
+calculation to determine the amount of East #3 Project Phase Economic Development Grants for
+which Developer is eligible, and any monies received back under Chapter 426C relating to the
+Business Property Tax Credit shall not be included in the calculation to determine the amount of East
+#3 Project Phase Economic Development Grants for which Developer is eligible.
+(vii) East #4 Project Phase Economic Development Grants. Subject to completion of the East #4 Project
+Phase and satisfaction of the conditions precedent set forth in Section 6.2, the City shall make up to
+twenty (20) consecutive, annual East #4 Project Phase Economic Development Grants to Developer
+beginning on September 1 after the first full fiscal year the City receives East #4 Project Phase Tax
+Increments, and continuing each September 1 thereafter until the earlier of: (i) twenty (20) East #4
+Project Phase Economic Development Grants have been paid; (ii) the Cumulative Maximum Amount
+of Grants has been paid; or (iii) this Agreement is terminated as to the East #4 Project Phase. Each
+East #4 Project Phase Economic Development Grant shall come solely and only from incremental
+taxes received by the City under Iowa Code Section 403.19 from levies upon the East #4 Project
+Phase and East #4 Project Phase Parcel. Each annual East #4 Project Phase Economic Development
+Grant shall be equal in amount to 70% of the East #4 Project Phase Tax Increments that may be
+collected by the City with respect to the East #4 Project Phase and East #4 Project Phase Parcel under
+the terms of the East #4 URA Project Ordinance and deposited into the East #4 URA Project TIF
+Account (without regard to any averaging that may otherwise be utilized under Section 403.19 and
+excluding any interest that may accrue thereon prior to payment to Developer) during the preceding
+twelve-month period, but subject to limitation and adjustment as provided in this Article. The East
+#4 Project Phase Economic Development Grants shall not be payable in any manner by other tax
+increment revenues, other than those derived from the East #4 Project Phase Parcel and development
+thereon, or by general taxation or from any other City funds. Any commercial and industrial property
+tax replacement monies that may be received under Chapter 441.21A shall not be included in the
+calculation to determine the amount of East #4 Project Phase Economic Development Grants for
+which Developer is eligible, and any monies received back under Chapter 426C relating to the
+Business Property Tax Credit shall not be included in the calculation to determine the amount of East
+#4 Project Phase Economic Development Grants for which Developer is eligible.
+(b) Timing of Grants. The parties acknowledge and agree that the timing of the Economic Development
+Grants payable under Section 6.1 is dependent upon the initiation of the collection of Tax Increments,
+which is subject to the following terms and conditions:
+(i) West URA Project Economic Development Grants. Developer shall submit a written request to the
+City by September 15 of the year in which Developer desires that the City first certify debt to the
+County pursuant to Iowa Code Section 403.19 in the West Urban Renewal Area; the parties
+acknowledge and agree that pursuant to Iowa Code Section 403.19, the base value of the West Project
+-23-
 =====PAGE 24=====
-
+Phase 1 Parcel, the West Project Phase 2 Parcel and the West Project Phase 3 Parcel for purposes of
+calculating West Project Phase 1 Tax Increments, West Project Phase 2 Tax Increments and West
+Project Phase 3 Tax Increments, respectively, will be the assessed value.of the applicable portion of the
+West Development Property as of January I of the calendar year preceding the year in which the debt
+is first certified by the City to the County in the West Urban Renewal Area. The City shall certify
+debt to the County in the West Urban Renewal Area pursuant to Iowa Code Section 403.19 by the
+December 1 immediately following the City's receipt of Developer's written request. The City will
+receive the first full year of West Project Phase 1 Tax Increments, West Project Phase 2 Tax
+Increments and West Project Phase 3 Tax Increments in the. fiscal year following the certification of
+debt in the West Urban Renewal Area and shall make the first West Project Phase 1 Economic
+Development Grant, West Project Phase 2 Economic Development Grant and West Project Phase 3
+Grant on September 1 after the first full fiscal year the City receives West Project Phase 1 Tax
+Increments, West Project Phase 2 Tax Increments and West Project Phase 3 Tax Increments. The
+Developer shall submit its written request for the West Urban Renewal Area to the City by no later
+than September 15, 2032; if the Developer fails to do so, then the provisions of this Agreement with
+respect to the West Project Phase 1 Economic Development Grants, the West Project Phase 2
+Economic Development Grants and the West Project Phase 3 Economic Development Grants shall
+immediately terminate and have no further force and effect as of September 16, 2032.
+Notwithstanding any term in this Agreement to the contrary, the Developer may request that the City
+certify debt prior to the completion of one or more of the West URA Project Phases, and the City
+shall certify debt accordingly, but the City shall not make (A) any West Project Phase 1 Economic
+Development Grant payments unless all of the conditions in Section 6.2 with respect to the West
+Project Phase 1 are satisfied, (B) any West Project Phase 2 Economic Development Grant payments
+unless all of the conditions in Section 6.2 with respect to the West Project Phase 2 are satisfied or (3)
+any West Project Phase 3 Economic Development Grant payments unless all of the conditions in
+Section 6.2 with respect to the West Project Phase 3 are satisfied. If the circumstances in the
+preceding sentence occur, the Parties acknowledge that the initial Economic Development Grant for
+a particular Project Phase in the West Urban Renewal Area may be based upon a partial assessment
+if the Project Phase was not completed and fully assessed as of the year of the City's certification of
+debt.
+(i) East #1 URA Project Economic Development Grants. Developer shall submit a written request to the
+City by September 15 of the year in which Developer desires that the City first certify debt to the
+County pursuant to Iowa Code Section 403.19 in the East #1 Urban Renewal Area; the parties
+acknowledge and agree that pursuant to Iowa Code Section 403.19, the base value of the East #1
+Project Phase Parcel for purposes of calculating East #1 Project Phase Tax Increments will be the
+year in which the debt is first certified by the City to the County in the East #1 Urban Renewal Area.
+The City shall certify debt to the County in the East #1 Urban Renewal Area pursuant to Iowa Code
+Section 403.19 by the December 1 immediately following the City's receipt of Developer's written
+request. The City will receive the first full year of East'#1 Project Phase Tax Increments in the fiscal
+year following the certification of debt in the East #1 Urban Renewal Area and shall make the first
+East #1 Project Phase Economic Development Grant on September 1 after the first full fiscal year
+the City receives East #1 Project Phase Tax Increments. The Developer shall submit its written
+request for the East #1 Urban Renewal Area to the City by no later than September 15, 2038; if the
+Developer fails to do so, then the provisions of this Agreement with respect to the East #1 Project
+Phase Economic Development Grants shall immediately terminate and have no further force and
+effect as of September 16, 2038. Notwithstanding any term in this Agreement to the contrary, the
+Phase, and the City shall certify debt accordingly, but the City shall not make any East #1 Project
+Phase. Economic Development Grant payments unless all of the conditions in Section 6.2 with respect
+to the East #1 ProjectPhase are satisfied.
+-24-
 =====PAGE 25=====
-
+(i) East #2 URA Project Economic Development Grants. Developer shall submit a written request to the
+City by September 15 of the year in which Developer desires that the City first certify debt to the
+County pursuant to Iowa Code Section 403.19 in the East #2 Urban Renewal Area; the parties
+acknowledge and agree that pursuant to Iowa Code Section 403.19, the base value of the East #2
+Project Phase Parcel for purposes of calculating East #2 Project Phase Tax Increments will be the
+assessed value of the East #2 Development Property as of January 1 of the calendar year preceding the
+year in which the debt is first certified by the City to the County in the East #2 Urban Renewal Area.
+The City shall certify debt to the County in the East #2 Urban Renewal Area pursuant to Iowa Code
+Section 403.19 by the December 1 immediately following the City's receipt of Developer's written
+request. The City will receive the first full year of East #2 Project Phase Tax Increments in the fiscal
+year following the certification of debt in the East #2 Urban Renewal Area and shall make the first
+East #2 Project Phase Economic Development Grant on September 1 after the first full fiscal year
+the City receives East #2 Project Phase Tax Increments. The Developer shall submit its written
+request for the East #2 Urban Renewal Area to the City by no later than September 15, 2041; if the
+Developer fails to do so, then the provisions of this Agreement with respect to the East #2 Project
+Phase Economic Development Grants shall immediately terminate and have no further force and
+effect as of September 16, 2041. Notwithstanding any term in this Agreement to the contrary, the
+Phase, and the City shall certify debt accordingly, but the City shall not make any East #2 Project
+Phase Economic Development Grant payments unless all of the conditions in Section 6.2 with respect
+to the East #2 Project Phase are satisfied.
+(iv) East #3 URA Project Economic Development Grants. Developer shall submit a written request to the
+City by September 15 of the year in which Developer desires that the City first certify debt to the
+County pursuant to Iowa Code Section 403.19 in the East #3 Urban Renewal Area; the parties
+acknowledge and agree that pursuant to Iowa Code Section 403.19, the base value of the East #3
+Project Phase Parcel for purposes of calculating East #3 Project Phase Tax Increments will be the
+year in which the debt is first certified by the City to the County in the East #3 Urban Renewal Area.
+The City shall certify debt to the County in the East #3 Urban Renewal Area pursuant to Iowa Code
+Section 403.19 by the December 1 immediately following the City's receipt of Developer's written
+request. The City will receive the first full year of East #3 Project Phase Tax Increments in the fiscal
+year following the certification of debt in the East #3 Urban Renewal Area and shall make the first
+East #3 Project Phase Economic Development Grant on September 1 after the first full fiscal year
+the City receives East #3 Project Phase Tax Increments. The Developer shall submit its written
+request for the East #3 Urban Renewal Area to the City by no later than September 15, 2041; if the
+Developer fails to do so, then the provisions of this Agreement with respect to the East #3 Project
+Phase Economic Development Grants shall immediately terminate and have no further force and
+effect as of September 16, 2041. Notwithstanding any term in this Agreement to the contrary, the
+Phase, and the City shall certify debt accordingly, but the City shall not make any East #3 Project
+Phase Economic Development Grant payments unless all of the conditions in Section 6.2 with respect
+to theEast #3ProjectPhase are satisfied.
+(V East #4 URA Project Economic Development Grants. Developer shall submit a written request to the
+City by September 15 of the year in which Developer desires that the City first certify debt to the
+County pursuant to Iowa Code Section 403.19 in the East #4 Urban Renewal Area; the parties
+acknowledge and agree that pursuant to Iowa Code Section 403.19, the base value of the East #4
+Project Phase Parcel for purposes of calculating East #4 Project Phase Tax Increments will be the
+assessed value ofthe East #4 Development Property as of January 1 of the calendar year preceding the
+year in which the debt is first certified by the City to the County in the East #4 Urban Renewal Area.
+The City shall certify debt to the County in the East #4 Urban Renewal Area pursuant to Iowa Code
+Section 403.19 by the December 1 immediately following the City's receipt of Developer's written
+-25-
 =====PAGE 26=====
-
+request. The City will receive the first full year of East #4 Project Phase Tax Increments in the fiscal
+year following the certification of debt in the East #4 Urban Renewal Area and shall make the first
+East #4 Project Phase Economic Development Grant on September 1 after the first full fiscal year
+the City receives East #4 Project Phase Tax Increments. The Developer shall submit its written
+request for the East #4 Urban Renewal Area to the City by no later than September 15, 2041; if the
+Developer fails to do so, then the provisions of this Agreement with respect to the East #4 Project
+Phase Economic Development Grants shall immediately terminate and have no further force and
+effect as of September 16, 2041. Notwithstanding any term in this Agreement to the contrary, the
+  t  e    d  o     
+Phase, and the City shall certify debt accordingly, but the City shall not make any East #4 Project
+Phase Economic Development Grant payments unless all of the conditions in Section 6.2 with respect
+to the East #4Project Phase are satisfied.
+C) Cumulative Maximum Amount of Economic Development Grants. The maximum amount of the
+Economic Development Grants that may be paid to the Developer on an aggregate basis for all Project
+Phases under this Agreement, or any amendment hereto, shall not exceed the lesser of: (i) the amount of
+available incremental taxes under the formulas and schedules set forth in Section 6.1(a); or (ii)
+$1,000,00o,000.00 ("Cumulative Maximum Amount of Grants"). It is agreed and understood that each
+Economic Development Grant shall be payable from and secured solely and only by incremental taxes
+received by the City under Iowa Code Section 403.19 from levies upon the Development Property and
+development thereon; and in no event shall Developer be entitled to receive more than calculated under
+the formulas set forth in Section 6.1(a), even if the Cumulative Maximum Amount of Grants as set forth
+in this Section 6.1(c) is not met.
+(d)  No Extension. Under no circumstances shall the failure by Developer to qualify for an Economic
+Development Grant in any year serve to extend the term of this Agreement beyond the Termination Date
+or the years during which Economic Development Grants may be awarded or the total amount thereof, it
+              
+Development Grants only if the respective Property Owner fully complies with the provisions hereof and
+Developer becomes entitled thereto, up to the Cumulative Maximum Amount of Grants set forth in
+Section 6.1(c).
+Section 6.2. Conditions Precedent. Notwithstanding the provisions of Section 6.1 above, the obligation of the
+City to make an Economic Development Grant with respect to a Project Phase in any year shall be subject to and
+conditioned upon the following:
+(a) Timely completion of the respective Project Phase (for the avoidance of doubt, while Economic
+completing the Project Phase, if the Project Phase is not completed by the applicable deadline then no
+Economic Development Grant payments for that Project Phase shall be made after the expiration of the
+completion deadline); and
+(b) The respective Property Owners’ continued compliance with the terms of this Agreement with respect to
+such Project Phase, including, but not limited to, operation of the Project Phase consistent with this
+Agreement and payment of property taxes on the Project Parcel; and
+C) The Company's timely filing of the Annual Certifications required under Section 5.3; and
+(d) The Developer shall have made its annual payments into the Community Betterment Fund as required
+by Section 6. 10 for the applicable Project Phase unless such payments are excused by the terms of Article
+VI of this Agreement.
+For the avoidance of doubt, in accordance with the provisions of Section 6.1(b)(i), a Project Phase in the West
+-26~
 =====PAGE 27=====
-
+Urban Renewal Area need not have reached completion or commenced operation in order for the Developer to
+receive an Economic Development Grant payment (based on a partial assessment) for such Project Phase if the
+City has certified debt for the West Urban Renewal Area, but Grant payments for the Project Phase will cease if
+the Project Phase is not completed and operations commenced therein by the deadlines set forth in this Agreement.
+In the event that an Event of Default occurs, the City shall have the remedies set forth in Section I0.2.
+Section 6.3. Annual Appropriation.
+(a) Each Economic Development Grant is subject to annual appropriation by the City Council. The right of
+non-appropriation reserved to the City in this Section is intended by the Parties, and shall be construed
+at all times, so as to ensure that the City's obligation to make future Economic Development Grants shall
+not constitute a legal indebtedness of the City within the meaning of any applicable constitutional or
+statutory debt limitation prior to the adoption of a budget which appropriates funds for the payment of
+that installment or amount. In the event that any of the provisions of this Agreement are determined by
+a court of competent jurisdiction to create, or result in the creation of, such a legal indebtedness of the
+City, the enforcement of the said provision shall be suspended, and this Agreement shall at all times be
+construed and applied in such a manner as will preserve the foregoing intent of the parties, and no Event
+of Default by the City shall be deemed to have occurred as a result thereof. If any provision of this
+Agreement or the application thereof to any circumstance is so suspended, the suspension shall not affect
+end the provisions of this Agreement are severable.
+(b) Notwithstanding the provisions of Section 6.1 hereof, the City shall have no obligation to make an
+Economic Development Grant to the Developer if at any time during the term hereof the City fails to
+appropriate funds; the City can no longer receive Tax Increments from the Development Property; or the
+City receives a final unappealable opinion from a court of competent jurisdiction to the effect that the
+use of Tax Increments resulting from the Project to fund an Economic Development Grant. to the
+Developer, as contemplated under said Section 6.1, is not authorized or otherwise an appropriate urban
+renewal activity permitted to be undertaken by the City under the Urban Renewal Law or other applicable
+provisions of the Iowa Code, as then applicable to the Project. Upon such circumstances, the City shall
+promptly forward a notice of the same to the Developer. If the circumstances or legal constraints continue
+following the filing of final opinion by the Court with the highest jurisdiction in the State, without
+passage of legislation altering the outcome of the opinion for a period during which four (4) Economic
+Development Grants would otherwise have been paid to the Developer under the terms of Section 6.1,
+the City may terminate this Agreement, without penalty or other liability to the Company, by written
+notice to the Company. In the event of an opinion or ruling that may be appealed to a higher court of
+competent jurisdiction, the City agrees that it will appeal the opinion or ruling to the highest court of
+competent jurisdiction and will pursue the appeal until a final opinion is filed in the case by the court
+with highest jurisdiction in the State; provided that the Company shall indemnify the City for all costs
+incurred in pursuing any such appeals. Company may intervene in the judicial proceedings.
+(C) The City makes no representation with respect to the amounts that may finally be paid to the Developer
+as the Economic Development Grants, and under no circumstances shall the City in any manner be liable
+to the Developer so long as the City timely applies the applicable Tax Increments (regardless of the
+amounts thereof) to the payment of the Economic Development Grants to the Developer, as and to the
+extent described in this Article.
+(d  Although non-appropriation of the Economic Development Grants shall under no circumstances
+constitute an Event of Default hereunder, if in any year the Economic Development Grants are not paid
+to the Developer due to the City's non-appropriation, or due to the invalidation of the Economic
+Development Grant obligation by a court decision, the Developer and all of the Property Owners
+collectively shall have the right to terminate this Agreement or to withhold the Community Betterment
+27
 =====PAGE 28=====
-
+Fund payment up to the amount of the Economic Development Grant not paid by the City. In the event
+a court decision is subsequently reversed by a higher court or the enactment of legislation altering the
+court decision, and the Economic Development Grants are thereafter valid, the City will consider
+appropriation of the Economic Development Grants, and to the extent Economic Development Grants
+are resumed, Developer will make Community Betterment Fund payments for the remainder of the
+applicable twenty-year period for each Project Phase, unless excused pursuant to this Article VI.
+resulting from the suspension or termination of the Economic Development Grants for any purpose for which the
+Tax Increments may lawfully be used pursuant to the provisions of the Urban Renewal Law (including an
+allocation of all or any portion thereof to the reduction of any eligible City costs), and the City shall have no
+obligations to Company with respect to the use thereof.
+Section 6.5. Reduction of Grant Payments
+(a) If, on or after the Employment Date for each Project Phase, fewer than 15 Full Time Employees are
+maintained at a.Project Phase, as evidenced by the applicable Annual Certification or otherwise, the City
+shall have no obligation to make the next Economic Development Grant payment for that Project Phase.
+(b)  Each Annual Certification filed by the Company shall be considered separately in determining whether
+the City shall be entitled to eliminate any of the Economic Development Grant payments.
+Section 6.6.Reserved
+Section6.7.EconomicDevelopmentRebates
+to the Developer and respective Property Owner being and remaining in compliance with the terms of
+this Agreement with respect to the applicable Project Phase, the City agrees to make twenty (20) annual
+rebate payments to the Developer ("Economic Development Rebates") for each Project Phase
+constructed on the Development Property, each rebate payment consisting of 75% of the electric
+franchise fee collected pursuant to Iowa Code Section 364.2(4)(f) during the prior twelve (12) months
+from the operation of the respective Data Center in the Project Phase ("Data Center Franchise Fees"). The
+of the Data Center Franchise Fees paid for each Data Center.
+(b)  The City shall create a sub-account in which to deposit 75% of the Data Center Franchise Fees received
+from the electrical provider for each Project Phase.
+（C  Each Economic Development Rebate payment by the City to the Developer for each Project Phase shall
+be an amount equal to 75% of the Data Center Franchise Fees collected by the City through the electrical
+provider (without regard to any interest that may accrue in the sub-account) during the prior twelve (12)
+month period, and shall be disbursed annually to the Developer commencing on or about one (1) full
+year after the completion of the Data Center, as evidenced by the issuance of a Certificate of Occupancy
+for the Data Center, and continuing thereafter annually until twenty (20) payments are made, unless
+terminated as provided for herein.
+(d) The obligation of the City to make any Economic Development Rebate hereunder for any Project Phase
+(i) The timely payment of all electric franchise fees due and payable for the completed Data Center.
+(i) The Developer and respective Property Owner must be in material compliance with the terms of this
+-28-
 =====PAGE 29=====
-
+Agreement, including the obligations set forth in Article V, with respect to the applicable Project
+Phase.
+(i) The City must have the authority under applicable provisions of the Iowa Code, including Section
+384.3A(3)(i), which authorizes the City to rebate electric franchise fees for economic development
+purposes.
+(iv) The Developer shall have made its annual payments into the Community Betterment Fund for the
+applicable Project Phase as required by Section 6.10, unless excused as provided in Article VI.
+Section 6.8. Non-Appropriation/Limited Source of Funding.
+(a) The Economic Development Rebates shall be paid only from Data Center Franchise Fees and shall not
+be payable from any other franchise fees, funds or taxes. Notwithstanding anything in this Agreement
+to the contrary, the obligation of the City to pay any installment of the Economic Development Rebate
+from the Data Center Franchise Fees shall be an obligation limited to currently budgeted funds, and is
+not a general obligation or other indebtedness of the City or a pledge of its full faith and credit within the
+meaning of any constitutional or statutory debt limitation, and shall be subject in all respects to the right
+of non-appropriation by the City Council of the City as provided in this Section 6.8. City may exercise
+its right of non-appropriation as to the amount of the installments to be paid during any fiscal year during
+the term of this Agreement without causing a termination of this Agreement. The right of non-
+appropriation shall be exercised only by resolution affirmatively declaring the City's election to non-
+appropriate funds otherwise required to be paid in the fiscal year under this Agreement.
+(b) If the City Council of the City elects to not appropriate sufficient funds in the budget for any future fiscal
+year from the Data Center Franchise Fees for the payment in full of the Economic Development Rebate
+due and payable in that fiscal year, then the City shall have no further obligation to the Developer for the
+payment of any portion of the Economic Development Rebate due in that fiscal year which cannot be
+paid with the funds then appropriated for that purpose. Upon such non-appropriation, the City shall
+promptly forward a notice of the same to the Company.
+（)  The right of non-appropriation reserved to the City in this Section 6.8 is intended by the parties, and shall
+be construed at all times, so as to ensure.that the City's obligation to make future Economic Development
+Rebates shall not constitute a legal indebtedness of the City within the meaning of any applicable
+constitutional or statutory debt limitation prior to the adoption of a budget which appropriates funds for
+the payment of that installment or amount. In the event that any of the provisions of this Agreement are
+determined in a final and unappealable opinion of a court of competent jurisdiction to create, or result in
+the creation of, such a legal indebtedness of the City, the enforcement of the said provisions shall be
+suspended, and the Agreement shall at all times be construed and applied in such a manner as will
+ preserve the forgoing intent of the parties, and no event of default of the City shall be deemed to have
+occurred as a result thereof. If any provision of this Agreement or the application thereof to any
+circumstance is so suspended, the suspension shall not affect other provisions of this Agreement which
+can be given effect without the suspended provision. To this end the provisions of this Agreement are
+severable.
+(d) Although non-appropriation of the Economic Development Rebate shall under no circumstances
+constitute an Event of Default hereunder, if in any year the Economic Development Rebates are not paid
+to the Developer due to the City's non-appropriation, or due to the invalidation of the Economic
+Development Rebate obligation by a final and unappealable court decision, the Developer and all of the
+Property Owners collectively shall have the right to terminate this Agreement or to withhold the
+Community Betterment Fund payment up to the amount of the Economic Development Rebate not paid
+by theCity.
+- 29 -
 =====PAGE 30=====
-
+Section 6.9. Nonpayment of Economic Development Rebate Payments.
+(a)  If the Developer and the respective Property Owner are not in compliance with the employment
+requirement set forth in Section 5.2 with respect to a Project Phase during any year, as evidenced by an
+Annual Certification or otherwise, the City shall have no obligation to make the next Economic
+Development Rebate for that Project Phase.
+(b) Each Annual Certification shall be considered separately in determining whether the City shall be entitled
+to eliminate any of the Economic Development Rebate payments. Under no circumstances shall the
+failure by the Developer to qualify for an Economic Development Rebate in any year serve to extend the
+term of this Agreement beyond the Termination Date or the years during which Economic Development
+Rebates may be awarded to the Developer, it being the intent of parties hereto to provide the Developer
+with an opportunity to receive up to twenty (20) Economic Development Rebates for each Data Center
+provided the Developer and the respective Property Owner fully comply with the provisions hereof and
+becomes entitled thereto.
+Section 6.10. CommunityBetterment Fund
+(a) The Developer agrees to make up to twenty (20) annual payments for each Project Phase into a fund
+established by the City (the “Community Betterment Fund'") to assist with initiatives and projects
+which support the growth of amenities to benefit the community, including the Company and its
+employees, in an amount equal to $300,000 annually for each Project Phase, subject to the following
+limitations:
+i)  The payments shall initiate for each Project Phase beginning no later than December 1 of the fiscal
+year the City first receives incremental taxes from the Project Phase and continuing by no later than
+each successive December 1 for twenty years.
+ii)
+will not exceed $6,000,000.00; and
+(i The aggregate amount of payments into the Community Betterment Fund for all Project Phases
+will not exceed $18,000,000.00.
+(b) The Developer may prepay the payments once a Project Phase is identified and established using 8% to
+determine the net present value of an annuity to establish the amount to be paid.
+(c)  The Company will be provided with the opportunity to provide input to the City regarding use of the
+Community Betterment Fund.
+ARTICLE VII
+DEDICATION OF RIGHT-OF-WAY
+Section 7.1. Dedication of Right-of-Way.
+(a) With respect to the Development Property, the Company shall provide all necessary permanent and/or
+construction easements and/or dedicate any right-of-way necessary for the City, at no cost to the City, at
+necessary to serve the Development Property, including but not limited to the Public Improvements
+described in this Agreement.
+(b) With respect to the Development Property, the Company shall also provide permanent and construction
+easements, at mutually agreed upon locations, at no cost to the City, for an extension of water and
+-30-
 =====PAGE 31=====
-
+wastewater service. Except for any willful misrepresentation or any willful or wanton, misconduct,
+negligence, or any unlawful act of the Company or its agents, servants and employees, to the extent
+allowed by law the City agrees to protect and defend the Company, now or.forever, and further agrees to
+hold the Company harm less, from any claim, demand, suit, action or other proceedings whatsoever by any
+person or entity whatsoever arising or purportedly arising from the City's construction of the Public
+Improvements.
+(c) The location of such easements or right-of-way shall be as agreed upon by the City and Company.
+ARTICLE VIII
+INDEMNIFICATION
+Section 8.1. Release and Indemnification Covenants.
+(a)  The Developer and respective Property Owner release the City and the governing body members,
+officers, agents, servants and employees thereof (the *"Indemnified Parties") from, covenants and agrees
+that the Indemnified Parties shall not be liable for, and agrees to indemnify, defend and hold harmless
+d n go p n on k n o rdod n p o ss  s sd p 
+b) Except for any willful misrepresentation or any willful or wanton, misconduct, negligence, or any
+unlawful act of the Indemnified Parties, the Developer and respective Property Owner agree to protect
+and defend the Indemnified Parties, now or forever, and further agrees to hold the indemnified parties
+harmless, from any claim, demand, suit, action or other proceedings whatsoever by any person or entity
+(i) any violation of any agreement or condition of this Agreement (except with respect to any suit,
+action, demand or other proceeding brought by the Company against the City to enforce its rights
+under this Agreement),
+(ii)t the acquisition and condition of the Development Property and the construction, installation,
+ownership, and operation of the Project, or
+(i) any hazardous substance or environmental contamination located in or on the Development Property.
+(C)
+due to any act of negligence of any person, other than any act of negligence on the part of any such
+Indemnified Party or its officers, agents, servants or employees.
+(d)  All covenants, stipulations, promises, agreements and obligations of the City contained herein shall be
+deemed to be the covenants, stipulations, promises, agreements and obligations of the City, and not of
+any governing body member, officer, agent, servant or employee of the City in the individual capacity
+thereof.
+(e) It is the intent of the Parties that indemnification shall only be provided by the entity or entities that own
+the Project Phase that caused the claim against the Indemnified Parties. The Property Owner of a Project
+Phase is not liable to the City for indemnification with respect to property that is not owned by the
+   s        n o   
+obligations of a particular Property Owner.
+(f)  The provisions of this Article VIlI shall survive the termination of this Agreement.
+- 31-
 =====PAGE 32=====
-
+ARTICLE IX
+ASSIGNMENTORTRANSFER
+Section 9.1. Status of the Company: No Transfer or Assignment. As security for the obligations of the Company
+under this Agreement, the Developer and each respective Property Owner agree, prior to the Termination Date, to
+maintain its existence as a company, and that it will not wind up or otherwise dispose of its interest in all or
+substantially all of the Development Property, or assign, participate, or otherwise act in a manner as to convey to
+(a) The transferee, partnership, corporation, limited liability company or individual assumes in writing all
+of the obligations of the Developer or respective Property Owner under this Agreement arising after the
+transfer of this Agreement; and
+(b) The City consents thereto in writing in advance, not to be unreasonably withheld, conditioned, delayed
+or denied if the Developer and each respective Property Owner establish that the proposed transferee has
+comparable qualifications, financing and operating capabilities and would not exempt the Development
+this Agreement, the City agrees that a Party to this Agreement without having to obtain the consent of the
+City:
+(i) May lease any portion of the Project to third party tenants,
+(ii) May pledge and/or assign any and/or all of their assets and real estate, including the Economic
+Development Grants and Economic Development Rebates, for any financing of the Project, or any
+portion thereof, or for security accompanying a transfer of a Project Phase to an acquiring company
+to which Developer has agreed to distribute all or a substantial portion of the Economic
+Development Grants arising from that Project Phase and the Economic Development Rebates that
+pertain to the transferred Project Phase, or
+(iii) May assign any or all portions of the Project to an Affiliate with comparable qualifications, financing
+andoperatingcapabilities.
+Section 9.2. Attorney's Fees for Transfer or Assignment;_Provisions of Information.In the event that an
+assignment or transfer of the Agreement occurs under Section 9.1, the respective Property Owner or Developer
+agrees, on demand therefor, to pay to the City the reasonable fees of such attorneys and such other expenses as
+may be reasonably and appropriately incurred by the City in connection with the assignment or transfer, and, upon
+reasonably necessary for the City to exercise its rights and obligations under the Agreement.
+Section 9.3. Prohibition Against Use as Non-Taxable or Centrally Assessed Property. During the term of this
+Agreement, the Company, or its successors, or assigns agree that the Development Property cannot be transferred
+or sold to a non-profit entity or used for a purpose that would exempt the Development Property or any Project
+from property tax liability, except with respect to the transfer of right of way to the City, the transfer of property
+interests, including easements, to utilities or the transfer of Development Property for infrastructure such as a
+be used as centrally assessed property (including but.not limited to, Iowa Code Sections 428.24 to 428.29 (Public
+Utility Plants and Related Personal Property); Chapter 433 (Telegraph and Telephone Company Property);
+Production, Generation or Delivery of Electricity or Natural Gas); and Chapter 438 (Pipeline Property)). This
+provision shall not apply to property interests conveyed to the City, governmental agency or State regulated utility
+-32 -
 =====PAGE 33=====
-
+ARTICLEX
+REMEDIES
+Section 10.1. Events of Default Defined. The following shall be "Events of Default" under this Agreement and
+the term “Event of Default'’ shall mean, whenever it is used in this Agreement, any one or more of the following
+events.
+(a)  Failure by the Developer and a respective Property Owner to substantially observe or perform any
+covenant, condition, obligation or agreement on its part to be observed or performed under this
+Agreement;
+(b)E Failure by the Developer and Property Owners to cause the construction of Minimum Improvements to
+be commenced and completed pursuant to the terms, conditions and limitation of this Agreement;
+(C)  Transfer of any interest in this Agreement or the Project by the Developer or a Property Owner, without
+the City's required consent in writing or other violations of the provisions of Article IX of this Agreement;
+(d)
+the Development Property, or any improvements thereon, or any portion thereof, commences foreclosure
+proceedings as a result of any default under the applicable Mortgage documents resulting in an
+against one Project Phase is not an Event of Default as to the remaining Project Phases.
+(e) The Developer or a Property Owner shall:
+(i)
+liquidation, dissolution, or similar relief under the United States Bankruptcy Act of 1978, as
+amended, or under any similar federal or state law; or
+(ii) make an assignment for the benefit of its creditors; or
+(iii)  admit in writing its inability to pay its debts generally as they become due; or
+(iv) be adjudicated a bankrupt or insolvent; or if a petition or answer proposing the adjudication of a
+party as bankrupt or its reorganization under any present or future federal bankruptcy act or any
+similar federal or state law shall be filed in any court and such petition or answer shall not be
+discharged or denied within ninety (9o) days after the filing thereof; or a receiver, trustee or
+liquidator of the party or of the Project, or part thereof, shall be appointed in any proceedings
+brought against the party, and shall not be discharged within ninety (9o) days after such
+(）  Any representation or warranty made by a Party in this Agreement or made by the Party in any written
+statement or certificate furnished by the Party pursuant to this Agreement, shall prove to have been
+knowingly incorrect, incomplete or misleading in any material respect on or as of the date of the issuance
+or making thereof.
+Notwithstanding any provision herein to the contrary, other than with respect to the failure to timely complete the
+Minimum Improvements which shall be an Event of Default as to the entire Agreement, to the extent that an Event
+of Default relates to a particular Project Phase, such Event of Default shall constitute an Event of Default only with
+respect to such Project Phase.
+Section 10.2. Remedies on Default. Whenever any Event of Default referred to in Section 10. I of this Agreeiment
+-33 -
 =====PAGE 34=====
-
+occurs and is continuing, as to the Developer or a respective Property Owner, the City may take any one or more
+of the following actions after (except in the case of an Event of Default under subsections (e) or (f) of said Section
+10. 1 which shall not require an opportunity to cure) the giving of sixty (60) days' written notice by the City to the
+Developer and the respective Property Owner of the Event of Default, but only if the Event. of Default has not
+been cured within said sixty (60) days, or if the Event of Default cannot reasonably be cured within sixty (60)
+days and the Developer or respective Property Owner, as applicable, does not provide assurances reasonably
+satisfactory to the City that the Event of Default will be cured as soon as reasonably possible:
+for which an Event of Default exists until it receives assurances from the Developer or the respective
+Property Owner, deemed adequate by the City, that the Developer or the respective Property Owner will
+cure the default and continue its performance under this Agreement; or
+(b)
+for which an Event of Default exists; or
+() ) The City may terminate this Agreement, but only if an Event of Default exists for all Project Phases; or
+(d)  The City may withhold the Certificate of Completion with respect to the particular Project Phase for which
+an Event of Default exists; or
+(e) The City may withhold the Certificate of Occupancy for the particular Data Center; or
+(f) The City may take any action with respect to the Project Phase for which an Event of Default exists,
+including legal, equitable or administrative action, which may appear necessary or desirable to enforce
+performance and observance of any obligation, agreement, or covenant of the Developer and respective
+Section 10.3. No Remedy Exclusive. No remedy herein conferred upon or reserved to the City is intended to be
+exclusive of any other available remedy or remedies, but each and every remedy shall be cumulative and shall be
+in addition to every other remedy given under this Agreement or now or hereafter existing at law or in equity or
+by statute. No delay or omission to exercise any right or power accruing upon any default shall impair any such
+right or power or shall be construed to be a waiver thereof, but any such right and power may be exercised from
+time to time and as often as may be deemed expedient.
+Section 10.4. No Implied Waiver. In the event any agreement contained in this Agreement should be breached
+by any party and thereafter waived by any other party, such waiver shall be limited to the particular breach so
+waived and shall not be deemed to waive any other concurrent, previous or subsequent breach hereunder.
+Section 10.5. Agreement to Pay Attorneys' Fees and Expenses. Whenever any Event of Default by the Developer
+or a Property Owner occurs, the defaulting party agrees, on demand therefor, to pay to the City the reasonable fees
+   q p e p  q  s sa o ns p sn  on
+connectiontherewith.
+Section 10.6. Option to Terminate. This Agreement may be terminated by the Company if:
+(a)  t  the Company is in compliance with all material terms of this Agreement and no Event of Default has
+occurred which has not been cured in accordance with the provisions of Section 10.2 hereof, or
+(b) the City fails to comply with any material term of this Agreement, and, after written notice by the
+Company of such failure, the City has failed to cure such noncompliance within sixty (60) days of receipt
+of such notice, or, if such noncompliance cannot reasonably be cured by the City within sixty (60) days
+of receipt of such notice, the City has not provided assurances, reasonably satisfactory to the Company
+-34
 =====PAGE 35=====
-
+that such noncompliance will be cured as soon as reasonably possible.
+Section 10.7. Effect of Termination. If this Agreement is terminated pursuant to Section 10.6, this Agreement
+shall be from such date forward null and void and of no further effect; provided, however, that the City's rights to
+indemnification under Article Vlll hereof as well as its obligations regarding confidentiality under Section 11.17
+hereof shall in all events survive, and provided further that the termination of this Agreement shall not affect the
+rights of either Party to institute any action, claim or demand for damages suffered as a result of breach or default
+of the terms of this Agreement by the other Party, or to recover amounts which had accrued and become due and
+payable as of the date of such termination, except that no damages shall be deemed to accrue by reason of the
+City's determination not to fund an Economic Development Grant or Economic Development Rebate to the
+Developer so long as such action is permited as provided in this Agreement. In any such action, the prevailing
+Party shall be entitled to recover its reasonable attorney's fees and related expenses incurred in connection
+therewith (but only, in the case of the City, to the extent permitted by applicable law). Upon termination of this
+Agreement pursuant to Section 10.6, the Company shall be free to proceed with the construction and operation of
+the Project at its own expense and without regard to the provisions of this Agreement.
+ARTICLE XI
+MISCELLANEOUS
+Section 11.1. Conflict of Interest. The Company represents and warrants that, to its best knowledge and belief
+after due inquiry, no officer or employee of the City, or its designees or agents, nor any consultant or member of
+the governing body of the City, and no other public official of the City who exercises or has exercised any
+functions or responsibilities with respect to any Project being undertaken by the Company pursuant to this
+insider information with regard to any Project, has had or shall have any interest, direct or indirect, in any contract
+or subcontract, or the proceeds thereof, for work or services .to be performed in connection with any Project, or in
+any activity, or benefit therefrom, which is part of any Project at any time during or after such person's tenure.
+Section 11.2. Notices and Demands. A notice, demand or other communication under this Agreement by either
+party to the other shall be sufficiently given or delivered if it is dispatched by registered or certified mail, postage
+prepaid, return receipt requested, or delivered personally, and:
+(a) In the case of the Developer and Property Owners, is addressed or delivered personally
+to the Company at:
+Quality Technology Services, LLC
+6601 College Boulevard
+Overland Park, KS 66211
+Attention: Legal Real Estate
+Email:legalrealestate@qtsdatacenters.com
+(b) In the case of the City, is addressed to or delivered personally to the City at:
+City of Cedar Rapids, Iowa
+Attn: City Manager
+101 First Street SE,
+Cedar Rapids,Iowa 52401
+or to such other designated individual or officer or to such other address as either Party shall have furnished
+to the other in writing in accordance herewith.
+Section 11.3. Memorandum of Agreement. The Parties agree to execute and record a Memorandum of Amended
+-35~
 =====PAGE 36=====
-
+existence and provisions of.this Agreement, and the rights and interests held by the City by virtue hereof. The City
+shall pay all costs of recording.
+Section 11.4. Titles of Articles and Sections. Any titles of the several parts, Articles, and Sections of this
+Agreement are inserted for convenience of reference only and shall be disregarded in construing or interpreting
+any of its provisions.
+constitute one and the same instrument.
+Section 11.6. Governing Law. This Agreement shall be governed and construed in accordance with the laws of
+the State of Iowa.
+Section 11.7. Entire Agreement. This Agreement and the exhibits hereto reflect the entire agreement between the
+discussions, whether oral or written, including, but not limited to, the Original Agreement.
+binding upon the Parties hereto and their respective successors and assigns, including any and all covenants and
+conditions contained in this Agreement.
+Section 11.9. Survival. Each provision of this Agreement shall survive the occurrence of the other provisions of
+this Agreement to the extent necessary to ensure the full performance of said surviving provision.
+Section 1 1.10. Termination Date. Unless terminated earlier under the provisions of this Agreement, the provisions
+of this Agreement shall terminate and be of no further force or effect as of the later of the following the dates: the
+date the last Economic Development Grant or Economic Development Rebate is paid by the City to the Developer
+or the Developer is no longer eligible for such payments; or the date the last Community Betterment Fund
+Contribution is paid by the Developer to the City.
+Section 11.11. Authority. Each of the undersigned represents that he/she is authorized to execute this Agreement
+and obligations contained herein.
+Section 11.12. Amendment: Waiver. This Agreement may not be amended, waived or modified in any respect
+unless the same shall be in writing and signed by all Parties, provided however, a Property Owner need not approve
+the amendment if the amendment would not affect the rights or obligations of the Property Owner. No waiver by
+a Party of any default by another Party shall constitute a waiver of any other breach or default by another Party,
+whether of the same or any other covenant or condition. No waiver, benefit, privilege, or service voluntarily given
+or performed by a Party shall give another Party any contractual right by custom, estoppel, or otherwise.
+Section 11.13. Performance by City. Company acknowledges and agrees that all of the obligations of the City
+Section 11.14. No Third-Party Beneficiaries. No rights or privileges of any Party hereto shall inure to the benefit
+of any landowner, contractor, subcontractor, material supplier, or any other person or entity and no such contractor,
+landowner, subcontractor, material supplier, or any other person or entity shall be deemed to be a third- party
+beneficiary of any of the provisions contained in this Agreement.
+Section 11.15. Severability. If any provision of this Agreement or the application of such provision to any person
+or circumstance shall be held invalid, then the remainder of this Agreement or the application of such provision
+to persons or circumstances other than those to which it is held invalid shall not be affected thereby and the Parties
+-36-
 =====PAGE 37=====
-
+shall thereupon amend this Agreement to legally and most closely embody the spirit and intent of the invalid
+provisions.
+Section 11.16 Consequential Damages. No Party nor any of its Affiliates will be liable to the other Party for
+special, punitive, incidental, indirect, exemplary, or consequential damages of any nature whatsoever, including
+loss of profits arising out of or in connection with this Agreement. The Parties intend that this liability limitation
+or breach of contract of the beneficiary thereof and whether asserted in contract, in warranty, in tort, by statute or
+Otherwise.
+Section 11.17Confidentiality.
+    (           ()
+directly or indirectly controls, is controlled by, or under common control with such Party; and (b)
+employees, agents or professional advisors of such Party but only to the extent needed to exercise its
+rights and fulfill its obligations under this Agreement. Upon termination of the Agreement for any reason
+or upon request of a Party, each Party will return all Confidential Information, together with any copies
+of the same, to the other Party, or certify as to its destruction; provided, however, that each Party may
+keep one (l) copy of any Confidential Information of the other Party to the extent reasonably required
+(as determined by the retaining Party) for such Party to perform its obligations or exercise its rights under
+thisAgreement.
+(b) To the extent there is a third-party request for Confidential Information, the Party receiving the request
+may disclose Confidential Information when required by applicable law, including without limitation for
+purposes of this Section 11.17 the Iowa Code Chapter 22 (*"Iowa Open Records Law"), after giving the
+any Party is required by applicable law or similar process to disclose any Confidential Information, it
+will provide the other Party with prompt prior written notice of such request or requirement so that such
+Party whose consent to disclose Confidential Information is requested will respond to such request in
+writing within five (5) days of the request by either authorizing the disclosure or advising of its election
+to seek a judicial or administrative protective order. If such Party fails to respond within the prescribed
+period, the disclosure will be deemed approved. If a Party chooses to seek an appropriate protective
+order or similar judicial relief, the other Party will (a) refrain from disclosing such Confidential
+Information (unless legally compelled to do so) until the request for a protective order or similar judicial
+relief is resolved; (b) make all reasonable efforts to cooperate with the Party seeking the protective order
+or similar judicial relief before the applicable judicial or administrative body; and (c) comply with any
+validly-issued protective order or similar judicial relief. Without limiting the foregoing, in the event that
+the Company seeks judicial relief under Section 22.8 of the Open Records Law, it will be responsible for
+its own costs of obtaining such relief and will reimburse the City for the actual, reasonable, and
+documented costs incurred by the City as a result of the City's reasonable efforts to cooperate with the
+Company during the pendency of a proceeding to determine if the relief sought will be granted.
+Section 11.18 Good Faith Obligation. Each Party agrees to act in good faith toward the other Party in connection
+with the implementation of its rights and obligations under this Agreement.
+Section 11.19 No Joint and Several Liability. It is the intent of the Parties to this Agreement that references to
+Company do not create joint and several liability among the Property Owners. Each Property Owner is to be
+treated as independent of the other Property Owners. The convenience of having Property Owners join this one
+Agreement is to facilitate the administration of the Economic Development Grants and Economic Development
+Rebates and thus avoid the need for Development Agreements and accounts for each Property Owner.
+-37-
 =====PAGE 38=====
-
+IN WITNESS WHEREOF, the City has caused this Agreement to be duly executed in its name and behalf
+by its City Manager and its seal to be hereunto duly affixed and attested by its City Clerk, and the Developer
+and the Property Owners have caused this Agreement.to be duly executed in their names all on or as of the
+day first above written.
+CITY OF CEDAR RAPIDS,IOWA (SEAL)
+By:
+Jeffrey X. Pgimeranz
+City Manager
+ATTEST:
+By: alssaVandlsten
+Alissa Van Sloten
+City Clerk
+STATE OF IOWA
+)ss
+COUNTY OF LINN ）
+On this _18h day of _December , 2025, before me a Notary Public in and for said
+County, personally appeared Jeffrey A. Pomeranz and Alissa Van Sloten to me personally known, who
+being duly sworn, did say that they are the City Manager and City Clerk, respectively of the City of Cedar
+Rapids, Iowa, a Municipal Corporation, created and existing under the laws of the State of Iowa, and that
+the seal affixed to the foregoing instrument is the seal of said Municipal Corporation, and that said
+instrument was signed and sealed on behalf of said Municipal Corporation by authority and resolution of
+its City Council and said City Manager and City Clerk acknowledged said instrument to be the free act and
+deed of said Municipal Corporation by it voluntarily executed.
+BuidgtNmcmenous
+Notary Public in and for State of Iowa O
+My Commission Expires: Uune_1L. 2oZ Q
+BRIDGET N MCMENOMY
+Commission Number 784552.
+C01220 My.Commisslon Expires
+- 39 -
 =====PAGE 39=====
-
+DEVELOPER
+QTS CEDAR RAPIDS I, LLC
+By:
+Narme: lam Hunsenrli
+Title: Authorized Signatory
+STATE OF_ KS
+COUNTY OF SC )ss
+On this 25_ day of _November , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Adam Hacberer Ch , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I, LLC, and
+that said instrument was signed on behalf of said company; and acknowledged said instrument to be the
+free act and deed of said company by it voluntarily executed.
+MsdelineSnith
+Notary Public-State ofKansas MADELINE M SMITH Notary Public in and for State of KanSaS
+My Appointment Expires lo/&/za My Commission Expires: I0/s/za
+- 40 -
 =====PAGE 40=====
-
+DC1PROPERTY OWNER
+QTS CEDAR RAPIDSI DC1, LLC
+By:
+Name:PAlun Hunlcne2
+Title: Authorized Signatory
+STATE OF
+COUNTY OF 1Mo )sS
+On this ZS day of _ NoNemler , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared Adam _Havlolnre rh , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC1, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to. be
+the free act and deed of said company by it voluntarily executed.
+MadelinSnuth
+MADELINE M SMITH
+Notary Public- State of Kansas Notary Public in and for State of _KansaS
+My Appointment Exptres Q/e/q My Commission Expires: _l0/8 /z4
+41
 =====PAGE 41=====
-
+DC2 PROPERTY OWNER
+QTS CEDAR RAPIDS DC2, LLC
+By:
+Name: dam Heanhenri-
+Title: Authorized'Signatory
+STATE OF _ KC
+）ss
+COUNTY OF _JO
+On this ZS day of _November , 2025, befqre me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared Adam abenreiCh , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC2, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Madeline Smitl
+MADELINE M SMITH Notary Public in and for State of_kansas
+Notary Public - State of Kansas My Commission Expires: _lo//2q
+My Appointment Expires IQ&/zA
+42
 =====PAGE 42=====
-
+DC3 PROPERTY OWNER
+QTS CEDAR RAPIDI DC3, LLC
+By:
+Title: Authorized Signatory
+STATE OF
+)ss
+COUNTY OF ）
+On this 25 day of  November , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Aoap Haenrech , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC3, LLC,
+and that said instrument was signed on behalf of·said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Madeline Stmith
+MADELINE M SMITH Notary Public in and for State of_KanSas
+Notary Public-State of Kansas My Commission Expires: l0/8/za
+My Appointment Expires D/e/2A
+43
 =====PAGE 43=====
-
+DC4PROPERTY OWNER
+QTS CEDAR RAPIDS I DC4, LLC
+By:
+Name: Adam Her Senrci
+Title: Authorized Signatory
+STATE OF _ KS
+)ss
+COUNTY OF _JO
+, 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Adam Houbeny&ich, , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC4, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+MadelineSmitl.
+Notary Public in and for State of kS
+MADELINE M SMITH My Commission Expires: 10/8 /2 q
+My Appointment Expires
+44
 =====PAGE 44=====
-
+DC5PROPERTY OWNER
+QTS CEDAR RAPIDS I DC5, LLC
+By:
+Name: Adam Herbenrciel
+Title: Authorized Signatory
+STATE OF kS
+vo ) ss
+COUNTY OF ）
+for said County, in said State, personally appeared _Adam HaubenTeh, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC5, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Msdelin. Smitl
+MADELINE M SMITH Notary Public in and for State of KS
+Notary Public - State of Kansas My Commission Expires: lo/8/ 24
+My Appointment Expires io/a/cA
+45
 =====PAGE 45=====
-
+DC6 PROPERTY OWNER
+QTS CEDAR RAPIDS 1 DC6, LLC
+By:
+Name. Huhenrei
+Title: Authorized Signatory
+STATE OF
+)ss
+COUNTY OF
+November_, 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _AdamHavb&nreth, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC6, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Madeline Smitl
+Notary Public in and for State of KS
+MADELINEMSMITH Notary Pubilc - State of Kansas My Commission Expires: I/&/ Zq
+My Appointment Expires IQ&/ca
+46
 =====PAGE 46=====
-
+DC7 PROPERTY OWNER
+QTS CEDAR RAPIDS I DC7, LLC
+By:
+Name: fdam faubennin
+Title: Authorized Signatory
+STATE OF
+)ss
+COUNTY OF
+for said County, in said State, personally appeared _Adom HaaenreCh , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC7, LLC,
+and that said instrument was signed on behaif of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Madeline Snitl
+MADELINE M SMITH Notary Public in and for State ofKS
+Notary Publlc - State of Kansas. My Commission Expires: 0/8 / 2q
+My Appointment Expires iQ/g/Za
+47
 =====PAGE 47=====
-
+LOTAFIRSTADDITIONPROPERTYOWNER
+QTSCEDARRAPIDSIWEST,LLC
+By:
+Name: Jabenci
+Title:Authiorized Signatory
+STATE OF
+)ss
+COUNTY OF ）
+On this 2> day of  Novem ber, 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Aaam Havt&reth , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I West, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Madeline Senitl
+Notary Public in and for State of ks
+MADELINE M SMITH My Commission Expires:  l0/8 / 2 a
+Notary Public- State of Kansas
+My Appointment Expires I0/e/z4
+48
 =====PAGE 48=====
-
+LOTASECONDADDITIONPROPERTYOWNER
+QTS CEDAR RAPIDI EAST, LLC
+By:
+Name: HuubenreiZl
+Title: Authorized Signatory
+KS
+STATE OF
+on )ss
+COUNTY·OF
+On this 2S day of Novem ber , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Adam Havbenft:Ch _, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I East, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Emith
+Notary Public in and for State of K
+MADELINE M SMITH My Commission Expires: _I/8/29
+Notary Pubilc-State of Kansas
+My Appointment Expires /&/z4
+49
 =====PAGE 49=====
-
+LOTBFIRSTADDITIONPROPERTYOWNER
+QTS CEDAR RAPIDS,INFRASTRUCTURE I WEST, LLC
+By:
+Name: Hurbenre'
+Title:Authorized Signatory
+STATE OF
+COUNTY OF Mo )ss
+On this 25 day of November , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _Adam Hdbehrerth, to me personally known,.
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids Infrastructure
+I West, LLC, and that said instrument was signed on behalf of said company; and acknowledged said
+instrument to be the free act and deed of said company by it voluntarily executed.
+Madelne
+MADELINEMSMITH Notary Public in and for State of <S
+My Commission Expires: _I0/8/ 2q
+50
 =====PAGE 50=====
-
+LOTBSECONDADDITIONPROPERTYOWNER
+QTS CEDAR RAPIDS INFRASTRUCTURE IEAST, LLC
+By:
+Name: lasr/HaubenrneM
+Title: Authorized Signatory
+STATE OF
+So )ss
+COUNTY OF
+On this ZS day of _Noembe , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _A&am Havbeny&' _, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids Infrastructure
+I East, LLC, and that said instrument was signed on behalf of said company; and acknowledged said
+instrument to be the free act and deed of said company by it voluntarily executed.
+MndelineSmitl
+MADELINE M SMITH Notary Public in and for State of KS
+Notary Publtc-State of Kansas My Commission Expires: /// 24
+MyAppointment Expiresl@//24
+51
 =====PAGE 51=====
-
+EXHIBIT 1.1
+LEGALDESCRIPTION OFDEVELOPMENTPROPERTY
+West Development Property:
+Lots 1, 2, 3, A, B, and D of Data Center Campus First Addition to the City of Cedar Rapids, Linn County,
+Iowa, recorded May 8, 2025, as Instrument Number 2025-01 1406 in the Linn County Recorder's office
+East #1 Development Property:
+Lots 1, A, and B of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa,
+recorded May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #2 Development Property:
+Lot 2 of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #3 Development Property:
+Lot 3 of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #4 Development Property:
+Lot 4 of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+1
+Exhibit 1.1
 =====PAGE 52=====
-
+EXHIBIT 1.1-1
+IDENTIFICATION OFPROJECTPARCELS
+West Development Property -Project Parcels
+The table below identifies the Project Parcels within the West Development Property and the current Property
+Owners of such Project Parcels as of.the Effective Date.
+Project Parcel Lot Numberl Current Property Owner
+West Project Phase 1 Parcel Lot 1 QTS Cedar Rapids I DC1, LLC
+West Project Phase 2 Parcel Lot 2 QTS Cedar Rapids I DC2, LLC
+WestProjectPhase 3Parcel Lot 3 QTS Cedar Rapids I DC3, LLC
+FINAL PLAT N
+DATA CENTER CAMPUS FIRST AODITION
+Ha -* LINN COUNTY, IOWA TO THE CITY OF CEDAR RAPIDS,
+执
+Lf
+POAATYIN R
+PRA! LDTD
+ETRAVTESN
+1116 W
+[2]4 7
+LL77
+b
+rn rrEn 158D
+LO7! R trdo
+LOTCy 口. ZRIE
+1 As shown in the Data Center Campus First Addition Plat, an excerpt of which is included above.
+1
+Exhibit 1.1-1
 =====PAGE 53=====
-
+East Development Property -Project Parcels
+The table below identifies the Project Parcels within the East #1 Development Property, the East #2 Development
+Property, the East #3 Development Property and the East #4 Development Property and the current Property
+Owners of such Project Parcels as of the Effective Date.
+Project Parcel 'Lot Number? Current Property Owner
+East #1 Project Phase Parcel Lot 1 QTS Cedar Rapids I DC4, LLC
+East #2 Project Phase Parcel Lot 2 QTS Cedar Rapids I DC5, LLC
+East #3 Project Phase Parcel Lot 3 QTS Cedar Rapids I DC6, LLC
+East #4 Project Phase Parcel Lot 4 QTS Cedar Rapids I DC7, LLC
+RE.CORDED AS POOPONNTOP EEGING SETSECTOYCORNER FOUND SECTON CORNER GETNPREDARVVPCS0G7 CNTEPOS7SK FOUNO  RLBAR ORAS LARCLED BORDER CENTERLAE YPC YELLOWRLASYIC CAP SECTIOVLINE CPC ORANGEPLASTICCAP PROPERTYLAE UDEUTIUTY&ORAINACE EASEMENT ADVACENT PROPERTY5OW FINAL PLAT LInn CoUnty, lowA DATACENTERCAMPUSSECONDADDITION TO THE CITY OF CEDAR RAPIDS, 200 SCALE:1-400
+68THAVENUESY
+f1.10Aa LOTB
+N LOTD 3.51 AC 93.30 Aa LOTA 53.05Ac. LOT 53.22Ao LOT2 53.22a LOT3 LOT4 31.17 Ac.
+M
+ZASTEAS
+SW LOTC 524Ac
+PAGE2CF2
+2 As shown in the Data Center Campus Second Addition Plat, an excerpt of which is included above.
+1
+Exhibit 1.1-1
 =====PAGE 54=====
-
+EXHIBIT3.1
+DESCRIPTIONOFPROJECT
+Construction of a new data center campus over seven phases (each a “Phase" or "Project Phase') on the
+Development Property, with each Phase to include one or more Data Centers, each at least 300,000 square
+feet in size, and each Phase requiring a Minimum Investment of at least $250,000,000.
+1
+Exhibit3.1
 =====PAGE 55=====
-
+EXHIBIT3.4
+FORM OF CERTIFICATE OF COMPLETION
+WHEREAS, the City of Cedar Rapids, Iowa (the "City") and QTS Cedar Rapids I, LLC (the “Developer"),
+QTS Cedar Rapids I DC1, LLC (the “"DC1 Property Owner"), QTS Cedar Rapids I DC2, LLC (the “"DC2
+Property Owner"), QTS Cedar Rapids I DC3, LLC (the "DC3 Property Owner"), QTS Cedar Rapids I DC4,
+ (a A s, ) T  I s  S  d o, ) 
+Cedar Rapids I DC6, LLC (the “DC6 Property Owner"), QTS Cedar Rapids I DC7, LLC (the “DC7 Property
+Owner"), QTS Cedar Rapids I WEST, LLC (the “"Lot A First Addition Property Owner"), QTS Cedar
+West, LLC (the “Lot B First Addition.Property Owner"), and QTS Cedar Rapids Infrastructure I East, LLC
+(the “Lot B Second Addition Property Owner") (the Developer, the DC1 Property Owner, the DC2 Property
+Owner, the DC3 Property Owner, the DC4 Property Owner, the DC5 Property Owner, the DC6 Property
+Owner, the DC7 Property Owner, the Lot A First Addition Property Owner, the Lot A Second Addition
+Property Owner, the Lot B First Addition Property Owner, and the Lot B Second Addition Property Owner
+shall each constitute a “Property Owner and shall collectively comprise the “Property Owners"), did on or
+about the _day of. , 2025, make, execute and deliver,
+each to the other, an Amended and Restated Development Agreement (the “Agreement"), wherein and
+whereby the Developer and [COMPLETE WITH APPLICABLE PROPERTY OWNER] agreed, in accordance
+with the terms of the Agreement to cause the development of certain real property described as follows:
+[INSERT APPLICABLE PORTION OF DEVELOPMENT PROPERTY (I.E. APPLICABLE
+PROJECT PARCEL)]
+(the "Project Parcel").
+WHEREAS, the Agreement incorporated and contained certain covenants and restrictions with
+respect to the development of the Project Parcel, and obligated the Developer and [APPLICABLE
+PROPERTY OWNER] to cause the construction of one or more Data Centers (as defined therein) thereon
+in accordance with the Agreement; and
+WHEREAS, the Developer and [APPLICABLE PROPERTY OWNER] have to the date set forth
+below performed said covenants and conditions insofar as they relate to the construction of said Data
+Center(s) in a manner deemed by the City to be in conformance with the approved building plans to permit
+the execution and recording of this certification.
+NOW, THEREFORE, pursuant to Section 3.4 of the Agreement, this is to certify that all covenants
+and conditions of the Agreement with respect to the obligations of the Developer and [APPLICABLE
+PROPERTY OWNER], and their respective successors and assigns, to cause the construction of the Data
+Center(s) on the Project Parcel have been completed and performed by the Developer and [APPLICABLE
+PROPERTY OWNER] and are hereby released absolutely and forever terminated insofar as they apply to
+the land described herein. The County Recorder of Linn County is hereby authorized to accept for recording
+and to record the filing of this instrument, to be a conclusive determination of the satisfactory termination
+of the covenants and conditions of said Agreement with respect to the construction of the Data Center(s) on
+the Project Parcel.
+All other provisions of the Agreement shall otherwise remain in full force and effect until termination as
+provided therein.
+1
+Exhibit 3.4
 =====PAGE 56=====
-
+CITY OF CEDAR RAPIDS
+By:
+Jeffrey A. Pomeranz, City Manager
+ATTEST:
+By:
+Alissa Van Sloten, City Clerk
+STATE OF IOWA
+1 SS
+COUNTY OF LINN ）
+On this day of. , 20, before me a Notary Public in and for said County,
+Jeffrey A. Pomeranz personally appeared and Alissa Van Sloten to me personally known, who being duly
+sworn, did say that they are the City Manager and City Clerk, respectively of the City of Cedar Rapids,
+Iowa, a Municipal Corporation, created and existing under the laws of the State of Iowa, and that the seal
+affixed to the foregoing instrument is the seal of said Municipal Corporation, and that said instrument was
+signed and sealed on behalf of said Municipal Corporation by authority and resolution of its City Council
+and said City Manager and City Clerk acknowledged said instrument to be the free act and deed of said
+Municipal Corporation by it voluntarily executed.
+Notary Public in and for State of Iowa
+My Commission Expires:
+2
+Exhibit 3.4
 =====PAGE 57=====
-
+EXHIBIT 4.1
+Public Improvements
+Water and Sanitary Sewer Irnprovements
+ActiveSanitary.Pipes Acthve Water Main 0.13 0.25 0.5 Miles N
+Proposed SanitaryPipes -ProposedWaterMain
+Exhibit 4.1
 =====PAGE 58=====
-
+EXHIBIT 4.1
+Public Improvements
+76th Avenue Improvements
+Exhibit 4.1
 =====PAGE 59=====
-
+EXHIBIT11.3
+FORMOFMEMORANDUMOFAMENDED
+ANDRESTATEDAGREEMENT
+WHEREAS, the CITY OF CEDAR RAPIDS, IOWA (the "City") and QTS CEDAR RAPIDS I,
+RAPIDS 1 DC2, LLC (the “DC2 Property Owner"), QTS CEDAR RAPIDS I DC3, LLC (the “DC3
+Property Owner"), QTS CEDAR RAPIDS I DC4, LLC (the “DC4 Property Owner"), QTS CEDAR
+RADPIS I DC5, LLC (the "DC5 Property Owner"), QTS CEDAR RAPIDS 1 DC6, LLC (the “DC6
+Property Owner"), QTS CEDAR RAPIDS I DC7, LLC (the "DC7 Property Owner"), QTS CEDAR
+RAPIDS I WEST, LLC (the “Lot A First Addition Property Owner"), QTS CEDAR RAPIDS I EAST,
+LLC (the “"Lot A Second Addition Property Owner"), QTS CEDAR RAPIDS INFRASTRUCTURE 1
+            
+INFRASTRUCTURE I EAST, LLC (the “Lot B Second Addition Property Owner") (the Developer, the
+DC1 Property Owner, the DC2 Property Owner, the DC3 Property Owner, the DC4 Property Owner, the
+DC5 Property Owner, the DC6 Property Owner, the DC7 Property Owner, the Lot A First Addition. Property
+Owner, the Lot A Second Addition Property Owner, the Lot B First. Addition Property Owner, and the Lot
+B Second Addition Property Owner shall each constitute a “Property Owner" and shall collectively
+comprise the “Property Owners"), did on or about the —_day of ,2025,make,execute
+and deliver an Amended and Restated Development Agreement (the “Amended and Restated
+Agreement"), wherein and whereby the Developer and the Property Owners agreed, in accordance with
+the terms of the Agreement, to develop certain real property located within the City and as more particularly
+described as follows:
+West Development Property:
+Lots 1, 2, 3, A, B, and D of Data Center Campus First Addition to the City of Cedar Rapids, Linn County,
+Iowa, recorded May 8, 2025, as Instrument Number 2025-011406 in the Linn County Recorder's office
+East #1 Development Property:
+Lots 1, A, and B of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa,
+recorded May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #2 Development Property:
+Lot 2 of Data'Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #3 Development Property:
+Lot 3 of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+East #4 Development Property:
+Lot 4 of Data Center Campus Second Addition to the City of Cedar Rapids, Linn County, Iowa, recorded
+May 16, 2025, as Instrument Number 2025-012416 in the Linn County Recorder's office
+(collectively, the “Development Property"); and
+WHEREAS, the term of the Amended and Restated Agreement shall commence on the _ day  of
+,2025, and terminate as
+3
+Exhibit 11.3
 =====PAGE 60=====
-
+set forth in the Amended and Restated Agreement; and
+WHEREAS, the City and the Developer entered into that certain Development Agreement by and between
+the City and the Developer dated as of January 28, 2025 with respect to the Development Property (the “Original
+Agreement"); and
+each an Affiliate of the Developer; and
+WHEREAS, the Developer and the other Property Owners entered into that certain Assignment and
+Assumption of Obligations under Development Agreement, effective as of July 16, 2025, pursuant to which the
+Developer assigned, and each Property Owner assumed, the obligations of the Developer under the Original
+Agreement with respect to the portion of the Development Property acquired by such Property Owner; and
+WHEREAS, the Parties have executed the Amended and Restated Agreement to amend and restate the
+Original Agreement to (a) incorporate the Property Owners as Parties to the Agreement; (b) authorize five
+additional Project Phases, () provide for Economic Development Grants for each of such additional Project Phases
+account for the plan of development for such additional Project Phases; and
+WHEREAS, the City, the Developer and the other Property Owners have agreed to record a
+Memorandum of the Amended and Restated Agreement referring to the Development Property and their
+respective interests therein.
+NOW,THEREFORE,IT IS AGREED AS FOLLOWS:
+That the recording of this Memorandum of Amended and Restated Agreement shall serve as
+notice to the public that the Amended and Restated Agreement contains provisions restricting development
+and use of the Development Property and the improvements located and operated on such Development
+Property.
+2. That all of the provisions of the Amended and Restated Agreement and any subsequent
+amendments thereto, if any, even though not set forth herein, are by the filing of this Memorandum of
+Amended and Restated Agreement made a part hereof by reference, and that anyone making any claim
+against any of said Development Property in any manner whatsoever shall be fully advised as to all of the
+terms and conditions of the Amended and Restated Agreement, and any amendments thereto, as if the same
+were fully set forth herein.
+3. That a copy of the Amended and Restated Agreement and any subsequent amendments
+thereto, if any, shall be maintained on file for public inspection during ordinary business hours in the office
+of the City Clerk, City Hall, Cedar Rapids, Iowa.
+IN WITNESS WHEREOF, the City has caused this Memorandum of Amended and Restated Agreement to
+be duly executed in its name and behalf by its City Manager and its seal to be hereunto duly affixed and
+attested by its City Clerk, and the Developer and Property Owner have caused this Memorandum of
+Amended and Restated Agreement to be duly executed in its name by its Authorized Signatory all on or as
+of the day first above written.
+[signature pages to follow]
+4
+Exhibit 11.3
 =====PAGE 61=====
-
+CITYOFCEDARRAPIDS,IOWA
+By:
+Jeffrey A. Pomeranz
+City Manager
+ATTEST:
+By:
+Alissa Van Sloten
+City Clerk
+STATEOFIOWA
+SS
+COUNTY OF LINN ）
+On this : day of , 2025 before me a Notary Public in and for said County,
+Jeffrey A. Pomeranz personally appeared and Alissa Van Sloten to me personally known, who being duly
+sworn, did say that they are the City Manager and City Clerk, respectively of the City of Cedar Rapids,
+Iowa, a Municipal Corporation, created and existing under the laws of the State of Iowa, and that the seal
+affixed to the foregoing instrument is the seal of said Municipal Corporation, and that said instrument was
+signed and sealed on behalf of said Municipal Corporation by authority and resolution of its City Council
+and said City Manager and City Clerk acknowledged said instrument to be the free act and deed of said
+Notary Public in and for State of Iowa
+My Commission Expires:
+5
+Exhibit 11.3
 =====PAGE 62=====
-
+DEVELOPER
+QTS CEDAR RAPIDS I, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+)ss
+COUNTY OF
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is the authorized representative of QTS Cedar Rapids I, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be the
+free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+6
+Exhibit 11.3
 =====PAGE 63=====
-
+DC1 PROPERTY OWNER
+QTS CEDAR RAPIDS I DC1, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+SS
+COUNTY OF
+On this . day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC1, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+Exhibit 11.3
 =====PAGE 64=====
-
+DC2PROPERTY OWNER
+QTS CEDAR RAPIDS I DC2, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+）ss
+COUNTY OF
+On this  day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC2, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+8
+Exhibit 11.3
 =====PAGE 65=====
-
+DC3PROPERTYOWNER
+QTSCEDARRAPIDSIDC3,LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+COUNTY OF
+On this  day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC3, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+9
+Exhibit 11.3
 =====PAGE 66=====
-
+DC4 PROPERTY OWNER
+QTS CEDAR RAPIDS I DC4, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF ）
+)ss
+COUNTY OF ）
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared L, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC4, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+10
+Exhibit 11.3
 =====PAGE 67=====
-
+DC5PROPERTYOWNER
+QTS CEDAR RAPIDS 1 DC5, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+)SS
+COUNTY OF
+On this day of. , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory ofQTS Cedar Rapids I DC5, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+11
+Exhibit 11.3
 =====PAGE 68=====
-
+DC6PROPERTY OWNER
+QTS CEDAR RAPIDS I DC6, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+SS
+COUNTY OF
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC6, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+12
+Exhibit 11.3
 =====PAGE 69=====
-
+DC7PROPERTY OWNER
+QTS CEDAR RAPIDS 1 DC7, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+）ss
+COUNTY OF ）
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared _, to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I DC7, LLC,
+  ns ps n p  ps go q  ps sm n ps p 
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+13
+Exhibit 11.3
 =====PAGE 70=====
-
+LOT A FIRST ADDITION PROPERTY OWNER
+QTS CEDAR RAPIDS I WEST, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+)ss
+COUNTY OF ）
+On this day of. , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I West, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+14
+Exhibit 11.3
 =====PAGE 71=====
-
+LOTASECONDADDITIONPROPERTY OWNER
+QTS CEDAR RAPIDS IEAST, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+） ss
+COUNTY OF ）
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids I East, LLC,
+and that said instrument was signed on behalf of said company; and acknowledged said instrument to be
+the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+15
+Exhibit 11.3
 =====PAGE 72=====
-
+LOT B FIRST ADDTION PROPERTY OWNER
+QTS CEDAR RAPIDS INFRASTRUCTURE I WEST, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+）SS
+COUNTY OF
+On this. dayof , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTS Cedar Rapids Infrastructure
+1 West, LLC, and that said instrument was signed on behalf of said company; and acknowledged said
+instrument to be the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+16
+Exhibit 11.3
 =====PAGE 73=====
-
+LOTBSECONDADDTIONPROPERTYOWNER
+QTS CEDAR RAPIDS INFRASTRUCTURE I EAST, LLC
+By:
+Name:
+Title: Authorized Signatory
+STATE OF
+） ss
+COUNTY OF ）
+On this day of , 2025, before me the undersigned, a Notary Public in and
+for said County, in said State, personally appeared , to me personally known,
+who, being by me duly sworn, did say that he is an Authorized Signatory of QTs Cedar Rapids Infrastructure
+I East, LLC, and that said instrument was signed on behalf of said company; and acknowledged said
+instrument to be the free act and deed of said company by it voluntarily executed.
+Notary Public in and for State of
+My Commission Expires:
+4932-5062-8476-1110120-247
+17
+Exhibit 11.3

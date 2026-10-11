@@ -1,0 +1,58 @@
+{
+  "project_id": "wallingford",
+  "rows": 176,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.778,
+  "uncovered_obligation_sentences": 6,
+  "uncovered_examples": [
+    "(ii) wallingford has the full power and authority to execute and deliver this agreement to gotspace and carry out wallingford's obligations hereunder, all of which have been duly authorized in accorda",
+    "as of the execution date of this agreement, gotspace hereby represents and warrants to wallingford that: (i) gotspace has the full power and authority to execute and deliver the agreement to wallingfo",
+    "any extension of time for payment hereunder or other indulgences shall not alter, affect, or waive rights or obligations hereunder.",
+    "acceptance of any payment, whether partial or otherwise, after it shall have become due, shall not be deemed to alter, affect, or waive the obligations of either party.",
+    "successors and assigns this agreement shall inure to the benefit of and bind the respective successors and permitted assigns of the parties.",
+    "in such event, the parties agree that the court making such determination shall have the power to alter or amend such provisions so that it shall be enforceable;"
+  ],
+  "roles": {
+    "R9_definitions_scope": 17,
+    "R7_contingent_adaptation": 16,
+    "R6_security_remedy": 46,
+    "R4_fiscal_cost_sharing": 27,
+    "R2_performance_limit": 6,
+    "R8_governance": 32,
+    "R5_information_verification": 25,
+    "R1_physical_mitigation": 7
+  },
+  "deontic": {
+    "none": 53,
+    "reasonable_efforts": 3,
+    "may": 27,
+    "shall": 78,
+    "shall_not": 15
+  },
+  "obligor_type": {
+    "both": 29,
+    "none": 27,
+    "developer": 80,
+    "city": 28,
+    "third_party": 12
+  },
+  "verification": {
+    "none_stated": 144,
+    "self_report": 15,
+    "city_inspection": 3,
+    "third_party": 14
+  },
+  "quantity_status": {
+    "absent": 129,
+    "stated": 42,
+    "cross_ref": 4,
+    "ambiguous": 1
+  },
+  "ledger": {
+    "sections_listed": 81,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

@@ -1,0 +1,630 @@
+{
+  "sections": [
+    {
+      "locator": "1(A)",
+      "title": "Definitions - incorporation of Legislation terms",
+      "rows": [
+        "wallingford-001"
+      ]
+    },
+    {
+      "locator": "1(A)(a)",
+      "title": "Eligible qualified data center costs",
+      "rows": [
+        "wallingford-002",
+        "wallingford-003"
+      ]
+    },
+    {
+      "locator": "1(A)(b)",
+      "title": "Facility",
+      "rows": [
+        "wallingford-004"
+      ]
+    },
+    {
+      "locator": "1(A)(c)",
+      "title": "Qualified Data Center",
+      "rows": [
+        "wallingford-005"
+      ]
+    },
+    {
+      "locator": "1(A)(d)",
+      "title": "Qualified investment",
+      "rows": [
+        "wallingford-006"
+      ]
+    },
+    {
+      "locator": "1(B)",
+      "title": "Change In Law",
+      "rows": [
+        "wallingford-007",
+        "wallingford-008"
+      ]
+    },
+    {
+      "locator": "1(C)",
+      "title": "Eligibility for Exemption",
+      "rows": [
+        "wallingford-009",
+        "wallingford-010"
+      ]
+    },
+    {
+      "locator": "1(C)(a)",
+      "title": "Use as Qualified Data Center; covered property",
+      "rows": [
+        "wallingford-011",
+        "wallingford-012",
+        "wallingford-013"
+      ]
+    },
+    {
+      "locator": "1(C)(b)",
+      "title": "Qualified Investment threshold",
+      "rows": [
+        "wallingford-014",
+        "wallingford-015"
+      ]
+    },
+    {
+      "locator": "1(C)(c)",
+      "title": "Building permit application deadline",
+      "rows": [
+        "wallingford-016",
+        "wallingford-017"
+      ]
+    },
+    {
+      "locator": "1(C)(d)",
+      "title": "DECD Commissioner agreement",
+      "rows": [
+        "wallingford-018",
+        "wallingford-019",
+        "wallingford-020",
+        "wallingford-021"
+      ]
+    },
+    {
+      "locator": "1(C)(e)",
+      "title": "Owner/Operator/Colocation Tenant status",
+      "rows": [
+        "wallingford-022",
+        "wallingford-023",
+        "wallingford-024",
+        "wallingford-025",
+        "wallingford-026"
+      ]
+    },
+    {
+      "locator": "1(C)(f)",
+      "title": "Construction schedule and bonding",
+      "rows": [
+        "wallingford-027",
+        "wallingford-028"
+      ]
+    },
+    {
+      "locator": "2",
+      "title": "Properties to be Developed",
+      "rows": [
+        "wallingford-029",
+        "wallingford-030"
+      ]
+    },
+    {
+      "locator": "2(a)",
+      "title": "Substitute property",
+      "rows": [
+        "wallingford-031"
+      ]
+    },
+    {
+      "locator": "2(b)",
+      "title": "Off-site infrastructure locations",
+      "rows": [
+        "wallingford-032"
+      ]
+    },
+    {
+      "locator": "2(c)",
+      "title": "Additional properties",
+      "rows": [
+        "wallingford-033",
+        "wallingford-034"
+      ]
+    },
+    {
+      "locator": "3(a)",
+      "title": "Amount of Host Municipality Fee",
+      "rows": [
+        "wallingford-035",
+        "wallingford-036",
+        "wallingford-037",
+        "wallingford-038",
+        "wallingford-039",
+        "wallingford-040"
+      ]
+    },
+    {
+      "locator": "3(b)",
+      "title": "Commencement and Payment Dates of Host Municipality Fees",
+      "rows": [
+        "wallingford-041",
+        "wallingford-042",
+        "wallingford-043"
+      ]
+    },
+    {
+      "locator": "3(c)",
+      "title": "Preliminary Payments",
+      "rows": [
+        "wallingford-044",
+        "wallingford-045",
+        "wallingford-046",
+        "wallingford-049",
+        "wallingford-050",
+        "wallingford-051",
+        "wallingford-052"
+      ]
+    },
+    {
+      "locator": "3(c)(1)",
+      "title": "Preliminary Payment - Approval to first building permit",
+      "rows": [
+        "wallingford-047"
+      ]
+    },
+    {
+      "locator": "3(c)(2)",
+      "title": "Preliminary Payment - first building permit to first CO",
+      "rows": [
+        "wallingford-048"
+      ]
+    },
+    {
+      "locator": "3(d)",
+      "title": "Payment of Fees",
+      "rows": [
+        "wallingford-053",
+        "wallingford-054"
+      ]
+    },
+    {
+      "locator": "3(e)",
+      "title": "Effective Date, Term and Termination Events",
+      "rows": [
+        "wallingford-055",
+        "wallingford-056",
+        "wallingford-057",
+        "wallingford-058",
+        "wallingford-059",
+        "wallingford-068",
+        "wallingford-069",
+        "wallingford-070"
+      ]
+    },
+    {
+      "locator": "3(e)(i)",
+      "title": "Termination - DECD agreement terminates",
+      "rows": [
+        "wallingford-060"
+      ]
+    },
+    {
+      "locator": "3(e)(ii)",
+      "title": "Termination - investment/permit failure",
+      "rows": [
+        "wallingford-061"
+      ]
+    },
+    {
+      "locator": "3(e)(iii)",
+      "title": "Termination - cessation of use",
+      "rows": [
+        "wallingford-062"
+      ]
+    },
+    {
+      "locator": "3(e)(iv)",
+      "title": "Termination - mutual agreement",
+      "rows": [
+        "wallingford-063"
+      ]
+    },
+    {
+      "locator": "3(e)(v)",
+      "title": "Termination - change in Legislation",
+      "rows": [
+        "wallingford-064",
+        "wallingford-065"
+      ]
+    },
+    {
+      "locator": "3(e)(vi)",
+      "title": "Termination - condition precedent",
+      "rows": [
+        "wallingford-066"
+      ]
+    },
+    {
+      "locator": "3(e)(vii)",
+      "title": "Termination - uncured default",
+      "rows": [
+        "wallingford-067"
+      ]
+    },
+    {
+      "locator": "3(f)",
+      "title": "Condition Precedent to Obligation to Pay (WED power purchase agreement)",
+      "rows": [
+        "wallingford-071",
+        "wallingford-072",
+        "wallingford-073",
+        "wallingford-074",
+        "wallingford-075",
+        "wallingford-076",
+        "wallingford-077"
+      ]
+    },
+    {
+      "locator": "4",
+      "title": "Information; Annual Visit",
+      "rows": [
+        "wallingford-078",
+        "wallingford-079",
+        "wallingford-080",
+        "wallingford-081"
+      ]
+    },
+    {
+      "locator": "5",
+      "title": "Events of Force Majeure",
+      "rows": [
+        "wallingford-082",
+        "wallingford-083",
+        "wallingford-084",
+        "wallingford-085"
+      ]
+    },
+    {
+      "locator": "6(a)(i)",
+      "title": "Wallingford default - material breach",
+      "rows": [
+        "wallingford-086"
+      ]
+    },
+    {
+      "locator": "6(a)(ii)",
+      "title": "Wallingford default - insolvency",
+      "rows": [
+        "wallingford-087"
+      ]
+    },
+    {
+      "locator": "6(a)",
+      "title": "Events of Default by Wallingford - closing sentence",
+      "rows": [
+        "wallingford-088"
+      ]
+    },
+    {
+      "locator": "6(b)(i)",
+      "title": "Gotspace default - nonpayment",
+      "rows": [
+        "wallingford-089"
+      ]
+    },
+    {
+      "locator": "6(b)(ii)",
+      "title": "Gotspace default - material breach",
+      "rows": [
+        "wallingford-090"
+      ]
+    },
+    {
+      "locator": "6(b)(iii)",
+      "title": "Gotspace default - insolvency",
+      "rows": [
+        "wallingford-091"
+      ]
+    },
+    {
+      "locator": "6(b)(iv)",
+      "title": "Gotspace default - misrepresentation",
+      "rows": [
+        "wallingford-092"
+      ]
+    },
+    {
+      "locator": "6(b)(v)",
+      "title": "Gotspace default - DECD agreement termination",
+      "rows": [
+        "wallingford-093"
+      ]
+    },
+    {
+      "locator": "7",
+      "title": "Remedies on Default (intro, closing paragraphs and retroactive tax recapture)",
+      "rows": [
+        "wallingford-094",
+        "wallingford-097",
+        "wallingford-098",
+        "wallingford-099",
+        "wallingford-100",
+        "wallingford-101",
+        "wallingford-102",
+        "wallingford-103",
+        "wallingford-104",
+        "wallingford-105",
+        "wallingford-106",
+        "wallingford-107",
+        "wallingford-108"
+      ]
+    },
+    {
+      "locator": "7(a)",
+      "title": "Wallingford termination option",
+      "rows": [
+        "wallingford-095"
+      ]
+    },
+    {
+      "locator": "7(b)",
+      "title": "Gotspace termination option",
+      "rows": [
+        "wallingford-096"
+      ]
+    },
+    {
+      "locator": "8(b)(iii)",
+      "title": "Gotspace advice on Owner status",
+      "rows": [
+        "wallingford-109"
+      ]
+    },
+    {
+      "locator": "9",
+      "title": "Governing Law (fee-shifting sentence)",
+      "rows": [
+        "wallingford-110"
+      ]
+    },
+    {
+      "locator": "10",
+      "title": "Assignment",
+      "rows": [
+        "wallingford-111",
+        "wallingford-112",
+        "wallingford-113",
+        "wallingford-114",
+        "wallingford-115"
+      ]
+    },
+    {
+      "locator": "13",
+      "title": "Modifications",
+      "rows": [
+        "wallingford-116"
+      ]
+    },
+    {
+      "locator": "14",
+      "title": "Successors and Assigns",
+      "rows": [
+        "wallingford-117"
+      ]
+    },
+    {
+      "locator": "16",
+      "title": "Further Actions",
+      "rows": [
+        "wallingford-118",
+        "wallingford-119"
+      ]
+    },
+    {
+      "locator": "18",
+      "title": "Severability (fee/exemption preservation proviso)",
+      "rows": [
+        "wallingford-120",
+        "wallingford-121"
+      ]
+    },
+    {
+      "locator": "21",
+      "title": "Confidentiality",
+      "rows": [
+        "wallingford-122",
+        "wallingford-123",
+        "wallingford-124",
+        "wallingford-125",
+        "wallingford-126",
+        "wallingford-127",
+        "wallingford-128",
+        "wallingford-129",
+        "wallingford-130",
+        "wallingford-131",
+        "wallingford-132",
+        "wallingford-133",
+        "wallingford-134",
+        "wallingford-135",
+        "wallingford-136",
+        "wallingford-137",
+        "wallingford-138"
+      ]
+    },
+    {
+      "locator": "22",
+      "title": "No additional municipal tax benefits",
+      "rows": [
+        "wallingford-139",
+        "wallingford-140",
+        "wallingford-141",
+        "wallingford-142"
+      ]
+    },
+    {
+      "locator": "23",
+      "title": "Late Payments",
+      "rows": [
+        "wallingford-143",
+        "wallingford-144"
+      ]
+    },
+    {
+      "locator": "24",
+      "title": "Post-term taxation",
+      "rows": [
+        "wallingford-145"
+      ]
+    },
+    {
+      "locator": "25",
+      "title": "No assessment appeals",
+      "rows": [
+        "wallingford-146",
+        "wallingford-147"
+      ]
+    },
+    {
+      "locator": "26",
+      "title": "Clerical errors",
+      "rows": [
+        "wallingford-148"
+      ]
+    },
+    {
+      "locator": "27.A",
+      "title": "Building Design Criteria - intro",
+      "rows": [
+        "wallingford-149"
+      ]
+    },
+    {
+      "locator": "27.A.1",
+      "title": "Height",
+      "rows": [
+        "wallingford-150",
+        "wallingford-151"
+      ]
+    },
+    {
+      "locator": "27.A.2",
+      "title": "Buildings Facing Residential Streets",
+      "rows": [
+        "wallingford-152",
+        "wallingford-153",
+        "wallingford-154",
+        "wallingford-155",
+        "wallingford-156",
+        "wallingford-157"
+      ]
+    },
+    {
+      "locator": "27.A.3",
+      "title": "Sound",
+      "rows": [
+        "wallingford-158",
+        "wallingford-159",
+        "wallingford-160",
+        "wallingford-161",
+        "wallingford-162",
+        "wallingford-163",
+        "wallingford-164",
+        "wallingford-165",
+        "wallingford-166",
+        "wallingford-167",
+        "wallingford-168",
+        "wallingford-169",
+        "wallingford-170",
+        "wallingford-171",
+        "wallingford-172",
+        "wallingford-173",
+        "wallingford-174",
+        "wallingford-175",
+        "wallingford-176"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "locator": "Header/footer ({!02157023.DOCX; v.} page stamps)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "Preamble",
+      "reason": "other: identifies parties (Town of Wallingford, CT; Gotspace Data Partners LLC, Massachusetts LLC); Execution Date left blank ('____day of _______, 2021'); no obligation"
+    },
+    {
+      "locator": "Recitals (WHEREAS clauses)",
+      "reason": "recital"
+    },
+    {
+      "locator": "Recital 3 - Schedule A parcels",
+      "reason": "other: recital refers to 'see attached schedule A' for the parcels; no Schedule A is included in this copy, so covered properties are unidentified"
+    },
+    {
+      "locator": "NOW THEREFORE clause",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "3(c) opening fragment (p.5)",
+      "reason": "other: first half of the sentence coded at 3(c) row starting on p.6; the clause runs across a page break and the operative verb is on p.6"
+    },
+    {
+      "locator": "8(a)(i)-(iii)",
+      "reason": "other: representations and warranties of Wallingford (authority, approval by legislative body, no litigation); representation_no_ongoing_obligation. Note 8(a)(i) states execution with legislative approval, which this unsigned copy cannot confirm"
+    },
+    {
+      "locator": "8(b)(i)-(ii), 8(b)(iv)-(vii)",
+      "reason": "other: representations and warranties of Gotspace (authority, no litigation, Massachusetts LLC in good standing, no conflicts, binding obligation, signatory authority); representation_no_ongoing_obligation"
+    },
+    {
+      "locator": "9 (except fee-shifting sentence)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "11",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "12",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "14 (first sentence)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "15",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "17",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "18 (first two sentences)",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "19",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "20",
+      "reason": "boilerplate"
+    },
+    {
+      "locator": "21 (item (c), p.18)",
+      "reason": "duplicate_of:wallingford-125 (continuation of the confidentiality exclusions list across the page break)"
+    },
+    {
+      "locator": "Signature page",
+      "reason": "other: signature blocks for Mayor William W. Dickinson, Jr. and Gotspace (Managing Director or CEO) are blank/unsigned; witness lines blank; no obligation"
+    }
+  ]
+}

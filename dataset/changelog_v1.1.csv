@@ -11898,3 +11898,323 @@ obligor_map,obligor_label_added,null,"""breaching Party""","new label from elpas
 obligor_map,obligor_label_added,null,"""non-prevailing Party""","new label from elpaso, canon both from obligor_type",20260924_add_elpaso
 obligor_map,obligor_label_added,null,"""permitted assignee or successor""","new label from elpaso, canon developer from obligor_type",20260924_add_elpaso
 obligor_map,obligor_label_added,null,"""unstated (OCR loss)""","new label from elpaso, canon none from obligor_type",20260924_add_elpaso
+deforest-070,verification,"""city_inspection""","""none_stated""",Text requires compliance with Village ordinances; names no verification method,20261011_noise_verify
+festus-067,page,13,12,Sentence naming 'sound' standards is on physical page 12 of festus.txt,20261011_noise_verify
+frederick-089,verification,"""third_party""","""none_stated""","Text only says monitoring follows Bill 25-05 (Exhibit J, not in source text); verifier not stated",20261011_noise_verify
+frye-010,page,1,3,Clause (2.3) is on physical page 3 of frye.txt,20261011_noise_verify
+frye-013,page,1,3,Clause (2.4) is on physical page 3 of frye.txt,20261011_noise_verify
+frye-015,time.frequency,"""annual""",null,Text says only 'in subsequent years'; no frequency stated,20261011_noise_verify
+lancaster-001,verification,"""third_party""","""none_stated""",3.1.1 does not say who measures; only the Noise Mitigation Plan is certified by an acoustic engineer (3.1.3),20261011_noise_verify
+lancaster-002,verification,"""third_party""","""none_stated""",3.1.1 does not say who measures; only the Noise Mitigation Plan is certified by an acoustic engineer (3.1.3),20261011_noise_verify
+lancaster-006,verification,"""third_party""","""none_stated""",3.1.1 does not say who measures; only the Noise Mitigation Plan is certified by an acoustic engineer (3.1.3),20261011_noise_verify
+lancaster-009,verification,"""third_party""","""none_stated""",3.1.1 does not say who measures; only the Noise Mitigation Plan is certified by an acoustic engineer (3.1.3),20261011_noise_verify
+lancaster-011,verification,"""third_party""","""none_stated""",3.1.1 does not say who measures; only the Noise Mitigation Plan is certified by an acoustic engineer (3.1.3),20261011_noise_verify
+loudoun_crossmill-047,time.start_event,"""data center use proposed""",null,"Timing is set by the deadline 'prior to the approval of the first site plan'; 'For the data center use' is a scope condition, not a start event",20261011_noise_verify
+port_washington-401,uncertainty_flag,null,"""applicability to the data center unclear: a 2004 City development standard that Art. IX of the 2004 Settlement Agreement applies to all new development within Knellsville""",Applicability to the Project Site is not stated in the source,20261011_noise_verify
+port_washington-404,uncertainty_flag,null,"""applicability to the data center unclear: a 2004 City development standard that Art. IX of the 2004 Settlement Agreement applies to all new development within Knellsville""",Applicability to the Project Site is not stated in the source,20261011_noise_verify
+deforest-032,verification,"""third_party""","""none_stated""",5(H) does not say who tests or who decides impairment; only that owners must allow Developer access for baseline testing,20261011_water_trees_verify
+festus-049,page,10,9,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+frederick-013,quantity.unit,"""gallons/day""","""MGD""",Text states million gallons per day,20261011_water_trees_verify
+frederick-087,quantity.unit,"""gallons/day""","""MGD""",Text states million gallons per day,20261011_water_trees_verify
+frederick-206,quantity.unit,"""gallons/day""","""MGD""",Text states million gallons per day,20261011_water_trees_verify
+frye-003,page,1,2,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+frye-004,page,1,2,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+hermantown-001,page,2,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-002,page,2,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-003,page,2,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-004,page,2,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-005,page,3,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-006,page,3,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-146,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-007,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-008,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-009,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-010,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-011,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-012,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-013,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-014,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-015,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-016,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-017,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-018,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-019,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-020,page,3,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-022,page,4,6,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-147,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-023,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-024,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-025,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-026,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-027,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-028,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-029,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-030,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-031,page,5,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-032,page,5,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-033,page,5,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-034,page,5,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-148,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-035,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-036,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-037,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-038,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-039,page,5,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-040,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-041,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-042,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-043,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-044,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-045,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-046,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-047,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-048,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-049,page,7,8,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-149,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-051,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-052,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-053,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-054,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-055,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-056,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-057,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-058,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-059,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-060,page,8,9,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-150,page,9,10,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-110,page,14,13,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-152,page,14,15,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-138,page,16,17,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-153,page,2,5,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-154,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-155,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+hermantown-156,page,4,7,Coded page was the printed page number or off by 1-3; set to the physical page where the statement starts (=====PAGE n===== markers),20261011_water_trees_verify
+lancaster-044,page,10,9,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+lancaster-045,page,10,9,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+loudoun_crossmill-081,page,19,18,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+loudoun_crossmill-135,page,24,25,Statement is on this physical page of the source text (page markers),20261011_water_trees_verify
+port_washington-416,uncertainty_flag,"""unit=landscape points""","""unit=landscape points; applicability to the data center unclear: a 2004 City development standard that Art. IX of the 2004 Settlement Agreement applies to all new development within Knellsville""",Applicability to the Project Site is not stated in the source (same as port_washington-401/404),20261011_water_trees_verify
+port_washington-421,quantity.unit,"""days""","""years""",Text says 'within one year',20261011_water_trees_verify
+port_washington-430,uncertainty_flag,"""unit=landscape points denominator=per 100 lineal ft""","""unit=landscape points denominator=per 100 lineal ft; applicability to the data center unclear: a 2004 City development standard that Art. IX of the 2004 Settlement Agreement applies to all new development within Knellsville""",Applicability to the Project Site is not stated in the source (same as port_washington-401/404),20261011_water_trees_verify
+pima_acquisition-*,ROWS_ADDED,null,181,Pima County Project Blue land-sale Acquisition Agreement CT2500000038 added as project pima_acquisition (binding jobs/wage/damages/buy-back terms); coded under codebook v1.3,20261011_add_pima_cedar_wallingford
+cedar_qts_full-*,ROWS_ADDED,null,252,"QTS Cedar Rapids Amended & Restated Development Agreement (full text, OCR) added as project cedar_qts_full; coded under codebook v1.3",20261011_add_pima_cedar_wallingford
+wallingford-*,ROWS_ADDED,null,176,"Wallingford CT Host Municipality Fee Agreement (Gotspace, 2021, unsigned copy) added as project wallingford; coded under codebook v1.3",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Buyer""","new label from pima_acquisition, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Buyer and Seller""","new label from pima_acquisition, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Buyer or Tenant""","new label from pima_acquisition, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Buyer's Representatives""","new label from pima_acquisition, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Seller""","new label from pima_acquisition, canon city from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Title Company""","new label from pima_acquisition, canon third_party from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Company and City""","new label from cedar_qts_full, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Company and their respective contractors, tenants, and Affiliates""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Company, its successors or assigns""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Developer / Property Owner""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Developer and all of the Property Owners collectively""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Developer and each respective Property Owner""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Developer and respective Property Owner""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Party (Developer or Property Owner)""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Property Owners""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""defaulting Developer or Property Owner""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""duly authorized officer of the Company""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""prevailing Party""","new label from cedar_qts_full, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""respective Property Owner""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""respective Property Owner or Developer""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""respective Property Owner(s)""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""respective Property Owners""","new label from cedar_qts_full, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""transferee""","new label from cedar_qts_full, canon third_party from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Each Party""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Each party""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Either Party""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Gotspace""","new label from wallingford, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Owner Consultant""","new label from wallingford, canon third_party from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Owner Consultant and Owner""","new label from wallingford, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Owner of the property and successors or assigns""","new label from wallingford, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Owners, Operators, Colocation Tenants and affiliates""","new label from wallingford, canon developer from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Wallingford""","new label from wallingford, canon city from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Wallingford Tax Assessor""","new label from wallingford, canon city from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""Wallingford tax assessor""","new label from wallingford, canon city from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""negatively impacted party(ies)""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""non-breaching party""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""party asserting confidentiality""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""party relying on Force Majeure""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+obligor_map,obligor_label_added,null,"""party that would benefit from the amendment""","new label from wallingford, canon both from obligor_type",20261011_add_pima_cedar_wallingford
+frye-019,page,1,3,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-025,page,1,4,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-026,page,1,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-027,page,1,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-028,page,1,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-031,page,1,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-032,page,1,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-038,page,1,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-039,page,1,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-041,page,1,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-042,page,1,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frye-043,page,1,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-054,page,12,11,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-071,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-086,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-110,page,8,9,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-111,page,8,9,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-112,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-113,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+deforest-114,page,15,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-009,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-010,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-011,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-012,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-013,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-105,page,15,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-106,page,15,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-111,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-112,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-113,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-114,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-115,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-117,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-118,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-119,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-120,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-121,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-122,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-123,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-124,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-125,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-126,page,17,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-127,page,18,19,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-128,page,18,19,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-129,page,18,19,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-130,page,18,19,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-131,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-132,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-133,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-134,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-135,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-136,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-137,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-138,page,21,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-139,page,21,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-140,page,21,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-148,page,10,11,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-156,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-157,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-241,page,47,46,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-252,page,48,47,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+desoto-270,page,57,56,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-032,page,11,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-033,page,11,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-092,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-242,page,23,22,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-249,page,24,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+frederick-265,page,27,26,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+lancaster-015,page,4,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+lancaster-016,page,3,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+lancaster-076,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+lancaster-232,page,20,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-001,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-002,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-003,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-004,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-005,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-006,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_qts-007,page,1,2,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-213,page,24,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-214,page,24,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-215,page,24,23,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-225,page,25,24,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-226,page,25,24,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-234,page,39,40,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-235,page,39,40,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-236,page,39,40,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+cedar_google-237,page,39,40,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-060,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-065,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-073,page,18,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-131,page,24,25,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-132,page,24,25,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-133,page,24,25,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+loudoun_crossmill-134,page,24,25,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-054,page,11,10,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-061,page,12,11,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-062,page,12,11,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-065,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-066,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-069,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-070,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-071,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-075,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-076,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-077,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-078,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-079,page,16,15,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-082,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-086,page,18,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-087,page,18,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-097,page,19,18,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-099,page,20,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-100,page,20,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-101,page,20,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-114,page,4,3,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-115,page,4,3,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-117,page,5,4,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-118,page,5,4,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-119,page,5,4,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-120,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-121,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-122,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-123,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-124,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-125,page,6,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-126,page,7,5,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-127,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-128,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-129,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-130,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-131,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-132,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-133,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-134,page,7,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-135,page,8,6,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+festus-140,page,9,10,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-043,page,8,7,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-052,page,9,8,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-084,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-221,page,38,39,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-229,page,45,46,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+beaverdam-230,page,46,47,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-022,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-023,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-024,page,13,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-032,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-037,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-038,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-039,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-052,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-053,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-054,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-055,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-056,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-057,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-058,page,17,16,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-080,page,19,20,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-081,page,19,20,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-082,page,19,20,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-083,page,19,20,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-084,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-085,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-086,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-087,page,19,21,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-089,page,21,22,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-090,page,21,22,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-099,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-100,page,14,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-101,page,15,14,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-104,page,19,20,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+dekalb_vector-107,page,21,22,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-003,page,2,3,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-063,page,11,12,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-069,page,12,13,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-096,page,16,17,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-326,page,47,46,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-338,page,49,48,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-345,page,56,57,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix
+port_washington-427,page,48,49,Coded page did not contain the statement; set to the physical page where the statement starts (unique match of the quote in the page-marked source text),20261011_page_fix

@@ -1,0 +1,66 @@
+{
+  "project_id": "cedar_qts_full",
+  "rows": 252,
+  "bad_json_lines": 0,
+  "rows_with_issues": 0,
+  "span_not_found": 0,
+  "coverage_of_source_chars": 0.518,
+  "uncovered_obligation_sentences": 17,
+  "uncovered_examples": [
+    "in addition to other definitions set forth in this agreement, all capitalized terms used and not otherwise defined herein shall have the following meanings: (1) affiliate means an entity that directly",
+    "-7- (27) east #1 ura project ordinance means the ordinance of the city under which the taxes levied on the east #1 development property shall be divided and a portion paid into east #1 ura project tif",
+    "(36) east #2 ura project ordinance means the ordinance of the city under which the taxes levied on the east #2 development property shall be divided and a portion paid into east #2 ura project tif acc",
+    "(45) east #3 ura project ordinance means the ordinance of the city under which the taxes levied on the east #3 development property shall be divided and a portion paid into east #3 ura project tif acc",
+    "- 9- (54) east #4 ura project ordinance means the ordinance of the city under which the taxes levied on the east #4 development property shall be divided and a portion paid into east #4 ura project ti",
+    "east #1 project phase parcel, east #2 project phase parcel, east #3 project phase parcel, east #4 project phase parcel, west project phase 1 parcel, west project phase 2 parcel and west project phase ",
+    "east #1 project phase, east #2 project phase, east #3 project phase, east #4 project phase, west project phase 1, west project phase 2 and west project phase 3 shall each constitute a separate project",
+    "- 11 - (79) termination date shall have the meaning ascribed to such term in section 1l.10.",
+    "- 15 - (e) approval of plans hereunder is solely for purposes of this agreement and shall not constitute approval for any other city purpose nor subject the city to any liability for the project as co",
+    "if any provision of this agreement or the application thereof to any circumstance is so suspended, the suspension shall not affect other provisions of this agreement which can be given effect without ",
+    "the following shall be \"events of default\" under this agreement and the term \"event of default'' shall mean, whenever it is used in this agreement, any one or more of the following events.",
+    "any titles of the several parts, articles, and sections of this agreement are inserted for convenience of reference only and shall be disregarded in construing or interpreting any of its provisions.",
+    "each provision of this agreement shall survive the occurrence of the other provisions of this agreement to the extent necessary to ensure the full performance of said surviving provision.",
+    "if any provision of this agreement or the application of such provision to any person or circumstance shall be held invalid, then the remainder of this agreement or the application of such provision t",
+    "all other provisions of the agreement shall otherwise remain in full force and effect until termination as provided therein."
+  ],
+  "roles": {
+    "R9_definitions_scope": 23,
+    "R2_performance_limit": 19,
+    "R7_contingent_adaptation": 41,
+    "R8_governance": 48,
+    "R5_information_verification": 20,
+    "R3_community_investment": 8,
+    "R4_fiscal_cost_sharing": 61,
+    "R6_security_remedy": 31,
+    "R1_physical_mitigation": 1
+  },
+  "deontic": {
+    "none": 51,
+    "shall": 131,
+    "shall_not": 43,
+    "may": 25,
+    "reasonable_efforts": 2
+  },
+  "obligor_type": {
+    "none": 9,
+    "developer": 90,
+    "city": 110,
+    "both": 42,
+    "third_party": 1
+  },
+  "verification": {
+    "none_stated": 240,
+    "city_inspection": 2,
+    "self_report": 9,
+    "third_party": 1
+  },
+  "quantity_status": {
+    "absent": 207,
+    "stated": 45
+  },
+  "ledger": {
+    "sections_listed": 278,
+    "row_locators_not_in_ledger": []
+  },
+  "issues": []
+}

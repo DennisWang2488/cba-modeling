@@ -58,7 +58,7 @@ readme = pd.DataFrame({"": [
     "CBA clause dataset, 23 September 2026. Work in progress; single-coder (LLM) coding with programmatic quote verification, no human double-coding yet. Do not read counts as clause frequencies.",
     "",
     "Sheets:",
-    "Registry: 39 documents found by the search (US, 2024-01 to 2026-09), plus one row for a 2017 St. Louis TIF ordinance coded since the pilot and flagged as outside the window; column fas_indexed maps rows to the 10 agreements compared by FAS (Sept 2026). tier A = primary agreement with substantive community terms; B = development agreement with partial terms; C = fiscal-only; G = guidance; ? = news only; pipeline = in negotiation.",
+    "Registry: 40 documents found by the search (US, 2024-01 to 2026-09; the Pima land-sale Acquisition Agreement was added on 11 Oct 2026 because it holds the binding Project Blue jobs terms), plus two rows outside the window kept because they are coded: a 2017 St. Louis TIF ordinance (since the pilot) and a 2021 unsigned Wallingford CT host-fee agreement (added 11 Oct 2026); column fas_indexed maps rows to the 10 agreements compared by FAS (Sept 2026). tier A = primary agreement with substantive community terms; B = development agreement with partial terms; C = fiscal-only; G = guidance; ? = news only; pipeline = in negotiation.",
     "Clauses: 2,197 atomic statements from 19 documents (18 agreements plus the community-benefit sections of the St. Louis TIF ordinance; 4 of them from OCR text), codebook v1.1. Every statement_text is a verbatim quote verified against the source by program.",
     "Summary: statements per document by top-level class.",
     "Classes: the five top-level classes, their definitions, literature sources and model objects.",

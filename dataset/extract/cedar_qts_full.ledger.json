@@ -1,0 +1,1674 @@
+{
+ "project_id": "cedar_qts_full",
+ "source": "sources/cedar_qts_full.pdf (73-page scan) OCR'd with dataset/ocr_pdf.py (PyMuPDF 200 dpi + RapidOCR) to sources/pdftext/cedar_qts_full.txt",
+ "document": "Amended and Restated Development Agreement, City of Cedar Rapids and QTS Cedar Rapids I, LLC and eleven Property Owner affiliates, effective 2 December 2025 (approved by Resolution 1409-12-25, coded as cedar_qts)",
+ "ocr_notes": [
+  "Scan is clean, typed and upright; operative text pp.4-37, signature pages pp.38-50, exhibits pp.51-73. Printed page numbers equal physical pages through p.37; physical p.38 is printed -39- (printed page 38 absent or misnumbered), so physical = printed - 1 from there on.",
+  "Main defect: RapidOCR silently drops whole text lines, roughly one line in 15-25 on operative pages (checked by comparing rendered pages 10, 11, 12, 15-20, 24, 26, 28, 30-37 with the text). Dropped lines often hold a paragraph's first line or the operative verb. Every coded row that spans or adjoins a dropped line names the missing words (read from the scan) in uncertainty_flag.",
+  "Fully lost in OCR: 4.1(f) (Company in material compliance, condition precedent to Public Improvements); definition 1.1(50) East #4 Project Phase; first line of 1.1(80) Unavoidable Delays; operative lines of 10.2(a) and 10.2(b) (City may suspend performance; City may exercise 6.5/6.9 rights for the defaulting phase); 5.3 start date (November 1 after the Employment Date); 5.5 first line; 6.4 first line; 6.7(a) first line; 6.10(a)(ii) subject words; 11.13 tail.",
+  "Garbled numbers: $250,000,0o0 (1.1(69)), $750,0o0,000 (2.2(k)), $1,000,00o,000.00 (6.1(c)), 7o% (6.1(a)(vi)), ninety (9o) days (10.1(e)). All verified against the scan; quantity fields carry the scan values. List markers (ii)/(iii) often read as (i); locators use the printed markers.",
+  "No job, wage or incentive tables exist in the exhibits: Exhibits 1.1-1 hold parcel-to-owner tables (read correctly) and plat excerpts (garbled); Exhibit 4.1 maps have no text. Signature-page names are garbled (e.g. 'Narme: lam Hunsenrli' for Adam Haubenreich); dates are legible."
+ ],
+ "sections": [
+  {
+   "locator": "1.1(6)",
+   "title": "Definitions 1.1(6)",
+   "rows": [
+    "cedar_qts_full-001"
+   ]
+  },
+  {
+   "locator": "1.1(10)",
+   "title": "Definitions 1.1(10)",
+   "rows": [
+    "cedar_qts_full-002"
+   ]
+  },
+  {
+   "locator": "1.1(62)",
+   "title": "Definitions 1.1(62)",
+   "rows": [
+    "cedar_qts_full-003"
+   ]
+  },
+  {
+   "locator": "1.1(68)",
+   "title": "Definitions 1.1(68)",
+   "rows": [
+    "cedar_qts_full-004"
+   ]
+  },
+  {
+   "locator": "1.1(69)",
+   "title": "Definitions 1.1(69)",
+   "rows": [
+    "cedar_qts_full-005"
+   ]
+  },
+  {
+   "locator": "1.1(72)",
+   "title": "Definitions 1.1(72)",
+   "rows": [
+    "cedar_qts_full-006"
+   ]
+  },
+  {
+   "locator": "1.1(74)",
+   "title": "Definitions 1.1(74)",
+   "rows": [
+    "cedar_qts_full-007"
+   ]
+  },
+  {
+   "locator": "1.1(76)",
+   "title": "Definitions 1.1(76)",
+   "rows": [
+    "cedar_qts_full-008"
+   ]
+  },
+  {
+   "locator": "1.1(80)",
+   "title": "Definitions 1.1(80)",
+   "rows": [
+    "cedar_qts_full-009"
+   ]
+  },
+  {
+   "locator": "2.2(g)",
+   "title": "Representations of the Company 2.2(g)",
+   "rows": [
+    "cedar_qts_full-010"
+   ]
+  },
+  {
+   "locator": "2.2(h)",
+   "title": "Representations of the Company 2.2(h)",
+   "rows": [
+    "cedar_qts_full-011",
+    "cedar_qts_full-012"
+   ]
+  },
+  {
+   "locator": "2.2(j)",
+   "title": "Representations of the Company 2.2(j)",
+   "rows": [
+    "cedar_qts_full-013"
+   ]
+  },
+  {
+   "locator": "2.2(k)",
+   "title": "Representations of the Company 2.2(k)",
+   "rows": [
+    "cedar_qts_full-014"
+   ]
+  },
+  {
+   "locator": "3.1(a)",
+   "title": "Construction of Project 3.1(a)",
+   "rows": [
+    "cedar_qts_full-015"
+   ]
+  },
+  {
+   "locator": "3.1(b)",
+   "title": "Construction of Project 3.1(b)",
+   "rows": [
+    "cedar_qts_full-016"
+   ]
+  },
+  {
+   "locator": "3.1(c)",
+   "title": "Construction of Project 3.1(c)",
+   "rows": [
+    "cedar_qts_full-017"
+   ]
+  },
+  {
+   "locator": "3.2(a)",
+   "title": "Plans 3.2(a)",
+   "rows": [
+    "cedar_qts_full-018",
+    "cedar_qts_full-019",
+    "cedar_qts_full-020"
+   ]
+  },
+  {
+   "locator": "3.2(b)",
+   "title": "Plans 3.2(b)",
+   "rows": [
+    "cedar_qts_full-021"
+   ]
+  },
+  {
+   "locator": "3.3(a)",
+   "title": "Commencement and Completion of Construction 3.3(a)",
+   "rows": [
+    "cedar_qts_full-022"
+   ]
+  },
+  {
+   "locator": "3.3(b)",
+   "title": "Commencement and Completion of Construction 3.3(b)",
+   "rows": [
+    "cedar_qts_full-023"
+   ]
+  },
+  {
+   "locator": "3.3(c)",
+   "title": "Commencement and Completion of Construction 3.3(c)",
+   "rows": [
+    "cedar_qts_full-024"
+   ]
+  },
+  {
+   "locator": "3.3(d)",
+   "title": "Commencement and Completion of Construction 3.3(d)",
+   "rows": [
+    "cedar_qts_full-025",
+    "cedar_qts_full-026"
+   ]
+  },
+  {
+   "locator": "3.4(a)",
+   "title": "Certificate of Completion 3.4(a)",
+   "rows": [
+    "cedar_qts_full-027",
+    "cedar_qts_full-028"
+   ]
+  },
+  {
+   "locator": "3.4(b)",
+   "title": "Certificate of Completion 3.4(b)",
+   "rows": [
+    "cedar_qts_full-029"
+   ]
+  },
+  {
+   "locator": "3.5",
+   "title": "Notice of Delays",
+   "rows": [
+    "cedar_qts_full-030"
+   ]
+  },
+  {
+   "locator": "3.6",
+   "title": "Additional Phases",
+   "rows": [
+    "cedar_qts_full-031"
+   ]
+  },
+  {
+   "locator": "3.6(a)",
+   "title": "Additional Phases 3.6(a)",
+   "rows": [
+    "cedar_qts_full-032",
+    "cedar_qts_full-033"
+   ]
+  },
+  {
+   "locator": "3.6(b)",
+   "title": "Additional Phases 3.6(b)",
+   "rows": [
+    "cedar_qts_full-034",
+    "cedar_qts_full-035"
+   ]
+  },
+  {
+   "locator": "3.6(c)",
+   "title": "Additional Phases 3.6(c)",
+   "rows": [
+    "cedar_qts_full-036"
+   ]
+  },
+  {
+   "locator": "4.1",
+   "title": "Conditions to Construction (Public Improvements)",
+   "rows": [
+    "cedar_qts_full-037",
+    "cedar_qts_full-038"
+   ]
+  },
+  {
+   "locator": "4.1(a)",
+   "title": "Conditions to Construction (Public Improvements) 4.1(a)",
+   "rows": [
+    "cedar_qts_full-039"
+   ]
+  },
+  {
+   "locator": "4.1(b)",
+   "title": "Conditions to Construction (Public Improvements) 4.1(b)",
+   "rows": [
+    "cedar_qts_full-040"
+   ]
+  },
+  {
+   "locator": "4.1(c)",
+   "title": "Conditions to Construction (Public Improvements) 4.1(c)",
+   "rows": [
+    "cedar_qts_full-041"
+   ]
+  },
+  {
+   "locator": "4.1(d)",
+   "title": "Conditions to Construction (Public Improvements) 4.1(d)",
+   "rows": [
+    "cedar_qts_full-042"
+   ]
+  },
+  {
+   "locator": "4.1(e)",
+   "title": "Conditions to Construction (Public Improvements) 4.1(e)",
+   "rows": [
+    "cedar_qts_full-043"
+   ]
+  },
+  {
+   "locator": "4.2",
+   "title": "Design of the Public Improvements; No Special Rights",
+   "rows": [
+    "cedar_qts_full-044",
+    "cedar_qts_full-045",
+    "cedar_qts_full-046"
+   ]
+  },
+  {
+   "locator": "4.3",
+   "title": "Construction of the Public Improvements",
+   "rows": [
+    "cedar_qts_full-047",
+    "cedar_qts_full-048"
+   ]
+  },
+  {
+   "locator": "5.1(a)",
+   "title": "Covenants of each Property Owner 5.1(a)",
+   "rows": [
+    "cedar_qts_full-049"
+   ]
+  },
+  {
+   "locator": "5.1(b)",
+   "title": "Covenants of each Property Owner 5.1(b)",
+   "rows": [
+    "cedar_qts_full-050"
+   ]
+  },
+  {
+   "locator": "5.1(c)",
+   "title": "Covenants of each Property Owner 5.1(c)",
+   "rows": [
+    "cedar_qts_full-051"
+   ]
+  },
+  {
+   "locator": "5.1(d)",
+   "title": "Covenants of each Property Owner 5.1(d)",
+   "rows": [
+    "cedar_qts_full-052"
+   ]
+  },
+  {
+   "locator": "5.1(e)",
+   "title": "Covenants of each Property Owner 5.1(e)",
+   "rows": [
+    "cedar_qts_full-053",
+    "cedar_qts_full-054",
+    "cedar_qts_full-055"
+   ]
+  },
+  {
+   "locator": "5.1(f)",
+   "title": "Covenants of each Property Owner 5.1(f)",
+   "rows": [
+    "cedar_qts_full-056",
+    "cedar_qts_full-057"
+   ]
+  },
+  {
+   "locator": "5.1(g)",
+   "title": "Covenants of each Property Owner 5.1(g)",
+   "rows": [
+    "cedar_qts_full-058",
+    "cedar_qts_full-059"
+   ]
+  },
+  {
+   "locator": "5.1(h)",
+   "title": "Covenants of each Property Owner 5.1(h)",
+   "rows": [
+    "cedar_qts_full-060"
+   ]
+  },
+  {
+   "locator": "5.1(i)",
+   "title": "Covenants of each Property Owner 5.1(i)",
+   "rows": [
+    "cedar_qts_full-061",
+    "cedar_qts_full-062"
+   ]
+  },
+  {
+   "locator": "5.2(a)",
+   "title": "Employment 5.2(a)",
+   "rows": [
+    "cedar_qts_full-063"
+   ]
+  },
+  {
+   "locator": "5.2(b)",
+   "title": "Employment 5.2(b)",
+   "rows": [
+    "cedar_qts_full-064"
+   ]
+  },
+  {
+   "locator": "5.3",
+   "title": "Annual Certification",
+   "rows": [
+    "cedar_qts_full-065",
+    "cedar_qts_full-066"
+   ]
+  },
+  {
+   "locator": "5.4",
+   "title": "Annual Meeting",
+   "rows": [
+    "cedar_qts_full-067",
+    "cedar_qts_full-068",
+    "cedar_qts_full-069"
+   ]
+  },
+  {
+   "locator": "5.5",
+   "title": "RISE Grant and Other Programs",
+   "rows": [
+    "cedar_qts_full-070"
+   ]
+  },
+  {
+   "locator": "6.1",
+   "title": "Economic Development Grants",
+   "rows": [
+    "cedar_qts_full-071"
+   ]
+  },
+  {
+   "locator": "6.1(a)(i)",
+   "title": "Economic Development Grants 6.1(a)(i)",
+   "rows": [
+    "cedar_qts_full-072",
+    "cedar_qts_full-073",
+    "cedar_qts_full-074",
+    "cedar_qts_full-075"
+   ]
+  },
+  {
+   "locator": "6.1(a)(ii)",
+   "title": "Economic Development Grants 6.1(a)(ii)",
+   "rows": [
+    "cedar_qts_full-076",
+    "cedar_qts_full-077",
+    "cedar_qts_full-078",
+    "cedar_qts_full-079"
+   ]
+  },
+  {
+   "locator": "6.1(a)(iii)",
+   "title": "Economic Development Grants 6.1(a)(iii)",
+   "rows": [
+    "cedar_qts_full-080",
+    "cedar_qts_full-081",
+    "cedar_qts_full-082",
+    "cedar_qts_full-083"
+   ]
+  },
+  {
+   "locator": "6.1(a)(iv)",
+   "title": "Economic Development Grants 6.1(a)(iv)",
+   "rows": [
+    "cedar_qts_full-084",
+    "cedar_qts_full-085",
+    "cedar_qts_full-086",
+    "cedar_qts_full-087"
+   ]
+  },
+  {
+   "locator": "6.1(a)(v)",
+   "title": "Economic Development Grants 6.1(a)(v)",
+   "rows": [
+    "cedar_qts_full-088",
+    "cedar_qts_full-089",
+    "cedar_qts_full-090",
+    "cedar_qts_full-091"
+   ]
+  },
+  {
+   "locator": "6.1(a)(vi)",
+   "title": "Economic Development Grants 6.1(a)(vi)",
+   "rows": [
+    "cedar_qts_full-092",
+    "cedar_qts_full-093",
+    "cedar_qts_full-094",
+    "cedar_qts_full-095"
+   ]
+  },
+  {
+   "locator": "6.1(a)(vii)",
+   "title": "Economic Development Grants 6.1(a)(vii)",
+   "rows": [
+    "cedar_qts_full-096",
+    "cedar_qts_full-097",
+    "cedar_qts_full-098",
+    "cedar_qts_full-099"
+   ]
+  },
+  {
+   "locator": "6.1(b)(i)",
+   "title": "Economic Development Grants 6.1(b)(i)",
+   "rows": [
+    "cedar_qts_full-100",
+    "cedar_qts_full-101",
+    "cedar_qts_full-102",
+    "cedar_qts_full-103",
+    "cedar_qts_full-104",
+    "cedar_qts_full-105",
+    "cedar_qts_full-106",
+    "cedar_qts_full-107",
+    "cedar_qts_full-108"
+   ]
+  },
+  {
+   "locator": "6.1(b)(ii)",
+   "title": "Economic Development Grants 6.1(b)(ii)",
+   "rows": [
+    "cedar_qts_full-109",
+    "cedar_qts_full-110",
+    "cedar_qts_full-111",
+    "cedar_qts_full-112",
+    "cedar_qts_full-113",
+    "cedar_qts_full-114",
+    "cedar_qts_full-115"
+   ]
+  },
+  {
+   "locator": "6.1(b)(iii)",
+   "title": "Economic Development Grants 6.1(b)(iii)",
+   "rows": [
+    "cedar_qts_full-116",
+    "cedar_qts_full-117",
+    "cedar_qts_full-118",
+    "cedar_qts_full-119",
+    "cedar_qts_full-120",
+    "cedar_qts_full-121",
+    "cedar_qts_full-122"
+   ]
+  },
+  {
+   "locator": "6.1(b)(iv)",
+   "title": "Economic Development Grants 6.1(b)(iv)",
+   "rows": [
+    "cedar_qts_full-123",
+    "cedar_qts_full-124",
+    "cedar_qts_full-125",
+    "cedar_qts_full-126",
+    "cedar_qts_full-127",
+    "cedar_qts_full-128",
+    "cedar_qts_full-129"
+   ]
+  },
+  {
+   "locator": "6.1(b)(v)",
+   "title": "Economic Development Grants 6.1(b)(v)",
+   "rows": [
+    "cedar_qts_full-130",
+    "cedar_qts_full-131",
+    "cedar_qts_full-132",
+    "cedar_qts_full-133",
+    "cedar_qts_full-134",
+    "cedar_qts_full-135",
+    "cedar_qts_full-136"
+   ]
+  },
+  {
+   "locator": "6.1(c)",
+   "title": "Economic Development Grants 6.1(c)",
+   "rows": [
+    "cedar_qts_full-137",
+    "cedar_qts_full-138"
+   ]
+  },
+  {
+   "locator": "6.1(d)",
+   "title": "Economic Development Grants 6.1(d)",
+   "rows": [
+    "cedar_qts_full-139"
+   ]
+  },
+  {
+   "locator": "6.2(a)",
+   "title": "Conditions Precedent 6.2(a)",
+   "rows": [
+    "cedar_qts_full-140"
+   ]
+  },
+  {
+   "locator": "6.2(b)",
+   "title": "Conditions Precedent 6.2(b)",
+   "rows": [
+    "cedar_qts_full-141"
+   ]
+  },
+  {
+   "locator": "6.2(c)",
+   "title": "Conditions Precedent 6.2(c)",
+   "rows": [
+    "cedar_qts_full-142"
+   ]
+  },
+  {
+   "locator": "6.2(d)",
+   "title": "Conditions Precedent 6.2(d)",
+   "rows": [
+    "cedar_qts_full-143"
+   ]
+  },
+  {
+   "locator": "6.2 (closing)",
+   "title": "Conditions Precedent 6.2 (closing)",
+   "rows": [
+    "cedar_qts_full-144",
+    "cedar_qts_full-145"
+   ]
+  },
+  {
+   "locator": "6.3(a)",
+   "title": "Annual Appropriation 6.3(a)",
+   "rows": [
+    "cedar_qts_full-146",
+    "cedar_qts_full-147"
+   ]
+  },
+  {
+   "locator": "6.3(b)",
+   "title": "Annual Appropriation 6.3(b)",
+   "rows": [
+    "cedar_qts_full-148",
+    "cedar_qts_full-149",
+    "cedar_qts_full-150",
+    "cedar_qts_full-151",
+    "cedar_qts_full-152"
+   ]
+  },
+  {
+   "locator": "6.3(c)",
+   "title": "Annual Appropriation 6.3(c)",
+   "rows": [
+    "cedar_qts_full-153"
+   ]
+  },
+  {
+   "locator": "6.3(d)",
+   "title": "Annual Appropriation 6.3(d)",
+   "rows": [
+    "cedar_qts_full-154",
+    "cedar_qts_full-155",
+    "cedar_qts_full-156"
+   ]
+  },
+  {
+   "locator": "6.4",
+   "title": "Use of Other Tax Increments",
+   "rows": [
+    "cedar_qts_full-157"
+   ]
+  },
+  {
+   "locator": "6.5(a)",
+   "title": "Reduction of Grant Payments 6.5(a)",
+   "rows": [
+    "cedar_qts_full-158"
+   ]
+  },
+  {
+   "locator": "6.5(b)",
+   "title": "Reduction of Grant Payments 6.5(b)",
+   "rows": [
+    "cedar_qts_full-159"
+   ]
+  },
+  {
+   "locator": "6.7(a)",
+   "title": "Economic Development Rebates 6.7(a)",
+   "rows": [
+    "cedar_qts_full-160",
+    "cedar_qts_full-161"
+   ]
+  },
+  {
+   "locator": "6.7(b)",
+   "title": "Economic Development Rebates 6.7(b)",
+   "rows": [
+    "cedar_qts_full-162"
+   ]
+  },
+  {
+   "locator": "6.7(c)",
+   "title": "Economic Development Rebates 6.7(c)",
+   "rows": [
+    "cedar_qts_full-163"
+   ]
+  },
+  {
+   "locator": "6.7(d)(i)",
+   "title": "Economic Development Rebates 6.7(d)(i)",
+   "rows": [
+    "cedar_qts_full-164"
+   ]
+  },
+  {
+   "locator": "6.7(d)(ii)",
+   "title": "Economic Development Rebates 6.7(d)(ii)",
+   "rows": [
+    "cedar_qts_full-165"
+   ]
+  },
+  {
+   "locator": "6.7(d)(iii)",
+   "title": "Economic Development Rebates 6.7(d)(iii)",
+   "rows": [
+    "cedar_qts_full-166"
+   ]
+  },
+  {
+   "locator": "6.7(d)(iv)",
+   "title": "Economic Development Rebates 6.7(d)(iv)",
+   "rows": [
+    "cedar_qts_full-167"
+   ]
+  },
+  {
+   "locator": "6.8(a)",
+   "title": "Non-Appropriation/Limited Source of Funding 6.8(a)",
+   "rows": [
+    "cedar_qts_full-168",
+    "cedar_qts_full-169",
+    "cedar_qts_full-170",
+    "cedar_qts_full-171"
+   ]
+  },
+  {
+   "locator": "6.8(b)",
+   "title": "Non-Appropriation/Limited Source of Funding 6.8(b)",
+   "rows": [
+    "cedar_qts_full-172",
+    "cedar_qts_full-173"
+   ]
+  },
+  {
+   "locator": "6.8(c)",
+   "title": "Non-Appropriation/Limited Source of Funding 6.8(c)",
+   "rows": [
+    "cedar_qts_full-174"
+   ]
+  },
+  {
+   "locator": "6.8(d)",
+   "title": "Non-Appropriation/Limited Source of Funding 6.8(d)",
+   "rows": [
+    "cedar_qts_full-175"
+   ]
+  },
+  {
+   "locator": "6.9(a)",
+   "title": "Nonpayment of Economic Development Rebate Payments 6.9(a)",
+   "rows": [
+    "cedar_qts_full-176"
+   ]
+  },
+  {
+   "locator": "6.9(b)",
+   "title": "Nonpayment of Economic Development Rebate Payments 6.9(b)",
+   "rows": [
+    "cedar_qts_full-177",
+    "cedar_qts_full-178"
+   ]
+  },
+  {
+   "locator": "6.10(a)",
+   "title": "Community Betterment Fund 6.10(a)",
+   "rows": [
+    "cedar_qts_full-179"
+   ]
+  },
+  {
+   "locator": "6.10(a)(i)",
+   "title": "Community Betterment Fund 6.10(a)(i)",
+   "rows": [
+    "cedar_qts_full-180"
+   ]
+  },
+  {
+   "locator": "6.10(a)(ii)",
+   "title": "Community Betterment Fund 6.10(a)(ii)",
+   "rows": [
+    "cedar_qts_full-181"
+   ]
+  },
+  {
+   "locator": "6.10(a)(iii)",
+   "title": "Community Betterment Fund 6.10(a)(iii)",
+   "rows": [
+    "cedar_qts_full-182"
+   ]
+  },
+  {
+   "locator": "6.10(b)",
+   "title": "Community Betterment Fund 6.10(b)",
+   "rows": [
+    "cedar_qts_full-183"
+   ]
+  },
+  {
+   "locator": "6.10(c)",
+   "title": "Community Betterment Fund 6.10(c)",
+   "rows": [
+    "cedar_qts_full-184"
+   ]
+  },
+  {
+   "locator": "7.1(a)",
+   "title": "Dedication of Right-of-Way 7.1(a)",
+   "rows": [
+    "cedar_qts_full-185"
+   ]
+  },
+  {
+   "locator": "7.1(b)",
+   "title": "Dedication of Right-of-Way 7.1(b)",
+   "rows": [
+    "cedar_qts_full-186",
+    "cedar_qts_full-187"
+   ]
+  },
+  {
+   "locator": "7.1(c)",
+   "title": "Dedication of Right-of-Way 7.1(c)",
+   "rows": [
+    "cedar_qts_full-188"
+   ]
+  },
+  {
+   "locator": "8.1(a)",
+   "title": "Release and Indemnification Covenants 8.1(a)",
+   "rows": [
+    "cedar_qts_full-189"
+   ]
+  },
+  {
+   "locator": "8.1(b)",
+   "title": "Release and Indemnification Covenants 8.1(b)",
+   "rows": [
+    "cedar_qts_full-190"
+   ]
+  },
+  {
+   "locator": "8.1(c)",
+   "title": "Release and Indemnification Covenants 8.1(c)",
+   "rows": [
+    "cedar_qts_full-191"
+   ]
+  },
+  {
+   "locator": "8.1(d)",
+   "title": "Release and Indemnification Covenants 8.1(d)",
+   "rows": [
+    "cedar_qts_full-192"
+   ]
+  },
+  {
+   "locator": "8.1(e)",
+   "title": "Release and Indemnification Covenants 8.1(e)",
+   "rows": [
+    "cedar_qts_full-193"
+   ]
+  },
+  {
+   "locator": "8.1(f)",
+   "title": "Release and Indemnification Covenants 8.1(f)",
+   "rows": [
+    "cedar_qts_full-194"
+   ]
+  },
+  {
+   "locator": "9.1",
+   "title": "Status of the Company; No Transfer or Assignment",
+   "rows": [
+    "cedar_qts_full-195"
+   ]
+  },
+  {
+   "locator": "9.1(a)",
+   "title": "Status of the Company; No Transfer or Assignment 9.1(a)",
+   "rows": [
+    "cedar_qts_full-196"
+   ]
+  },
+  {
+   "locator": "9.1(b)",
+   "title": "Status of the Company; No Transfer or Assignment 9.1(b)",
+   "rows": [
+    "cedar_qts_full-197",
+    "cedar_qts_full-198"
+   ]
+  },
+  {
+   "locator": "9.2",
+   "title": "Attorney's Fees for Transfer; Provision of Information",
+   "rows": [
+    "cedar_qts_full-199",
+    "cedar_qts_full-200"
+   ]
+  },
+  {
+   "locator": "9.3",
+   "title": "Prohibition Against Use as Non-Taxable or Centrally Assessed Property",
+   "rows": [
+    "cedar_qts_full-201",
+    "cedar_qts_full-202",
+    "cedar_qts_full-203"
+   ]
+  },
+  {
+   "locator": "10.1(a)",
+   "title": "Events of Default Defined 10.1(a)",
+   "rows": [
+    "cedar_qts_full-204"
+   ]
+  },
+  {
+   "locator": "10.1(b)",
+   "title": "Events of Default Defined 10.1(b)",
+   "rows": [
+    "cedar_qts_full-205"
+   ]
+  },
+  {
+   "locator": "10.1(c)",
+   "title": "Events of Default Defined 10.1(c)",
+   "rows": [
+    "cedar_qts_full-206"
+   ]
+  },
+  {
+   "locator": "10.1(d)",
+   "title": "Events of Default Defined 10.1(d)",
+   "rows": [
+    "cedar_qts_full-207"
+   ]
+  },
+  {
+   "locator": "10.1(e)",
+   "title": "Events of Default Defined 10.1(e)",
+   "rows": [
+    "cedar_qts_full-208"
+   ]
+  },
+  {
+   "locator": "10.1(f)",
+   "title": "Events of Default Defined 10.1(f)",
+   "rows": [
+    "cedar_qts_full-209"
+   ]
+  },
+  {
+   "locator": "10.1 (closing)",
+   "title": "Events of Default Defined 10.1 (closing)",
+   "rows": [
+    "cedar_qts_full-210"
+   ]
+  },
+  {
+   "locator": "10.2",
+   "title": "Remedies on Default",
+   "rows": [
+    "cedar_qts_full-211"
+   ]
+  },
+  {
+   "locator": "10.2(a)",
+   "title": "Remedies on Default 10.2(a)",
+   "rows": [
+    "cedar_qts_full-212"
+   ]
+  },
+  {
+   "locator": "10.2(b)",
+   "title": "Remedies on Default 10.2(b)",
+   "rows": [
+    "cedar_qts_full-213"
+   ]
+  },
+  {
+   "locator": "10.2(c)",
+   "title": "Remedies on Default 10.2(c)",
+   "rows": [
+    "cedar_qts_full-214"
+   ]
+  },
+  {
+   "locator": "10.2(d)",
+   "title": "Remedies on Default 10.2(d)",
+   "rows": [
+    "cedar_qts_full-215"
+   ]
+  },
+  {
+   "locator": "10.2(e)",
+   "title": "Remedies on Default 10.2(e)",
+   "rows": [
+    "cedar_qts_full-216"
+   ]
+  },
+  {
+   "locator": "10.2(f)",
+   "title": "Remedies on Default 10.2(f)",
+   "rows": [
+    "cedar_qts_full-217"
+   ]
+  },
+  {
+   "locator": "10.3",
+   "title": "No Remedy Exclusive",
+   "rows": [
+    "cedar_qts_full-218"
+   ]
+  },
+  {
+   "locator": "10.4",
+   "title": "No Implied Waiver",
+   "rows": [
+    "cedar_qts_full-219"
+   ]
+  },
+  {
+   "locator": "10.5",
+   "title": "Agreement to Pay Attorneys' Fees",
+   "rows": [
+    "cedar_qts_full-220"
+   ]
+  },
+  {
+   "locator": "10.6(a)",
+   "title": "Option to Terminate 10.6(a)",
+   "rows": [
+    "cedar_qts_full-221"
+   ]
+  },
+  {
+   "locator": "10.6(b)",
+   "title": "Option to Terminate 10.6(b)",
+   "rows": [
+    "cedar_qts_full-222"
+   ]
+  },
+  {
+   "locator": "10.7",
+   "title": "Effect of Termination",
+   "rows": [
+    "cedar_qts_full-223",
+    "cedar_qts_full-224",
+    "cedar_qts_full-225",
+    "cedar_qts_full-226",
+    "cedar_qts_full-227",
+    "cedar_qts_full-228"
+   ]
+  },
+  {
+   "locator": "11.1",
+   "title": "Conflict of Interest",
+   "rows": [
+    "cedar_qts_full-229"
+   ]
+  },
+  {
+   "locator": "11.3",
+   "title": "Memorandum of Agreement",
+   "rows": [
+    "cedar_qts_full-230",
+    "cedar_qts_full-231"
+   ]
+  },
+  {
+   "locator": "11.7",
+   "title": "Entire Agreement",
+   "rows": [
+    "cedar_qts_full-232"
+   ]
+  },
+  {
+   "locator": "11.8",
+   "title": "Successors and Assigns",
+   "rows": [
+    "cedar_qts_full-233"
+   ]
+  },
+  {
+   "locator": "11.10",
+   "title": "Termination Date",
+   "rows": [
+    "cedar_qts_full-234"
+   ]
+  },
+  {
+   "locator": "11.12",
+   "title": "Amendment; Waiver",
+   "rows": [
+    "cedar_qts_full-235",
+    "cedar_qts_full-236"
+   ]
+  },
+  {
+   "locator": "11.13",
+   "title": "Performance by City",
+   "rows": [
+    "cedar_qts_full-237"
+   ]
+  },
+  {
+   "locator": "11.14",
+   "title": "No Third-Party Beneficiaries",
+   "rows": [
+    "cedar_qts_full-238"
+   ]
+  },
+  {
+   "locator": "11.16",
+   "title": "Consequential Damages",
+   "rows": [
+    "cedar_qts_full-239"
+   ]
+  },
+  {
+   "locator": "11.17(a)",
+   "title": "Confidentiality 11.17(a)",
+   "rows": [
+    "cedar_qts_full-240",
+    "cedar_qts_full-241"
+   ]
+  },
+  {
+   "locator": "11.17(b)",
+   "title": "Confidentiality 11.17(b)",
+   "rows": [
+    "cedar_qts_full-242",
+    "cedar_qts_full-243",
+    "cedar_qts_full-244",
+    "cedar_qts_full-245",
+    "cedar_qts_full-246",
+    "cedar_qts_full-247"
+   ]
+  },
+  {
+   "locator": "11.18",
+   "title": "Good Faith Obligation",
+   "rows": [
+    "cedar_qts_full-248"
+   ]
+  },
+  {
+   "locator": "11.19",
+   "title": "No Joint and Several Liability",
+   "rows": [
+    "cedar_qts_full-249"
+   ]
+  },
+  {
+   "locator": "Exhibit 3.1",
+   "title": "Description of Project",
+   "rows": [
+    "cedar_qts_full-250"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 para.1",
+   "title": "Form of Memorandum of Amended and Restated Agreement Exhibit 11.3 para.1",
+   "rows": [
+    "cedar_qts_full-251"
+   ]
+  },
+  {
+   "locator": "Exhibit 11.3 para.3",
+   "title": "Form of Memorandum of Amended and Restated Agreement Exhibit 11.3 para.3",
+   "rows": [
+    "cedar_qts_full-252"
+   ]
+  }
+ ],
+ "skipped": [
+  {
+   "locator": "Cover page and Table of Contents (pp.1-3)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Preamble (parties)",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "Recitals (WHEREAS clauses, pp.4-5)",
+   "reason": "recital"
+  },
+  {
+   "locator": "1.1 (intro)",
+   "reason": "other:lead_in_covered_by_subparts"
+  },
+  {
+   "locator": "10.1 (intro)",
+   "reason": "other:lead_in_covered_by_subparts"
+  },
+  {
+   "locator": "1.1(1)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(2)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(3)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(4)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(5)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(7)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(8)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(9)",
+   "reason": "duplicate_of:cedar_qts_full-137"
+  },
+  {
+   "locator": "1.1(11)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(12)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(13)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(14)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(15)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(16)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(17)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(18)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(19)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(20)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(21)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(22)",
+   "reason": "other:definition_without_threshold; OCR dropped the definition line (East #1 Development Property)"
+  },
+  {
+   "locator": "1.1(23)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(24)",
+   "reason": "other:definition_without_threshold; OCR dropped first line"
+  },
+  {
+   "locator": "1.1(25)",
+   "reason": "other:definition_without_threshold; OCR dropped first line"
+  },
+  {
+   "locator": "1.1(26)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(27)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(28)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(29)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(30)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(31)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(32)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(33)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(34)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(35)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(36)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(37)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(38)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(39)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(40)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(41)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(42)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(43)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(44)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(45)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(46)",
+   "reason": "other:definition_without_threshold; OCR dropped first line"
+  },
+  {
+   "locator": "1.1(47)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(48)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(49)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(50)",
+   "reason": "other:definition_without_threshold; OCR dropped the whole definition (East #4 Project Phase)"
+  },
+  {
+   "locator": "1.1(51)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(52)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(53)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(54)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(55)",
+   "reason": "other:definition_without_threshold; OCR garbled first line"
+  },
+  {
+   "locator": "1.1(56)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(57)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(58)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(59)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(60)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(61)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(63)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(64)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(65)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(66)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(67)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(70)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(71)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(73)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(75)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(77)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(78)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(79)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(81)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(82)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(83)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(84)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(85)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(86)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(87)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(88)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(89)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(90)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(91)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(92)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(93)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(94)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(95)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(96)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(97)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(98)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "1.1(99)",
+   "reason": "definition_without_threshold"
+  },
+  {
+   "locator": "2.1(a)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.1(b)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(a)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(b)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(c)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(d)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(e)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(f)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "2.2(i)",
+   "reason": "other:representation_no_ongoing_obligation"
+  },
+  {
+   "locator": "3.2(c)",
+   "reason": "other:clarifying_no_new_obligation (approval is for Agreement purposes only; site plans approved by Development Services suffice)"
+  },
+  {
+   "locator": "3.2(d)",
+   "reason": "other:clarifying_no_new_obligation (approval does not waive compliance or Events of Default)"
+  },
+  {
+   "locator": "3.2(e)",
+   "reason": "other:clarifying_no_new_obligation (no City liability from approval)"
+  },
+  {
+   "locator": "3.2(f)",
+   "reason": "other:clarifying_no_new_obligation (Plans may be amended and resubmitted)"
+  },
+  {
+   "locator": "4.1(f)",
+   "reason": "other:OCR dropped the entire paragraph (scan p.18 reads 'The Company is in material compliance with all of the terms and provisions of this Agreement.'); not quotable from the OCR text"
+  },
+  {
+   "locator": "5.1 (intro)",
+   "reason": "other:lead_in_covered_by_subparts (timing 'following completion of the first Project Phase until the Termination Date' recorded in activation_condition)"
+  },
+  {
+   "locator": "6.1(a) (heading)",
+   "reason": "other:lead_in_covered_by_subparts"
+  },
+  {
+   "locator": "6.1(b) (intro)",
+   "reason": "other:lead_in_covered_by_subparts (timing depends on start of Tax Increment collection)"
+  },
+  {
+   "locator": "6.3(a) last sentence",
+   "reason": "boilerplate (severability of suspended provisions; one line dropped by OCR)"
+  },
+  {
+   "locator": "6.6",
+   "reason": "other:Reserved"
+  },
+  {
+   "locator": "6.8(c) last two sentences",
+   "reason": "boilerplate (severability)"
+  },
+  {
+   "locator": "10.3 second sentence",
+   "reason": "boilerplate (no waiver by delay)"
+  },
+  {
+   "locator": "11.2",
+   "reason": "boilerplate (notices; QTS Overland Park KS and City Manager addresses)"
+  },
+  {
+   "locator": "11.4",
+   "reason": "boilerplate"
+  },
+  {
+   "locator": "11.5",
+   "reason": "boilerplate (counterparts; first line dropped by OCR)"
+  },
+  {
+   "locator": "11.6",
+   "reason": "boilerplate (governing law Iowa)"
+  },
+  {
+   "locator": "11.9",
+   "reason": "boilerplate (survival)"
+  },
+  {
+   "locator": "11.11",
+   "reason": "boilerplate (authority of signatories; line dropped by OCR)"
+  },
+  {
+   "locator": "11.15",
+   "reason": "boilerplate (severability; parties to amend invalid provisions)"
+  },
+  {
+   "locator": "Signature and notary pages (pp.38-50)",
+   "reason": "boilerplate (City Manager/Clerk notarized 18 Dec 2025; QTS entities signed 25 Nov 2025 by Authorized Signatory; signer names garbled by OCR)"
+  },
+  {
+   "locator": "Exhibit 1.1 (p.51)",
+   "reason": "other:legal description of Development Property (plat lots), no obligation content"
+  },
+  {
+   "locator": "Exhibit 1.1-1 (pp.52-53)",
+   "reason": "other:parcel-to-owner identification tables (West Phases 1-3 = Lots 1-3 First Addition, DC1-DC3; East #1-#4 = Lots 1-4 Second Addition, DC4-DC7) and plat excerpts (plat text garbled), no obligation content"
+  },
+  {
+   "locator": "Exhibit 3.4 (pp.55-56)",
+   "reason": "boilerplate (form of Certificate of Completion and notary block)"
+  },
+  {
+   "locator": "Exhibit 4.1 (pp.57-58)",
+   "reason": "other:maps of water/sanitary sewer and 76th Avenue improvements, no extractable text (second map also captioned 4.1 although 1.1(76) cites Exhibit 4.2)"
+  },
+  {
+   "locator": "Exhibit 11.3 recitals (pp.59-60)",
+   "reason": "recital"
+  },
+  {
+   "locator": "Exhibit 11.3 para.2",
+   "reason": "other:incorporation by reference of the Agreement into the memorandum, no independent obligation"
+  },
+  {
+   "locator": "Exhibit 11.3 signature/notary forms (pp.61-73)",
+   "reason": "boilerplate (unsigned forms)"
+  }
+ ]
+}

@@ -121,3 +121,42 @@ City Manager or authorized designee,city,City Manager or authorized designee
 "City, its agents and representatives",city,"City, its agents and representatives"
 Company or City,both,Company or City
 Party delayed by Force Majeure,both,Party delayed by Force Majeure
+Buyer,developer,Buyer
+Seller,city,Seller
+Buyer's Representatives,developer,Buyer's Representatives
+Buyer and Seller,both,Buyer and Seller
+Title Company,third_party,Title Company
+Buyer or Tenant,developer,Buyer or Tenant
+respective Property Owner,developer,respective Property Owner
+respective Property Owner(s),developer,respective Property Owner(s)
+Developer and respective Property Owner,developer,Developer and respective Property Owner
+"Company and their respective contractors, tenants, and Affiliates",developer,"Company and their respective contractors, tenants, and Affiliates"
+duly authorized officer of the Company,developer,duly authorized officer of the Company
+Company and City,both,Company and City
+respective Property Owners,developer,respective Property Owners
+Developer and all of the Property Owners collectively,developer,Developer and all of the Property Owners collectively
+Developer and each respective Property Owner,developer,Developer and each respective Property Owner
+transferee,third_party,transferee
+Party (Developer or Property Owner),developer,Party (Developer or Property Owner)
+respective Property Owner or Developer,developer,respective Property Owner or Developer
+"Company, its successors or assigns",developer,"Company, its successors or assigns"
+Developer / Property Owner,developer,Developer / Property Owner
+defaulting Developer or Property Owner,developer,defaulting Developer or Property Owner
+prevailing Party,both,prevailing Party
+Property Owners,developer,Property Owners
+Gotspace,developer,Gotspace
+Wallingford,city,Wallingford
+negatively impacted party(ies),both,negatively impacted party(ies)
+non-breaching party,both,non-breaching party
+Either Party,both,Either Party
+Wallingford tax assessor,city,Wallingford tax assessor
+party relying on Force Majeure,both,party relying on Force Majeure
+Owner of the property and successors or assigns,developer,Owner of the property and successors or assigns
+Wallingford Tax Assessor,city,Wallingford Tax Assessor
+"Owners, Operators, Colocation Tenants and affiliates",developer,"Owners, Operators, Colocation Tenants and affiliates"
+Each Party,both,Each Party
+party that would benefit from the amendment,both,party that would benefit from the amendment
+party asserting confidentiality,both,party asserting confidentiality
+Each party,both,Each party
+Owner Consultant,third_party,Owner Consultant
+Owner Consultant and Owner,developer,Owner Consultant and Owner
