@@ -10,3 +10,5 @@ model/*.aux
 model/*.log
 model/*.out
 model/build.log
+# research notes stay local (not versioned)
+notes/
