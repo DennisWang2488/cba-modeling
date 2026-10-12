@@ -1,0 +1,606 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}
+\newtheorem{assumption}{Assumption}
+\newtheorem{example}{Example}
+\newtheorem{exercise}{Exercise}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newtheorem*{intuition}{Intuition}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Prob}{\Pr}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+
+\title{A Multi-Stage Mitigation Contract\\ \large Course notes on Version 1: model, derivations and exercises}
+\author{}
+\date{12 October 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+These notes write out Version 1 of the multi-stage mitigation contract model in full. A county (the principal) writes a clause that limits a data center's noise; a developer (the agent) chooses how much mitigation to install before opening and fixes any remaining gap afterwards. Version 1 separates what the county \emph{requires} ($m_t$) from what the developer \emph{does} ($w_t$), so that compliance becomes something the model explains instead of assumes. Part~I sets up the model and the mathematical tools it needs, with proofs. Part~II solves the two-stage model: the developer's choice, enforcement of an initial requirement, payment in lieu, and hidden construction quality. Part~III states the multi-stage formulation as a stochastic dynamic program and explains non-anticipativity, the state, and commitment. Every number in the running example is derived step by step. The clause behind the model is Loudoun Cross Mill Proffer III.E; all numbers are illustrative units, not calibrated values.
+\end{abstract}
+
+\tableofcontents
+\bigskip
+
+\paragraph{How to read these notes.} Each section states a result, proves it, and then works it out in the running example. Sections marked $(\ast)$ can be skipped on a first reading. The prerequisites are expectations of random variables, derivatives, and convex functions; Section~\ref{sec:tools} recalls everything else that is used.
+
+\part{Setup}
+
+\section{The clause and the question}\label{sec:clause}
+
+Loudoun Cross Mill Proffer III.E caps the sound emitted by a data center and its mechanical equipment at 55 dB(A), measured at the lot line of contiguous lots zoned for single-family homes. Its enforcement has two steps:
+\begin{enumerate}
+\item \textbf{Before construction} (III.E.a, c.i): a noise study of existing conditions is submitted before the first site plan is approved. If it exceeds the limit, mitigation is shown on the site plan, bonded before approval, and installed before the first certificate of occupancy (CO).
+\item \textbf{After construction} (III.E.b, c.ii): a study within six months of each CO. If it exceeds the limit, the owner certifies corrective measures (60 days), installs them (60 days), runs a follow-up study (60 days) and certifies conformance (60 days). The clause sets no fine.
+\end{enumerate}
+The first noise model took the clause as given and asked how much mitigation the developer installs. Version 1 asks two further questions. \emph{(a) If the county requires a level of mitigation, will the developer install it?} \emph{(b) Which tools, used when, make the developer's choice match what the county wants?}
+
+\section{The model}\label{sec:model}
+
+\subsection{Players and timing}
+
+The \textbf{county} is the principal: it writes the clause at $t=0$ and enforces it. The \textbf{developer} (the Owner in the proffer) is the agent: it chooses mitigation. Residents are affected by noise but do not act in Version 1. Parts~I--II use two stages, $t=0$ (construction) and $t=1$ (operation).
+
+\begin{enumerate}
+\item At $t=0$ the county commits to a clause $\Gamma=(m_0,q,f,B,p,k_F,\phi)$, defined below.
+\item The developer installs mitigation $w_0\ge 0$ at cost $C_E(w_0)$. With probability $q$ the county checks whether $w_0\ge m_0$; a shortfall found by the check costs the developer $f$.
+\item The plant opens. The mitigation actually needed, $X$, is realized.
+\item With probability $p$ a gap $X>w_0$ is detected. If it is, the developer must close it by installing $w_1$ at cost $C_R(w_1)$, pays the correction-procedure cost $k_F$, and pays $\phi$ per unit of gap. A detected gap lasts $\tau$ years before it is closed; an undetected gap lasts $\bar T$ years.
+\end{enumerate}
+
+\subsection{Notation}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$X$ & mitigation needed to meet 55 dB(A); a random variable, $X\ge 0$ \\
+$m_0$ & mitigation the county \emph{requires} before opening \\
+$w_0$, $w_1$ & mitigation the developer \emph{installs} before opening, and after a detected gap \\
+$(z)_+$ & $\max\{z,0\}$; the gap after opening is $G=(X-w_0)_+$ \\
+$C_E(w)$, $C_R(w)$ & cost of mitigation installed during construction, and of later retrofit \\
+$k_F$ & correction-procedure cost (certificates, follow-up study), paid only after a failed study \\
+$\phi$ & payment in lieu per unit of detected gap, paid to residents \\
+$p$ & probability that a gap is detected after opening ($p=1$ with a scheduled study) \\
+$q$, $f$, $B$ & probability that the county checks $w_0\ge m_0$; fine for a shortfall; bond (the most the county can collect) \\
+$\kappa_0$ & county's cost of one construction-stage check \\
+$\tau$, $\bar T$ & years a detected gap lasts (correction period); years an undetected gap lasts \\
+$h$ & harm to residents per unit of gap per year \\
+$\lambda$, $\theta$ & county's weight on a unit of developer cost; on a unit of money received by residents \\
+$F(w)$ & developer's expected cost if it installs $w_0=w$ and then follows the clause \\
+$\tilde w$ & developer's choice when no requirement binds: $\tilde w\in\arg\min_{w\ge 0}F(w)$ \\
+$\Delta(m_0)$ & extra cost of complying with $m_0$: $\min_{w\ge m_0}F(w)-F(\tilde w)$ \\
+$S(w)$, $P(w)$ & expected gap $\E[(X-w)_+]$, and failure probability $\Pr\{X>w\}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Assumptions}
+
+\begin{assumption}[Primitives]\label{as:prim}
+$X\ge 0$ has a known distribution with $\E[X]<\infty$. $C_E$ and $C_R$ are nondecreasing with $C_E(0)=C_R(0)=0$.
+\end{assumption}
+\begin{assumption}[Risk neutrality]\label{as:rn}
+The developer minimizes expected cost; the county minimizes an expected weighted sum (Section~\ref{sec:county}).
+\end{assumption}
+\begin{assumption}[Correction reaches compliance]\label{as:fix}
+Once detected, a gap is closed: $w_0+w_1\ge X$. Mitigation is additive and cannot be removed.
+\end{assumption}
+\begin{assumption}[Commitment]\label{as:commit}
+The county cannot change the clause after $t=0$.
+\end{assumption}
+
+\noindent Linear retrofit cost, $C_R(z)=c_R z$ with $c_R>0$, is used whenever a closed form is wanted.
+
+\subsection{Running example}\label{sec:example}
+
+\begin{example}[Example 1]\label{ex:one}
+$X=1$ or $X=2$ with probability $\tfrac12$ each; $C_E(w)=w^2$; $C_R(z)=z$ (so $c_R=1$); $p=1$ and $k_F=\phi=0$ unless stated.
+\end{example}
+\noindent The marginal cost of initial mitigation, $C_E'(w)=2w$, rises: layout changes and quieter equipment are cheap, heavy enclosures are not. A retrofit costs a constant 1 per unit.
+
+\section{Mathematical toolkit}\label{sec:tools}
+
+This section collects the facts used later, with proofs, so that later derivations can cite them.
+
+\subsection{The expected gap and the failure probability}
+
+For $w\ge 0$ define
+\[
+S(w)=\E\big[(X-w)_+\big],\qquad P(w)=\Pr\{X>w\},\qquad P^-(w)=\Pr\{X\ge w\}.
+\]
+$S(w)$ is the expected amount still missing if $w$ is installed, and $P(w)$ is the probability that the site fails. $P$ and $P^-$ differ only where $X$ has an atom: $P^-(w)-P(w)=\Pr\{X=w\}$.
+
+\begin{lemma}[Tail formula]\label{lem:tail}
+$S(w)=\displaystyle\int_w^\infty P(x)\,dx$.
+\end{lemma}
+\begin{proof}
+For any number $y$, $(y-w)_+=\int_w^\infty \1\{y>x\}\,dx$: the integrand equals 1 exactly for $x\in[w,y)$, an interval of length $(y-w)_+$. Put $y=X$, take expectations, and exchange expectation and integral (Tonelli's theorem; the integrand is nonnegative):
+$S(w)=\int_w^\infty \E[\1\{X>x\}]\,dx=\int_w^\infty P(x)\,dx$.
+\end{proof}
+
+\begin{lemma}[Shape of $S$]\label{lem:S}
+$S$ is nonincreasing and convex. At every $w$ it has one-sided derivatives
+\[
+S'_+(w)=-P(w),\qquad S'_-(w)=-P^-(w)\quad(w>0).
+\]
+If $X$ has no atom at $w$, $S$ is differentiable there with $S'(w)=-P(w)$.
+\end{lemma}
+\begin{proof}
+$P\ge 0$, so by Lemma~\ref{lem:tail} $S$ is nonincreasing. $P$ is nonincreasing, so $S'_+=-P$ is nondecreasing, which is convexity. For the right derivative, $\big(S(w+\epsilon)-S(w)\big)/\epsilon=-\frac1\epsilon\int_w^{w+\epsilon}P(x)\,dx\to -P(w)$ as $\epsilon\downarrow 0$ because $P$ is right-continuous. For the left derivative, $\frac1\epsilon\int_{w-\epsilon}^{w}P(x)\,dx\to \lim_{x\uparrow w}P(x)=\Pr\{X\ge w\}$.
+\end{proof}
+
+\begin{intuition}
+Installing one more unit at level $w$ saves one unit of gap exactly in the states where the site would otherwise fail, which happens with probability $P(w)$. So the marginal saving in expected gap is $P(w)$.
+\end{intuition}
+
+\begin{example}[Example 1]\label{ex:S}
+With $X\in\{1,2\}$ equally likely:
+\[
+S(w)=\begin{cases}1.5-w, & 0\le w\le 1,\\[2pt] \tfrac12(2-w), & 1\le w\le 2,\\[2pt] 0, & w\ge 2,\end{cases}
+\qquad
+P(w)=\begin{cases}1, & 0\le w<1,\\ \tfrac12, & 1\le w<2,\\ 0, & w\ge 2.\end{cases}
+\]
+For instance $S(0.5)=\tfrac12(0.5)+\tfrac12(1.5)=1$. At $w=1$, $S'_-(1)=-1$ and $S'_+(1)=-\tfrac12$: $S$ has a kink where $X$ has an atom.
+\end{example}
+
+\subsection{Minimizing a convex function with kinks}
+
+\begin{lemma}[Optimality condition]\label{lem:opt}
+Let $F$ be convex on an interval $I$. A point $w^*$ in the interior of $I$ minimizes $F$ on $I$ if and only if
+\[
+F'_-(w^*)\le 0\le F'_+(w^*).
+\]
+At the left endpoint $a$ of $I$, $a$ is a minimizer if and only if $F'_+(a)\ge 0$; at the right endpoint $b$, if and only if $F'_-(b)\le 0$.
+\end{lemma}
+\begin{proof}
+For a convex function the difference quotient $(F(w)-F(w^*))/(w-w^*)$ is nondecreasing in $w$. If $F'_+(w^*)\ge 0$, every quotient with $w>w^*$ is $\ge 0$, so $F(w)\ge F(w^*)$ to the right; if $F'_-(w^*)\le 0$, every quotient with $w<w^*$ is $\le 0$, so $F(w)\ge F(w^*)$ to the left. Conversely, if $F'_+(w^*)<0$ then $F(w^*+\epsilon)<F(w^*)$ for small $\epsilon$, so $w^*$ is not a minimizer; symmetrically on the left. The endpoint cases use only one side.
+\end{proof}
+\noindent When $F$ is differentiable at $w^*$ this is the familiar condition $F'(w^*)=0$. The two-sided form is needed because $S$, and therefore the developer's cost, has kinks wherever $X$ has an atom.
+
+\subsection{Monotone comparative statics}
+
+Many results below say ``the optimal choice rises with a parameter.'' They follow from one lemma, a one-dimensional case of Topkis's theorem.
+
+\begin{lemma}[Monotone comparative statics]\label{lem:topkis}
+Let $\Phi(w,s)$ be defined for $w$ in a set $W\subseteq\mathbb R$ and a parameter $s$. Suppose $\Phi$ has \emph{decreasing differences}: for $w'>w$, the difference $\Phi(w',s)-\Phi(w,s)$ is nonincreasing in $s$. Let $w^*(s)$ be the largest minimizer of $\Phi(\cdot,s)$ (assume it exists). Then $w^*(s)$ is nondecreasing in $s$.
+\end{lemma}
+\begin{proof}
+Take $s'>s$, write $w=w^*(s)$, and let $w'$ be any point with $w'<w$. Because $w$ minimizes $\Phi(\cdot,s)$, $\Phi(w,s)-\Phi(w',s)\le 0$. By decreasing differences (applied to the pair $w>w'$), $\Phi(w,s')-\Phi(w',s')\le\Phi(w,s)-\Phi(w',s)\le 0$. So no point below $w$ does strictly better than $w$ at $s'$, and the largest minimizer at $s'$ is at least $w$.
+\end{proof}
+\begin{intuition}
+If raising $s$ makes ``more'' relatively cheaper (or ``less'' relatively costlier) at every comparison, the best choice cannot fall. No derivatives, convexity, or continuity are needed, which matters here because the developer's cost can jump.
+\end{intuition}
+
+\part{The two-stage model}
+
+\section{The developer's choice}\label{sec:dev}
+
+\subsection{The correction}
+
+Suppose a gap is detected after opening. The developer must reach $w_0+w_1\ge X$ (Assumption~\ref{as:fix}). Since $C_R$ is nondecreasing, the cheapest compliant correction is the smallest one:
+\[
+w_1^*=(X-w_0)_+ .
+\]
+If $X\le w_0$ there is nothing to fix and $w_1^*=0$.
+
+\subsection{The developer's expected cost}
+
+Installing $w_0=w$ costs $C_E(w)$ now. Later, with probability $p$ the gap is detected; then the developer pays the retrofit $C_R((X-w)_+)$, the procedure cost $k_F$ if the site failed, and the payment in lieu $\phi\,(X-w)_+$. Hence
+\begin{equation}\label{eq:F}
+F(w)=C_E(w)+p\,\E\Big[C_R\big((X-w)_+\big)+k_F\,\1\{X>w\}+\phi\,(X-w)_+\Big].
+\end{equation}
+With linear retrofit cost $C_R(z)=c_Rz$ this simplifies, by the definitions of $S$ and $P$, to
+\begin{equation}\label{eq:Flin}
+F(w)=C_E(w)+p\,(c_R+\phi)\,S(w)+p\,k_F\,P(w).
+\end{equation}
+Write $\Phi(w)=p\,\E[\cdots]$ for the second term of \eqref{eq:F}, the expected later cost.
+
+\begin{lemma}\label{lem:Phi}
+$\Phi$ is nonincreasing in $w$.
+\end{lemma}
+\begin{proof}
+For each realization of $X$, the three terms inside the expectation are nonincreasing in $w$: $(X-w)_+$ is nonincreasing and $C_R$ is nondecreasing; $\1\{X>w\}$ is nonincreasing. Expectations and the factor $p\ge 0$ preserve this.
+\end{proof}
+
+\subsection{Comparative statics}
+
+\begin{proposition}[More detection, more burden, more mitigation]\label{prop:cs}
+The largest minimizer $\tilde w$ of $F$ is nondecreasing in each of $p$, $k_F$ and $\phi$, for any distribution of $X$.
+\end{proposition}
+\begin{proof}
+Take $w'>w$. Then
+\[
+F(w')-F(w)=\underbrace{C_E(w')-C_E(w)}_{\text{does not depend on }p,k_F,\phi}+\;p\,D(w',w),
+\]
+where
+\[
+D(w',w)=\underbrace{\E\big[C_R((X-w')_+)-C_R((X-w)_+)\big]}_{\le 0}+k_F\underbrace{\big(P(w')-P(w)\big)}_{\le 0}+\phi\underbrace{\big(S(w')-S(w)\big)}_{\le 0}\;\le\;0
+\]
+by Lemma~\ref{lem:Phi}.
+So the difference is nonincreasing in $p$; it is nonincreasing in $k_F$ because $P(w')-P(w)\le 0$; and nonincreasing in $\phi$ because $S(w')-S(w)\le 0$. Apply Lemma~\ref{lem:topkis} with $s=p$, $s=k_F$ or $s=\phi$.
+\end{proof}
+
+\begin{remark}
+A cost the developer pays \emph{whatever} it installs, such as a scheduled study fee $K$, adds a constant to $F$ and does not move $\tilde w$. Only costs that depend on the outcome ($k_F$, $\phi$, the retrofit) change behavior. Who pays a scheduled study matters only for whether the developer builds at all.
+\end{remark}
+
+\subsection{The first-order condition}
+
+\begin{proposition}[Marginal cost now equals marginal saving later]\label{prop:foc}
+Let $C_E$ be convex and differentiable, $C_R(z)=c_Rz$ and $k_F=0$. Then $F$ is convex, and $\tilde w>0$ minimizes $F$ if and only if
+\[
+p\,(c_R+\phi)\,P(\tilde w)\;\le\;C_E'(\tilde w)\;\le\;p\,(c_R+\phi)\,P^-(\tilde w).
+\]
+If $X$ has no atom at $\tilde w$, this reads $C_E'(\tilde w)=p\,(c_R+\phi)\,P(\tilde w)$.
+\end{proposition}
+\begin{proof}
+By \eqref{eq:Flin}, $F=C_E+p(c_R+\phi)S$ is a sum of convex functions (Lemma~\ref{lem:S}), hence convex. Its one-sided derivatives are $F'_\pm(w)=C_E'(w)+p(c_R+\phi)S'_\pm(w)$, and Lemma~\ref{lem:S} gives $S'_+=-P$, $S'_-=-P^-$. Lemma~\ref{lem:opt} requires $F'_-(\tilde w)\le 0\le F'_+(\tilde w)$, which is the displayed condition.
+\end{proof}
+\begin{intuition}
+One more unit now costs $C_E'(w)$. It saves $c_R+\phi$ later, but only if a gap would have been found, which has probability $p\,P(w)$. The developer stops when the two are equal.
+\end{intuition}
+
+\subsection{Example 1, solved}\label{sec:ex1}
+
+\paragraph{Baseline ($p=1$, $k_F=\phi=0$).} By Example~\ref{ex:S},
+\[
+F(w)=w^2+S(w)=\begin{cases} w^2-w+1.5, & 0\le w\le 1,\\ w^2-\tfrac12 w+1, & 1\le w\le 2,\\ w^2, & w\ge 2.\end{cases}
+\]
+On $[0,1]$, $F'(w)=2w-1=0$ at $w=0.5$, with $F(0.5)=0.25-0.5+1.5=1.25$. On $[1,2]$, $F'(w)=2w-\tfrac12>0$, so the best point there is $w=1$ with $F(1)=1.5$. On $[2,\infty)$ the best is $F(2)=4$. Hence
+\[
+\tilde w=0.5,\qquad F(\tilde w)=1.25 .
+\]
+Check with Proposition~\ref{prop:foc}: $C_E'(0.5)=1=1\cdot 1\cdot P(0.5)$. The site fails in both states (it installs $0.5<1\le X$) and is then fixed: total cost $0.25+0.5=0.75$ if $X=1$, and $0.25+1.5=1.75$ if $X=2$, averaging $1.25$.
+
+\paragraph{Imperfect detection ($p<1$).} On $[0,1]$, $F(w)=w^2+p(1.5-w)$, so $F'(w)=2w-p=0$ gives $w=p/2$, with $F(p/2)=1.5p-p^2/4$. Is $w=1$ ever better? $F(1)-F(p/2)=(1+0.5p)-(1.5p-p^2/4)=1-p+p^2/4=(1-p/2)^2\ge 0$, so no. Points above 1 are worse than $w=1$ because $F'(w)=2w-p/2>0$ there. Hence $\tilde w=p/2$, rising in $p$ as Proposition~\ref{prop:cs} predicts.
+
+\paragraph{Payment in lieu ($\phi>0$, $k_F=0$, $p=1$).} Now $F(w)=w^2+(1+\phi)S(w)$.
+\begin{itemize}
+\item On $[0,1]$: $F'(w)=2w-(1+\phi)$, zero at $w=(1+\phi)/2$, which lies in $[0,1]$ when $\phi\le 1$.
+\item At the kink $w=1$: $F'_-(1)=2-(1+\phi)\le 0$ iff $\phi\ge 1$, and $F'_+(1)=2-\tfrac12(1+\phi)\ge 0$ iff $\phi\le 3$. By Lemma~\ref{lem:opt}, $\tilde w=1$ for $1\le\phi\le 3$.
+\item On $[1,2]$: $F'(w)=2w-\tfrac12(1+\phi)$, zero at $w=(1+\phi)/4$, which lies in $[1,2]$ when $3\le\phi\le 7$.
+\item For $\phi\ge 7$: $F'_-(2)=4-\tfrac12(1+\phi)\le 0$ and $F$ rises beyond 2, so $\tilde w=2$.
+\end{itemize}
+\begin{center}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+$\phi$ & 0 & 0.5 & 1 to 3 & 5 & $\ge 7$\\
+\midrule
+$\tilde w$ & 0.5 & 0.75 & 1 & 1.5 & 2\\
+\bottomrule
+\end{tabular}
+\end{center}
+The choice moves continuously, pausing at the kink $w=1$.
+
+\paragraph{Correction burden ($k_F>0$, $\phi=0$, $p=1$).} Now $F(w)=w^2+S(w)+k_F P(w)$, which jumps down by $k_F/2$ at $w=1$ and again at $w=2$, so $F$ is not convex and we compare the best point on each piece.
+\begin{itemize}
+\item On $[0,1)$, $P=1$: $F=w^2-w+1.5+k_F$, minimized at $w=0.5$ with value $1.25+k_F$.
+\item On $[1,2)$, $P=\tfrac12$: $F=w^2-\tfrac12w+1+\tfrac12k_F$, increasing, so the best is $w=1$ with value $1.5+\tfrac12 k_F$.
+\item On $[2,\infty)$: $F=w^2$, best $w=2$ with value $4$.
+\end{itemize}
+$w=1$ beats $w=0.5$ iff $1.5+\tfrac12 k_F<1.25+k_F$, i.e.\ $k_F>0.5$. $w=2$ beats $w=1$ iff $4<1.5+\tfrac12k_F$, i.e.\ $k_F>5$. So $\tilde w=0.5$ for $k_F<0.5$, $\tilde w=1$ for $0.5<k_F<5$, and $\tilde w=2$ for $k_F>5$.
+
+\begin{intuition}
+$k_F$ is paid in full whenever the site fails, however small the gap. Going from 0.5 to 0.8 still fails in both states and saves nothing on $k_F$; only reaching 1, where the $X=1$ state stops failing, saves $k_F/2$. That is why $k_F$ moves the choice in jumps while $\phi$ moves it smoothly.
+\end{intuition}
+
+\section{Enforcing an initial requirement}\label{sec:enforce}
+
+The county now requires $w_0\ge m_0$. Nothing forces the developer to comply; it complies only if non-compliance is costlier. This is the incentive constraint of the model.
+
+\subsection{A one-off fine: all or nothing}
+
+\begin{proposition}[Compliance constraint]\label{prop:ic}
+Suppose a shortfall $w_0<m_0$ found by the check costs a fixed fine $f$, found with probability $q$. Let $\tilde w$ be the developer's unconstrained choice and assume $\tilde w<m_0$. Then the developer's best deviation is $\tilde w$, and it complies if and only if
+\[
+\Delta(m_0)=\min_{w\ge m_0}F(w)-F(\tilde w)\;\le\;q f .
+\]
+If $F$ is convex, $\min_{w\ge m_0}F(w)=F(m_0)$, so $\Delta(m_0)=F(m_0)-F(\tilde w)$.
+\end{proposition}
+\begin{proof}
+Every compliant choice $w\ge m_0$ costs $F(w)$; the best of them costs $\min_{w\ge m_0}F$. Every non-compliant choice $w<m_0$ costs $F(w)+qf$, because the expected fine is the same whatever the size of the shortfall. Among these, $F(w)+qf\ge F(\tilde w)+qf$ with equality at $w=\tilde w$, which is non-compliant since $\tilde w<m_0$. The developer complies iff the best compliant cost does not exceed $F(\tilde w)+qf$, which is the stated inequality. If $F$ is convex and $\tilde w<m_0$, $F$ is nondecreasing on $[m_0,\infty)$ (its right derivative is $\ge F'_+(\tilde w)\ge 0$ there), so the compliant minimum is at $m_0$.
+\end{proof}
+\begin{intuition}
+A fine that does not grow with the shortfall makes ``a little short'' as expensive as ``very short.'' So once the developer decides not to comply, it goes all the way back to its preferred $\tilde w$. The requirement either works fully or has no effect on mitigation at all; in the second case it only moves money.
+\end{intuition}
+
+\paragraph{Example 1.} $F$ is convex here ($k_F=0$). $\Delta(1)=F(1)-F(0.5)=1.5-1.25=0.25$ and $\Delta(2)=4-1.25=2.75$. So requiring $m_0=1$ needs $qf\ge 0.25$, and $m_0=2$ needs $qf\ge 2.75$.
+
+\subsection{Rare checks, large fines}
+
+\begin{corollary}[Becker]\label{cor:becker}
+Let a check cost the county $\kappa_0$ and let the fine be capped by the bond, $f\le B$. To enforce $m_0>\tilde w$ at least cost the county sets $f=B$ and $q=\Delta(m_0)/B$. The enforcement cost is
+\[
+q\,\kappa_0=\frac{\Delta(m_0)\,\kappa_0}{B},
+\]
+decreasing in $B$. If $\Delta(m_0)>B$ the requirement cannot be enforced.
+\end{corollary}
+\begin{proof}
+By Proposition~\ref{prop:ic} the county needs $qf\ge\Delta(m_0)$ with $q\le 1$ and $f\le B$, and pays $q\kappa_0$. For a given $q$ a larger $f$ costs the county nothing, so it sets $f=B$; the smallest feasible $q$ is then $\Delta(m_0)/B$. This is feasible ($q\le 1$) iff $\Delta(m_0)\le B$.
+\end{proof}
+\paragraph{Example 1.} With $B=1$: $m_0=1$ needs $q=0.25$ and costs $0.25\,\kappa_0$; $m_0=2$ would need $q=2.75>1$ and cannot be enforced. With $B=0.2$ even $m_0=1$ cannot be enforced.
+
+\begin{remark}
+This gives one reading of why III.E.c.i \emph{bonds} pre-construction mitigation while post-construction correction is not bonded: the first is an action requirement that must be enforced, the second is backed by a study that always happens ($p=1$).
+\end{remark}
+
+\subsection{A proportional fine: partial compliance}
+
+\begin{proposition}\label{prop:prop}
+Let $F$ be convex, let $m_0>\tilde w$, and let the fine be proportional, $f\,(m_0-w_0)_+$, found with probability $q$. Then the developer installs $m_0$ (complies fully) if and only if
+\[
+q f\;\ge\;F'_-(m_0),
+\]
+the marginal cost of the last unit of mitigation below $m_0$. Otherwise it installs the $w\in[\tilde w,m_0)$ that satisfies $F'_-(w)\le qf\le F'_+(w)$.
+\end{proposition}
+\begin{proof}
+Choices above $m_0$ are no better than $m_0$, as in Proposition~\ref{prop:ic}. On $[0,m_0]$ the developer minimizes $G(w)=F(w)+qf\,(m_0-w)$. $G$ is convex with one-sided derivatives $G'_\pm=F'_\pm-qf$. By Lemma~\ref{lem:opt}, the right endpoint $m_0$ is optimal iff $G'_-(m_0)\le 0$, i.e.\ $F'_-(m_0)\le qf$. Otherwise the minimizer is interior and satisfies $G'_-(w)\le 0\le G'_+(w)$, which is the stated condition; it lies at or above $\tilde w$ because $G'_+(w)=F'_+(w)-qf<0$ for $w<\tilde w$ whenever $qf>0$.
+\end{proof}
+\noindent In words: each missing unit saves $F'$ in mitigation cost and costs $qf$ in expected fine, so the developer stops short where the two are equal, and complies fully only if the expected fine per unit covers the marginal cost of the last unit.
+
+\paragraph{Example 1, $m_0=1$.} On $[0,1]$, $G(w)=w^2-w+1.5+qf(1-w)$, so $G'(w)=2w-1-qf=0$ gives
+\[
+w_0=\min\Big\{\tfrac{1+qf}{2},\,1\Big\}.
+\]
+Full compliance needs $qf\ge F'_-(1)=2\cdot 1-1=1$.
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+$qf$ & 0 & 0.2 & 0.5 & $\ge 1$\\
+\midrule
+$w_0$ & 0.5 & 0.6 & 0.75 & 1\\
+\bottomrule
+\end{tabular}
+\end{center}
+A proportional fine never wastes the requirement entirely, but full compliance needs an expected fine of 1 per unit, against 0.25 in total for the one-off fine. The one-off threshold is an \emph{area}, $\Delta(m_0)=\int_{\tilde w}^{m_0}F'$; the proportional threshold is a \emph{slope}, $F'_-(m_0)$.
+
+\section{The county's problem and payment in lieu}\label{sec:county}
+
+\subsection{The county's objective}
+
+Let $G=(X-w_0)_+$ be the gap at opening. A detected gap lasts $\tau$ years and an undetected gap $\bar T$ years, so expected harm to residents is
+\[
+H(w_0)=h\,S(w_0)\,\big(p\,\tau+(1-p)\,\bar T\big).
+\]
+The county weighs this harm, the developer's cost (weight $\lambda$), its own checking cost, and money residents receive (weight $\theta$):
+\begin{equation}\label{eq:W}
+W=H(w_0)+\lambda\,\E[\text{developer cost}]+q\kappa_0-\theta\,p\,\phi\,S(w_0).
+\end{equation}
+The last term credits the payment in lieu, which is paid only when a gap is detected.
+
+\subsection{Payment in lieu equal to harm}
+
+\begin{proposition}[Alignment]\label{prop:align}
+Let $\lambda=\theta=1$, no requirement ($q=0$), no bond cap on $\phi$, and $p>0$. If
+\[
+\phi^*=h\Big(\tau+\frac{1-p}{p}\,\bar T\Big),
+\]
+then the developer's cost $F$ and the county's objective $W$ differ by a constant. So the developer's choice $\tilde w$ minimizes $W$, for any distribution of $X$ and even if the developer knows $X$ when the county does not. With a scheduled study ($p=1$), $\phi^*=h\tau$.
+\end{proposition}
+\begin{proof}
+With $\lambda=\theta=1$ and $q=0$, \eqref{eq:W} and \eqref{eq:F} give
+\[
+W(w)=F(w)+h\,S(w)\big(p\tau+(1-p)\bar T\big)-p\,\phi\,S(w).
+\]
+The developer's payments cancel against residents' receipts; what remains of $\phi$ is the term $-p\phi S$. Choosing $p\phi=h\big(p\tau+(1-p)\bar T\big)$, i.e.\ $\phi=\phi^*$, makes the last two terms cancel, so $W=F$. If the developer knows $X$, apply the same identity conditional on $X$: for each realization the developer's cost equals the county's objective, so the developer's choice is the county's best choice state by state.
+\end{proof}
+\begin{intuition}
+This is strict liability with damages equal to harm: the developer pays for exactly the harm it causes, so it weighs harm as the county does. Because a gap is found only with probability $p$, and an unfound gap lasts $\bar T$, the payment per detected unit must be scaled up to cover the expected harm per unit of gap.
+\end{intuition}
+\begin{remark}
+The HTML page of Version 1 stated the scaled payment as $h\tau/p$. That is correct only if an undetected gap also lasts $\tau$; with undetected gaps lasting $\bar T$, the formula above is the right one. The alignment fails when $\lambda\neq\theta$ (the transfer no longer nets out), when the bond caps $\phi$, or when $p=0$.
+\end{remark}
+
+\subsection{Three ways to get the same mitigation}
+
+In Example~1, suppose the county wants $w_0=1$. Three tools deliver it.
+\begin{enumerate}
+\item \textbf{Requirement} $m_0=1$, perfectly enforced: developer cost $F(1)=1.5$.
+\item \textbf{Correction burden} $k_F$: by Section~\ref{sec:ex1}, any $k_F\in(0.5,5)$ works. The developer pays $1.5+\tfrac12k_F$; the extra $\tfrac12 k_F$ goes to consultants and paperwork and reduces no noise.
+\item \textbf{Payment in lieu} $\phi=1$: developer cost $F(1)=1+(1+1)\,S(1)=1+2(0.5)=2$, of which $0.5$ is retrofit and $0.5$ is paid to residents in the $X=2$ state.
+\end{enumerate}
+Noise outcomes are identical, so the county compares only the money. Relative to the requirement, the correction burden costs the county $\lambda\cdot\tfrac12 k_F$, and the payment in lieu costs $\lambda\cdot 0.5-\theta\cdot 0.5$. The payment in lieu is better iff
+\[
+0.5(\lambda-\theta)<0.5\,k_F\,\lambda\iff \theta>(1-k_F)\,\lambda .
+\]
+With $k_F=0.6$ this is $\theta>0.4\lambda$; as $k_F\downarrow 0.5$ it tends to $\theta>0.5\lambda$. A payment in lieu costs the developer more but is a transfer, not a waste.
+
+\subsection{Choosing the requirement when enforcement is costly $(\ast)$}
+
+Combine Sections~\ref{sec:enforce} and~\ref{sec:county}. In Example~1 with $\lambda=1$, $p=1$, write $H_0=h\tau$ and $k=\kappa_0/B$. A requirement $m_0\in[0.5,1]$ costs the developer $F(m_0)=m_0^2-m_0+1.5$, and enforcing it costs $k\,\Delta(m_0)$ with $\Delta(m_0)=m_0^2-m_0+0.25=(m_0-0.5)^2$. So
+\[
+W(m_0)=H_0(1.5-m_0)+m_0^2-m_0+1.5+k(m_0-0.5)^2 .
+\]
+Setting $W'(m_0)=-H_0+2m_0-1+2k(m_0-0.5)=0$:
+\[
+m_0^*=\frac{1+H_0+k}{2(1+k)},\qquad\text{valid while } m_0^*\le 1\iff H_0\le 1+k .
+\]
+Checks: with free enforcement ($k=0$), $m_0^*=(1+H_0)/2$, the same mitigation that $\phi=H_0$ induces (Section~\ref{sec:ex1}), as Proposition~\ref{prop:align} predicts. With no harm ($H_0=0$), $m_0^*=\tfrac12=\tilde w$: no requirement. As enforcement gets expensive ($k\to\infty$), $m_0^*\to\tfrac12$: the county gives up on the requirement.
+
+\section{Hidden construction quality}\label{sec:care}
+
+So far installed mitigation always works. Now let it under-perform. Take a site with known need $X=1$ and a requirement $m_0=1$ that is obeyed. Without care, a unit delivers $\eta=1$ or $\eta=0.5$ with probability $\tfrac12$ each; care costs $c$ and guarantees $\eta=1$. The county cannot see care.
+
+\paragraph{Action-based clause.} The developer is liable only if $w_0<m_0$. It installed $w_0=1$, so a low-$\eta$ outcome costs it nothing. Care is never taken.
+
+\paragraph{Outcome-based follow-up (III.E).} If $\eta=0.5$, working mitigation is $0.5$, the gap is $0.5$, and the developer pays the retrofit $0.5$, the burden $k_F$ and the payment $0.5\phi$. Without care this happens with probability $\tfrac12$; care removes it. So care is worth it iff
+\[
+c<\tfrac12\big[\,0.5(1+\phi)+k_F\,\big].
+\]
+With III.E's terms ($\phi=0$): $c<0.25+k_F/2$.
+
+\begin{intuition}
+An action requirement can be met to the letter while the noise stays high. Only a check on outcomes gives the developer a reason to build well. This is also why the model separates ``doing less'' ($w<m$) from ``doing it badly'' (low $\eta$): different clauses catch each.
+\end{intuition}
+
+\part{The multi-stage model}
+
+\section{State and dynamics}\label{sec:dyn}
+
+Stages are $t=0,1,\dots,T$. The meeting's single variable $Z_t$ is split into three sources, because the county sees only the gap and not its cause:
+\begin{align*}
+X_t&=X_{t-1}+\xi_t &&\text{(new need: a new building, more load; nobody's fault)}\\
+E_t&=\delta\,E_{t-1}+\eta_t\,w_{t-L} &&\text{(working mitigation: decay $\delta\le1$, performance $\eta_t$, build lag $L$)}\\
+G_t&=(X_t-E_{t-1})_+ &&\text{(gap during stage $t$)}
+\end{align*}
+The correction rule is $m_t=G_t$: need minus what was \emph{achieved}, not minus earlier need. With $T=1$, $\delta=1$, $L=0$, $\eta=1$ and $X_1=X$, this is the two-stage model of Part~II.
+
+A liability rule combines three triggers:
+\[
+\ell_t=\underbrace{f\,\1\{w_t<m_t,\text{ checked}\}}_{\text{action-based}}+\underbrace{k_F\,\1\{\hat G_t>0\}+\phi\,\hat G_t}_{\text{outcome-based}}+\underbrace{F_{esc}\,\1\{n_t\ge\bar n\}}_{\text{escalation}},
+\]
+where $\hat G_t$ is the measured gap and $n_t$ counts failed corrections. III.E is the point $f=\phi=F_{esc}=0$, $k_F>0$.
+
+\section{The developer's dynamic program}\label{sec:dp}
+
+Let $S_t$ be the state (Section~\ref{sec:info}) and $V_t(S_t)$ the developer's least expected cost from stage $t$ on. Bellman's principle gives the recursion
+\[
+V_t(S_t)=\min_{w_t\ge 0,\,e_t}\Big\{C_t(w_t)+\psi(e_t)+\E\big[\ell_t+\beta\,V_{t+1}(S_{t+1})\,\big|\,S_t,w_t,e_t\big]\Big\},\qquad V_{T+1}=F_T\,(X_T-E_T)_+ ,
+\]
+where $e_t$ is construction care with cost $\psi$, $\beta$ is the discount factor, and $F_T$ is a terminal penalty per unit of gap left at the end (Section~\ref{sec:constraints}). The solution is a policy $w_t=\pi_t(S_t)$, which depends on the clause $\Gamma$.
+
+\paragraph{Why the recursion holds.} Whatever the developer does at $t$, from $t+1$ on it faces the same problem with a new state. If the continuation were not chosen optimally, the total could be lowered by improving it, so an optimal plan must be optimal from every reachable state onward. The expected cost from $t$ therefore splits into the cost at $t$ plus the optimal cost from $t+1$.
+
+\section{The county's problem}
+
+The county chooses $\Gamma$ to minimize
+\[
+\E\Big[\sum_{t=0}^T\beta^t\Big(\sum_g\omega_g\,h_g(G_t)+\lambda\,c^A_t+(1-\alpha)\kappa\,\iota_t-\theta\,\phi\,\hat G_t\Big)\Big]
+\]
+subject to
+\begin{itemize}
+\item \textbf{(IC)} $w_t=\pi_t(S_t)$ solves the developer's program under $\Gamma$;
+\item \textbf{(IR)} $V_0\le V$, the project's value to the developer;
+\item \textbf{(LL)} $\sum_t\ell_t\le B$;
+\item \textbf{(Measurability)} $m_t$, $\iota_t$, $\ell_t$ depend only on what the county observes (Section~\ref{sec:info}).
+\end{itemize}
+Here $g$ indexes resident groups with harm $h_g$ and weight $\omega_g$, $c^A_t$ is the developer's cost at $t$, $\iota_t\in\{0,1\}$ says whether the county runs a study at cost $\kappa$, and $\alpha$ is the share the developer pays. This is a \emph{bilevel} (Stackelberg) problem: the county's constraint (IC) is itself an optimization problem. Harm enters as a discounted sum, so closing a gap one stage earlier removes one stage of $h_g(G_t)$; that is how ``earlier mitigation reduces harm earlier'' enters.
+
+\section{Information, non-anticipativity and the state}\label{sec:info}
+
+\subsection{Information sets}
+
+Let $\mathcal F^A_t$ be what the developer knows at $t$ (its own care, performance, possibly $X_t$) and $\mathcal F^P_t\subseteq\mathcal F^A_t$ what the county knows (checks run and gaps measured).
+
+\begin{definition}[Non-anticipativity]
+A decision rule is non-anticipative if the decision at $t$ is a function of information available at $t$ only: $w_t$ is a function of $\mathcal F^A_t$, and $m_t,\iota_t,\ell_t$ are functions of $\mathcal F^P_t$.
+\end{definition}
+
+\begin{lemma}\label{lem:na}
+Any policy of the form $w_t=\pi_t(S_t)$, where $S_t$ is computed from information available at $t$, is non-anticipative.
+\end{lemma}
+\begin{proof}
+$S_t$ is a function of the history up to $t$, so $\pi_t(S_t)$ is a function of that history too.
+\end{proof}
+
+\noindent So in the dynamic-programming form no explicit non-anticipativity constraint is needed. It must be written explicitly only when the problem is solved as a \emph{scenario tree}, where each scenario $s$ has its own copy $w_t^s$ of every decision; then one adds $w_t^s=w_t^{s'}$ whenever scenarios $s,s'$ share the same history up to $t$.
+
+What does need care is that the two players know different things. The rule $m_1=(X_1-E_0)_+$ is a valid county rule only if a study measures the gap exactly; otherwise the county can write only $m_1=\hat G_1$.
+
+\subsection{The state}
+
+The full history is not needed; a short summary suffices:
+\[
+S_t=\big(E_{t-1},\ \mu_t,\ n_t,\ B_t\big),
+\]
+with working mitigation $E_{t-1}$ (determines the gap), the county's belief $\mu_t$ about $X_t$ (needed when it does not inspect every stage), the count $n_t$ of failed corrections (needed for escalation), and the remaining bond $B_t$ (limits future liability). Components can be dropped when the clause does not use them; with two stages only $E_0$ remains.
+
+\subsection{Commitment}
+
+Under commitment (Assumption~\ref{as:commit}) the county applies the rule $m_1(\cdot)$ written at $t=0$. Without commitment it would choose $m_1$ afresh at $t=1$; a developer who foresees that more mitigation now leads to stricter demands later installs less now (the ratchet effect). A CBA or proffer is a contract signed at $t=0$, so commitment is the default; renegotiation is an extension.
+
+\section{Constraints}\label{sec:constraints}
+
+\paragraph{``The need must eventually be met.''} As a hard constraint $E_T\ge X_T$ in every outcome it is infeasible when $X_T$ is unbounded, and it overrides the county's trade-off between harm and cost. Three alternatives: (i) a hard constraint with a known upper bound on $X$; (ii) a chance constraint $\Pr\{E_T\ge X_T\}\ge 1-\epsilon$; (iii) a terminal penalty $F_T\,G_T$, which tends to (i) as $F_T\to\infty$. Option (iii) fits the recursion of Section~\ref{sec:dp}.
+
+\paragraph{Who pays for inspection.} A scheduled study cost does not depend on the developer's choice and so does not change it (remark after Proposition~\ref{prop:cs}); the share $\alpha$ matters only through (IR). Costs paid only after failure act like a fine.
+
+\paragraph{Irreversibility.} $w_t\ge 0$: installed mitigation cannot be removed and refunded.
+
+\section{Summary of results}
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.06\linewidth}p{0.58\linewidth}p{0.28\linewidth}@{}}
+\toprule
+& Result & Holds for \\
+\midrule
+P\ref{prop:cs} & $\tilde w$ rises with $p$, $k_F$, $\phi$ & any distribution \\
+P\ref{prop:foc} & $C_E'(\tilde w)=p(c_R+\phi)P(\tilde w)$ at the optimum & convex $C_E$, linear $C_R$, $k_F=0$ \\
+P\ref{prop:ic} & One-off fine: comply iff $\Delta(m_0)\le qf$; otherwise no effect & any distribution \\
+C\ref{cor:becker} & Enforcement cost $\Delta\kappa_0/B$; infeasible if $\Delta>B$ & risk neutrality \\
+P\ref{prop:prop} & Proportional fine: full compliance iff $qf\ge F'_-(m_0)$ & convex $F$ \\
+P\ref{prop:align} & $\phi^*=h(\tau+\frac{1-p}{p}\bar T)$ aligns developer and county & $\lambda=\theta$, no cap \\
+\S\ref{sec:care} & Action-based clauses give no reason to take care & example \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Exercises}
+
+\begin{exercise}
+In Example~1 the county requires $m_0=1$ with a one-off fine and $qf=0.2$. What does the developer install, and what does the requirement achieve?
+\end{exercise}
+\noindent\textit{Solution.} $\Delta(1)=0.25>0.2$, so by Proposition~\ref{prop:ic} it installs $\tilde w=0.5$ and pays the expected fine $0.2$. Noise is unchanged; the requirement only moves money.
+
+\begin{exercise}
+Why does a larger bond let the county check less often?
+\end{exercise}
+\noindent\textit{Solution.} Only $qf$ enters the developer's decision. With $f=B$ the needed check probability is $q=\Delta/B$, which falls in $B$. Checks cost the county money; a larger fine does not (Corollary~\ref{cor:becker}).
+
+\begin{exercise}
+Compute $\tilde w$ in Example~1 when $p=0.6$.
+\end{exercise}
+\noindent\textit{Solution.} $\tilde w=p/2=0.3$, with expected cost $1.5(0.6)-0.36/4=0.81$.
+
+\begin{exercise}
+In Example~1 with a scheduled study, a correction period $\tau=0.8$ and harm $h=1.25$ per unit-year, what payment in lieu aligns the developer with the county, and what does the developer install?
+\end{exercise}
+\noindent\textit{Solution.} $\phi^*=h\tau=1$. From the table in Section~\ref{sec:ex1}, $\tilde w=1$.
+
+\begin{exercise}
+Show that with $p=1$ and a proportional fine, the developer in Example~1 complies fully with $m_0=1$ only if the expected fine per missing unit is at least 1. Why is this larger than the 0.25 needed with a one-off fine?
+\end{exercise}
+\noindent\textit{Solution.} Proposition~\ref{prop:prop} with $F'_-(1)=1$. The one-off fine must cover the total saving from not complying, an area of $0.25$; the proportional fine must cover the saving from the last unit, a slope of $1$.
+
+\begin{exercise}
+Why does the dynamic program need no explicit non-anticipativity constraint, while the scenario-tree formulation does?
+\end{exercise}
+\noindent\textit{Solution.} In the dynamic program every decision is a function of the current state, which contains only the past (Lemma~\ref{lem:na}). In a scenario tree each scenario has its own decision variables, and nothing stops them from differing between scenarios that look identical up to $t$ unless a constraint says so.
+
+\begin{exercise}
+A clause requires $m_0=1$ and has no post-construction study. The developer installs exactly 1, carelessly. What happens?
+\end{exercise}
+\noindent\textit{Solution.} It meets the requirement and owes nothing. If $\eta=0.5$, the site exceeds the limit and nobody finds out (Section~\ref{sec:care}).
+
+\appendix
+\section{Proof details for discrete distributions}
+
+When $X$ takes finitely many values $x_1<\dots<x_n$ with probabilities $\pi_1,\dots,\pi_n$,
+\[
+S(w)=\sum_{i:\,x_i>w}\pi_i\,(x_i-w),\qquad P(w)=\sum_{i:\,x_i>w}\pi_i .
+\]
+$S$ is piecewise linear with slope $-P(w)$ on each interval $(x_{j},x_{j+1})$ and kinks at the $x_i$, where the slope rises by $\pi_i$. This is Lemma~\ref{lem:S} in elementary form: between atoms the formula is linear in $w$, and crossing an atom $x_i$ removes the term $\pi_i(x_i-w)$ from the sum. Example~\ref{ex:S} is the case $x=(1,2)$, $\pi=(\tfrac12,\tfrac12)$.
+
+\section*{Sources}
+Loudoun Cross Mill proposed proffer III.E (\texttt{sources/loudoun\_crossmill.pdf}, physical pp.\ 13--15); meeting note of 8 October 2026 (\texttt{notes/meeting\_note\_2026-10-08.tex}); Version 1 HTML page of 10 October 2026. Background: Becker (1968) on the probability and size of sanctions; Shavell (1984) on liability versus safety regulation; Topkis (1978) on monotone comparative statics; Laffont and Tirole (1993) on commitment and the ratchet effect.
+
+\end{document}
