@@ -2,7 +2,10 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{booktabs}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{enumitem}
+\usepackage{needspace}
 \usepackage[hidelinks]{hyperref}
 \setlist{itemsep=2pt}
 
@@ -23,7 +26,7 @@
 \newcommand{\1}{\mathbf{1}}
 \newcommand{\pos}[1]{\left(#1\right)_+}
 
-\title{A Multi-Stage Mitigation Contract\\ \large Course notes on Version 1: model, derivations and exercises}
+\title{A Multi-Stage Contract for Community Commitments\\ \large Course notes on Version 1: model, derivations and exercises}
 \author{}
 \date{12 October 2026 (working draft)}
 
@@ -31,60 +34,62 @@
 \maketitle
 
 \begin{abstract}
-These notes write out Version 1 of the multi-stage mitigation contract model in full. A county (the principal) writes a clause that limits a data center's noise; a developer (the agent) chooses how much mitigation to install before opening and fixes any remaining gap afterwards. Version 1 separates what the county \emph{requires} ($m_t$) from what the developer \emph{does} ($w_t$), so that compliance becomes something the model explains instead of assumes. Part~I sets up the model and the mathematical tools it needs, with proofs. Part~II solves the two-stage model: the developer's choice, enforcement of an initial requirement, payment in lieu, and hidden construction quality. Part~III states the multi-stage formulation as a stochastic dynamic program and explains non-anticipativity, the state, and commitment. Every number in the running example is derived step by step. The clause behind the model is Loudoun Cross Mill Proffer III.E; all numbers are illustrative units, not calibrated values.
+Data-center agreements contain many commitments: limits on noise and water use, required cooling technology, buffers and planting, job and wage targets, investment minimums. Each one is a promise of a measurable result, checked in some way, with some consequence if it is not met. These notes write out Version 1 of a model of such a commitment. A county (the principal) writes the clause; a developer (the agent) decides how much to do before opening and must fix any shortfall found afterwards. Version 1 separates what the county \emph{requires} ($m_t$) from what the developer \emph{does} ($w_t$), so that compliance becomes something the model explains instead of assumes. The model is stated for a generic commitment. The running example is the noise clause that motivated it, Loudoun Cross Mill Proffer III.E, and Section~\ref{sec:many} shows how the same symbols describe water, landscaping, jobs and the other decision variables in our clause dataset, without changing the mathematics. Part~I sets up the model and the mathematical tools, with proofs. Part~II solves the two-stage model: the developer's choice, enforcement of an initial requirement, payment in lieu, and hidden construction quality. Part~III states the multi-stage formulation as a stochastic dynamic program and explains non-anticipativity, the state, and the county's commitment to its rules. All numbers are illustrative units, not calibrated values.
 \end{abstract}
 
 \tableofcontents
 \bigskip
 
-\paragraph{How to read these notes.} Each section states a result, proves it, and then works it out in the running example. Sections marked $(\ast)$ can be skipped on a first reading. The prerequisites are expectations of random variables, derivatives, and convex functions; Section~\ref{sec:tools} recalls everything else that is used.
+\paragraph{How to read these notes.} Each section states a result, proves it, works it out in the running example, and then says what it means for other commitments. Sections marked $(\ast)$ can be skipped on a first reading. The prerequisites are expectations of random variables, derivatives, and convex functions; Section~\ref{sec:tools} recalls everything else that is used.
 
 \part{Setup}
 
-\section{The clause and the question}\label{sec:clause}
+\section{Commitments and the question}\label{sec:clause}
 
-Loudoun Cross Mill Proffer III.E caps the sound emitted by a data center and its mechanical equipment at 55 dB(A), measured at the lot line of contiguous lots zoned for single-family homes. Its enforcement has two steps:
+A \textbf{commitment} is a clause in which the developer promises a measurable result: a noise level, a water-use cap, a planting density, a number of jobs. Every commitment has three parts: \emph{what} is promised, \emph{how} the county finds out whether it was met, and \emph{what happens} if it was not. Our clause dataset (24 agreements, 3,572 coded statements) lists 24 candidate decision variables of this kind; Section~\ref{sec:many} maps them to the model.
+
+The running example is the commitment that motivated the model. Loudoun Cross Mill Proffer III.E caps the sound emitted by a data center and its mechanical equipment at 55 dB(A), measured at the lot line of contiguous lots zoned for single-family homes. Its enforcement has two steps:
 \begin{enumerate}
 \item \textbf{Before construction} (III.E.a, c.i): a noise study of existing conditions is submitted before the first site plan is approved. If it exceeds the limit, mitigation is shown on the site plan, bonded before approval, and installed before the first certificate of occupancy (CO).
 \item \textbf{After construction} (III.E.b, c.ii): a study within six months of each CO. If it exceeds the limit, the owner certifies corrective measures (60 days), installs them (60 days), runs a follow-up study (60 days) and certifies conformance (60 days). The clause sets no fine.
 \end{enumerate}
-The first noise model took the clause as given and asked how much mitigation the developer installs. Version 1 asks two further questions. \emph{(a) If the county requires a level of mitigation, will the developer install it?} \emph{(b) Which tools, used when, make the developer's choice match what the county wants?}
+The first noise model took the clause as given and asked how much the developer does. Version 1 asks two further questions, for any commitment. \emph{(a) If the county requires a level of action, will the developer take it?} \emph{(b) Which tools, used when, make the developer's choice match what the county wants?}
 
 \section{The model}\label{sec:model}
 
 \subsection{Players and timing}
 
-The \textbf{county} is the principal: it writes the clause at $t=0$ and enforces it. The \textbf{developer} (the Owner in the proffer) is the agent: it chooses mitigation. Residents are affected by noise but do not act in Version 1. Parts~I--II use two stages, $t=0$ (construction) and $t=1$ (operation).
+The \textbf{county} is the principal: it writes the clause at $t=0$ and enforces it. The \textbf{developer} (the Owner in the proffer) is the agent: it chooses how much to do to meet the commitment, called its \emph{action}. Residents are affected by the outcome but do not act in Version 1. Parts~I--II use two stages, $t=0$ (construction) and $t=1$ (operation).
 
 \begin{enumerate}
 \item At $t=0$ the county commits to a clause $\Gamma=(m_0,q,f,B,p,k_F,\phi)$, defined below.
-\item The developer installs mitigation $w_0\ge 0$ at cost $C_E(w_0)$. With probability $q$ the county checks whether $w_0\ge m_0$; a shortfall found by the check costs the developer $f$.
-\item The plant opens. The mitigation actually needed, $X$, is realized.
-\item With probability $p$ a gap $X>w_0$ is detected. If it is, the developer must close it by installing $w_1$ at cost $C_R(w_1)$, pays the correction-procedure cost $k_F$, and pays $\phi$ per unit of gap. A detected gap lasts $\tau$ years before it is closed; an undetected gap lasts $\bar T$ years.
+\item The developer takes action $w_0\ge 0$ at cost $C_E(w_0)$. With probability $q$ the county checks whether $w_0\ge m_0$; a shortfall found by the check costs the developer $f$.
+\item The plant opens. The action actually needed to meet the commitment, $X$, is realized.
+\item With probability $p$ a gap $X>w_0$ is detected. If it is, the developer must close it with further action $w_1$ at cost $C_R(w_1)$, pays the correction-procedure cost $k_F$, and pays $\phi$ per unit of gap. A detected gap lasts $\tau$ years before it is closed; an undetected gap lasts $\bar T$ years.
 \end{enumerate}
 
 \subsection{Notation}
 
 \begin{center}
 \small
-\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\begin{tabular}{@{}lp{0.66\linewidth}@{}}
 \toprule
-Symbol & Meaning \\
+Symbol & Meaning (noise example in brackets) \\
 \midrule
-$X$ & mitigation needed to meet 55 dB(A); a random variable, $X\ge 0$ \\
-$m_0$ & mitigation the county \emph{requires} before opening \\
-$w_0$, $w_1$ & mitigation the developer \emph{installs} before opening, and after a detected gap \\
+$X$ & action needed to meet the commitment; a random variable, $X\ge 0$ [mitigation needed to reach 55 dB(A)] \\
+$m_0$ & action the county \emph{requires} before opening [mitigation shown on the site plan] \\
+$w_0$, $w_1$ & action the developer \emph{takes} before opening, and after a detected gap [mitigation installed; retrofit] \\
 $(z)_+$ & $\max\{z,0\}$; the gap after opening is $G=(X-w_0)_+$ \\
-$C_E(w)$, $C_R(w)$ & cost of mitigation installed during construction, and of later retrofit \\
-$k_F$ & correction-procedure cost (certificates, follow-up study), paid only after a failed study \\
-$\phi$ & payment in lieu per unit of detected gap, paid to residents \\
+$C_E(w)$, $C_R(w)$ & cost of action taken during construction, and of later corrective action \\
+$k_F$ & failure-triggered cost: paid in full whenever a gap is found, whatever its size [certificates, follow-up study] \\
+$\phi$ & payment per unit of detected gap (payment in lieu) \\
 $p$ & probability that a gap is detected after opening ($p=1$ with a scheduled study) \\
 $q$, $f$, $B$ & probability that the county checks $w_0\ge m_0$; fine for a shortfall; bond (the most the county can collect) \\
 $\kappa_0$ & county's cost of one construction-stage check \\
 $\tau$, $\bar T$ & years a detected gap lasts (correction period); years an undetected gap lasts \\
-$h$ & harm to residents per unit of gap per year \\
-$\lambda$, $\theta$ & county's weight on a unit of developer cost; on a unit of money received by residents \\
-$F(w)$ & developer's expected cost if it installs $w_0=w$ and then follows the clause \\
+$h$ & harm per unit of gap per year (to residents, or to the county) \\
+$\lambda$, $\theta$ & county's weight on a unit of developer cost; on a unit of money paid to those harmed \\
+$F(w)$ & developer's expected cost if it takes $w_0=w$ and then follows the clause \\
 $\tilde w$ & developer's choice when no requirement binds: $\tilde w\in\arg\min_{w\ge 0}F(w)$ \\
 $\Delta(m_0)$ & extra cost of complying with $m_0$: $\min_{w\ge m_0}F(w)-F(\tilde w)$ \\
 $S(w)$, $P(w)$ & expected gap $\E[(X-w)_+]$, and failure probability $\Pr\{X>w\}$ \\
@@ -101,20 +106,68 @@ $X\ge 0$ has a known distribution with $\E[X]<\infty$. $C_E$ and $C_R$ are nonde
 The developer minimizes expected cost; the county minimizes an expected weighted sum (Section~\ref{sec:county}).
 \end{assumption}
 \begin{assumption}[Correction reaches compliance]\label{as:fix}
-Once detected, a gap is closed: $w_0+w_1\ge X$. Mitigation is additive and cannot be removed.
+Once detected, a gap is closed: $w_0+w_1\ge X$. Action is additive and cannot be undone.
 \end{assumption}
-\begin{assumption}[Commitment]\label{as:commit}
+\begin{assumption}[County commitment]\label{as:commit}
 The county cannot change the clause after $t=0$.
 \end{assumption}
 
-\noindent Linear retrofit cost, $C_R(z)=c_R z$ with $c_R>0$, is used whenever a closed form is wanted.
+\noindent Linear corrective cost, $C_R(z)=c_R z$ with $c_R>0$, is used whenever a closed form is wanted.
+
+\subsection{One model, many commitments}\label{sec:many}
+
+Nothing in the mathematics below uses the fact that the commitment is about noise. What changes from one commitment to another is the \emph{reading} of the symbols and which parameters the real clause sets. This section gives that reading for the decision variables (DV) in the clause dataset (\texttt{dataset/decision\_variables\_v1.csv}); the examples come from the clause tables checked against the source text.
+
+\paragraph{Outcome and action commitments.} An \emph{outcome commitment} promises a measured result (a noise level, a water cap, a job count). Its need $X$ is uncertain when the developer acts, and a later check can find a gap; Sections~\ref{sec:dev} and~\ref{sec:county} apply. An \emph{action commitment} promises a specific action (a cooling technology, a buffer shown on the site plan). The need is the required action itself, $X=m_0$, and there is no outcome to measure; Section~\ref{sec:enforce} applies, and Section~\ref{sec:care} explains what such a clause misses.
+
+\paragraph{Harm-limiting and benefit-delivery commitments.} For a harm-limiting commitment (noise, water) the gap is excess harm, borne by residents. For a benefit-delivery commitment (jobs, investment) the gap is the shortfall from the promised benefit, $G=(\text{target}-\text{delivered})_+$, and the loss falls on the county and its residents. The mathematics is the same; only the reading of $h$ and of who receives $\phi$ changes.
+
+\begin{center}
+\small
+\begin{tabular}{@{}L{0.2\linewidth}L{0.11\linewidth}L{0.3\linewidth}L{0.3\linewidth}@{}}
+\toprule
+Commitment (DV) & Type & Reading of $X$, $w$, $G$ & Example in the data \\
+\midrule
+Noise limit (DV02) & outcome, harm & mitigation needed for the limit; mitigation installed; excess over the limit & Loudoun III.E: 55 dB(A), one study after each CO \\
+Water cap or source (DV01) & outcome, harm & water-saving capacity needed to stay under the cap; capacity installed; use above the cap & Lancaster: 20{,}000 gal/day per campus, no metering or reporting \\
+Generator emissions and run hours (DV05) & outcome, harm & low-emission equipment and operating limits needed; installed; excess hours or emissions & Lancaster: testing only in daytime, not on Sundays \\
+Cooling technology (DV03) & action & required system; system installed; $X=m_0$ & Loudoun V.A: low-water or closed-loop cooling, checked at site-plan approval; Frye: ban on evaporative cooling \\
+Buffers, screening, planting (DV06) & action, then outcome & planting and screening required; planted; dead or missing plants & Loudoun: shown on the site plan and bonded; replanting with 5 years of annual monitoring \\
+Jobs and wages (DV07) & outcome, benefit & hiring capacity needed for the target; hiring and training done before opening; jobs below target & Pima: 75 FTE at \$75{,}000 average by month 84, kept for 2 years \\
+Investment minimum (DV08) & outcome, benefit & investment needed; investment made; shortfall & Cedar QTS: \$250M per phase \\
+Renewable share (DV04) & outcome, harm & certificates or contracts needed; acquired; shortfall & Pima MOA: renewable commitment with third-party verification \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\needspace{12\baselineskip}\paragraph{Enforcement tools.} The enforcement decision variables are parameters of the clause $\Gamma$:
+\begin{center}
+\small
+\begin{tabular}{@{}L{0.34\linewidth}L{0.2\linewidth}L{0.36\linewidth}@{}}
+\toprule
+Decision variable & Parameter & Example in the data \\
+\midrule
+Reporting duty (DV17), inspection or audit (DV18) & $p$, $q$ & Loudoun: study after each CO ($p=1$ once); Pima jobs: signed certificates every six months for 2 years, no audit \\
+Security: bond, letter of credit, escrow (DV19) & $B$ & Loudoun: mitigation and planting bonded before site-plan approval \\
+Cure period (DV20) & $\tau$ & III.E.c.ii: four 60-day steps; Pima jobs: 60 days \\
+Damages or penalty (DV21) & $f$, $\phi$, $k_F$ & Pima: \$12{,}500 per missing job ($\phi$-type), capped; Cedar QTS: whole next grant lost for any shortfall ($k_F$-type) \\
+Price for falling short (DV12) & $\phi$ & as above \\
+Termination and remedies (DV22) & escalation, $F_T$ & Wallingford: substantial noise noncompliance is a breach leading to termination and partial tax recapture \\
+Term and duration (DV23) & $T$ & Pima jobs: 2-year reporting period \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Payments and incentives.} Community payments, payment bases, tax abatements, PILOTs and payment triggers (DV09--DV11, DV14--DV16) are transfers. In Version 1 they enter only through the developer's participation constraint and the weight $\theta$. When an incentive is withheld because a commitment is missed, as in the Cedar Rapids and El Paso jobs terms, the withheld incentive plays the role of $k_F$ or $\phi$ in this model; treating the unpaid incentive as collateral, with its own limit in place of $B$, is a later revision. Who allocates community money (DV13) and assignment of the agreement (DV24) are governance terms outside the model.
 
 \subsection{Running example}\label{sec:example}
 
-\begin{example}[Example 1]\label{ex:one}
+\begin{example}[Noise]\label{ex:one}
 $X=1$ or $X=2$ with probability $\tfrac12$ each; $C_E(w)=w^2$; $C_R(z)=z$ (so $c_R=1$); $p=1$ and $k_F=\phi=0$ unless stated.
 \end{example}
-\noindent The marginal cost of initial mitigation, $C_E'(w)=2w$, rises: layout changes and quieter equipment are cheap, heavy enclosures are not. A retrofit costs a constant 1 per unit.
+\noindent The marginal cost of initial action, $C_E'(w)=2w$, rises: for noise, layout changes and quieter equipment are cheap, heavy enclosures are not. A later correction costs a constant 1 per unit.
+
+\paragraph{The same numbers, read as other commitments.} The example is referred to below as Example~1. Its numbers can be read for any outcome commitment. For a \emph{water cap}, $X$ is the water-saving capacity needed to keep use under the cap once the actual cooling load is known, $w_0$ is efficient equipment installed during construction, and a correction is a later retrofit. For a \emph{jobs target}, $X$ is the hiring effort needed to reach the target in the actual labor market, $w_0$ is recruitment and training done before opening, and a correction is later recruitment at a higher cost per hire. Every derivation below holds word for word under either reading.
 
 \section{Mathematical toolkit}\label{sec:tools}
 
@@ -151,7 +204,7 @@ $P\ge 0$, so by Lemma~\ref{lem:tail} $S$ is nonincreasing. $P$ is nonincreasing,
 Installing one more unit at level $w$ saves one unit of gap exactly in the states where the site would otherwise fail, which happens with probability $P(w)$. So the marginal saving in expected gap is $P(w)$.
 \end{intuition}
 
-\begin{example}[Example 1]\label{ex:S}
+\begin{example}[Expected gap in Example~1]\label{ex:S}
 With $X\in\{1,2\}$ equally likely:
 \[
 S(w)=\begin{cases}1.5-w, & 0\le w\le 1,\\[2pt] \tfrac12(2-w), & 1\le w\le 2,\\[2pt] 0, & w\ge 2,\end{cases}
@@ -203,11 +256,11 @@ If $X\le w_0$ there is nothing to fix and $w_1^*=0$.
 
 \subsection{The developer's expected cost}
 
-Installing $w_0=w$ costs $C_E(w)$ now. Later, with probability $p$ the gap is detected; then the developer pays the retrofit $C_R((X-w)_+)$, the procedure cost $k_F$ if the site failed, and the payment in lieu $\phi\,(X-w)_+$. Hence
+Taking action $w_0=w$ costs $C_E(w)$ now. Later, with probability $p$ the gap is detected; then the developer pays the corrective cost $C_R((X-w)_+)$, the procedure cost $k_F$ if the site failed, and the payment in lieu $\phi\,(X-w)_+$. Hence
 \begin{equation}\label{eq:F}
 F(w)=C_E(w)+p\,\E\Big[C_R\big((X-w)_+\big)+k_F\,\1\{X>w\}+\phi\,(X-w)_+\Big].
 \end{equation}
-With linear retrofit cost $C_R(z)=c_Rz$ this simplifies, by the definitions of $S$ and $P$, to
+With linear corrective cost $C_R(z)=c_Rz$ this simplifies, by the definitions of $S$ and $P$, to
 \begin{equation}\label{eq:Flin}
 F(w)=C_E(w)+p\,(c_R+\phi)\,S(w)+p\,k_F\,P(w).
 \end{equation}
@@ -222,7 +275,7 @@ For each realization of $X$, the three terms inside the expectation are nonincre
 
 \subsection{Comparative statics}
 
-\begin{proposition}[More detection, more burden, more mitigation]\label{prop:cs}
+\begin{proposition}[More detection, more burden, more action]\label{prop:cs}
 The largest minimizer $\tilde w$ of $F$ is nondecreasing in each of $p$, $k_F$ and $\phi$, for any distribution of $X$.
 \end{proposition}
 \begin{proof}
@@ -239,7 +292,7 @@ So the difference is nonincreasing in $p$; it is nonincreasing in $k_F$ because 
 \end{proof}
 
 \begin{remark}
-A cost the developer pays \emph{whatever} it installs, such as a scheduled study fee $K$, adds a constant to $F$ and does not move $\tilde w$. Only costs that depend on the outcome ($k_F$, $\phi$, the retrofit) change behavior. Who pays a scheduled study matters only for whether the developer builds at all.
+A cost the developer pays \emph{whatever} it does, such as a scheduled study fee $K$, adds a constant to $F$ and does not move $\tilde w$. Only costs that depend on the outcome ($k_F$, $\phi$, the retrofit) change behavior. Who pays a scheduled study matters only for whether the developer builds at all.
 \end{remark}
 
 \subsection{The first-order condition}
@@ -302,6 +355,12 @@ $w=1$ beats $w=0.5$ iff $1.5+\tfrac12 k_F<1.25+k_F$, i.e.\ $k_F>0.5$. $w=2$ beat
 $k_F$ is paid in full whenever the site fails, however small the gap. Going from 0.5 to 0.8 still fails in both states and saves nothing on $k_F$; only reaching 1, where the $X=1$ state stops failing, saves $k_F/2$. That is why $k_F$ moves the choice in jumps while $\phi$ moves it smoothly.
 \end{intuition}
 
+\paragraph{Other commitments.} Two of the results above have direct counterparts in the clause data.
+\begin{itemize}
+\item \emph{A cap nobody measures.} Lancaster caps water use at 20{,}000 gallons per day per campus but ties no metering or reporting to it. In the model that is $p\approx 0$, and $\tilde w=p/2\approx 0$: a cap without detection buys almost no action.
+\item \emph{Two ways to price a jobs shortfall.} Cedar Rapids QTS withholds the whole next grant and rebate if a phase has fewer than 15 full-time employees, however small the shortfall; that is a $k_F$-type cost. Pima charges \$12{,}500 per missing job; that is a $\phi$-type cost. The analysis above predicts that the Cedar rule moves hiring in jumps (just reaching the threshold, or giving up on it) while the Pima rule moves it smoothly.
+\end{itemize}
+
 \section{Enforcing an initial requirement}\label{sec:enforce}
 
 The county now requires $w_0\ge m_0$. Nothing forces the developer to comply; it complies only if non-compliance is costlier. This is the incentive constraint of the model.
@@ -342,19 +401,21 @@ By Proposition~\ref{prop:ic} the county needs $qf\ge\Delta(m_0)$ with $q\le 1$ a
 This gives one reading of why III.E.c.i \emph{bonds} pre-construction mitigation while post-construction correction is not bonded: the first is an action requirement that must be enforced, the second is backed by a study that always happens ($p=1$).
 \end{remark}
 
+\paragraph{Action commitments.} This section is the whole model for an action commitment, where $X=m_0$ is known and nothing is measured afterwards. Cooling technology (Loudoun V.A), screening and planting shown on a site plan (Loudoun) and wetland or stormwater plans (DeForest) are all checked when the plan is approved, which in the clause data is coded as \texttt{plan\_approval}. At that moment the check is nearly certain ($q\approx 1$) for what appears on the plan, and the bond $B$ backs installation. Proposition~\ref{prop:ic} then says the commitment is met if the bond covers the cost of complying. What the check cannot see is whether the installed item works; Section~\ref{sec:care} takes that up.
+
 \subsection{A proportional fine: partial compliance}
 
 \begin{proposition}\label{prop:prop}
-Let $F$ be convex, let $m_0>\tilde w$, and let the fine be proportional, $f\,(m_0-w_0)_+$, found with probability $q$. Then the developer installs $m_0$ (complies fully) if and only if
+Let $F$ be convex, let $m_0>\tilde w$, and let the fine be proportional, $f\,(m_0-w_0)_+$, found with probability $q$. Then the developer takes the full required action $m_0$ (complies fully) if and only if
 \[
 q f\;\ge\;F'_-(m_0),
 \]
-the marginal cost of the last unit of mitigation below $m_0$. Otherwise it installs the $w\in[\tilde w,m_0)$ that satisfies $F'_-(w)\le qf\le F'_+(w)$.
+the marginal cost of the last unit of action below $m_0$. Otherwise it takes the $w\in[\tilde w,m_0)$ that satisfies $F'_-(w)\le qf\le F'_+(w)$.
 \end{proposition}
 \begin{proof}
 Choices above $m_0$ are no better than $m_0$, as in Proposition~\ref{prop:ic}. On $[0,m_0]$ the developer minimizes $G(w)=F(w)+qf\,(m_0-w)$. $G$ is convex with one-sided derivatives $G'_\pm=F'_\pm-qf$. By Lemma~\ref{lem:opt}, the right endpoint $m_0$ is optimal iff $G'_-(m_0)\le 0$, i.e.\ $F'_-(m_0)\le qf$. Otherwise the minimizer is interior and satisfies $G'_-(w)\le 0\le G'_+(w)$, which is the stated condition; it lies at or above $\tilde w$ because $G'_+(w)=F'_+(w)-qf<0$ for $w<\tilde w$ whenever $qf>0$.
 \end{proof}
-\noindent In words: each missing unit saves $F'$ in mitigation cost and costs $qf$ in expected fine, so the developer stops short where the two are equal, and complies fully only if the expected fine per unit covers the marginal cost of the last unit.
+\noindent In words: each missing unit saves $F'$ in action cost and costs $qf$ in expected fine, so the developer stops short where the two are equal, and complies fully only if the expected fine per unit covers the marginal cost of the last unit.
 
 \paragraph{Example 1, $m_0=1$.} On $[0,1]$, $G(w)=w^2-w+1.5+qf(1-w)$, so $G'(w)=2w-1-qf=0$ gives
 \[
@@ -409,7 +470,7 @@ This is strict liability with damages equal to harm: the developer pays for exac
 The HTML page of Version 1 stated the scaled payment as $h\tau/p$. That is correct only if an undetected gap also lasts $\tau$; with undetected gaps lasting $\bar T$, the formula above is the right one. The alignment fails when $\lambda\neq\theta$ (the transfer no longer nets out), when the bond caps $\phi$, or when $p=0$.
 \end{remark}
 
-\subsection{Three ways to get the same mitigation}
+\subsection{Three ways to get the same action}
 
 In Example~1, suppose the county wants $w_0=1$. Three tools deliver it.
 \begin{enumerate}
@@ -417,11 +478,13 @@ In Example~1, suppose the county wants $w_0=1$. Three tools deliver it.
 \item \textbf{Correction burden} $k_F$: by Section~\ref{sec:ex1}, any $k_F\in(0.5,5)$ works. The developer pays $1.5+\tfrac12k_F$; the extra $\tfrac12 k_F$ goes to consultants and paperwork and reduces no noise.
 \item \textbf{Payment in lieu} $\phi=1$: developer cost $F(1)=1+(1+1)\,S(1)=1+2(0.5)=2$, of which $0.5$ is retrofit and $0.5$ is paid to residents in the $X=2$ state.
 \end{enumerate}
-Noise outcomes are identical, so the county compares only the money. Relative to the requirement, the correction burden costs the county $\lambda\cdot\tfrac12 k_F$, and the payment in lieu costs $\lambda\cdot 0.5-\theta\cdot 0.5$. The payment in lieu is better iff
+Outcomes are identical, so the county compares only the money. Relative to the requirement, the correction burden costs the county $\lambda\cdot\tfrac12 k_F$, and the payment in lieu costs $\lambda\cdot 0.5-\theta\cdot 0.5$. The payment in lieu is better iff
 \[
 0.5(\lambda-\theta)<0.5\,k_F\,\lambda\iff \theta>(1-k_F)\,\lambda .
 \]
 With $k_F=0.6$ this is $\theta>0.4\lambda$; as $k_F\downarrow 0.5$ it tends to $\theta>0.5\lambda$. A payment in lieu costs the developer more but is a transfer, not a waste.
+
+\paragraph{Other commitments.} Who receives the payment decides the weight $\theta$. In the Pima jobs terms the \$12{,}500 per missing job is paid to the county as seller of the land, not to residents, so $\theta$ is the county's weight on its own revenue. For a harm-limiting commitment, paying those harmed (the residents near the plant) is what makes Proposition~\ref{prop:align} a statement about compensating the people who bear the gap.
 
 \subsection{Choosing the requirement when enforcement is costly $(\ast)$}
 
@@ -437,19 +500,21 @@ Checks: with free enforcement ($k=0$), $m_0^*=(1+H_0)/2$, the same mitigation th
 
 \section{Hidden construction quality}\label{sec:care}
 
-So far installed mitigation always works. Now let it under-perform. Take a site with known need $X=1$ and a requirement $m_0=1$ that is obeyed. Without care, a unit delivers $\eta=1$ or $\eta=0.5$ with probability $\tfrac12$ each; care costs $c$ and guarantees $\eta=1$. The county cannot see care.
+So far an action always delivers what it should. Now let it under-perform. Take a site with known need $X=1$ and a requirement $m_0=1$ that is obeyed. Without care, a unit delivers $\eta=1$ or $\eta=0.5$ with probability $\tfrac12$ each; care costs $c$ and guarantees $\eta=1$. The county cannot see care.
 
 \paragraph{Action-based clause.} The developer is liable only if $w_0<m_0$. It installed $w_0=1$, so a low-$\eta$ outcome costs it nothing. Care is never taken.
 
-\paragraph{Outcome-based follow-up (III.E).} If $\eta=0.5$, working mitigation is $0.5$, the gap is $0.5$, and the developer pays the retrofit $0.5$, the burden $k_F$ and the payment $0.5\phi$. Without care this happens with probability $\tfrac12$; care removes it. So care is worth it iff
+\paragraph{Outcome-based follow-up (III.E).} If $\eta=0.5$, the effective action is $0.5$, the gap is $0.5$, and the developer pays the correction $0.5$, the burden $k_F$ and the payment $0.5\phi$. Without care this happens with probability $\tfrac12$; care removes it. So care is worth it iff
 \[
 c<\tfrac12\big[\,0.5(1+\phi)+k_F\,\big].
 \]
 With III.E's terms ($\phi=0$): $c<0.25+k_F/2$.
 
 \begin{intuition}
-An action requirement can be met to the letter while the noise stays high. Only a check on outcomes gives the developer a reason to build well. This is also why the model separates ``doing less'' ($w<m$) from ``doing it badly'' (low $\eta$): different clauses catch each.
+An action requirement can be met to the letter while the outcome stays bad: the noise stays high, or the efficient cooling system uses more water than designed. Only a check on outcomes gives the developer a reason to build well. This is also why the model separates ``doing less'' ($w<m$) from ``doing it badly'' (low $\eta$): different clauses catch each.
 \end{intuition}
+
+\paragraph{Other commitments.} In the clause data most water and planting commitments are checked only when the plan is approved: of 38 topic-by-project combinations in the cross-topic table, only 12 have any check during the plant's life. By this section, such clauses give the developer no reason to make the approved system perform. Loudoun's planting terms are the exception: five years of annual monitoring with replanting, which is an outcome check of the kind that restores the incentive.
 
 \part{The multi-stage model}
 
@@ -458,10 +523,12 @@ An action requirement can be met to the letter while the noise stays high. Only 
 Stages are $t=0,1,\dots,T$. The meeting's single variable $Z_t$ is split into three sources, because the county sees only the gap and not its cause:
 \begin{align*}
 X_t&=X_{t-1}+\xi_t &&\text{(new need: a new building, more load; nobody's fault)}\\
-E_t&=\delta\,E_{t-1}+\eta_t\,w_{t-L} &&\text{(working mitigation: decay $\delta\le1$, performance $\eta_t$, build lag $L$)}\\
+E_t&=\delta\,E_{t-1}+\eta_t\,w_{t-L} &&\text{(effective action: decay $\delta\le1$, performance $\eta_t$, build lag $L$)}\\
 G_t&=(X_t-E_{t-1})_+ &&\text{(gap during stage $t$)}
 \end{align*}
 The correction rule is $m_t=G_t$: need minus what was \emph{achieved}, not minus earlier need. With $T=1$, $\delta=1$, $L=0$, $\eta=1$ and $X_1=X$, this is the two-stage model of Part~II.
+
+\paragraph{Other commitments.} The three sources of a later gap read naturally for other commitments. New need $\xi_t$: water use grows as cooling load grows, and a jobs target can rise with each new phase (Cedar QTS sets 15 full-time employees per completed phase). Decay $\delta<1$: planted trees die, equipment ages. Performance $\eta_t$: a cooling system uses more water than designed, a hire leaves. The data say how rarely clauses check again after the first test, so for most commitments the realistic case is a positive $\xi_t$ or $\delta<1$ with $p_t=0$ after the first stage.
 
 A liability rule combines three triggers:
 \[
@@ -521,9 +588,9 @@ The full history is not needed; a short summary suffices:
 \[
 S_t=\big(E_{t-1},\ \mu_t,\ n_t,\ B_t\big),
 \]
-with working mitigation $E_{t-1}$ (determines the gap), the county's belief $\mu_t$ about $X_t$ (needed when it does not inspect every stage), the count $n_t$ of failed corrections (needed for escalation), and the remaining bond $B_t$ (limits future liability). Components can be dropped when the clause does not use them; with two stages only $E_0$ remains.
+with effective action $E_{t-1}$ (determines the gap), the county's belief $\mu_t$ about $X_t$ (needed when it does not inspect every stage), the count $n_t$ of failed corrections (needed for escalation), and the remaining bond $B_t$ (limits future liability). Components can be dropped when the clause does not use them; with two stages only $E_0$ remains.
 
-\subsection{Commitment}
+\subsection{The county's commitment to its rules}
 
 Under commitment (Assumption~\ref{as:commit}) the county applies the rule $m_1(\cdot)$ written at $t=0$. Without commitment it would choose $m_1$ afresh at $t=1$; a developer who foresees that more mitigation now leads to stricter demands later installs less now (the ratchet effect). A CBA or proffer is a contract signed at $t=0$, so commitment is the default; renegotiation is an extension.
 
@@ -533,7 +600,7 @@ Under commitment (Assumption~\ref{as:commit}) the county applies the rule $m_1(\
 
 \paragraph{Who pays for inspection.} A scheduled study cost does not depend on the developer's choice and so does not change it (remark after Proposition~\ref{prop:cs}); the share $\alpha$ matters only through (IR). Costs paid only after failure act like a fine.
 
-\paragraph{Irreversibility.} $w_t\ge 0$: installed mitigation cannot be removed and refunded.
+\paragraph{Irreversibility.} $w_t\ge 0$: action taken cannot be undone or refunded.
 
 \section{Summary of results}
 
@@ -590,6 +657,16 @@ Why does the dynamic program need no explicit non-anticipativity constraint, whi
 A clause requires $m_0=1$ and has no post-construction study. The developer installs exactly 1, carelessly. What happens?
 \end{exercise}
 \noindent\textit{Solution.} It meets the requirement and owes nothing. If $\eta=0.5$, the site exceeds the limit and nobody finds out (Section~\ref{sec:care}).
+
+\begin{exercise}
+Lancaster caps water use at 20{,}000 gallons per day per campus with no metering or reporting. Using Example~1 read as a water commitment, what does the model predict, and what single change to the clause would matter most?
+\end{exercise}
+\noindent\textit{Solution.} With no measurement, $p\approx 0$, so $\tilde w=p/2\approx 0$: almost no water-saving action beyond what the developer would take anyway. The change that matters most is detection: a scheduled meter reading makes $p=1$ and raises $\tilde w$ to $0.5$ (Proposition~\ref{prop:cs}).
+
+\begin{exercise}
+Cedar Rapids QTS withholds the whole next grant if a phase has fewer than 15 full-time employees; Pima charges \$12{,}500 per missing job. Which parameter of the model does each rule correspond to, and how does the developer's response differ?
+\end{exercise}
+\noindent\textit{Solution.} Cedar's rule is a failure-triggered lump sum, like $k_F$; Pima's is a per-unit payment, like $\phi$. By Section~\ref{sec:ex1}, a lump sum moves the developer's choice in jumps (it either reaches the threshold or does not try), while a per-unit payment moves it continuously.
 
 \appendix
 \section{Proof details for discrete distributions}
