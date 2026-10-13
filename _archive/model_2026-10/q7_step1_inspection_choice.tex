@@ -1,0 +1,127 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\1}{\mathbf{1}}
+
+\title{Q7, step 1: inspection as the county's choice\\ \large Working note on the two-stage model}
+\author{}
+\date{12 October 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} In the model statement the operation-stage inspection probability $q_1$ is a term of the clause. This note makes it the object of analysis: when is the opening inspection worth its cost $\kappa$, and what does the answer depend on? Everything else is the two-stage model with one resident group. Notation follows the model statement.
+
+\section{Setting}
+
+No construction-stage requirement ($m_0=0$, $q_0=0$), no lump-sum gap charge ($k=0$), linear correction cost $c_1(z)=\gamma z$, linear harm $h(G)=hG$, one resident group, and the county receives the gap payment ($\sigma_0=1$). The county chooses $q_1\in[0,1]$ at cost $\kappa q_1$.
+
+With $S(w)=\E[(X-w)_+]$ and $P(w)=\Pr\{X>w\}$, the developer's cost is
+\[
+J(w;q_1)=c_0(w)+q_1(\gamma+\phi)\,S(w),
+\]
+and its choice $\tilde w(q_1)$ satisfies, for an interior solution without an atom,
+\begin{equation}\label{eq:foc}
+c_0'(\tilde w)=q_1(\gamma+\phi)\,P(\tilde w).
+\end{equation}
+
+The county's objective, with developer payments to the county netting out against the county's receipts,
+\begin{equation}\label{eq:W}
+W(q_1)=-h\big(q_1\tau+(1-q_1)\bar\tau\big)S(\tilde w)
+\;+\;(1-\lambda)\,q_1\phi\,S(\tilde w)
+\;-\;\lambda\big[c_0(\tilde w)+q_1\gamma\,S(\tilde w)\big]
+\;-\;\kappa\,q_1,
+\qquad \tilde w=\tilde w(q_1).
+\end{equation}
+When $\lambda=1$ the payment $\phi$ is a pure transfer and drops out of $W$; it still moves $\tilde w$ through \eqref{eq:foc}.
+
+\section{Two channels}
+
+Write $S_0=S(\tilde w(0))$ and $S_1=S(\tilde w(1))$. Since $\tilde w(0)=0$ when $c_0'(0)>0$, $S_0=\E[X]$. Comparing full inspection with none,
+\begin{equation}\label{eq:gain}
+W(1)-W(0)=\underbrace{h\,\bar\tau\,(S_0-S_1)}_{\text{deterrence}}
++\underbrace{h\,(\bar\tau-\tau)\,S_1}_{\text{correction}}
+-\lambda\big[c_0(\tilde w_1)+\gamma S_1\big]
++(1-\lambda)\phi S_1
+-\kappa .
+\end{equation}
+Inspection pays through two channels. \emph{Deterrence}: because the developer expects to be inspected, it installs $\tilde w_1>0$ and the expected gap falls from $S_0$ to $S_1$. \emph{Correction}: whatever gap remains is found and closed after $\tau$ years instead of lasting $\bar\tau$. Against this the county weighs the developer's mitigation and correction cost and the inspection cost.
+
+\begin{lemma}\label{lem:mono}
+$\tilde w(q_1)$ is nondecreasing in $q_1$, and $S(\tilde w(q_1))$ is nonincreasing in $q_1$.
+\end{lemma}
+\begin{proof}
+$J(w';q_1)-J(w;q_1)=c_0(w')-c_0(w)+q_1(\gamma+\phi)(S(w')-S(w))$ for $w'>w$, and $S(w')-S(w)\le0$, so the difference is nonincreasing in $q_1$ (decreasing differences). Topkis's theorem gives the first claim; $S$ nonincreasing gives the second.
+\end{proof}
+
+\begin{proposition}[Inspect or not]\label{prop:binary}
+Restrict $q_1\in\{0,1\}$. The county inspects if and only if
+\[
+\kappa\;\le\;\bar\kappa\;:=\;h\,\bar\tau\,S_0-h\,\tau\,S_1-\lambda\big[c_0(\tilde w_1)+\gamma S_1\big]+(1-\lambda)\phi S_1 .
+\]
+The threshold $\bar\kappa$ is increasing in $h$ and in $\bar\tau$, decreasing in $\tau$ and in $\lambda$.
+\end{proposition}
+\begin{proof}
+Rearrange \eqref{eq:gain}. For the comparative statics, $\tilde w_1$ does not depend on $h,\tau,\bar\tau,\lambda$ (it is the developer's choice, \eqref{eq:foc}), so differentiate directly: $\partial\bar\kappa/\partial h=\bar\tau S_0-\tau S_1>0$ since $S_0\ge S_1$ and $\bar\tau>\tau$; $\partial\bar\kappa/\partial\bar\tau=hS_0>0$; $\partial\bar\kappa/\partial\tau=-hS_1\le0$; $\partial\bar\kappa/\partial\lambda=-[c_0(\tilde w_1)+\gamma S_1]-\phi S_1<0$.
+\end{proof}
+
+\begin{remark}
+The dependence on $\phi$ runs through two terms with opposite signs: a higher $\phi$ raises $\tilde w_1$ and lowers $S_1$ (more deterrence, less correction cost), but when $\lambda>1$ it also makes the developer's payment a net cost to the county. With $\lambda=1$ only the first effect remains, and $\bar\kappa$ is nondecreasing in $\phi$.
+\end{remark}
+
+\section{Interior inspection probability}
+
+Let $q_1\in[0,1]$ and write $\tilde w=\tilde w(q_1)$, with $\tilde w'(q_1)\ge0$ by Lemma~\ref{lem:mono}. Differentiating \eqref{eq:W} gives a direct and an indirect term:
+\begin{equation}\label{eq:dW}
+W'(q_1)=\underbrace{\big[h(\bar\tau-\tau)-\lambda\gamma+(1-\lambda)\phi\big]S(\tilde w)-\kappa}_{\text{direct: inspect more at the current gap}}
+\;+\;\underbrace{\partial_w W\,(\tilde w;q_1)\;\tilde w'(q_1)}_{\text{indirect: the developer installs more}} .
+\end{equation}
+The indirect term uses the derivative of $W$ with respect to the developer's action, holding $q_1$ fixed. Using $S'(w)=-P(w)$ and the developer's condition $c_0'(\tilde w)=q_1(\gamma+\phi)P(\tilde w)$, every $\lambda$ term cancels and
+\begin{equation}\label{eq:indirect}
+\partial_w W(\tilde w;q_1)=P(\tilde w)\Big[h\big(q_1\tau+(1-q_1)\bar\tau\big)-q_1\phi\Big].
+\end{equation}
+The county values one more unit of developer action at the harm it removes over the gap's expected duration, less the gap payment that unit no longer generates. The deterrence term is therefore positive whenever $h(q_1\tau+(1-q_1)\bar\tau)>q_1\phi$, and always at $\phi=0$. An interior optimum satisfies $W'(q_1)=0$; $q_1=1$ is optimal when $W'\ge0$ on $[0,1]$. Concavity of $W$ in $q_1$ depends on $c_0$ and the distribution of $X$ and is left open.
+
+\section{Commitment}
+
+The clause is written at $t=0$. Suppose instead the county decided at $t=1$, after the developer has chosen $w_0$. At that point $\tilde w$ is sunk, so the deterrence channel contributes nothing to the county's calculation, and it inspects iff
+\[
+\kappa\;\le\;h(\bar\tau-\tau)S(w_0)-\lambda\gamma S(w_0)+(1-\lambda)\phi S(w_0).
+\]
+This threshold omits the term $h\bar\tau(S_0-S_1)$ in \eqref{eq:gain}. A county that cannot commit therefore inspects for a smaller range of $\kappa$ than one that can, and a developer who anticipates this installs less. In the data the inspection is written into the clause (Loudoun III.E) or into an ordinance; the model gives one reason why writing it down matters even when the county would be the one deciding later.
+
+\section{Example}
+
+$X\in\{1,2\}$ equally likely, $c_0(w)=w^2$, $\gamma=1$, $\phi=0$, $\lambda=1$, $\tau=0.8$. Then $\tilde w(q_1)=q_1/2$ on $[0,1]$ and $S(\tilde w)=1.5-q_1/2$.
+\begin{itemize}
+\item $q_1=0$: $\tilde w=0$, $S_0=1.5$, $W(0)=-1.5\,h\bar\tau$.
+\item $q_1=1$: $\tilde w=0.5$, $S_1=1$, developer cost $0.25+1=1.25$, $W(1)=-0.8h-1.25-\kappa$.
+\item Inspect iff $\kappa\le\bar\kappa=1.5h\bar\tau-0.8h-1.25$. With $\bar\tau=10$: $\bar\kappa=14.2h-1.25$.
+\item Without commitment, given $w_0=0.5$: inspect iff $\kappa\le(10-0.8)h\cdot1-1=9.2h-1$.
+\end{itemize}
+For $h=1$ the committed county inspects for any $\kappa\le12.95$, the uncommitted one only for $\kappa\le8.2$. The difference, $4.75$, is the deterrence value $h\bar\tau(S_0-S_1)=10\times0.5$ less the extra developer cost it induces, $0.25$.
+
+Interior case: with $\tilde w=q_1/2$ and $S=1.5-q_1/2$,
+\[
+W(q_1)=-15h+(18.8h-1.5-\kappa)\,q_1-(4.6h-0.25)\,q_1^2 ,
+\]
+concave for $h>0.054$, with unconstrained maximiser $q_1^*=\dfrac{18.8h-1.5-\kappa}{2(4.6h-0.25)}$. For $h=1$, $q_1^*=(17.3-\kappa)/8.7$: full inspection for $\kappa\le8.6$, interior for $8.6<\kappa<17.3$, none above.
+
+\begin{remark}
+The example shows the binary and interior problems give different cutoffs ($12.95$ vs.\ $8.6$ for full inspection at $h=1$) because a probabilistic inspection extracts part of the deterrence at a fraction of the cost. Which is the right model depends on whether the clause can credibly specify a random inspection; the agreements in the data specify scheduled ones.
+\end{remark}
+
+\section{What this step does and does not show}
+
+It shows that the value of the opening inspection has a deterrence part and a correction part, that only the correction part survives if the county decides after the fact, and that the cutoff $\bar\kappa$ rises with harm and with how long an unfound gap lasts. None of this is surprising, and the deterrence-versus-commitment point is standard in the enforcement literature. Its role here is as the base case for the multi-stage model: in stage $t>1$ the same two channels appear, but the gap now grows with $\xi_t$ and $1-\delta$ while the county's information about it decays, so $\bar\tau$ is replaced by the time since the last inspection. That is step 2.
+
+\end{document}

@@ -1,0 +1,141 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[round]{natbib}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\1}{\mathbf{1}}
+\newcommand{\IC}{\mathcal{I}^{C}}
+\newcommand{\ID}{\mathcal{I}^{D}}
+
+\title{A Multi-Stage Contract for Community Commitments}
+\author{ }
+\date{\today}
+
+\begin{document}
+\maketitle
+
+
+\section{Introduction}
+
+Data-center projects in the United States are increasingly approved alongside a written agreement between the developer and the host jurisdiction: a community benefits agreement, a development agreement, rezoning proffers, or a land-sale contract with conditions. These documents promise measurable results to the host community, such as a noise limit at the property line, a cap on water use, a cooling technology, buffers and planting, or a number of jobs at a stated wage. Each promise comes with some way for the jurisdiction to learn whether it was kept and some consequence if it was not. The question of this paper is how such a clause should be written: what to require, how often to check, and what the consequence of a shortfall should be, over a horizon in which the facility's load grows and its equipment ages.
+
+\paragraph{The agreements.} We assembled a registry of 43 data-center agreements and related instruments from 2024--2026 (plus two earlier documents), and coded 24 of them at the statement level, producing 3,572 coded statements. Each statement records who is obliged to do what, any quantity and deadline, how performance is verified (none stated, self-report, approval of a plan, city inspection, third party), who enforces, and the remedy. The documents are a mix of signed agreements, drafts, unsigned copies and rejected proposals, so we use them to identify the mechanisms that appear in practice and to supply scenarios, not for statistical inference. A clause-by-clause review of the noise, water, tree and jobs commitments in 15 of these projects, checked against the source text, gives the patterns that shape the model.
+
+First, verification is almost always a single event. Of 38 topic-by-project combinations, only 12 have any check that repeats during operation, and most of those come from an outside ordinance or from the company's own certification. The typical arrangement is that a commitment is written into the site plan, examined once at approval or once after construction, and not examined again. In the coded statements, 3,208 of 3,572 state no verification at all. Second, consequences take three shapes: a lump sum forfeited on any failure (Cedar Rapids withholds the year's grant if one job is missing), a price per unit of shortfall (Pima County charges \$12{,}500 per missing job), and a correction order with a cure period and no fine (Loudoun County's noise proffer). Third, many clauses bind the jurisdiction rather than the developer, by freezing the standard at signing, exempting the project from later rules, or letting only the developer update a baseline. Fourth, the binding version of a commitment is often outside the document labelled as the community agreement, in a land-sale or development agreement.
+
+\paragraph{Roadmap.} Section~\ref{sec:two} states a baseline with thirteen symbols: one inspection, one correction, one payment. Section~\ref{sec:switches} lists every other component of the clause data as a switch on the baseline, with the question each opens. Section~\ref{sec:multi} adds need growth, decay and a per-stage inspection decision. Section~\ref{sec:open} lists the choices still open.
+
+\section{Baseline model}\label{sec:two}
+
+Two stages: construction ($t=0$) and operation ($t=1$). A county writes the clause; a developer acts; one group of residents bears the gap. The baseline uses thirteen symbols.
+
+\begin{center}
+\small
+\begin{tabular}{@{}llp{0.62\linewidth}@{}}
+\toprule
+$X\ge0$ & need & action required to meet the standard; random, known distribution, finite mean \\
+$w_0,\ w_1$ & action & what the developer does during construction; corrective action after a found gap \\
+$c_0(\cdot),\ \gamma$ & costs & cost of construction action, nondecreasing and convex, $c_0(0)=0$; cost per unit of correction \\
+$G=(X-w_0)_+$ & gap & shortfall at opening \\
+$q_1\in[0,1]$ & inspection & probability the county inspects after opening \\
+$\kappa$ & inspection cost & paid by the county \\
+$\phi$ & gap price & payment per unit of gap found; paid to the county \\
+$h$ & harm & harm to residents per unit of gap per year \\
+$\tau,\ \bar\tau$ & durations & years a gap lasts when found (cure period) and when not found \\
+$\lambda$ & weight & county's weight on the developer's cost \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Timing.}
+\begin{enumerate}
+\item The county commits to $(q_1,\phi)$.
+\item The developer chooses $w_0$ at cost $c_0(w_0)$.
+\item $X$ is realised; the gap is $G$.
+\item With probability $q_1$ the county inspects at cost $\kappa$. If the gap is found, the developer must close it, $w_1=G$, at cost $\gamma G$, and pays $\phi G$. A found gap lasts $\tau$ years; an unfound one lasts $\bar\tau$.
+\end{enumerate}
+Both players are risk neutral. The county cannot change the clause after stage 0. $w$ is a one-dimensional index of action; no physical production function is specified. The quantity the county \emph{requires} after inspection, $m_1=G$, is distinct from what the developer \emph{chose}, $w_0$; in the baseline the developer always carries out the required correction.
+
+\paragraph{Developer.} Chooses $w_0$ to minimise
+\[
+J(w_0)=c_0(w_0)+q_1\,(\gamma+\phi)\,\E[G].
+\]
+
+\paragraph{Residents.} Expected payoff
+\[
+u=-\,h\,\big(q_1\tau+(1-q_1)\bar\tau\big)\,\E[G].
+\]
+
+\paragraph{County.} Chooses $(q_1,\phi)$ to maximise
+\[
+W=u+q_1\,\phi\,\E[G]-\lambda\,J(w_0)-q_1\,\kappa
+\]
+subject to (IC) $w_0$ minimises $J$; (IR) $J(w_0)\le\bar V$, the project's value to the developer. With $\lambda=1$ the payment $\phi$ is a transfer and drops out of $W$; it still moves $w_0$ through $J$.
+
+\section{Switches}\label{sec:switches}
+
+Every other component of the clause data is a switch on the baseline. Each is off (set to the value in the second column) unless the question in the third column is being studied. We turn on one at a time.
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.24\linewidth}cp{0.32\linewidth}p{0.26\linewidth}@{}}
+\toprule
+Switch & Off & Question it opens & Example in the data \\
+\midrule
+Requirement $m_0$, fine $f$, check $q_0$ & $f=0$ & When does a stated requirement change what is built? & Loudoun: mitigation on the site plan, bonded \\
+Lump-sum charge $k$ on any found gap & $k=0$ & Why does a forfeit-all remedy move behaviour in jumps? & Cedar Rapids: whole grant lost if one job short \\
+Bond $b$ & $b=\infty$ & Which clauses are enforceable when payments are capped? & Loudoun: bond before site-plan approval \\
+Inspection cost share $\alpha$ & $\alpha=0$ & Does who pays for the study change anything but participation? & Loudoun: developer pays for studies \\
+Recipient of $\phi$: residents & county & Does paying those harmed align the developer with residents? & none in the data; Pima pays the county \\
+Standard level $L$, with $X(L)$ & fixed & Strict standard with rare checks, or loose standard with frequent ones? & Loudoun 55 dB(A) vs.\ Lancaster ``background'' \\
+Care $e$, performance $\eta\le1$ & $\eta=1$ & Does checking what was installed, rather than the outcome, invite poor work? & water and tree clauses checked only at plan approval \\
+Groups $g$ with $n_g$, $h_g$ & one group & Who is protected; utilitarian or max-min? & DeForest 1/4 mile; El Paso 250 feet \\
+Several standards, vector $X$ & scalar & Cost sharing when one action serves two standards & Wallingford parapet: sight and sound \\
+Maintenance effort, $\delta$ chosen by developer & $\delta$ fixed & Does the inspection schedule induce upkeep? & Loudoun planting: five years of replanting \\
+County objective $\neq$ residents' & identical & Why do clauses look as they do? & Pima: no third-party beneficiaries \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Multi-stage model}\label{sec:multi}
+
+The baseline draws the need once. In the data the need moves and the county almost never measures again. The multi-stage model adds three things: need increments $\xi_t$, decay $\delta$, and a per-stage inspection decision $q_t$.
+
+Stages $t=0,1,\dots,T$. Effective action $a_t$ and gap $G_t$:
+\[
+X_t=X_{t-1}+\xi_t,\qquad G_t=(X_t-\delta\,a_{t-1})_+,\qquad a_t=\delta\,a_{t-1}+w_t ,
+\]
+with $\xi_t\ge0$ i.i.d.\ and $\delta\in(0,1]$. The county inspects in stage $t$ ($q_t=1$) or not ($q_t=0$). Decay happens before the stage's measurement, so a correction closes the current gap. If the county inspects it observes the need $X_t$ (and hence $G_t$), requires $m_t=G_t$, and the developer corrects, $w_t=G_t$, so that $a_t=X_t$ whenever $G_t>0$; it pays $\gamma G_t+\phi G_t$. A found gap causes harm for a fraction $\tau$ of the stage, an unfound one for the whole stage. The need must be met by the end: $q_T=1$, with correction, is required.
+
+\paragraph{Information.} The developer knows $a_{t-1}$. The county observes nothing between inspections; at an inspection it observes $X_t$. It does not observe $w_0$, but infers it from the developer's problem in equilibrium, so after an inspection that finds a positive gap it knows $a_t=X_t$. Its state between inspections is therefore the level found at the last inspection and the stages since; when the last inspection found no gap, the county knows only an upper bound on the need and its state is a censored belief.
+
+\paragraph{Developer.} Chooses $w_0$; later actions are the forced corrections. Its cost is
+\[
+c_0(w_0)+\E\Big[\sum_{t=1}^T\beta^t\,q_t\,(\gamma+\phi)\,G_t\Big].
+\]
+
+\paragraph{County.} Chooses the inspection policy $q_t$ and $\phi$ to maximise
+\[
+\E\Big[\sum_{t=1}^T\beta^t\Big(-h\,G_t\,\big(q_t\tau+(1-q_t)\big)+(1-\lambda)\,q_t\,\phi\,G_t-\lambda\,q_t\,\gamma\,G_t-q_t\,\kappa\Big)\Big]-\lambda\,c_0(w_0)
+\]
+subject to (IC) $w_0$ minimises the developer's cost given the policy, (IR), and $q_T=1$. With $T=1$, $\delta=1$ and $\xi\equiv0$ this is the baseline. The payment term is $(1-\lambda)q_t\phi G_t$ because the developer's payment is inside the cost the county weighs by $\lambda$; at $\lambda=1$ it is a pure transfer, as in the baseline.
+
+\paragraph{Commitment.} The county commits to the inspection policy at stage 0, before $w_0$ is chosen. The policy affects $w_0$ only through the stage of the first inspection, since every later correction resets the state regardless of $w_0$. So the commitment problem is the choice of the first inspection stage, counting its effect on $w_0$, followed by a dynamic program over later inspections that the county would also choose after the fact. The county is the designer: the inspection policy and the payment are its instruments, and the developer's response is a constraint. This is a contract-design problem with a dynamic inspection problem inside it.
+
+The switches of Section~\ref{sec:switches} apply here unchanged; care $\eta_t$ is the one that gives the three-way split of a later gap, into new need, decay and poor initial work, its moral-hazard content.
+
+\section{Open choices}\label{sec:open}
+
+\begin{enumerate}
+\item Harm linear or convex in the gap. Linear gives closed forms; convex fits dose-response for noise and marginal shortage cost for water.
+\item Inspection as a probability or as a yes/no decision. The agreements specify scheduled inspections, so the multi-stage model uses $q_t\in\{0,1\}$; the baseline keeps $q_1\in[0,1]$ for comparison.
+\item Order in which to turn on switches. Proposed: requirement with fine and bond; then care $\eta$; then the standard level $L$; then groups.
+\item Main question: the county's inspection policy after the opening test, under need growth and decay, and the clause terms that go with it.
+\end{enumerate}
+
+\end{document}

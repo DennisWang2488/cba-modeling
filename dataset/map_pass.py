@@ -9,7 +9,7 @@ import json, sys, re, csv
 from pathlib import Path
 from collections import Counter
 
-# Top level = 5 theory-grounded classes (see reports/07_taxonomy_measurement_lit.md):
+# Top level = 5 theory-grounded classes (see lit/reports/07_taxonomy_measurement_lit.md):
 # standard (Weitzman quantity instrument / Ostrom choice rule), payment (Roberts-Spence price layer, transfers),
 # verification (Becker/Harrington detection; Ostrom information rule), consequence (Crawford-Ostrom "or else"),
 # governance_scope (Ostrom position/boundary/aggregation/scope rules). Conditions are FIELDS, so an R7 row that

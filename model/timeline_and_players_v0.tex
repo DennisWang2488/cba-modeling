@@ -1,0 +1,139 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newcommand{\E}{\mathbb{E}}
+
+\title{Players, Decisions and Timeline:\\ My Current Reading of the Model}
+\author{}
+\date{13 October 2026 (draft for discussion)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} Before building further, I would like to check the skeleton of the model with you: who the players are, what each one decides, and when. Section~\ref{sec:general} lays out the life of a commitment as it appears across the agreements we coded, not only Loudoun. Section~\ref{sec:model} is my proposal for how to compress it into a model. Section~\ref{sec:choices} lists the choices I am least sure about.
+
+\paragraph{Sources.} The examples come from our clause tables for noise, water, trees and jobs (15 projects, checked against the source text). Many documents are drafts, proposals or unsigned copies (Lancaster draft; Frederick rejected proposal; DeForest withdrawn draft; Wallingford and Frye unsigned). They show what mechanisms exist, not how common they are.
+
+\section{The life of a commitment across the agreements}\label{sec:general}
+
+{\small
+\renewcommand{\arraystretch}{1.25}
+\begin{longtable}{@{}>{\raggedright}p{0.13\linewidth}>{\raggedright}p{0.27\linewidth}>{\raggedright}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Stage & What happens & What the public side can see & Examples \\
+\midrule
+\endhead
+0. Signing &
+Standards, required measures, studies, remedies and security are written. Some terms bind the public side. &
+Only plans and promises. &
+Instruments vary: CBA (Lancaster), rezoning proffers (Loudoun), development agreements (Frye, DeKalb, Cedar Rapids), land sale (Pima), tax abatement (El Paso). Limits on the public side: Frederick may not set a noise limit stricter than 55 dBA; Festus freezes sound standards. \\
+1. Design gate &
+Developer submits plans; baseline or pre-construction studies; plan approval; bond posted. &
+The design, not what will be built or how it will perform. &
+Most water and tree commitments are checked only here. Loudoun bonds noise mitigation before site-plan approval. Baseline studies: Lancaster, Wallingford (168 hours), Frye. Plan deadlines: Lancaster landscape plan (60 days), Festus water plan (180 days). \\
+2. Construction &
+Developer builds. Construction-period duties. &
+Little, unless a specific inspection is written. &
+Loudoun: two replacement trees per damaged conservation-area tree. DeForest: repair wells impaired within 1/4 mile. \\
+3. Opening gate &
+Certificate of occupancy (CO). Performance tested once. Gap found or not. &
+The measured outcome, once. &
+Loudoun: CO withheld until noise studies are submitted; post-construction study within 6 months of each CO. Frye: CO for the expansion withheld until water-based cooling is removed. Cedar Rapids: job count starts within 12 months of each phase's completion. \\
+4. Cure &
+Notice, cure period, correction; remedy if not cured. &
+Whether the gap was closed. &
+Loudoun noise: four 60-day steps. Wallingford: consultant proposes corrective work within 14 days. General default clauses: 15 days (DeKalb), 30 days (Festus, Hermantown), 60 days (Frederick, Wallingford, DeSoto). \\
+5. Operation &
+Facility runs; need can grow and measures can wear out. Some commitments are checked again. &
+Mostly nothing. Only 12 of 38 topic-by-project pairs have any repeated check. &
+Repeated checks: annual job self-certification (Cedar Rapids, El Paso), Pima twice a year for 2 years, Loudoun reforestation for 5 years, DeForest wastewater meter, Frye city code. Complaint channels: Lancaster (once per two years), DeForest home purchase at 110\% of assessed value. \\
+6. Expansion &
+A new building or phase repeats stages 1--4. &
+A new design and a new test. &
+Loudoun: a noise study after each CO. Wallingford: noise re-tested only after expansion. Cedar Rapids: jobs counted per phase. \\
+7. End &
+Term expires or agreement is terminated. &
+-- &
+St.\ Louis: job minimums for 20 years. Pima: buy-back option. No clause claws back benefits already paid; Wallingford recaptures exempted taxes, but only back to the notice date. \\
+\bottomrule
+\end{longtable}}
+
+\paragraph{One pattern this table suggests (my inference).} The public side has strong leverage at the two gates. Before the design gate and the opening gate, it can simply withhold approval or the CO. After the opening gate, its only tools are notice, cure and a lawsuit (damages or specific performance), which are slow and costly. This may explain why checks are concentrated at the gates and why repeated checks during operation are rare. I have not tested this beyond the clauses above.
+
+\section{Proposed model}\label{sec:model}
+
+\paragraph{Players.}
+\begin{itemize}
+\item \emph{Principal: the jurisdiction} (county, city or village). It writes the terms and is the only party that can enforce them.
+\item \emph{Agent: the developer} (the Owner in the documents, including successors).
+\item \emph{Residents are not players in the baseline.} Their harm enters the jurisdiction's objective. Reason: in our documents residents rarely have an action. Pima excludes third-party beneficiaries, and no project relies on complaints alone. They become players if we study complaint channels.
+\item \emph{Not modelled in the baseline:} the developer's consultant who runs the studies, and a later operator who takes over the obligations.
+\end{itemize}
+
+\paragraph{Commitment.} The jurisdiction commits to all terms at signing. After that it applies rules and does not choose new requirements. This matches the agreements: for example, Loudoun's follow-up requirement is ``whatever brings sound to 55 dB(A)'', proposed and certified by the developer's consultant, not chosen by the County at that time.
+
+\paragraph{Timeline.} One commitment, one standard. The model compresses the stages above into phases $k=1,\dots,K$, where each phase is one building or expansion:
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}>{\raggedright}p{0.16\linewidth}>{\raggedright}p{0.25\linewidth}>{\raggedright}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}@{}}
+\toprule
+Date & Jurisdiction & Developer & Information \\
+\midrule
+Signing ($t=0$) &
+Commits to the terms $\Gamma$: requirement $m_k$, inspection plan, studies, correction rule, cure period $\tau$, payments, bond. &
+Accepts or walks away. &
+Both know the distribution of the need $X_k$. \\
+Design gate, phase $k$ &
+Checks the design against $m_k$; holds the bond; may inspect what is built (cost $\kappa$). &
+Chooses mitigation $w_k$ (design and build). &
+Design is seen. What is built is seen only if inspected. \\
+Opening gate, phase $k$ &
+Receives the study, or inspects the outcome itself. &
+-- &
+Need $X_k$ and gap $G_k=(X_k-E_k)_+$ revealed, where $E_k$ is mitigation in place. \\
+Cure, phase $k$ &
+Enforces the correction rule; collects any payment. &
+Corrects within $\tau$. &
+Residents bear $G_k$ until it is closed. \\
+Operation &
+Inspects again only if $\Gamma$ says so. &
+Maintains (or not). &
+Gap may reopen unseen. \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Inspection.} Inspection is the jurisdiction's way of learning what it cannot see, at a cost. Three choices define it, all fixed at signing:
+\begin{itemize}
+\item \emph{What is inspected:} the design (plan approval), what was actually built (the action $w_k$), or the result (the outcome, which reveals the gap $G_k$). Checking the design or the action can be done early; checking the result is possible only after opening.
+\item \emph{When:} at the gates only, or also during operation; with certainty or at random.
+\item \emph{Who pays:} the jurisdiction, the developer, or a share $\alpha$. In the agreements the developer usually pays for its own studies (Loudoun), while inspections by the public side are rare and written as a right, not a duty (Frye: the City may inspect with notice; DeForest: a wastewater meter the Village can read).
+\end{itemize}
+Inspection matters because of the gap between $m_k$ and $w_k$. If the jurisdiction cannot see $w_k$, a requirement $m_k$ is enforced only to the extent that a shortfall is likely to be found and is costly when found. This is where the incentive constraint comes in: the developer chooses $w_k=m_k$ only if the expected cost of being found short is at least the saving from doing less.
+
+\paragraph{Baseline.} $K=1$ and no change during operation. This is the two-stage model: the jurisdiction sets an up-front requirement, an inspection plan and a measure-then-correct rule; the developer builds, the study or inspection finds any gap, the developer closes it within $\tau$. The question it answers is how to split the burden between the requirement and the correction rule.
+
+\paragraph{Where multi-stage comes from.} Two sources, and I propose to use the first as the main one:
+\begin{enumerate}
+\item \emph{Phases.} Each new building has its own design gate and opening test. What the first test shows can inform the requirement for the next building. Re-testing in the agreements is triggered by new phases (Loudoun, Wallingford, Cedar Rapids), not by the passage of time.
+\item \emph{Time during operation.} Need grows and measures wear out between tests. This matches the finding that checks during operation are rare, and makes ``when to check again'' a decision.
+\end{enumerate}
+
+\section{Choices I would like your view on}\label{sec:choices}
+
+\begin{enumerate}
+\item \textbf{Players.} One jurisdiction and one developer, with residents only as harm in the jurisdiction's objective. Is that the right start?
+\item \textbf{Commitment.} The jurisdiction commits at signing and only applies rules afterwards. Or should it choose later requirements after an inspection (my 10/8 notes had it choose $m_1$ after inspecting)?
+\item \textbf{Meaning of stages.} Should stages be building phases, calendar time during operation, or both?
+\item \textbf{Inspection.} Should the baseline inspect the action $w$, the outcome, or both? And should who pays for inspection be a choice in the model, or fixed?
+\item \textbf{What the jurisdiction decides.} I list requirement, inspection plan, studies, correction rule, cure period, payments and bond. Is anything missing, for example where the standard is measured or which residents are protected?
+\end{enumerate}
+
+\end{document}

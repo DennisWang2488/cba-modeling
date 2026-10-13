@@ -1,0 +1,144 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\E}{\mathbb{E}}
+
+\title{Initial Requirement and Measure-then-Correct:\\ a Baseline with Add-on Components}
+\author{}
+\date{13 October 2026 (draft for alignment)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} This note restates the model from the question we started with: for one commitment with an uncertain requirement, how should the jurisdiction split the burden between a requirement written into the agreement before construction and a rule that measures after opening and orders correction? The baseline answers only that question. Other features of the agreements enter as add-on components, one at a time, each tied to a clause.
+
+\paragraph{Motivating clause.} Loudoun Cross Mill proffer III.E (noise, 55 dB(A) at contiguous residential lot lines). It has both pieces: mitigation required on the first site plan and bonded before construction (III.E.c.i), and a post-construction study after each certificate of occupancy, with certification, installation, re-test and conformance certificate on 60-day deadlines when the study fails (III.E.b, c.ii). It has no fine.
+
+\section{Baseline}
+
+\paragraph{Players.} A county (principal) writes the clause. A developer (agent) installs mitigation. Residents bear harm while the standard is not met.
+
+\paragraph{Primitives.}
+\begin{center}
+\small
+\begin{tabular}{@{}lp{0.7\linewidth}@{}}
+\toprule
+$X\ge0$ & mitigation needed to meet the standard; random with survival function $\bar F(x)=\Pr\{X>x\}$, finite mean \\
+$m_0$ & requirement written into the agreement at $t=0$ (county's choice) \\
+$w_0$ & mitigation the developer installs at $t=0$ \\
+$c(\cdot)$ & cost of initial mitigation; increasing, convex, $c(0)=0$ \\
+$G=(X-w_0)_+$ & gap found by the post-construction study \\
+$\gamma$ & cost per unit of corrective mitigation (retrofit) \\
+$\tau$ & time from opening until a found gap is corrected (cure period) \\
+$h$ & harm to residents per unit of gap per unit of time \\
+$\kappa$ & cost of the post-construction study \\
+$\lambda>0$ & county's weight on the developer's cost \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\paragraph{Timing.}
+\begin{enumerate}
+\item[$t=0$] The county commits to a clause $\Gamma=(m_0,\ \text{study},\ \text{correction rule})$. The baseline correction rule is $m_1=(X-w_0)_+$: the developer must close whatever gap the study finds.
+\item[] The developer installs $w_0\ge m_0$ at cost $c(w_0)$. The constraint $w_0\ge m_0$ holds because the requirement is on the site plan and checked at plan approval.
+\item[$t=1$] $X$ is realised. The study (cost $\kappa$) measures the outcome and so reveals $G$. The developer installs $w_1=G$ at cost $\gamma G$. Residents bear harm $h\,G$ for duration $\tau$.
+\end{enumerate}
+Both parties are risk neutral and know $\bar F$. The county commits at $t=0$.
+
+\paragraph{Payoffs.} Let $S(w)=\E[(X-w)_+]$, so $S'(w)=-\bar F(w)$. The developer minimises
+\[
+J(w_0)=c(w_0)+\gamma\,S(w_0)\qquad\text{s.t. } w_0\ge m_0 .
+\]
+The county minimises social loss
+\[
+L(w_0)=\underbrace{h\,\tau\,S(w_0)}_{\text{residents}}+\lambda\,J(w_0)+\kappa .
+\]
+Both $J$ and $L$ are convex in $w_0$. Since $J$ is convex, the developer's choice under requirement $m_0$ is $\max\{w^D,m_0\}$, where $w^D$ is its unconstrained choice.
+
+\section{Baseline results}
+
+\begin{proposition}[Requirement]\label{p:req}
+The developer's choice $w^D$ solves $c'(w)=\gamma\,\bar F(w)$. The county's preferred level $w^*$ solves $c'(w)=\big(\gamma+h\tau/\lambda\big)\bar F(w)$. Then $w^*\ge w^D$, strictly when $h\tau>0$ and $\bar F(w^D)>0$, and the optimal clause sets $m_0=w^*$. The requirement binds only because residents bear harm during the cure period; with $\tau=0$ the developer's own choice is optimal and no requirement is needed.
+\end{proposition}
+\noindent\emph{Sketch.} First-order conditions of convex problems. The right-hand side is larger for the county at every $w$ while $c'$ is the same, so the crossing point is weakly further right.
+
+\begin{proposition}[Correction lowers the requirement]\label{p:study}
+Without the post-construction study there is no correction; a gap lasts $\bar T>\tau$ (remaining life), and the developer installs exactly $m_0$. The county's preferred level is then $w^N$, solving $\lambda c'(w)=h\bar T\,\bar F(w)$. If $\lambda\gamma+h\tau\le h\bar T$ (correcting is cheaper than living with the gap), then $w^*\le w^N$: the measure-then-correct rule lets the county ask for less up front. The study is worth its cost iff
+\[
+\kappa\;\le\;\min_w\big[h\bar T\,S(w)+\lambda c(w)\big]\;-\;\min_w\big[(h\tau+\lambda\gamma)\,S(w)+\lambda c(w)\big].
+\]
+\end{proposition}
+\noindent\emph{Sketch.} Same comparison of first-order conditions; the right-hand side of the inequality is nonnegative under the stated condition because the second bracket is pointwise smaller.
+
+\begin{proposition}[A payment can replace the requirement]\label{p:pay}
+Replace $m_0$ with a payment $\phi$ per unit of measured gap. The developer then solves $c'(w)=(\gamma+\phi)\bar F(w)$, so $\phi^*=h\tau/\lambda$ induces $w^*$. With symmetric information, $\lambda=1$ and no cap on payments, the requirement and the payment give the same outcome.
+\end{proposition}
+
+\begin{remark}
+Propositions 1--3 are standard (a Pigouvian wedge; ex ante regulation versus ex post liability, Shavell 1984). They are the baseline, not the contribution. Their role is to show which assumption each add-on below must break for the clause structure to matter. The baseline already reproduces the shape of III.E: a requirement and a correction rule together, the requirement lower than it would be without the study, and no fine.
+\end{remark}
+
+\section{Add-on components}
+
+Each add-on changes one assumption of the baseline. They are listed in the order I propose to add them.
+
+\paragraph{A1. Action not verifiable (incentive constraint).}
+\emph{Change:} plan approval checks the design, not what is built, so $w_0\ge m_0$ is no longer enforced; the county sees only the gap $G$ at the study.
+\emph{Immediate consequence:} an unenforced requirement is ignored; the developer reverts to $w^D$. The county needs a payment on the measured gap ($\phi$), a fine on detected deviation, or a bond.
+\emph{Question:} with a cap on what the developer can be made to pay (bond $B$), which combination of requirement, inspection of the installed action, and gap payment is optimal?
+\emph{Clause:} 51 coded statements verify only by plan approval; water and tree commitments are mostly checked once at approval; Loudoun bonds mitigation before site-plan approval.
+
+\paragraph{A2. The developer knows more about $X$.}
+\emph{Change:} before $t=0$ the developer observes a signal $\theta$ of $X$; the county does not.
+\emph{Question:} when does an outcome standard with conditional correction beat a uniform mitigation mandate? A uniform $m_0$ cannot adapt to $\theta$; a gap payment lets the developer adapt.
+\emph{Clause:} Loudoun noise (outcome standard, measured) versus Loudoun water (V.A: cooling technology mandated, outcome not measured).
+
+\paragraph{A3. Need changes during operation (multi-stage).}
+\emph{Change:} $X_{t+1}=X_t+\xi_{t+1}$ and installed mitigation decays, $E_{t+1}=\delta E_t+w_{t+1}$; the county decides at $t=0$ when later studies occur. The state is the gap $G_t=(X_t-E_t)_+$, which is Markov, so the problem is a finite-horizon stochastic dynamic program and policies depend on the history only through the county's information at each date.
+\emph{Question:} after the opening study, when should the county measure again, and does a re-study schedule change initial mitigation?
+\emph{Clause:} Loudoun reforestation (V.M) monitors annually for five years; across topics, 12 of 38 topic-by-project combinations have any repeated check during operation.
+
+\paragraph{A4. Cure period as a design variable.}
+\emph{Change:} the county chooses $\tau$; faster correction costs more, $\gamma=\gamma(\tau)$ decreasing.
+\emph{Question:} what deadline balances residents' harm against the cost of speed, and does a short deadline substitute for an up-front requirement?
+\emph{Clause:} III.E.c.ii's four 60-day steps (about 0.7 years in total).
+
+\paragraph{Later.} Who pays for the study (matters only if the county is budget constrained or the developer's consultant can bias the study); payment to residents rather than the county (Pima pays the county and excludes third-party beneficiaries); several resident groups; several standards served by one measure; remedy shape (per unit, all-or-nothing, cliff), which is richest in the jobs clauses.
+
+\section{Relation to the 8 October discussion}
+
+\begin{center}
+\small
+\begin{tabular}{@{}p{0.45\linewidth}p{0.48\linewidth}@{}}
+\toprule
+Point discussed & Where it is here \\
+\midrule
+Finite-horizon stochastic DP; start with two stages & Baseline is two stages; A3 is the multi-stage DP \\
+County sets requirement and study at $t=0$; developer's action may differ & $m_0$ versus $w_0$; they differ once A1 is on \\
+$X$ total need, $Z_t$ stage need, need can grow & $X$ in baseline; $\xi_t$ and decay $\delta$ in A3 \\
+$m_1=(X-Z_0)_+$ & $m_1=(X-w_0)_+$: need minus what was installed \\
+Earlier mitigation reduces harm sooner & harm $h$ for duration $\tau$; drives Proposition 1 \\
+Incentive constraint, liability triggers & A1 \\
+$X$ must be met eventually & correction rule closes every found gap \\
+Who bears inspection cost & listed under Later, with the condition under which it matters \\
+Non-anticipativity & automatic in the DP of A3; explicit only for a scenario-tree solution \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Questions}
+
+\begin{enumerate}
+\item Is the baseline question (initial requirement versus measure-then-correct, for one commitment) the one we meant, or should inspection during operation (A3) be the main question from the start?
+\item Is the order A1, A2, A3, A4 right? A1 is where the incentive constraint first has content.
+\item Should the model stay with noise and use water, trees and jobs only as examples for the add-ons?
+\end{enumerate}
+
+\end{document}

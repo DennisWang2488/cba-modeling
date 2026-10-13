@@ -1,0 +1,135 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newtheorem{proposition}{Proposition}
+\newtheorem{lemma}{Lemma}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\1}{\mathbf{1}}
+
+\title{Q7, step 2: when to inspect again\\ \large Working note on the multi-stage model}
+\author{}
+\date{13 October 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} Step 1 asked whether the opening inspection is worth its cost. This note asks when the county should inspect again, once need grows and effective action decays. It is the finite-horizon stochastic dynamic program of the model statement, Section~4, under the restrictions below. Notation follows the model statement.
+
+\section{Setting}
+
+Stages $t=0,1,\dots,T$; stage 0 is construction, stages $1,\dots,T$ are operation. One resident group, linear harm $h$ per unit of gap per stage, $k=f=0$, $\phi=0$, $\alpha=0$, $\eta\equiv1$, correction cost $c_1(z)=\gamma z$. Need increments $\xi_t\ge0$ are i.i.d.\ with mean $m_\xi$, unobserved by the county unless it inspects. The county chooses an inspection policy $q_t\in\{0,1\}$ at cost $\kappa$ per inspection. A gap found in stage $t$ is closed within the stage and causes harm for a fraction $\tau<1$ of it; an unfound gap causes harm for the whole stage.
+
+The developer chooses $w_0$ at cost $c_0(w_0)$. In later stages its only action is the forced correction $w_t=\hat G_t$ when inspected; there is no hidden action after construction. Dynamics:
+\[
+X_t=X_{t-1}+\xi_t,\qquad G_t=(X_t-\delta\,a_{t-1})_+,\qquad a_t=\delta\,a_{t-1}+w_t .
+\]
+Decay happens before the stage's measurement, so the forced correction $w_t=G_t$ sets $a_t=X_t$ whenever a gap is found.
+
+\paragraph{Observation.} An inspection reveals the need $X_t$. The county does not observe $w_0$ but infers it from the developer's problem in equilibrium, so after an inspection that finds a positive gap it knows $a_t=X_t$. If the inspection finds no gap it learns only $X_t\le\delta a_{t-1}$; to keep the state small this note assumes $\xi_t>0$ with probability one and $\tilde w_0$ small enough that the first inspection finds a gap, so every inspection resets the state. Relaxing this turns the county's state into a censored belief.
+\[
+\]
+
+\section{What an inspection does to the state}
+
+Suppose the county inspects in stage $s$ and finds $X_s$. Correction sets $a_s=X_s$. If it does not inspect again for $j$ stages, the gap in stage $s+j$ is
+\begin{equation}\label{eq:gapj}
+G_{s+j}=X_s\,(1-\delta^{\,j})+\sum_{i=1}^{j}\xi_{s+i},\qquad
+\E[G_{s+j}\mid X_s]=X_s(1-\delta^{\,j})+j\,m_\xi .
+\end{equation}
+Two things grow the gap: decay of what was installed, proportional to the level $X_s$, and new need, linear in the time since the last inspection. After an inspection the past is irrelevant except through $X_s$. The county's state between inspections is therefore $(x,j)$: the level found at the last inspection and the stages elapsed since.
+
+\begin{remark}
+This is where non-anticipativity is settled. The county's information between inspections is exactly $(x,j)$, so any policy measurable with respect to its information is a function of $(x,j)$. A schedule committed at $t=0$ and an adaptive policy coincide, because nothing arrives between inspections that could change the plan. The full history is not needed.
+\end{remark}
+
+\section{The developer's choice}
+
+Only the first inspection matters for $w_0$. Let $s_1$ be its stage. Until then $a_t=\delta^{t}w_0$ and nothing is paid. At $s_1$ the developer pays $\gamma\,(X_{s_1}-\delta^{s_1}w_0)_+$. After $s_1$ the state is reset to $X_{s_1}$ whatever $w_0$ was, so later corrections do not depend on $w_0$. The developer's problem is
+\[
+\min_{w_0\ge0}\ c_0(w_0)+\beta^{s_1}\gamma\,\E\big[(X_{s_1}-\delta^{s_1}w_0)_+\big],
+\]
+with first-order condition
+\begin{equation}\label{eq:focw}
+c_0'(\tilde w_0)=\beta^{s_1}\gamma\,\delta^{s_1}\,\Pr\{X_{s_1}>\delta^{s_1}\tilde w_0\}.
+\end{equation}
+
+\begin{lemma}\label{lem:delay}
+$\tilde w_0$ is nonincreasing in $s_1$ when $\delta\le1$ and $\beta\le1$: the later the first inspection, the less the developer installs.
+\end{lemma}
+\begin{proof}
+The developer's cost has decreasing differences in $(w_0,-s_1)$: for $w'>w$ the difference in expected correction cost is $-\beta^{s_1}\gamma\,\delta^{s_1}\E[\1\{X_{s_1}>\delta^{s_1}\cdot\}]\,(w'-w)$ up to the kink, and $\beta^{s_1}\delta^{s_1}$ falls in $s_1$. Topkis's theorem gives the result. (If $\Pr\{X_{s_1}>\cdot\}$ rises with $s_1$ through accumulated $\xi$, that works in the opposite direction; the lemma holds as stated when the discount and decay factors dominate, and in particular when $X_{s_1}$ is stochastically increasing slowly relative to $\beta\delta$.)
+\end{proof}
+
+This is step 1's deterrence channel in dynamic form. Delaying the first inspection weakens it through discounting and through decay of what was installed.
+
+\section{The county's dynamic program}
+
+Given $\tilde w_0$, the county minimises expected discounted harm, correction cost weighted by $\lambda$, and inspection cost. Let $U(x,j)$ be the least expected cost from a stage in which the last inspection found $x$ and $j-1$ stages have passed without inspection (so the current stage is the $j$th since). With $\bar G_j(x)=x(1-\delta^j)+j\,m_\xi$,
+\begin{equation}\label{eq:bellman}
+U(x,j)=\min\Big\{
+\underbrace{h\,\bar G_j(x)+\beta\,U(x,j+1)}_{\text{wait}},\;
+\underbrace{\kappa+h\,\tau\,\bar G_j(x)+\lambda\gamma\,\bar G_j(x)+\beta\,\E\big[U(X',1)\mid x,j\big]}_{\text{inspect}}
+\Big\},
+\end{equation}
+where $X'=x+\sum_{i=1}^{j}\xi_i$ is the level the inspection will find. The finite horizon adds the terminal condition $U(\cdot,\cdot)=0$ after stage $T$ and the requirement $q_T=1$, so that the need is met at the end; stage 1 differs because the gap is $(X_1-\delta\tilde w_0)_+$ rather than $\bar G_1(x)$.
+
+\paragraph{Commitment.} The county commits to the policy at stage 0, before $w_0$. By Lemma~\ref{lem:delay} the policy affects $w_0$ only through $s_1$. After $s_1$ the state is $X_{s_1}$ whatever $w_0$ was, so the continuation problem is \eqref{eq:bellman} with no dependence on $w_0$, and the county would choose the same continuation after the fact. The commitment problem therefore separates:
+\[
+\min_{s_1}\ \Big\{\ \E\Big[\sum_{t=1}^{s_1}\beta^t h\,G_t(\tilde w_0(s_1))\Big]+\beta^{s_1}\big(\kappa+(h\tau+\lambda\gamma)\E[G_{s_1}]\big)+\lambda c_0(\tilde w_0(s_1))+\beta^{s_1+1}\E\big[U(X_{s_1},1)\big]\ \Big\},
+\]
+where only the first three terms carry the deterrence effect and $U$ is the time-consistent continuation. The design question is the choice of $s_1$ and, through $U$, the re-inspection rule; the developer's response is a constraint. This is a contract-design problem with a dynamic inspection problem inside it.
+
+\section{A periodic schedule when there is no decay}
+
+Take $\delta=1$ and $\beta=1$, and ignore end effects (long $T$). Then $\bar G_j=j\,m_\xi$ does not depend on $x$, the state is $j$ alone, and the optimal policy is to inspect every $n$ stages for a fixed $n$. The cost of one cycle of length $n$ is harm in the $n-1$ stages before the inspection, harm for a fraction $\tau$ of the inspection stage, the correction, and the inspection:
+\[
+C(n)=h\,m_\xi\Big[\frac{n(n-1)}{2}+\tau n\Big]+\lambda\gamma\,n\,m_\xi+\kappa ,
+\qquad
+A(n)=\frac{C(n)}{n}=h\,m_\xi\,\frac{n-1}{2}+h\,m_\xi\tau+\lambda\gamma\,m_\xi+\frac{\kappa}{n}.
+\]
+
+\begin{proposition}[Inspection interval]\label{prop:interval}
+With $\delta=\beta=1$ and i.i.d.\ increments of mean $m_\xi>0$, the long-run optimal interval between inspections is the smallest integer $n^*$ with
+\[
+n^*(n^*+1)\;\ge\;\frac{2\kappa}{h\,m_\xi},
+\qquad\text{so that}\qquad n^*\approx\sqrt{\frac{2\kappa}{h\,m_\xi}} .
+\]
+The interval rises with the inspection cost and falls with harm per unit of gap and with the rate of need growth. It does not depend on $\gamma$, $\lambda$ or $\tau$.
+\end{proposition}
+\begin{proof}
+$A(n+1)-A(n)=\dfrac{h m_\xi\,n(n+1)-2\kappa}{2n(n+1)}$, which is negative for small $n$ and positive once $n(n+1)\ge2\kappa/(hm_\xi)$; $A$ is unimodal in $n$ and the first $n$ at which the difference turns nonnegative is the minimiser. The correction term $\lambda\gamma m_\xi$ and the term $hm_\xi\tau$ are per-stage constants and do not affect the choice.
+\end{proof}
+
+\begin{remark}
+This is the square-root rule of inventory and maintenance theory (the economic order quantity, or age-replacement with linearly growing cost). Nothing in it is new as mathematics. What it says for a clause is concrete: a re-test every $n^*$ years, with $n^*$ set by the inspection cost relative to harm times expected load growth. Correction cost and cure period do not enter the interval; they enter whether to inspect at all.
+\end{remark}
+
+\section{Decay makes the interval depend on size}
+
+With $\delta<1$ the expected gap after $j$ stages is $x(1-\delta^j)+j\,m_\xi\approx j\,[(1-\delta)x+m_\xi]$ for $j(1-\delta)$ small. The level $x$ acts as an extra growth rate $(1-\delta)x$: a larger facility loses more effective mitigation per stage. Repeating the cycle calculation with growth rate $g(x)=m_\xi+(1-\delta)x$ gives
+\begin{equation}\label{eq:nx}
+n^*(x)\approx\sqrt{\frac{2\kappa}{h\,\big(m_\xi+(1-\delta)\,x\big)}} ,
+\end{equation}
+decreasing in $x$. Since $x$ is the level found at the last inspection and $X_t$ is nondecreasing, intervals shorten over the life of the facility. In the exact program \eqref{eq:bellman} the state $x$ cannot be dropped, and the optimal policy is a threshold in $j$ that depends on $x$: inspect when $j\ge n^*(x)$. I have not proved the threshold structure in general; it follows from $\bar G_j(x)$ being increasing in $j$ and in $x$ and from the inspection resetting $j$, and I expect a standard monotonicity argument to go through.
+
+\section{Calendar rule or trigger rule}
+
+If the county can observe the increments $\xi_t$ without an inspection, for instance because a new building needs a permit, its information between inspections is $(x,j,\xi_{s+1},\dots,\xi_{s+j})$, and the expected gap is $x(1-\delta^j)+\sum_i\xi_{s+i}$ exactly. The optimal policy then inspects when the known accumulated need, plus decay, crosses a threshold rather than when a fixed time has passed. This is a trigger rule: re-test when load added since the last test exceeds a stated amount. The Wallingford draft, which re-tests only after an expansion, is a trigger rule with the threshold at any expansion. The calendar rule of Proposition~\ref{prop:interval} is what remains when increments are not observable, which is the case for most of the water and noise commitments in the data.
+
+\section{Example}
+
+$h=1$, $m_\xi=0.1$ per stage, $\kappa=5$, $\delta=1$. Then $2\kappa/(hm_\xi)=100$, and the smallest $n$ with $n(n+1)\ge100$ is $n^*=10$. Per-stage cost $A(n)$ for $n=5,10,15$ is $1.35$, $1.0$, $1.03$ (with $\tau=0.5$, $\lambda\gamma=1$): the interval is flat near the optimum, so a clause that specifies a round number near $n^*$ loses little. Halving $\kappa$ to $2.5$ gives $n^*=7$; doubling $m_\xi$ to $0.2$ also gives $n^*=7$.
+
+\section{What this step shows}
+
+Three things. The county's state between inspections is the last measured level and the time since, so the DP is two-dimensional and a committed schedule is without loss when increments are unobserved. Without decay the optimal schedule is periodic with a square-root interval in $\kappa/(h m_\xi)$, a standard structure. With decay the interval shrinks with facility size and over time, and with observable load additions the right clause is a trigger rather than a calendar. The deterrence of initial action runs only through the timing of the first inspection.
+
+What it does not yet have: hidden care $\eta_t$ (so that an inspection also reveals poor initial work, which is the moral-hazard content of the three-way decomposition), self-reporting as a cheap alternative to inspection, and the bond cap. Those are steps 3 and 4.
+
+\end{document}
