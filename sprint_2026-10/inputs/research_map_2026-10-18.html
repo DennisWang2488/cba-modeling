@@ -1,0 +1,708 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>数据中心 CBA 研究地图</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;800&family=Noto+Sans+SC:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: a working dossier. A ledger-style tab rail on top, one readable column (~68ch) per tab, wide figures allowed to break out. */
+:root{
+  --paper:#F3F5F2;      /* page ground, faint green-grey */
+  --sheet:#FFFFFF;      /* raised surfaces */
+  --ink:#1B2730;        /* body text */
+  --muted:#5B6870;      /* secondary text */
+  --rule:#D5DBD6;       /* hairlines */
+  --teal:#0E6466;       /* accent: ink-stamp teal */
+  --teal-soft:#DCEBEA;
+  --ochre:#A86A12;      /* verdict: standard */
+  --ochre-soft:#F5E8D2;
+  --plum:#7A3E62;       /* verdict: possibly specific */
+  --plum-soft:#F1E1EA;
+  --moss:#3F6B2E;       /* done / good */
+  --moss-soft:#E2EDDB;
+  --code-bg:#E9EDEA;
+  --f-display:"Noto Serif SC","Songti SC","STSong",serif;
+  --f-body:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  --f-mono:"JetBrains Mono","SFMono-Regular",Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#11181C; --sheet:#182227; --ink:#E3E9E6; --muted:#9AA8AE; --rule:#2B383E;
+    --teal:#5FC0BD; --teal-soft:#16353A; --ochre:#E0A84E; --ochre-soft:#3A2D17;
+    --plum:#D79AC0; --plum-soft:#3A2333; --moss:#93C77D; --moss-soft:#22351C; --code-bg:#1F2B30;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#11181C; --sheet:#182227; --ink:#E3E9E6; --muted:#9AA8AE; --rule:#2B383E;
+  --teal:#5FC0BD; --teal-soft:#16353A; --ochre:#E0A84E; --ochre-soft:#3A2D17;
+  --plum:#D79AC0; --plum-soft:#3A2333; --moss:#93C77D; --moss-soft:#22351C; --code-bg:#1F2B30;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.78;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.top{padding-block:36px 8px}
+.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--f-display);font-weight:800;font-size:clamp(28px,4.4vw,44px);line-height:1.25;margin:6px 0 10px;text-wrap:balance}
+h2{font-family:var(--f-display);font-weight:800;font-size:clamp(22px,3vw,28px);line-height:1.35;margin:40px 0 12px;text-wrap:balance}
+h3{font-family:var(--f-display);font-weight:600;font-size:19px;line-height:1.45;margin:28px 0 8px;text-wrap:balance}
+p{margin:0 0 14px}
+.lede{font-size:18px;color:var(--ink);max-width:68ch}
+.col{max-width:70ch}
+.muted{color:var(--muted)}
+a{color:var(--teal)}
+code,.id{font-family:var(--f-mono);font-size:.86em;background:var(--code-bg);padding:1px 5px;border-radius:3px;word-break:break-all}
+.math{font-family:var(--f-mono);font-size:.92em;white-space:nowrap}
+/* tabs */
+nav.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule);margin-top:18px}
+nav.tabs .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:thin}
+nav.tabs button{flex:0 0 auto;font-family:var(--f-body);font-size:14.5px;font-weight:500;color:var(--muted);background:none;border:0;border-bottom:3px solid transparent;padding:12px 12px 10px;cursor:pointer;white-space:nowrap}
+nav.tabs button .n{font-family:var(--f-mono);font-size:11px;margin-right:6px;color:var(--muted)}
+nav.tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--teal)}
+nav.tabs button:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+main{padding-block:8px 80px}
+section.panel{animation:fade .25s ease}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){section.panel{animation:none}}
+/* boxes */
+.verdict{border:1px solid var(--rule);background:var(--sheet);border-radius:6px;padding:18px 20px;margin:18px 0}
+.verdict .tag{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin-bottom:6px;display:block}
+.verdict p:last-child{margin-bottom:0}
+.note{border-left:3px solid var(--rule);padding:2px 0 2px 14px;color:var(--muted);margin:14px 0;font-size:15px}
+.infer{font-family:var(--f-mono);font-size:11.5px;color:var(--plum);background:var(--plum-soft);padding:1px 6px;border-radius:3px;margin-right:4px;white-space:nowrap}
+.file{font-family:var(--f-mono);font-size:11.5px;color:var(--teal);background:var(--teal-soft);padding:1px 6px;border-radius:3px;margin-right:4px;white-space:nowrap}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:16px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:16px 0}
+.card{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;min-width:0}
+.card h4{font-family:var(--f-display);font-weight:600;font-size:16.5px;margin:0 0 6px;line-height:1.45}
+.card p{font-size:15px;margin-bottom:8px}
+.card p:last-child{margin-bottom:0}
+.kicker{font-family:var(--f-mono);font-size:11.5px;color:var(--muted);letter-spacing:.04em;display:block;margin-bottom:4px}
+/* status strip on overview */
+.status{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);margin:20px 0;overflow:hidden}
+.status div{padding:14px 16px;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.status b{display:block;font-family:var(--f-display);font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.status span{font-size:13.5px;color:var(--muted)}
+/* timeline */
+.tl{position:relative;margin:20px 0 10px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:var(--rule)}
+.tl .ev{position:relative;margin-bottom:20px}
+.tl .ev::before{content:"";position:absolute;left:-25px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--sheet);border:2px solid var(--teal)}
+.tl .ev.key::before{background:var(--teal)}
+.tl .ev.warn::before{border-color:var(--ochre);background:var(--ochre)}
+.tl .date{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl .what{font-weight:700;margin:0 0 4px}
+.tl .ev p{font-size:15px;margin-bottom:4px;max-width:68ch}
+.phase{font-family:var(--f-mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:26px 0 12px -28px;padding-left:0}
+/* pills */
+.pill{display:inline-block;font-family:var(--f-mono);font-size:11px;padding:2px 8px;border-radius:99px;white-space:nowrap;vertical-align:1px}
+.p-std{background:var(--ochre-soft);color:var(--ochre)}
+.p-near{background:var(--ochre-soft);color:var(--ochre);border:1px dashed var(--ochre)}
+.p-spec{background:var(--plum-soft);color:var(--plum)}
+.p-neg{background:var(--moss-soft);color:var(--moss)}
+/* flow diagram */
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin:18px 0}
+.flow .st{flex:1 1 170px;min-width:0;background:var(--sheet);border:1px solid var(--rule);padding:12px 14px;position:relative}
+.flow .st:not(:last-child){margin-right:22px}
+.flow .st:not(:last-child)::after{content:"→";position:absolute;right:-19px;top:50%;transform:translateY(-50%);color:var(--teal);font-weight:700}
+.flow .st b{display:block;font-size:14.5px}
+.flow .st small{display:block;color:var(--muted);font-size:13px;line-height:1.55}
+.flow .st .t{font-family:var(--f-mono);font-size:11px;color:var(--teal)}
+@media (max-width:640px){.flow .st{flex-basis:100%;margin-right:0!important;margin-bottom:20px}.flow .st:not(:last-child)::after{content:"↓";right:50%;top:auto;bottom:-20px;transform:none}}
+/* sim */
+.sim{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;margin:18px 0}
+.sim-ctl{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;margin-bottom:10px}
+.sim-ctl label{font-size:14px;display:flex;gap:8px;align-items:center}
+.sim-ctl input[type=range]{width:200px;max-width:60vw;accent-color:var(--teal)}
+.sim-out{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:10px}
+.sim-out div{border-top:2px solid var(--rule);padding-top:6px}
+.sim-out b{display:block;font-size:20px;font-variant-numeric:tabular-nums;font-family:var(--f-mono)}
+.sim-out span{font-size:12.5px;color:var(--muted)}
+.chart-box{overflow-x:auto}
+svg text{fill:var(--muted);font-family:var(--f-mono);font-size:11px}
+/* table */
+.tbl{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;font-size:13px;color:var(--muted)}
+td.num{font-variant-numeric:tabular-nums;font-family:var(--f-mono)}
+/* addon cards */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.filters button{font-family:var(--f-body);font-size:13.5px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink);border-radius:99px;padding:5px 12px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:var(--sheet)}
+.addon{display:flex;flex-direction:column;gap:6px}
+.addon .head{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.addon .src{font-family:var(--f-mono);font-size:11px;color:var(--muted)}
+.addon dl{margin:0;font-size:14.5px;display:grid;grid-template-columns:4.5em 1fr;gap:4px 10px}
+.addon dt{color:var(--muted);font-size:13px}
+.addon dd{margin:0;min-width:0}
+/* chain diagram */
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:16px 0;counter-reset:c}
+.chain .lk{background:var(--sheet);border:1px solid var(--rule);border-radius:6px;padding:12px;min-width:0}
+.chain .lk.here{border:2px solid var(--teal);background:var(--teal-soft)}
+.chain .lk b{display:block;font-size:14.5px}
+.chain .lk small{color:var(--muted);font-size:12.5px;line-height:1.5;display:block}
+.chain .lk .who{font-family:var(--f-mono);font-size:11px;color:var(--teal)}
+/* funnel */
+.funnel{margin:18px 0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.funnel div{background:var(--sheet);border:1px solid var(--rule);padding:9px 14px;text-align:center;font-size:14.5px;border-radius:4px;max-width:100%}
+.funnel .f1{width:100%}.funnel .f2{width:84%}.funnel .f3{width:68%}.funnel .f4{width:52%;border-color:var(--teal);background:var(--teal-soft)}
+.funnel small{display:block;color:var(--muted);font-size:12.5px}
+/* checklist */
+.check{list-style:none;padding:0;margin:12px 0}
+.check li{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--rule)}
+.check input{margin-top:6px;width:18px;height:18px;accent-color:var(--teal);flex:0 0 auto}
+.check label{cursor:pointer;min-width:0}
+.check .why{display:block;color:var(--muted);font-size:14px}
+.check .time{font-family:var(--f-mono);font-size:11.5px;color:var(--teal)}
+.progress{font-family:var(--f-mono);font-size:13px;color:var(--muted)}
+.persona{display:grid;grid-template-columns:52px 1fr;gap:14px;align-items:start}
+.persona .av{width:52px;height:52px;border-radius:50%;background:var(--teal-soft);color:var(--teal);display:flex;align-items:center;justify-content:center;font-family:var(--f-display);font-size:20px;font-weight:800}
+.quote{font-family:var(--f-display);font-size:17px;line-height:1.6;border-left:3px solid var(--teal);padding-left:14px;margin:12px 0}
+.toc{display:flex;flex-direction:column;gap:0;margin:12px 0;border-top:1px solid var(--rule)}
+.toc .card{border:0;border-bottom:1px solid var(--rule);border-radius:0;background:none;padding:10px 0;display:grid;grid-template-columns:9.5em 1fr;gap:2px 14px}
+.toc .card .kicker{grid-row:span 2;margin:3px 0 0}
+.toc .card h4{margin:0}
+@media (max-width:560px){.toc .card{grid-template-columns:1fr}.toc .card .kicker{grid-row:auto}}
+footer{border-top:1px solid var(--rule);padding-block:20px 40px;color:var(--muted);font-size:13px}
+</style>
+
+<header class="top wrap">
+  <div class="eyebrow">研究地图 · 2026-10-18 · 写给自己的教学版</div>
+  <h1>数据中心 CBA：我们走到了哪里</h1>
+  <p class="lede">从 9 月中旬读第一份 Lancaster 草案，到今天推完 17 个模型附加组件。这一页把来龙去脉、数据、模型、结果、困境和下一步放在一起，尽量用大白话讲。</p>
+  <p class="muted" style="font-size:14px">标记约定：<span class="file">文件</span>表示仓库里的文件这样写；<span class="infer">推断</span>表示是我的判断，不是文件里的事实。</p>
+</header>
+
+<nav class="tabs" aria-label="章节">
+  <div class="wrap" role="tablist">
+    <button role="tab" data-tab="overview" aria-selected="true"><span class="n">1</span>总览</button>
+    <button role="tab" data-tab="history" aria-selected="false"><span class="n">2</span>来龙去脉</button>
+    <button role="tab" data-tab="data" aria-selected="false"><span class="n">3</span>数据</button>
+    <button role="tab" data-tab="model" aria-selected="false"><span class="n">4</span>模型讲解</button>
+    <button role="tab" data-tab="addons" aria-selected="false"><span class="n">5</span>17 个附加组件</button>
+    <button role="tab" data-tab="stuck" aria-selected="false"><span class="n">6</span>困境</button>
+    <button role="tab" data-tab="lens" aria-selected="false"><span class="n">7</span>换个角度看</button>
+    <button role="tab" data-tab="next" aria-selected="false"><span class="n">8</span>下一步与阅读</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ============ 1 OVERVIEW ============ -->
+<section class="panel" id="overview" role="tabpanel">
+  <h2>一句话：模型这条路走到头了，最值钱的东西在数据里</h2>
+  <div class="status">
+    <div><b>24</b><span>个项目的协议文件，已逐条编码</span></div>
+    <div><b>3,572</b><span>条编码陈述（codebook v1.4）</span></div>
+    <div><b>17</b><span>个模型附加组件，全部推导过</span></div>
+    <div><b>0</b><span>个能单独撑起贡献，都对上了已知结论</span></div>
+  </div>
+  <div class="col">
+    <p>打个比方。我们做了一个很精致的"县怎么给开发商写噪声条款"的小模型，然后往上加了 17 种零件：罚款、保证金、开业关口、社区基金、补偿居民、多阶段升级、临时限负载……每加一个零件，我们都认真推导了，结果每一个都变成了教科书里早就有的结论，只是换了个场景。</p>
+    <p>这不是推导没做好。问题出在我们问的问题本身：<b>"县该怎么写这个条款？"</b>这类问题的答案永远长成"在某某条件下，写某某条款"，而"某某条件"会对应到某个已知的经济学或运筹学结论。换零件，换的只是对应哪一个已知结论。</p>
+    <p>与此同时，数据里有几件事一直很奇怪：县在合同里主动放弃自己将来改规则的权力；执行手段跟着补贴的钱走，而不跟着噪声、用水这些伤害走；三个县的暂停令条款几乎一字不差。这些事实提出的问题是<b>"交易为什么长这样"</b>，而不是"该怎么写"。</p>
+  </div>
+
+  <div class="verdict">
+    <span class="tag">我的判断</span>
+    <p><span class="infer">推断</span>先停止生成新材料。你自己读一小组核心材料，写一段"我认为这些交易里在发生什么"，然后带着这段话和附加组件汇总稿去找导师，问清楚两件事：她要的"新"是什么，范围能不能扩大到整条数据中心交易链。之后再做大范围调研。</p>
+  </div>
+
+  <h3>其余七个标签页各讲什么</h3>
+  <div class="toc">
+    <div class="card"><span class="kicker">2 · 来龙去脉</span><h4>我们怎么一步步走到这里</h4><p>时间线。重点看 10/14 那次把问题收窄的决定。</p></div>
+    <div class="card"><span class="kicker">3 · 数据</span><h4>数据集是什么，哪些事实最奇怪</h4><p>项目的独家资产，也是新问题最可能的来源。</p></div>
+    <div class="card"><span class="kicker">4 · 模型讲解</span><h4>两阶段噪声模型，用一堵隔音墙讲清楚</h4><p>附一个能拖动的图，亲手看到"整改更快反而更糟"。</p></div>
+    <div class="card"><span class="kicker">5 · 17 个附加组件</span><h4>每个零件改了什么、得到什么</h4><p>以及它对应哪一个已知结论。</p></div>
+    <div class="card"><span class="kicker">6 · 困境</span><h4>为什么全都是标准结论</h4><p>"为什么长这样"和"该怎么写"的区别，以及四种可能的解释。</p></div>
+    <div class="card"><span class="kicker">7 · 换个角度看</span><h4>编辑、从业者会怎么看</h4><p>还有对项目现状的四个印象。</p></div>
+    <div class="card"><span class="kicker">8 · 下一步与阅读</span><h4>接下来两周做什么</h4><p>一个最小阅读清单，可以打勾。</p></div>
+  </div>
+</section>
+
+<!-- ============ 2 HISTORY ============ -->
+<section class="panel" id="history" role="tabpanel" hidden>
+  <h2>来龙去脉：五周，四次换方向</h2>
+  <p class="col">回头看，这个项目的问题被收窄过好几次。每一次收窄单独看都合理，叠在一起就把我们带到了"县怎么写一个噪声条款"这个很窄的地方。时间线里用实心圆标出关键决定，用橙色标出导师的关键判断。</p>
+
+  <div class="tl">
+    <div class="phase">第一阶段 · 九月中旬：从公平分配出发</div>
+    <div class="ev">
+      <div class="date">09-15</div>
+      <p class="what">读 Lancaster CBA 草案，列出所有可能的决策变量</p>
+      <p>文件 <code>_archive/early_exploration/cba_decision_variable_catalog_2026-09-15.md</code>：先问"四个谁"，谁选、谁承担、谁能核验、谁能强制。同时试了一个清洁能源菜单的玩具模型。</p>
+    </div>
+    <div class="ev key">
+      <div class="date">09-16</div>
+      <p class="what">给导师的邮件：把项目定为"公平分配"问题</p>
+      <p><span class="file">文件</span>原问题是：城市怎样设定 CBA 条款，使各受影响群体之间的净效应公平，同时考虑开发商只接受有限总负担、并会策略性回应。邮件末尾问了三件事，其中第三件是："要不要考虑多个城市在条款上互相竞争？"</p>
+      <p><span class="infer">推断</span>值得记住：最初的问题里，分配公平和地方竞争都在。它们后来都被放下了。</p>
+    </div>
+    <div class="ev">
+      <div class="date">09-17</div>
+      <p class="what">综合方案：语料、分类方法、公平定理</p>
+      <p>文件 <code>lit/reports/synthesis_2026-09-17.md</code>。核实了可读的协议原文；分类方法定为 Institutional Grammar 2.0；理论上得到一个"群体福利底线会通过预算降低公共减害"的结论。文件里还记了一句：真实条款几乎全按完工阶段触发付款，没有按伤害信号触发的。</p>
+    </div>
+
+    <div class="phase">第二阶段 · 九月下旬到十月初：保证金和核实</div>
+    <div class="ev">
+      <div class="date">09-22 → 09-24</div>
+      <p class="what">stylized model v1 和条款数据第一次发给导师</p>
+      <p>附件里有研究日志、状态页和 <code>stylized_model_v1.md</code>。9/24 又发了一次更正。</p>
+    </div>
+    <div class="ev">
+      <div class="date">09-29 → 10-01</div>
+      <p class="what">stylized model v2：保证金、核实、私人成本信息</p>
+      <p>结果：保证金有持有成本时，核实和保证金互补；按比例没收决定每项义务的最低持有期。自评"可能新"的有三条，但核心互补性来自 Becker (1968)。</p>
+    </div>
+
+    <div class="phase">第三阶段 · 十月上旬：聚焦噪声</div>
+    <div class="ev">
+      <div class="date">10-03 → 10-08</div>
+      <p class="what">Loudoun 噪声条款：前置措施还是测量后补救</p>
+      <p>重建了 Loudoun Cross Mill III.E 的完整流程：标准、建前研究、运行研究、补救、复测。10/8 meeting 准备稿里写了一句关键的话："没有这个差距，当前模型只是分阶段决策 benchmark。"差距指的是企业成本最优和政府目标之间的差距。</p>
+    </div>
+    <div class="ev">
+      <div class="date">10-10 → 10-12</div>
+      <p class="what">多阶段噪声合同 v1 / v2</p>
+      <p>一次性罚款下遵守是全有或全无；只查"装了什么"不能让人认真施工；按缺口付钱等于伤害时最优。多阶段随机动态规划只写了框架。</p>
+    </div>
+    <div class="ev">
+      <div class="date">10-13</div>
+      <p class="what">从参与者和时间线重启</p>
+      <p>文件 <code>model/timeline_and_players_v0.tex</code>：一项承诺从签约到终止的生命周期。之前的模型全部归档。</p>
+    </div>
+    <div class="ev key">
+      <div class="date">10-14</div>
+      <p class="what">和导师讨论后的笔记：两阶段基准 + 隐藏努力</p>
+      <p>文件 <code>model/advisor_model_v0.tex</code> §3–4 成为"基本模型"。同一份笔记里写着两个收窄范围的决定：</p>
+      <p><span class="file">文件</span>"选址竞争、辖区之间的谈判、态度形成，不必建模也能研究一个有意义的 CBA 决策"；"可以直接从条款里取候选决策，不必先解释条款是怎么来的"。</p>
+      <p><span class="infer">推断</span>这是整条时间线上最关键的一步。9/16 邮件里的地方竞争在这里被正式放下，而"不必解释条款怎么来的"恰好把"交易为什么长这样"这个问题关在了门外。</p>
+    </div>
+
+    <div class="phase">第四阶段 · 十月中旬：导师说不新，开始找新问题</div>
+    <div class="ev warn">
+      <div class="date">10-15</div>
+      <p class="what">导师 meeting：两层判断</p>
+      <p>第一层：原来的研究动机站不住，理由是人并不理性，而且开发商往往会主动考虑社区。第二层：在现有框架上加组件只能带来增量贡献。导师也清楚方向卡住了，所有方向都可以试。（用户转述，不是原话。）</p>
+    </div>
+    <div class="ev">
+      <div class="date">10-15</div>
+      <p class="what">同一天：requirement game、三个扩展草稿、说法收集、阶段 0 检验</p>
+      <p>收集了 20 个关于数据中心的普遍说法（B1–B20），想找一个能推翻的。阶段 0 把"社区付款越大，县越不敢执法"改写成"可撤销的减税是县投运后唯一可信的杠杆"。</p>
+    </div>
+    <div class="ev">
+      <div class="date">10-16</div>
+      <p class="what">reframe：PLAN、STATE、GRAVEYARD</p>
+      <p>写了五阶段找问题方案。规则里有一条"数据锚点必须"：候选的机制必须能在条款里看到。</p>
+    </div>
+    <div class="ev key">
+      <div class="date">10-18</div>
+      <p class="what">推完 7 个新附加组件；改写数据锚点规则</p>
+      <p>7 个并行 session 各推一个，全部判为标准或接近标准。汇总稿 <code>model/addon_derivations_v0.tex</code>。PLAN 的数据锚点改成"条款或外部数据能检验结论即可"，范围放开到整个数据中心交易链。</p>
+    </div>
+  </div>
+
+  <h3>收窄是怎么叠起来的</h3>
+  <div class="funnel" aria-label="问题范围逐步收窄">
+    <div class="f1">数据中心大量落地，社区承担伤害、分享好处<small>9 月初的出发点</small></div>
+    <div class="f2">城市怎样用 CBA 让各群体之间公平，考虑城市竞争<small>9/16 邮件</small></div>
+    <div class="f3">一个县、一份合同，条款当作决策变量，不解释条款怎么来的<small>10/14 笔记</small></div>
+    <div class="f4">一项噪声承诺：前置设备包 + 建后测量整改<small>§3–4 基本模型</small></div>
+  </div>
+  <p class="col"><span class="infer">推断</span>每一步都是为了"让模型能推下去"。代价是问题越来越像一道练习题：设定清楚、可以求解，但答案没有人会意外。</p>
+</section>
+
+<!-- ============ 3 DATA ============ -->
+<section class="panel" id="data" role="tabpanel" hidden>
+  <h2>数据：别人没有的那一份</h2>
+  <div class="col">
+    <p>我们手里最独特的东西，是一个<b>陈述级</b>的协议数据集。把一份几十页的开发协议拆成一句一句的承诺，每一句都标上：谁有义务、做什么、什么时候、怎么核验、违约了怎么办、涉及多少钱。</p>
+    <p>据检索报告，没有找到别的条款级数据中心协议数据集。最接近的是 FAS 的 <i>Before Breaking Ground</i>（2026 年 9 月），收了 10 份协议，但没有陈述级结构，也没有公开数据。</p>
+  </div>
+
+  <div class="grid3">
+    <div class="card"><span class="kicker">clauses_v1.1.csv</span><h4>3,572 条陈述</h4><p>来自 24 个项目，codebook v1.4。字段包括义务方、核验方式、后果、触发条件、金额。</p></div>
+    <div class="card"><span class="kicker">projects_registry_v1.csv</span><h4>43 个候选项目</h4><p>其中 24 个已编码。另有对照原文核过的议题表（噪声、用水、就业）。</p></div>
+    <div class="card"><span class="kicker">限制</span><h4>样本小，多为草稿</h4><p>大约一半是已生效版本，其余是草案、未签署副本、被否决的提案或撤回文件。单人编码。只能用来举例和讲情景，不能做统计推断。</p></div>
+  </div>
+
+  <h3>最奇怪的几件事</h3>
+  <p class="col">下面这些事实，在"县是一个以减少伤害为目标的设计者"这个假设下很难解释。它们是新问题最可能长出来的地方。数字来自 subagent 报告 02，部分已对照原文。</p>
+
+  <div class="grid2">
+    <div class="card">
+      <span class="kicker">公共一方被约束</span>
+      <h4>县在出卖自己将来的政策空间</h4>
+      <p>21 个项目中至少 10 个冻结未来规则、排除暂停令，或确认开发商的既得权利（DeKalb 5.6、Festus I.I.E、Lancaster 12.2、El Paso 14.2/14.5、DeSoto 5.9 等）。8 份文件里，公共一方的 "shall" 义务不少于开发商。</p>
+    </div>
+    <div class="card">
+      <span class="kicker">反向人质</span>
+      <h4>县改规则，开发商可以拿回钱</h4>
+      <p>Frederick 9.4：暂停令累计超过 90 天，开发商可以取回已付款项（被否决的提案）。DeSoto 3.2(b)：将来议会不批下一期债券，市政府要另行补偿。Cedar 6.5(d)：市政府停付返还时，开发商可以扣留社区付款。</p>
+    </div>
+    <div class="card">
+      <span class="kicker">执行跟着钱走</span>
+      <h4>就业有分级后果，噪声和用水没有</h4>
+      <p>能停付补助的只有就业和投资额。投运后的核验很少：38 个议题 × 项目组合中只有 12 个有重复核验。全部陈述中 3,208 条没有写任何核验方式。</p>
+    </div>
+    <div class="card">
+      <span class="kicker">钱的结构</span>
+      <h4>社区付款是减税交易的附属物</h4>
+      <p>社区付款约占所述投资的 0.01% 到 6%，楼建成后才付。10 个按年付款的项目里，7 个的付款以减税为前提。Cedar QTS：1,800 万美元社区基金，对应最高 10 亿美元给开发商的补助。</p>
+    </div>
+    <div class="card">
+      <span class="kicker">模板</span>
+      <h4>三个县的暂停令条款几乎一样</h4>
+      <p>Beaver Dam、DeKalb、Piqua 都有几乎相同的 "Moratoria or Interim Control Ordinances" 条款，像是开发商一方的模板。</p>
+    </div>
+    <div class="card">
+      <span class="kicker">受保护的人不是当事人</span>
+      <h4>居民无权执行合同</h4>
+      <p>Pima 明确排除第三方受益人。样本里没有一个项目要求居民同意。</p>
+    </div>
+  </div>
+  <div class="note">一个文件状态提醒：Frederick 是 2026-09-14 被县否决的提案，DeForest 已于 2026-01-20 撤回，Wallingford 和 Middlesex 是未签署副本。引用这些例子时要带上状态。</div>
+</section>
+
+<!-- ============ 4 MODEL ============ -->
+<section class="panel" id="model" role="tabpanel" hidden>
+  <h2>模型讲解：一堵隔音墙的故事</h2>
+  <div class="col">
+    <p>这是 <code>model/advisor_model_v0.tex</code> §3–4，和导师讨论后定下的基本模型。动机条款是 Loudoun Cross Mill 的噪声承诺 III.E：住宅边界 55 dB(A)，建前装降噪，每张入住证（CO）之后做一次研究，不达标就分四个 60 天的阶段整改。</p>
+  </div>
+
+  <h3>§3 基本版：先装还是后补</h3>
+  <div class="flow">
+    <div class="st"><span class="t">签约时</span><b>县决定：要不要求装降噪包</b><small>降噪包削减 a 分贝，花 c 元，多用 d 天施工</small></div>
+    <div class="st"><span class="t">建成后</span><b>测量剩下还超标多少</b><small>超标量 X 事先不知道。剩下的缺口 = X 减去已削减的部分</small></div>
+    <div class="st"><span class="t">开业前</span><b>缺口必须补上</b><small>每补 1 分贝花 γ 元、用 β 天。补完才能开业</small></div>
+    <div class="st"><span class="t">一直</span><b>每晚开业一天，社会损失 v</b><small>v 包括社区晚拿到的税收和就业，也包括开发商的经营损失</small></div>
+  </div>
+  <div class="col">
+    <p>用大白话说，县在两件事之间权衡。先装降噪包，要花钱、要多几天，而且如果实际噪声本来就不大，这笔钱就白花了。不先装，建成后可能发现超标很多，这时候整改又贵又慢，开业被推迟。</p>
+    <p>答案很直接：<b>如果"先装能省下的整改费和延误"的期望值，大于"先装本身的花费和延误"，就要求先装。</b>写成式子是 <span class="math">(γ + vβ)·E[min{X, a}] ≥ c + vd</span>。左边是先装能避免的整改成本加延误，右边是先装本身的成本加延误。</p>
+    <p>这就像出门要不要带伞：带伞有点麻烦，不带伞淋雨的代价取决于下雨的概率和雨有多大。导师的笔记自己也写了，这是一个"初等的基准，不是新东西"。</p>
+  </div>
+
+  <h3>§4 加一个摩擦：开发商可能不认真装</h3>
+  <div class="col">
+    <p>县能检查装没装、装的是不是规定的型号，但检查不了装得好不好。安装质量、调试、和其他设备的配合，都会影响降噪包最后有没有用。</p>
+    <p>于是让开发商选一个努力程度 e（0 到 1 之间）。努力 e 的成本是 <span class="math">k·e²/2</span>，k 越大表示越难装好。以概率 e 降噪包按设计起作用，否则等于没装。</p>
+    <p>关键在于：开发商只在乎自己每天的延误损失 π，不在乎社区的损失。社区每天的损失是 b = v − π。所以开发商的努力天生偏低，他选的是 <span class="math">e* = min{1, (γ + πβ)·A / k}</span>，其中 A 是降噪包成功时能避免的期望缺口。</p>
+  </div>
+
+  <h3>一个反直觉的结果：整改更快，社会成本反而更高</h3>
+  <div class="col">
+    <p>直觉上，整改越快（β 越小）应该越好。但对开发商来说，整改越快，降噪包失败的代价就越小，他就越不认真装。这个激励效应可以盖过整改变快本身的好处。</p>
+    <p>下面这个图用的就是笔记里的数字：X = 1，γ = 0.1，π = 1，v = 3。"强"包削减 1 分贝、很难装好（k = 1），固定成本 0.10；"中"包削减 0.6 分贝、很容易装（k = 0.1），固定成本 0.22。拖动滑块改变 β，看县的最优选择怎么变。</p>
+  </div>
+
+  <div class="sim" id="sim">
+    <div class="sim-ctl">
+      <label for="beta">整改速度 β（每分贝要多少天）<input type="range" id="beta" min="0.2" max="1" step="0.01" value="0.7"><span class="math" id="betaVal">0.70</span></label>
+      <label for="guar"><input type="checkbox" id="guar">假设保证认真安装（e = 1）</label>
+    </div>
+    <div class="chart-box"><svg id="chart" viewBox="0 0 640 300" width="100%" role="img" aria-label="三种方案的期望社会成本随整改速度变化"></svg></div>
+    <div class="sim-out">
+      <div><b id="oBest">强</b><span>县的最优选择</span></div>
+      <div><b id="oCost">0.86</b><span>最小期望社会成本</span></div>
+      <div><b id="oEff">0.80</b><span>强包下开发商的努力 e</span></div>
+      <div><b id="oDelay">0.14</b><span>最优方案下的期望整改延误</span></div>
+    </div>
+    <p class="muted" style="font-size:13.5px;margin:12px 0 0">试试把 β 从 0.70 拖到 0.50：最优方案从"强"变成"中"，最小成本从 0.86 升到 0.91，期望延误从 0.14 升到 0.20。再勾上"保证认真安装"，反转就消失了，强包在两个速度下都最优，成本 0.60。</p>
+  </div>
+
+  <h3>这个结果有多牢靠？</h3>
+  <div class="col">
+    <p>10/15 的 requirement game（<code>model/requirement_game_v0.tex</code>）检查了它。结论是：如果县可以按测量出的缺口向开发商收钱，每分贝收 <span class="math">p = bβ</span>，正好把社区的延误损失加到开发商头上，开发商的努力就回到社会最优，反转就消失了。反转只有在这笔付款被设了上限（<span class="math">p̄ &lt; bβ</span>）时才存在。</p>
+    <p>这也解释了后面所有附加组件的命运。一旦允许"要求的"和"实际做的"不一样，结果就取决于<b>做不到时有什么后果</b>：罚款、付款、关口、保证金、基金、补偿……而关于"后果怎么设计"，经济学和运筹学已经研究了几十年。</p>
+  </div>
+</section>
+
+<!-- ============ 5 ADDONS ============ -->
+<section class="panel" id="addons" role="tabpanel" hidden>
+  <h2>17 个附加组件：每个改了什么，得到什么</h2>
+  <p class="col">每个附加组件只改基本模型的一处。前 10 个在 10/15 的 requirement game 和扩展草稿 A/B/C 里推过；后 7 个是 10/18 由 7 个并行 session 推的。汇总稿是 <code>model/addon_derivations_v0.tex</code>，每个的完整推导在 <code>model/addons/</code>。</p>
+  <div class="note">新颖性判断依据的文献，大部分是凭记忆引用。只有 Babich &amp; Tang (2012) 和 Xu, Zhao &amp; Petruzzi (2021) 读过全文。发给导师之前要逐条核对。</div>
+
+  <div class="filters" role="group" aria-label="筛选">
+    <button data-f="all" aria-pressed="true">全部 17</button>
+    <button data-f="p1" aria-pressed="false">10/15 推过的 10 个</button>
+    <button data-f="p2" aria-pressed="false">10/18 新推的 7 个</button>
+    <button data-f="spec" aria-pressed="false">有数据中心特有内容的</button>
+  </div>
+  <div class="grid2" id="addonGrid"></div>
+
+  <div class="verdict">
+    <span class="tag">读完这一页该记住什么</span>
+    <p>凡是改变"测量之后有什么后果"的零件（罚款、付款、关口、保证金、基金、补偿），都落回已知的制裁、责任或有限责任结论。其他零件落回容量扩张、信息价值、多任务、截止日博弈。</p>
+    <p><span class="infer">推断</span>有一条线反复出现（第 2、7 号和"开业时触发的转移付款"）：公共资金怎么流动、什么时候流动，决定了针对伤害的工具在投运后还有没有力量。这条线不是基本模型的结论，而是关于交易结构的观察。它值得带进下一步。</p>
+  </div>
+</section>
+
+<!-- ============ 6 STUCK ============ -->
+<section class="panel" id="stuck" role="tabpanel" hidden>
+  <h2>困境：问题的形式决定了答案的形式</h2>
+  <div class="col">
+    <p>我们所有的模型都从同一个假设出发：县是一个以减少伤害为目标、受开发商参与约束的设计者，它有承诺能力，签约时设计条款。在这个假设下，自然的问题就是"最优条款是什么"，答案自然是"在 Y 条件下写 X"。</p>
+    <p>加零件改变的只是 Y。加检查和罚款，Y 对应 Becker；加隐藏努力，对应道德风险；加多阶段，对应容量扩张；加信息，对应信息价值。所以导师说"加组件只是增量"，这不是对哪一个零件的评价，而是对这一类问题的评价。</p>
+  </div>
+
+  <h3>换一个问题：交易为什么长这样</h3>
+  <div class="col">
+    <p>数据里最突出的事实，恰好和"县是伤害最小化的设计者"这个假设对不上。县主动放弃承诺能力；执行跟着补贴走而不跟着伤害走；开发商的模板在不同县之间流转。所以这些事实首先提出的是一个实证或均衡问题：<b>什么样的力量，让理性的县签出这样的合同？</b></p>
+    <p>这样做的好处是，规范结论（"谁该怎么做"）可以从一个被数据支持的机制里长出来，而不是从一个我们假定的目标函数里推出来。而且决策者常常不再是县。</p>
+  </div>
+
+  <h3>四种可能的解释，各自通向谁的决策</h3>
+  <div class="grid2">
+    <div class="card"><span class="kicker">解释一 · 地方竞争</span><h4>冻结规则是县赢得项目付出的价格</h4><p>多个县抢同一个项目，形成逐底竞争。</p><p><b>规范问题转向州：</b>要不要限制县能让渡什么？要不要把减税改成可撤销的形式？地方 CBA 可能是竞争的症状，而不是解药。</p></div>
+    <div class="card"><span class="kicker">解释二 · 信息不对称</span><h4>开发商在防"县事后知道真相后改规则"</h4><p>开发商比县更清楚负载、用水和噪声。</p><p><b>规范问题变成甄别：</b>信息披露放在哪个阶段，冻结规则换来的信息值多少。</p></div>
+    <div class="card"><span class="kicker">解释三 · 能力与模板</span><h4>县里没人能从头起草，只好用开发商的模板</h4><p>小县往往只有一两个人在谈几百页的协议。</p><p><b>规范问题变成公共品：</b>州或行业协会提供标准示范协议，值多少？</p></div>
+    <div class="card"><span class="kicker">解释四 · 财政动机</span><h4>县最看重的是收入，不是伤害</h4><p>县不是近邻居民的代理人。</p><p><b>规范问题变成代表权：</b>谁来代表近邻居民？这接上了导师最初关心、后来觉得站不住的动机。</p></div>
+  </div>
+
+  <h3>数据中心落地的整条链</h3>
+  <p class="col">CBA 只是这条链上的一环，合同设计又只是 CBA 的一部分。高亮的是我们到目前为止一直待着的地方。</p>
+  <div class="chain">
+    <div class="lk"><span class="who">州</span><b>激励立法</b><small>减税形式、州与州之间的竞争</small></div>
+    <div class="lk"><span class="who">开发商</span><b>选址与多地申请</b><small>同时在多个县谈，互相比价</small></div>
+    <div class="lk"><span class="who">公用事业 / 监管者</span><b>大负载接入</b><small>排队、电价分摊</small></div>
+    <div class="lk"><span class="who">县</span><b>批准、暂停令、冻结规则</b><small>何时宣布收紧，接不接受冻结</small></div>
+    <div class="lk here"><span class="who">县 × 开发商</span><b>合同条款设计</b><small>我们的 17 个附加组件都在这里</small></div>
+    <div class="lk"><span class="who">居民</span><b>反对的形成与组织</b><small>近邻居民和全县选民不一样</small></div>
+  </div>
+
+  <h3>这条路的风险</h3>
+  <div class="col">
+    <p>第一，这片领域在经济学里很拥挤：税收竞争（Oates、Wilson、Zodrow–Mieszkowski）、地方激励政策（Bartik）、规制俘获。审稿人可能说"这是地方公共财政，不是 OR/OM"。要留在 OR/OM，问题里需要有运营对象，比如时间、能力、排队、序贯批准、多地并行申请。这一点还没想清楚。</p>
+    <p>第二，样本小、多为草稿，只能当典型事实用，不能检验哪种解释是对的。区分这几种解释，可能需要外部数据（比如 Loudoun 的申请数据库），或者和从业者谈话。</p>
+    <p>第三，扩大范围之后我们的优势会变弱。条款数据集只在合同和地方政府这一块有用；到了选址和电网，我们和别人站在同一起跑线上。</p>
+  </div>
+</section>
+
+<!-- ============ 7 LENS ============ -->
+<section class="panel" id="lens" role="tabpanel" hidden>
+  <h2>换个角度看：别人会怎么读我们的工作</h2>
+  <p class="col"><span class="infer">推断</span>下面的视角都是我想象出来的，没有真正问过任何一位编辑或县官员。</p>
+
+  <h3>资深教授或期刊编辑</h3>
+  <div class="card persona">
+    <div class="av" aria-hidden="true">编</div>
+    <div>
+      <p>想象一位处理 MSOM、MS 或 POM 社会影响方向稿件的编辑。他每年看几百篇稿子，大多数在第一页就决定了命运。让他兴奋的大致是三种工作：</p>
+      <p><b>一个从业者天天在做、却系统性做错的决策</b>，模型能说清楚错在哪，"为什么错"来自模型而不是常识。<b>一个打破已有模型基本假设的现象</b>，比如已有规制模型都假设政府有承诺能力，而数据显示政府在合同里主动放弃了它。<b>别人没有的数据，加上一个能解释数据里某个模式的模型</b>，注意是解释模式，不是拿数据举例。</p>
+      <p>他读我们现在的稿子，会先被数据集吸引，然后翻到模型，心里写下"standard"。接着他会问："谁在做决策？他真的在做这个决策吗？"县并不真的在两个分贝包之间选，它在和一个可以去别的县的开发商谈判，时间紧，工程信息比对方少。最后他可能在边上写：</p>
+      <p class="quote">The most interesting thing in this paper is in the motivation section: the public side is constrained as much as the developer. Why isn't that the paper?</p>
+    </div>
+  </div>
+
+  <h3>从业者</h3>
+  <div class="grid2">
+    <div class="card"><span class="kicker">县经济发展官员 · 县律师</span><h4>想要基准和能执行的条款</h4><p>别的县谈到了什么？哪些条款真的能执行？模板语言从哪里来？一笔减税和一笔社区付款，到底哪个对县更值钱？</p></div>
+    <div class="card"><span class="kicker">社区倡导者</span><h4>想知道哪些承诺有牙齿</h4><p>哪些只是纸面承诺，违约了谁能去告。</p></div>
+    <div class="card"><span class="kicker">开发商选址团队</span><h4>想要速度和确定性</h4><p>最怕暂停令和规则变化。冻结规则的条款，正是他们写进去的。</p></div>
+    <div class="card"><span class="kicker">州议员</span><h4>关心州的激励法要不要改</h4><p>州一级的销售税豁免，县无法撤销。这决定了县手里还剩什么杠杆。</p></div>
+  </div>
+  <div class="col">
+    <p>他们看我们的工作，数据集会马上拿走，模型大概会礼貌地放下。不是模型错了，而是模型里的摩擦不是他们每天面对的摩擦。他们面对的是：和别的县竞争、谈判地位、关于负载和用水的信息不对称、县里人手不够、保密协议、选举周期。</p>
+    <p><span class="infer">推断</span>这本身是一条线索：实践中真正卡住的是竞争、谈判、信息和能力，而我们的模型恰好把这些都设成了"已经解决"。</p>
+  </div>
+
+  <h2>对项目现状的四个印象</h2>
+
+  <h3>一、产出很多，收敛很少</h3>
+  <div class="col">
+    <p>从 9 月下旬到现在：stylized v1/v2、多阶段噪声模型、主模型骨架、三份简化模型、requirement game、三个扩展草稿、7 个附加组件，规划这边还有 4 份说法报告、阶段 0、reframe 三件套。每一份单独看都很扎实，但几乎每一份的自评都是"standard"，而每一轮结束时都在生成更多候选。</p>
+    <p>原因很具体：在这个项目里，生成材料几乎不花成本，一个 session 半小时就能推出一份带证明、带脚本验证的扩展；但判断的成本没变，仍然要你和导师去读、去信、去选。生成远比判断便宜时，材料就会以判断跟不上的速度堆积。另外，每一轮问的都是"还能加什么"，而不是"我们现在相信什么"。"standard"这个结论从来没有让我们停下来过。</p>
+    <p>办法不是少做，而是给每份新材料一个义务：它必须杀死一个候选，或者把一个候选往前推一步，否则不做。再配一张只属于你的、很短的问题清单，所有材料都向它汇报。</p>
+  </div>
+
+  <h3>二、负面结果有价值</h3>
+  <div class="col">
+    <p>第一，它把导师的直觉变成了可以检查的论证。"加组件只是增量"原来是一个判断，现在有 17 个推过的组件和一个原因。第二，它告诉我们以后不往哪里找：任何保留"县怎么写要求"这个问题的方向都可以跳过。第三，它就是将来论文里基准模型那一节，不管最后的问题是什么。</p>
+    <p>危险在于把它当成再开一轮的许可。它应该被当作关于<b>问题</b>的结论，而不是关于<b>零件</b>的结论。</p>
+  </div>
+
+  <h3>三、真正的信号在数据里</h3>
+  <div class="col">
+    <p>几轮下来最站得住的，都是关于交易结构的事实，而不是模型结论。这些事实提出的问题是"为什么长这样"，见"困境"一页。</p>
+  </div>
+
+  <h3>四、你自己没有读过材料</h3>
+  <div class="col">
+    <p>这一点最重要。判断"什么令人意外"的能力只能来自浸泡。项目里最有意思的几个发现，比如 Frederick 9.4 的暂停令返还、DeSoto 缺水时的"first priority"、三个县几乎一样的暂停令条款，都是有人真的读了原文才看到的，不是模型推出来的。没读过合同的人看 subagent 的报告，只能判断报告写得是否通顺，看不出它漏了什么。</p>
+    <p>和导师开会，起作用的是你自己相信什么、能当场讲清什么。导师问"县为什么会同意冻结规则"时，能说"我读 DeKalb 5.6 的时候注意到……"的人，和只能说"报告里写了 10 个项目有这类条款"的人，处在完全不同的位置。新颖性最终也是你的判断：我给出的"standard"大多依据凭记忆的引用。</p>
+    <p>但这不意味着要读完所有材料。阅读清单在最后一页，是一个很小的集合。</p>
+  </div>
+
+  <div class="verdict">
+    <span class="tag">我可能错在哪里</span>
+    <p>真正的编辑可能更看重应用价值。社会影响方向的 OR/OM 论文里，不少用的是已知机制，贡献在于新场景、数据，以及对从业者有用的设计结论。"条款数据集 + 一个干净的标准模型 + 几条针对数据中心交易的设计结论"，作为应用论文未必走不通。把门槛抬到"非增量"的是导师，所以她的标准到底是什么，比我们自己的判断更关键。</p>
+  </div>
+</section>
+
+<!-- ============ 8 NEXT ============ -->
+<section class="panel" id="next" role="tabpanel" hidden>
+  <h2>下一步：先读，再问，后找</h2>
+  <div class="col">
+    <p>顺序很重要。如果先做两周大范围调研，再发现导师的标准不一样，这两周就白做了。先问清楚，成本小得多。</p>
+  </div>
+
+  <div class="flow">
+    <div class="st"><span class="t">第 1 周</span><b>你自己读最小集合</b><small>见下面的清单。勾选会保存在这个浏览器里。</small></div>
+    <div class="st"><span class="t">第 1 周末</span><b>写一段你自己的话</b><small>"我认为这些交易里在发生什么"，半页就够</small></div>
+    <div class="st"><span class="t">第 2 周</span><b>带着它找导师</b><small>附上附加组件汇总稿，问两个问题</small></div>
+    <div class="st"><span class="t">导师回复后</span><b>再做大范围调研</b><small>用三个问题筛：谁决策、我们凭什么、一周能不能检验</small></div>
+  </div>
+
+  <h3>最小阅读清单 <span class="progress" id="prog"></span></h3>
+  <ul class="check" id="readlist">
+    <li><input type="checkbox" id="r1"><label for="r1"><b>Cedar QTS 完整协议</b>，从头读到尾 <span class="time">约 2 小时</span><span class="why"><code>sources/cedar_qts_full.pdf</code>。一份生效的、带减税和社区基金的完整协议，能看到"钱怎么流"和"谁受约束"。</span></label></li>
+    <li><input type="checkbox" id="r2"><label for="r2"><b>DeSoto 开发协议</b> <span class="time">约 1.5 小时</span><span class="why"><code>sources/pdftext/desoto.txt</code>。重点看 3.2(b)、5.9 和缺水时的 "first priority"。</span></label></li>
+    <li><input type="checkbox" id="r3"><label for="r3"><b>Frederick 提案</b>（被否决） <span class="time">约 1.5 小时</span><span class="why"><code>sources/pdftext/frederick_cba_fas.txt</code>。重点看 8.3 和 9.4 的暂停令返还条款。想一想县为什么最后否决了它。</span></label></li>
+    <li><input type="checkbox" id="r4"><label for="r4"><b>FAS, <i>Before Breaking Ground</i></b>（2026 年 9 月） <span class="time">约 1 小时</span><span class="why">不在仓库里，需要下载。这是最接近我们的工作，导师和审稿人都会拿来比较。</span></label></li>
+    <li><input type="checkbox" id="r5"><label for="r5"><b>附加组件汇总稿</b> <span class="time">约 1 小时</span><span class="why"><code>model/addon_derivations_v0.pdf</code>。模型这条线的结论，7 页。</span></label></li>
+    <li><input type="checkbox" id="r6"><label for="r6"><b>阶段 0 小结</b> <span class="time">约 30 分钟</span><span class="why"><code>notes/planning/phase0_result.md</code>。数据这条线的结论：付款和减税的关系、开发商的退出权。</span></label></li>
+    <li><input type="checkbox" id="r7"><label for="r7"><b>如果可能：和一位从业者谈一次</b> <span class="time">约 1 小时</span><span class="why">县经济发展官员、县律师，或参与过谈判的社区组织。<span class="infer">推断</span>在这个阶段，一小时的谈话可能比再生成十份报告更有价值。</span></label></li>
+  </ul>
+
+  <h3>给导师的两个问题</h3>
+  <div class="grid2">
+    <div class="card"><span class="kicker">问题一 · 标准</span><h4>她要的"新"指什么？</h4><p>是问题本身要变，还是一个扎实的应用贡献（独家数据 + 标准模型 + 有用的设计结论）也可以？</p></div>
+    <div class="card"><span class="kicker">问题二 · 范围</span><h4>范围能不能扩大？</h4><p>扩到整条数据中心交易链：州的激励设计、县的批准和暂停令、开发商多地申请、公用事业接入。开发商一侧的问题也可以吗？</p></div>
+  </div>
+
+  <h3>大范围调研时用的三个筛子</h3>
+  <div class="grid3">
+    <div class="card"><span class="kicker">1</span><h4>谁在做决策？</h4><p>最好是公共一方（县、州、监管者），这是社会影响 OR/OM 的位置。导师若更想做开发商一侧，这一条就放宽。</p></div>
+    <div class="card"><span class="kicker">2</span><h4>我们凭什么比别人做得好？</h4><p>条款数据集、读过的原文、Loudoun 申请数据、对减税结构的理解。用不上这些的问题，任何人都能做。</p></div>
+    <div class="card"><span class="kicker">3</span><h4>一周内能不能做一次生死检验？</h4><p>过不了就放进 GRAVEYARD，写明卡在哪里。</p></div>
+  </div>
+
+  <h3>什么会改变这个计划</h3>
+  <div class="col">
+    <p>导师看了汇总稿，觉得某条"特有"的发现有意思（比如"年度可撤销的减税可以替代开业关口"），那就说明这个模型还值得推下去，新问题可以从那里长出来。反过来，如果调研发现选址、电网这些环节已经很拥挤，我们又没有特殊数据，那回到 CBA、做一篇扎实的应用论文反而更现实。</p>
+  </div>
+
+  <h3>仓库里还没做的小事</h3>
+  <div class="col">
+    <p>这一轮的模型文件（<code>advisor_model_v0</code>、<code>requirement_game_v0</code>、<code>stylized_v0</code>、<code>ext_drafts/</code>、<code>addons/</code>、<code>addon_derivations_v0</code>）还没有 commit。README 也还没写到 requirement game 和这次的汇总稿。</p>
+  </div>
+</section>
+
+</main>
+<footer class="wrap">根据仓库文件、规划笔记和 2026-10-18 的讨论整理。数字和条款来自 <code>dataset/clauses_v1.1.csv</code>、subagent 报告和各附加组件文件；标为推断的部分是判断，不是事实。</footer>
+
+<script>
+(function(){
+  /* ---------- tabs ---------- */
+  var tabs=[].slice.call(document.querySelectorAll('nav.tabs button'));
+  var panels={};document.querySelectorAll('section.panel').forEach(function(p){panels[p.id]=p});
+  function show(id,push){
+    if(!panels[id])id='overview';
+    tabs.forEach(function(t){t.setAttribute('aria-selected',t.dataset.tab===id?'true':'false')});
+    Object.keys(panels).forEach(function(k){panels[k].hidden=(k!==id)});
+    try{localStorage.setItem('cbaTab',id)}catch(e){}
+    if(push){try{history.replaceState(null,'','#'+id)}catch(e){}}
+    var a=document.querySelector('nav.tabs button[aria-selected="true"]');if(a&&a.scrollIntoView)a.scrollIntoView({block:'nearest',inline:'nearest'});
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){show(t.dataset.tab,true);window.scrollTo({top:0})})});
+  var start=(location.hash||'').replace('#','');
+  if(!panels[start]){try{start=localStorage.getItem('cbaTab')||'overview'}catch(e){start='overview'}}
+  show(start,false);
+
+  /* ---------- simulation ---------- */
+  var X=1,g=0.1,pi=1,v=3;
+  var P={strong:{a:1,k:1,c:0.10,name:'强'},moderate:{a:0.6,k:0.1,c:0.22,name:'中'}};
+  function effort(p,b,guar){return guar?1:Math.min(1,(g+pi*b)*p.a/p.k)}
+  function cost(p,b,guar){var e=effort(p,b,guar);return p.c+p.k*e*e/2+(g+v*b)*(X-e*p.a)}
+  function none(b){return (g+v*b)*X}
+  var svg=document.getElementById('chart'),W=640,H=300,L=46,R=16,T=14,B=36;
+  var bmin=0.2,bmax=1,cmin=0,cmax=3.2;
+  function sx(b){return L+(b-bmin)/(bmax-bmin)*(W-L-R)}
+  function sy(c){return T+(1-(c-cmin)/(cmax-cmin))*(H-T-B)}
+  var css=getComputedStyle(document.documentElement);
+  function col(n){return css.getPropertyValue(n).trim()}
+  function path(f){var d='';for(var i=0;i<=160;i++){var b=bmin+(bmax-bmin)*i/160;var c=Math.min(cmax,f(b));d+=(i?'L':'M')+sx(b).toFixed(1)+' '+sy(c).toFixed(1)}return d}
+  function draw(){
+    css=getComputedStyle(document.documentElement);
+    var b=parseFloat(document.getElementById('beta').value),guar=document.getElementById('guar').checked;
+    document.getElementById('betaVal').textContent=b.toFixed(2);
+    var s='';
+    for(var c=0;c<=3;c+=0.5){s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+sy(c)+'" y2="'+sy(c)+'" stroke="'+col('--rule')+'" stroke-width="1"/>';s+='<text x="'+(L-8)+'" y="'+(sy(c)+4)+'" text-anchor="end">'+c.toFixed(1)+'</text>'}
+    for(var bb=0.2;bb<=1.001;bb+=0.1){s+='<text x="'+sx(bb)+'" y="'+(H-B+18)+'" text-anchor="middle">'+bb.toFixed(1)+'</text>'}
+    s+='<text x="'+((L+W-R)/2)+'" y="'+(H-4)+'" text-anchor="middle">整改速度 β（每分贝天数）</text>';
+    s+='<text x="'+(L-2)+'" y="'+(T-2)+'" text-anchor="start">期望社会成本</text>';
+    s+='<path d="'+path(none)+'" fill="none" stroke="'+col('--muted')+'" stroke-width="1.5" stroke-dasharray="4 4"/>';
+    s+='<path d="'+path(function(x){return cost(P.moderate,x,guar)})+'" fill="none" stroke="'+col('--ochre')+'" stroke-width="2.2"/>';
+    s+='<path d="'+path(function(x){return cost(P.strong,x,guar)})+'" fill="none" stroke="'+col('--teal')+'" stroke-width="2.2"/>';
+    s+='<path d="'+path(function(x){return Math.min(none(x),cost(P.moderate,x,guar),cost(P.strong,x,guar))})+'" fill="none" stroke="'+col('--ink')+'" stroke-width="5" stroke-opacity=".12"/>';
+    s+='<line x1="'+sx(b)+'" x2="'+sx(b)+'" y1="'+T+'" y2="'+(H-B)+'" stroke="'+col('--plum')+'" stroke-width="1.5"/>';
+    var cs=cost(P.strong,b,guar),cm=cost(P.moderate,b,guar),cn=none(b);
+    [[cs,'--teal'],[cm,'--ochre'],[cn,'--muted']].forEach(function(q){if(q[0]<=cmax)s+='<circle cx="'+sx(b)+'" cy="'+sy(q[0])+'" r="4" fill="'+col(q[1])+'"/>'});
+    var lx=W-R-150;
+    s+='<rect x="'+lx+'" y="'+(T+6)+'" width="146" height="62" fill="'+col('--sheet')+'" stroke="'+col('--rule')+'"/>';
+    s+='<line x1="'+(lx+8)+'" x2="'+(lx+28)+'" y1="'+(T+20)+'" y2="'+(T+20)+'" stroke="'+col('--teal')+'" stroke-width="2.2"/><text x="'+(lx+34)+'" y="'+(T+24)+'">强包</text>';
+    s+='<line x1="'+(lx+8)+'" x2="'+(lx+28)+'" y1="'+(T+37)+'" y2="'+(T+37)+'" stroke="'+col('--ochre')+'" stroke-width="2.2"/><text x="'+(lx+34)+'" y="'+(T+41)+'">中包</text>';
+    s+='<line x1="'+(lx+8)+'" x2="'+(lx+28)+'" y1="'+(T+54)+'" y2="'+(T+54)+'" stroke="'+col('--muted')+'" stroke-width="1.5" stroke-dasharray="4 4"/><text x="'+(lx+34)+'" y="'+(T+58)+'">不装</text>';
+    svg.innerHTML=s;
+    var best='strong',bc=cs;if(cm<bc-1e-9){best='moderate';bc=cm}if(cn<bc-1e-9){best='none';bc=cn}
+    var name=best==='none'?'不装':P[best].name+'包';
+    var delay=best==='none'?b*X:b*(X-effort(P[best],b,guar)*P[best].a);
+    document.getElementById('oBest').textContent=name;
+    document.getElementById('oCost').textContent=bc.toFixed(2);
+    document.getElementById('oEff').textContent=effort(P.strong,b,guar).toFixed(2);
+    document.getElementById('oDelay').textContent=delay.toFixed(2);
+  }
+  document.getElementById('beta').addEventListener('input',draw);
+  document.getElementById('guar').addEventListener('change',draw);
+  if(window.matchMedia){var mq=window.matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',draw)}
+  new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+  draw();
+
+  /* ---------- add-ons ---------- */
+  var A=[
+   {g:'p1',t:'要求和实际做的分开',c:'允许开发商不按要求做，被查到就罚款',r:'三种区域：要求多余、要求有效、要求只是纸面。开发商低估一个包，恰好是在这个包能缩短开业时间的时候，因为他不管社区每天的损失 b。',k:'Becker 的检查与罚款',v:'std'},
+   {g:'p1',t:'按缺口付钱',c:'测出缺口后，每分贝向开发商收 p',r:'p = bβ 时开发商努力回到社会最优。§4 的反转只在付款有上限时成立。',k:'标准的道德风险结论',v:'std'},
+   {g:'p1',t:'开业关口',c:'县可以选择：缺口补完才发入住证，或者先开业后整改',r:'付款不受限时，伤害大于延误损失（h ≥ v）才设关口。没有付款时门槛降到 h* &lt; v，关口是一种为了激励而保留的昂贵制裁。',k:'昂贵制裁的逻辑',v:'std'},
+   {g:'p1',t:'投运后执法弱、保证金',c:'开业后整改只以概率 λ 被执行',r:'关口门槛分成"保证整改发生"和"激励"两个楔子，保证金只消掉后一个。没有保证金时，前置要求和关口必须捆绑。',k:'Xu, Zhao & Petruzzi (2021)，太接近',v:'near'},
+   {g:'p1',t:'社区也想早开业',c:'考虑社区也会因延误受损，看这是否改变关口逻辑',r:'二元关口下，b 只增加关口的成本，原来的猜想被证明是错的。部分关口下有一处非单调，仍是昂贵制裁的逻辑。',k:'负面结果',v:'neg'},
+   {g:'p1',t:'开业时触发的社区付款',c:'社区基金从拿到入住证开始付',r:'它把开发商的延误损失一对一挪给社区，社会延误损失不变，但削弱了关口的激励作用。',k:'机制标准，读法和条款有关',v:'spec'},
+   {g:'p1',t:'目标里加社区收益、福利权重',c:'县也看重社区基金和开发商的利润',r:'基金通过攫取租金挤掉减害；参与约束不紧时，固定基金与要求无关。',k:'租金攫取，导师判为增量',v:'near'},
+   {g:'p1',t:'随绩效变化的社区基金',c:'基金额度依测量结果而定，事后能收的钱有上限 L',r:'固定部分一对一占用了或有付款的空间；关口让固定基金更可能是最优。',k:'Innes；Holmström–Milgrom。样本里没有这种条款',v:'std'},
+   {g:'p1',t:'开发商私有成本、代缴费菜单',c:'开发商知道自己的成本，县提供"装包或交费"的菜单',r:'权重相等时，代缴费等于社区的延误外部性，菜单达到最优。',k:'庇古税。样本里没有这种条款',v:'std'},
+   {g:'p1',t:'补偿居民代替整改',c:'测出缺口后，可以给近邻居民钱而不整改',r:'关键是付款基础：按"早期测出的缺口"定的索赔（DeForest 收购条款，一年内申请）能给过渡期伤害定价；按"超标持续多久"付的选项不能。',k:'Edlin–Reichelstein (1996)，至多算应用',v:'near'},
+   {g:'p2',n:'01',t:'负载变化下的多阶段升级',c:'两期运营，负载可能上升；第一期选的包影响以后升级的成本',r:'该看的状态是余量，不是当前缺口。最优规则是"整改到标准减去一个余量"；有固定升级成本时，测量显示刚好达标、余量很小反而要多做。只看当前缺口的规则（Loudoun 的做法）在例子里贵 39%。',k:'容量扩张、实物期权',v:'std'},
+   {g:'p2',n:'02',t:'临时限负载先开业',c:'测出缺口后，可以在限负载条件下先开业，边运营边整改',r:'完全遵守下收益至少等于直接效应。隐藏努力下，当社区在限负载期间的损失大于开发商每天节省的一半时，允许限负载反而让社会成本上升（例子里 0.86 → 1.01）。每天收一笔过渡费就能修正。',k:'§4 反转换了个工具；Xu et al. (2021)',v:'spec'},
+   {g:'p2',n:'03',t:'一个维度的保护影响另一个',c:'省水的冷却方式更吵；比较分议题定要求和合起来定',r:'分议题定会在被忽略的噪声成本大于省水净收益时选错技术。强制测量和整改把这个错误变成开业延误，而不是不达标。它不是多任务问题。',k:'互补性与协调（Topkis、Milgrom–Roberts）',v:'std'},
+   {g:'p2',n:'04',t:'长期就业承诺',c:'承诺是每年的就业流量，晚补救补不回来',r:'累计就业年数要求只需一个数就能达到最优；只查期末人数的要求会诱发把招聘往后推，条件是开发商自己看重的价值低于补充流失的成本。',k:'Courty–Marschke 截止日博弈，几乎同一场景',v:'std'},
+   {g:'p2',n:'05',t:'施工前测量作为选择',c:'选包之前，可以先做一次有成本、有噪声的测量',r:'完全遵守下就是样本信息的价值。隐藏努力下，测量显示需求低会降低开发商努力，在努力本来已到上限时反而提高社会成本。',k:'EVSI；信息给代理人可能伤害委托人',v:'near'},
+   {g:'p2',n:'06',t:'开发商不只在乎成本',c:'开发商把社区损失的一部分 α 当成自己的',r:'α 恰好等价于每分贝收 αbβ。只有当最优努力在上限时，才存在一个 α 门槛让合同变得多余；否则差距按 (1−α)² 缩小但不消失。在乎速度不能缩小差距。',k:'动机一致的代理人（Besley–Ghatak）',v:'std'},
+   {g:'p2',n:'07',t:'执法由县的财政暴露决定',c:'开业后县自己决定要不要执法（例如撤销减税），开发商可以随时退出',r:'县的杠杆等于一个数：净剩余补贴 D = 剩余减税 − 剩余社区付款。"减税大于付款才可信"成立但不起约束作用。年度可撤销的减税可以替代开业关口，例子里关口门槛从 0.253 升到 1.056。',k:'Babich–Tang 延期付款；关系型合同',v:'spec'}
+  ];
+  var VL={std:['标准','p-std'],near:['接近标准','p-near'],spec:['标准，但有特有读法','p-spec'],neg:['负面结果','p-neg']};
+  var grid=document.getElementById('addonGrid');
+  function render(f){
+    grid.innerHTML=A.filter(function(a){return f==='all'||a.g===f||(f==='spec'&&a.v==='spec')}).map(function(a){
+      var v=VL[a.v];
+      return '<div class="card addon"><div class="head"><h4>'+(a.n?'<span class="kicker">新推 · '+a.n+'</span>':'<span class="kicker">10/15 推过</span>')+a.t+'</h4><span class="pill '+v[1]+'">'+v[0]+'</span></div>'+
+        '<dl><dt>改了什么</dt><dd>'+a.c+'</dd><dt>得到什么</dt><dd>'+a.r+'</dd><dt>对应</dt><dd>'+a.k+'</dd></dl></div>';
+    }).join('');
+  }
+  var fb=[].slice.call(document.querySelectorAll('.filters button'));
+  fb.forEach(function(b){b.addEventListener('click',function(){fb.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});render(b.dataset.f)})});
+  render('all');
+
+  /* ---------- checklist ---------- */
+  var boxes=[].slice.call(document.querySelectorAll('#readlist input'));
+  var saved={};try{saved=JSON.parse(localStorage.getItem('cbaRead')||'{}')}catch(e){saved={}}
+  function prog(){var n=boxes.filter(function(b){return b.checked}).length;document.getElementById('prog').textContent='已完成 '+n+' / '+boxes.length}
+  boxes.forEach(function(b){b.checked=!!saved[b.id];b.addEventListener('change',function(){saved[b.id]=b.checked;try{localStorage.setItem('cbaRead',JSON.stringify(saved))}catch(e){}prog()})});
+  prog();
+})();
+</script>
+
+</body></html>
