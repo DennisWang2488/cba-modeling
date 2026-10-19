@@ -93,3 +93,17 @@ Running log for the 2026-10 sprint. Each entry records the evidence, the decisio
 2. **If path B:** recover the Loudoun LOLA extracts (`notes/planning/phase0/loudoun/`, about 6.4 MB on the user's machine) and run Track A's Test A. For about 16 window filings, look for earlier records on the same parcel before the first public signal. If 75% or more have them, the card dies.
 3. **If path A:** a new sprint (not a round 3). Run a feature scan over news, state PUC large-load tariff dockets, FERC large-load material and LBNL/EPRI reports. For each feature, give the decision maker, evidence that the decision happened, a literature crowdedness check, and whether the clause data apply. At most five candidates, then Tracks A/B and a red team as before. The red team's lesson applies: pose at least one candidate as a *positive* (why does X happen) question, and require full-text rather than abstract-level prior-art checks for any kill.
 4. **Model file:** decide whether `advisor_model_v0` §3 adopts the observed no-gate timing or is retired as a benchmark. Left open until the scope decision.
+
+## 2026-10-19 · Advisor communication: email plus three attachments (replaces sending `05`)
+
+- **Decision (user):** `05_advisor_brief.md` is too long and too complex for the advisor. It is kept as internal background. What will be sent is the email in `advisor_email/email.md`, based on a draft from another session, plus three attachments:
+  1. `1_model_extensions.pdf` (= `model/addon_derivations_v0.pdf`);
+  2. `2_screening_summary.pdf` (1 page);
+  3. `3_clause_patterns.pdf` (1 page).
+- **Correction to the other session's draft:** it said "16 of the projects explicitly exclude third-party beneficiaries". Re-counted against the source text, the figure is **15 of 24** coded documents:
+  - 5 approved or executed: Beaver Dam, Cedar QTS, DeKalb, El Paso, Festus;
+  - 4 with unverified signature status: Cedar Google, Piqua, Port Washington, Pima land sale;
+  - 6 draft, unsigned, withdrawn or rejected.
+
+  Frye has no such clause. DeSoto has no exclusion; instead it makes the *developer* a third-party beneficiary of the city's water agreements (Exhibit H, `desoto.txt:1681`).
+- **Added to the email:** the lopsided-commitment pattern (DeSoto 5.9, 8.2, 8.3); the "promises not outcomes" diagnosis; and a note that the grid-access literature is crowded.

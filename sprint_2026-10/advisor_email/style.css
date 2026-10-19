@@ -1,0 +1,11 @@
+@page { size: Letter; margin: 0.55in 0.7in; }
+body { font-family: "Georgia", "Times New Roman", serif; font-size: 9.8pt; line-height: 1.32; color: #111; }
+h1.title { font-size: 15pt; margin: 0 0 2pt; }
+p.subtitle { font-size: 10.5pt; color: #555; margin: 0 0 10pt; }
+h2 { font-size: 12pt; margin: 12pt 0 4pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.8pt; margin: 4pt 0 6pt; }
+th, td { border-bottom: 1px solid #ccc; padding: 3pt 5pt; vertical-align: top; text-align: left; }
+th { border-bottom: 1.5px solid #333; }
+ul { margin: 4pt 0; padding-left: 16pt; } li { margin: 2pt 0; }
+p { margin: 4pt 0; }
+header#title-block-header { margin-bottom: 6pt; }
