@@ -39,3 +39,9 @@ Running log for the 2026-10 sprint. Each entry records the evidence, the decisio
 - **09 (lead's reading):** Frederick recital 12 / 13 / 9.1C state the freeze-for-benefits exchange verbatim (about $100M plus a density cut from 18.3M to 15M sq ft, in exchange for a commitment to "refrain from changing the County Zoning Laws"). Re-checked at `frederick_cba_fas.txt:89-117, 1162-1166` [V]. 09 states that it is primed toward D1 and is not independent.
 - **Process:** the agreed rule says the round-2 candidates come from the user's own reading (`08_my_reading_notes.md`), which does not exist yet. 09 is a cross-check, not a substitute, unless the user decides otherwise.
 - **07 corrected:** DeSoto Article 5/6 titles, the Exhibit H line (1649), and the Frederick status.
+
+## 2026-10-19 · Process change (user): blind agent reading replaces the user's own reading
+
+- **Decision (user):** the user will not read the legal documents. A fresh agent with no prior context reads Cedar QTS, DeSoto and Frederick from an isolated copy, with no access to the repo, the map, 01–09 or the web, and writes `10_blind_reading.md`.
+- **Consequence:** the round-2 candidates are again agent-derived. This removes the priming that 09 admits to, but does not supply the user's own judgment. Agent 4 must be told this.
+- **In parallel:** construction-period harm is examined once more (`11_construction_harm.md`). The variant tested is compression of construction (night or weekend work) against construction-period harm, with a county hour cap. It is killed if construction hours are set by general ordinance rather than negotiated in the agreements.
