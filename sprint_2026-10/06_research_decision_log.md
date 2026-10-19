@@ -32,3 +32,10 @@ Running log for the 2026-10 sprint. Each entry records the evidence, the decisio
 - **Gate verdict:** no candidate passed gate 3 in either track.
 - **Decision (user):** go back to step 1 under the agreed rule. The second-round candidates come from the user's own reading (`07_reading_guide.md`). Agent 4 is not run on D1 separately. D1 and C3 remain on the record as round-1 output.
 - **Reopen condition for D1/C3:** a document linking the size of community benefits to regulatory exposure, or a proof of C3 together with a literature check that does not find it.
+
+## 2026-10-19 · Frederick status resolved; 09 (lead's reading) received; 08 not yet written
+
+- **Frederick status [V-web, news]:** the County Executive (Fitzwater) rejected the proposed DRRA on 2026-09-14, 13 days after celebrating it on 2026-09-01, and extended the moratorium to 2027-07-01. News reports say her letter objected in part to provisions that would have shielded the project from future local laws, i.e. the freeze. The developer (Catellus) has sued over the moratorium. It argues that the County Council, not the Executive, holds zoning authority. FAS lists Frederick as "executed" (`Before-Breaking-Ground.txt:359`), but it wrote this before the rejection, so the registry is right. Sources: foxbaltimore.com "SUN: Frederick data center deal promises $110M" and "Data center lawsuit alleges Frederick County executive…" (not yet opened at full text; based on search summaries).
+- **09 (lead's reading):** Frederick recital 12 / 13 / 9.1C state the freeze-for-benefits exchange verbatim (about $100M plus a density cut from 18.3M to 15M sq ft, in exchange for a commitment to "refrain from changing the County Zoning Laws"). Re-checked at `frederick_cba_fas.txt:89-117, 1162-1166` [V]. 09 states that it is primed toward D1 and is not independent.
+- **Process:** the agreed rule says the round-2 candidates come from the user's own reading (`08_my_reading_notes.md`), which does not exist yet. 09 is a cross-check, not a substitute, unless the user decides otherwise.
+- **07 corrected:** DeSoto Article 5/6 titles, the Exhibit H line (1649), and the Frederick status.

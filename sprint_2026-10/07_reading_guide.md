@@ -39,10 +39,10 @@
 - 结构：
   - Article 1–3：定义、开发、融资，IRB 在第 156 行起；
   - Article 4：水和污水（270 行起）；
-  - Article 5：审批和规则（335–411 行）；
-  - Article 6：开发商的持续义务（412 行起）；
+  - Article 5：施工（Construction of Project，335–411 行），审批和规则变更也在这里，例如 5.9 在第 393 行；
+  - Article 6：使用和运营（Use and Operation，412 行起）；
   - Article 8：违约，城市违约在第 782 行；
-  - 附件很长，水的附件在 1800 行前后。
+  - 附件很长，水的附件是 Exhibit H，从第 1649 行开始。
 - 时间不够时，正文读完即可，附件挑读。
 - 读的时候留意：
   - 城市承诺了什么、放弃了什么；
@@ -51,7 +51,7 @@
 
 ### 3. Frederick 开发权利与责任协议（DRRA，被县否决的提案）· 约 1.5 小时
 
-- 文件：`sources/pdftext/frederick_cba_fas.txt`，1,544 行。签署日期是空白，县在 2026-09-14 否决了它。
+- 文件：`sources/pdftext/frederick_cba_fas.txt`，1,544 行。签署日期是空白。2026-09-14 被县长（County Executive）否决，此时还没有进入议会听证。FAS 报告把它列为 "executed"，那是在否决之前写的，以 registry 和新闻报道为准。
 - 结构：
   - Article III：分区和规划（361 行起）；
   - Article VI：县的审查、再生水、密度（759 行起）；
