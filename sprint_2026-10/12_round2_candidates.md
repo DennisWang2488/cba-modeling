@@ -70,6 +70,6 @@ The question is how the contract allocates and prices these options, and whether
 
 ---
 
-## R2-3. Reserved: construction-period harm
+## R2-3. Construction-period harm: KILLED (not used)
 
-This slot is held for `11_construction_harm.md`. It is used only if that file's verdict is KEEP or PIVOT. If the verdict is KILL, round 2 has two candidates.
+`11_construction_harm.md`, verdict KILL. Construction hours are set by general ordinance in Loudoun (§654.02(d)(7)), De Soto (§8-603(c)) and Chandler (§11-10.2), and by state rule in Maryland (COMAR 26.02.03.02). None of the 36 agreements waives or modifies these, so an hour cap is not a contract decision (gate 5). The model reduces to Kelley's (1961) time–cost trade-off plus a Pigouvian term. Round 2 has two candidates.

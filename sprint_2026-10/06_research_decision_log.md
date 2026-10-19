@@ -45,3 +45,9 @@ Running log for the 2026-10 sprint. Each entry records the evidence, the decisio
 - **Decision (user):** the user will not read the legal documents. A fresh agent with no prior context reads Cedar QTS, DeSoto and Frederick from an isolated copy, with no access to the repo, the map, 01–09 or the web, and writes `10_blind_reading.md`.
 - **Consequence:** the round-2 candidates are again agent-derived. This removes the priming that 09 admits to, but does not supply the user's own judgment. Agent 4 must be told this.
 - **In parallel:** construction-period harm is examined once more (`11_construction_harm.md`). The variant tested is compression of construction (night or weekend work) against construction-period harm, with a county hour cap. It is killed if construction hours are set by general ordinance rather than negotiated in the agreements.
+
+## 2026-10-19 · Construction-period harm: KILL
+
+- **Evidence:** `11_construction_harm.md`. Construction hours are regulated by general ordinance or state rule in 4 of 5 jurisdictions checked (Loudoun §654.02(d)(7); De Soto §8-603(c); Chandler §11-10.2, from a 2016 copy; Maryland COMAR 26.02.03.02). The Cedar Rapids Ch. 56 copy, also from 2016, has no construction rule. No agreement waives these rules. The compression variant reduces to a Kelley (1961) time–cost trade-off plus a Pigouvian term.
+- **Decision:** KILL. Not a contract decision (gate 5 fails), and standard (gate 3 fails). Round 2 proceeds with R2-1 and R2-2 (`12_round2_candidates.md`).
+- **Reopen:** an agreement that waives or modifies the general construction-noise ordinance in exchange for something.
