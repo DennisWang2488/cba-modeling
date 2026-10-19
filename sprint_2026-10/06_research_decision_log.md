@@ -25,3 +25,10 @@ Running log for the 2026-10 sprint. Each entry records the evidence, the decisio
 - A candidate counts as "interesting" only if it passes all five hard gates in the sprint brief. The default verdict is "standard" or "unverified".
 - At most one loop back. If every candidate is killed, the second round's candidates come from the user's own reading of two or three source documents and a half-page statement of what is going on in these deals, not from new agent generation.
 - After the second round, whatever the outcome, go to Agent 4 and integration. A result in which all candidates are killed is itself a result to bring to the advisor.
+
+## 2026-10-19 · Round 1 (Agents 2 and 3): no candidate passed all five gates; loop back
+
+- **Result:** both tracks, working independently, kept only D1, with the second slot left empty. Track A: D1 as transition design when a county tightens rules (gates G3 and G5 weak; the kill test needs the LOLA extracts). Track B: D1 as a county selling freezes ahead of its own rule. Proposition 1 is proved and standard. Conjectures C1 and C2 were refuted numerically. C3 (case-by-case approval over-sells freezes and kills the rule) holds in 54 of 54 cells, but it is unproved, its originality is unverified, and no clause prices a freeze. The lead re-ran `scripts_trackB/freeze_policy.py` and the numbers reproduce.
+- **Gate verdict:** no candidate passed gate 3 in either track.
+- **Decision (user):** go back to step 1 under the agreed rule. The second-round candidates come from the user's own reading (`07_reading_guide.md`). Agent 4 is not run on D1 separately. D1 and C3 remain on the record as round-1 output.
+- **Reopen condition for D1/C3:** a document linking the size of community benefits to regulatory exposure, or a proof of C3 together with a literature check that does not find it.
