@@ -1,0 +1,27 @@
+# 06 Research decision log (internal)
+
+Running log for the 2026-10 sprint. Each entry records the evidence, the decision, the confidence, and what would change it. The integration step adds the final entries.
+
+---
+
+## 2026-10-19 · Loudoun timing does not match the baseline model
+
+- **Evidence [V]:** Loudoun Cross Mill III.E.b: the post-construction noise study is due "within 6 months after the issuance of each certificate of occupancy" (`sources/pdftext/loudoun_crossmill.txt:576-579`). Correction therefore happens during operation, after the CO. Upfront mitigation is bonded before site-plan approval and installed before the first CO (`:601-602`). Source: Agent 1 ledger A7.
+- **Effect on the model:** the baseline in `model/advisor_model_v0.tex` §3 assumes the shortfall is corrected before opening. That timing is not Loudoun's. The Loudoun timing is already covered by `model/requirement_game_v0.tex` Extension 1, the no-gate regime, where residents bear harm *h* per day of non-compliant operation (map add-on no. 3, judged standard: costly-sanction logic).
+- **Decision:** record the mismatch; do not revise the model during the sprint (one change at a time). A comment has been added to `advisor_model_v0.tex` at the timing row and the assumptions paragraph.
+- **Open question:** whether a later model version should make the no-gate timing the baseline, since it is the observed one. Wallingford (40 days after the CO) and Frye (annual studies after operation begins) have the same timing.
+
+## 2026-10-19 · Construction-period harm: not modelled before; on its own likely standard
+
+- **Question (user):** more upfront mitigation means a longer build, and residents bear extra harm during construction. Is this a model direction, and was it tried?
+- **Finding [V, repo files]:** never modelled. `advisor_model_v0.tex` explicitly "abstracts from construction-period harm". None of the 17 add-ons, `ext_drafts/` or GRAVEYARD covers it. In the current model the extra construction days *d* enter only as delayed benefits, *v·d*.
+- **Assessment [H]:** added on its own, it only changes the per-day cost of *d* from *v* to *v + h_c*, which is a change of parameter. It would matter only if the same residents trade construction-period harm against operating-period harm, and the developer, who cares only about the opening date, biases the requirement in a predictable direction. That is still requirement design (GRAVEYARD A2).
+- **Reopen condition:** clauses that regulate construction-period harm (construction hours, construction noise limits) and are written together with, and constrain, the upfront mitigation requirement.
+- **Decision:** passed to Agents 2 and 3 as part of D5. Not pursued separately.
+
+## 2026-10-19 · Process rules for the A/B round (agreed with user)
+
+- All five Agent 1 decision problems (D1–D5) go to Agents 2 and 3. D5 includes the construction-period harm question.
+- A candidate counts as "interesting" only if it passes all five hard gates in the sprint brief. The default verdict is "standard" or "unverified".
+- At most one loop back. If every candidate is killed, the second round's candidates come from the user's own reading of two or three source documents and a half-page statement of what is going on in these deals, not from new agent generation.
+- After the second round, whatever the outcome, go to Agent 4 and integration. A result in which all candidates are killed is itself a result to bring to the advisor.

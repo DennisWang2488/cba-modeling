@@ -116,6 +116,13 @@ after the study. Here, full correction is committed in advance; its realized
 amount is determined by the measured shortfall. \\
 Study and correction & Require both in the baseline. Do not manufacture a
 study/no-study or correction/no-correction choice when these are basic safeguards. \\
+% NOTE (2026-10-19, sprint_2026-10/01 A7): Loudoun Cross Mill III.E does not
+% match this timing. The post-construction noise study is due "within 6 months
+% after the issuance of each certificate of occupancy" (sources/pdftext/
+% loudoun_crossmill.txt:576-579), so correction happens during operation, after
+% the CO. requirement_game_v0.tex Extension 1 (no-gate regime, harm h per day of
+% non-compliant operation) covers that timing. See
+% sprint_2026-10/06_research_decision_log.md.
 Community consequences & Correction occurs before opening. Its consequences
 include delayed benefits; the model does not charge operating-period noise harm
 while the facility is not operating. \\
@@ -187,6 +194,11 @@ are assumed feasible. Additional construction and correction times do not
 overlap. The study's monetary cost is constant across alternatives and is omitted
 from the optimization; its duration is included in $T_0$. The model abstracts
 from construction-period harm, discounting, and strategic project participation.
+% NOTE (2026-10-19): construction-period harm (more upfront mitigation means
+% more construction days, during which residents bear harm) has not been modelled
+% in any version or add-on. Added on its own it only changes the per-day cost of
+% d from v to v + h_c. Reopen condition: see
+% sprint_2026-10/06_research_decision_log.md.
 The two available requirements are assumed viable for the developer.
 
 \textbf{Sequence and decisions.}
