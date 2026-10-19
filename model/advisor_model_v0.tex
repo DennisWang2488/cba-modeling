@@ -1,0 +1,605 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=*}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newtheorem{result}{Result}
+
+\title{Community Benefit Agreements for Data Centers:\\Motivation, Modeling Benchmarks, and Extensions}
+\author{Research discussion note}
+\date{October 14, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\textbf{Purpose and status.} This note consolidates the discussion following
+\emph{CBA\_Project\_model\_v1.pdf} and \emph{timeline\_and\_players\_v0.pdf}
+\cite{draft-model,draft-timeline}. It records the current interpretation of the
+project, develops small models, and identifies possible extensions. The
+full-compliance models are elementary benchmarks. The implementation-effort
+extension yields a derived incentive effect and an illustrative numerical
+example; its novelty relative to the literature remains unestablished. The
+multistage and data-center-specific directions are proposals, not solved models.
+
+\section{Takeaways from the discussion}
+
+\subsection{Motivation and scope}
+
+The starting motivation is the tension between demand for rapidly developed
+data-center infrastructure and the interests of host communities. The research
+aim is to understand how development can proceed with community protections and
+benefits directly accounted for. A community benefit agreement (CBA), using the
+project's broad terminology for the agreements being studied, is a candidate
+decision instrument.
+
+Community welfare, positive attitudes, limited opposition, and project approval
+are different outcomes. An agreement can improve material outcomes without
+persuading every resident; limited opposition does not establish that an
+agreement serves residents well. Local economic opportunities, the distribution
+of benefits and harms, trust, and access to information may all matter. The
+Louisiana case and transparency announcements discussed in the conversation
+motivate these distinctions, but do not establish their causal effects.
+
+For the models below, public opposition provides background motivation.
+The objective concerns delivery costs and community consequences, rather than
+a presumed relationship between welfare and public support. The site is fixed.
+Siting competition, bargaining among jurisdictions, and attitude formation need
+not be modeled to study a meaningful CBA decision.
+
+The document scan supplies a menu of candidate contractual arrangements, not
+evidence that those arrangements are effective. It is reasonable to draw
+candidate decisions directly from the clauses without first explaining how the
+clauses emerged. Implementation costs, effectiveness, and developer responses
+still require explicit assumptions or evidence.
+
+\subsection{What the framework should capture}
+
+The five clause families are \emph{standard}, \emph{payment},
+\emph{verification}, \emph{consequence}, and \emph{governance/scope}. In the
+current modeling attempt, ``mitigation'' primarily represents the standard
+component; it was not intended to combine all five families into one variable.
+Inspection and correction already appear as supporting mechanics, but the
+remaining clause families have not been developed as a full set of design
+variables.
+
+Within the standard component, distinguish:
+\begin{enumerate}
+\item the performance target, such as a specified noise limit;
+\item the required action or package intended to achieve it;
+\item the developer's actual implementation;
+\item the remaining performance shortfall and its consequences.
+\end{enumerate}
+Noise, water, electricity, and employment need not share a common mitigation
+unit. A requirement to monitor electricity use produces information; a separate
+substantive outcome explains what that information is intended to protect.
+
+Discrete packages are justified by technically feasible implementation
+alternatives, or by an explicit approximation of a larger choice set. Their use
+does not require claiming that CBAs avoid numerical standards. A numerical
+target can coexist with discrete equipment or construction choices. If the
+agreement only specifies an outcome and delegates the means of achieving it,
+package selection belongs to the developer. The benchmarks below instead assume
+that the jurisdiction can prescribe the initial package.
+
+The literature notes identify several possible positions: contract and
+incentive design, operational planning with stakeholder responses, behavioral
+contract choice, and infrastructure policy \cite{lit-notes}. These remain
+alternatives. A principal--agent formulation or a human-subject study is not
+required merely because the decision instrument is a contract. Adding stages,
+uncertainty, or clause families is useful only if it changes a substantive
+recommendation.
+
+\subsection{Refinements to the initial drafts}
+
+\begin{tabularx}{\textwidth}{@{}p{0.25\textwidth}Y@{}}
+\toprule
+Component & Refinement used in this note \\
+\midrule
+Timing & Distinguish signing, construction, study before opening, and opening.
+Use two decision stages: an initial requirement and contingent corrective work. \\
+Remaining need & Interpret $Z_t$ as the need remaining after prior actions,
+not total need before subtracting installed protection. \\
+Contract commitment & Specify what is fixed at signing and what is determined
+after the study. Here, full correction is committed in advance; its realized
+amount is determined by the measured shortfall. \\
+Study and correction & Require both in the baseline. Do not manufacture a
+study/no-study or correction/no-correction choice when these are basic safeguards. \\
+Community consequences & Correction occurs before opening. Its consequences
+include delayed benefits; the model does not charge operating-period noise harm
+while the facility is not operating. \\
+Implementation & Full compliance is a benchmark assumption. Plan approval
+alone should not be interpreted as proof of actual implementation. The effort
+extension distinguishes prescribed design from implementation quality. \\
+Cost accounting & Count real resource costs and delay losses consistently.
+Transfers cancel only when both payer and recipient are included with equal
+welfare weights. No transfers are modeled below. \\
+\bottomrule
+\end{tabularx}
+
+The user's broader interpretation of a contract also permits a committed
+procedure with bounded discretion to select later requirements. That differs
+from committing to a complete response function. The simple models below use
+the latter interpretation and do not settle the more general design question.
+
+\section{Refined research question}
+
+\textbf{Broad question.} How should a jurisdiction structure a data-center
+agreement so that community commitments are delivered while the project is
+completed promptly and at reasonable cost?
+
+\textbf{Working question for the models below.} Which protective package should
+the agreement require during initial construction, when a mandatory
+post-construction study will identify remaining needs and any shortfall must be
+corrected before opening?
+
+\textbf{Question opened by partial implementation.} How should that package
+choice account for implementation difficulty and the developer's incentive to
+rely on later correction?
+
+These questions fix the substantive community standard. They concern how to
+deliver it, rather than how stringent it should be. The broader welfare
+motivation includes benefits such as employment and public services, but the
+worked models represent these only through the value of timely opening. They
+do not yet model their distribution across residents or their long-term delivery.
+
+\section{Two-stage noise-control benchmarks}
+\label{sec:baseline}
+
+\subsection{One optional upfront package}
+
+A fixed noise standard applies at a designated residential location under
+specified test conditions. During construction, a quieter-equipment package
+can be installed. After construction, a mandatory study reveals any remaining
+exceedance. A customized acoustic enclosure must then provide sufficient
+additional attenuation before opening.
+
+\begin{tabularx}{\textwidth}{@{}p{0.17\textwidth}Y@{}}
+\toprule
+Parameter & Meaning \\
+\midrule
+$X\geq0$ & Random exceedance above the noise standard without either protective
+action, in dB; known distribution and finite mean. \\
+$a$ & Attenuation delivered by the upfront package, in dB. \\
+$c,d$ & Additional package cost and additional construction days. \\
+$\gamma,\beta$ & Corrective enclosure cost and installation days per dB of
+additional attenuation. \\
+$T_0$ & Construction and study completion time without the upfront package. \\
+$v$ & Social loss per day of delayed opening, including delayed community
+benefits and developer operating surplus. \\
+\bottomrule
+\end{tabularx}
+
+Constant attenuation and linear correction cost and duration are stylized
+engineering assumptions, not calibrated relationships. All corrective needs
+are assumed feasible. Additional construction and correction times do not
+overlap. The study's monetary cost is constant across alternatives and is omitted
+from the optimization; its duration is included in $T_0$. The model abstracts
+from construction-period harm, discounting, and strategic project participation.
+The two available requirements are assumed viable for the developer.
+
+\textbf{Sequence and decisions.}
+\begin{enumerate}
+\item \emph{Signing and construction.} The jurisdiction chooses
+$m_0\in\{0,1\}$, with $m_0=1$ requiring the package. Under full compliance,
+the developer implements $w_0=m_0$.
+\item \emph{Study and correction.} The study reveals
+\[
+Z_1=\pos{X-aw_0}.
+\]
+The agreement specifies $m_1=Z_1$ dB of additional attenuation. The developer
+provides $w_1=m_1$, and completion is verified.
+\item \emph{Opening.} Calendar opening time is
+\[
+T=T_0+dw_0+\beta w_1.
+\]
+\end{enumerate}
+Here, $m_0$ specifies a package and $m_1$ specifies corrective performance.
+They intentionally have different units. Their respective implementation
+variables have the same units as the requirement they fulfill.
+
+The jurisdiction minimizes real protection costs plus delay losses:
+\begin{align}
+\min\quad &\E[cw_0+\gamma w_1+vT] \label{eq:original-objective}\\
+\text{subject to}\quad
+&m_0\in\{0,1\},\quad w_0=m_0,\quad
+Z_1=\pos{X-aw_0},\quad m_1=w_1=Z_1.\nonumber
+\end{align}
+Thus, no operating-period noise exceedance is permitted. All alternatives
+ultimately meet the same standard. Dropping the common constant $vT_0$ gives
+\begin{equation}
+\boxed{\min_{m_0\in\{0,1\}}
+(c+vd)m_0+(\gamma+v\beta)\E[\pos{X-am_0}].}
+\label{eq:binary}
+\end{equation}
+
+\begin{result}[Upfront-package benchmark]
+The upfront package is optimal if and only if
+\begin{equation}
+(\gamma+v\beta)\E[\min\{X,a\}]\ \geq\ c+vd.
+\label{eq:binary-rule}
+\end{equation}
+Equality makes both requirements optimal.
+\end{result}
+This follows by comparing the two choices and using
+$X-\pos{X-a}=\min\{X,a\}$. The left side is the expected corrective cost and
+opening delay avoided; the right side is the package's cost and its own delay.
+Earlier protection can accelerate opening, but can be unnecessary or excessive
+in low-need realizations. This is an elementary benchmark, not a proposed novelty.
+
+\textbf{Methodology.} This is a two-stage stochastic optimization problem with
+corrective recourse. With one binary initial choice, direct comparison suffices;
+dynamic programming is unnecessary.
+
+\subsection{Several alternative packages}
+
+Let $j=0,\ldots,J$ index mutually exclusive packages. Package $0$ means no
+additional upfront protection and has $a_0=c_0=d_0=0$. Package $j$ has attenuation
+$a_j$, cost $c_j$, and additional construction time $d_j$. The jurisdiction
+chooses the indicator vector
+\[
+m_{0j}\in\{0,1\},\qquad \sum_{j=0}^Jm_{0j}=1.
+\]
+Under full compliance, $w_0=m_0$. The study and full-correction rule remain fixed:
+\[
+Z_1=\pos{X-\sum_j a_jm_{0j}},\qquad m_1=w_1=Z_1.
+\]
+The reduced problem is
+\begin{equation}
+\boxed{\min_{m_0}
+\sum_j(c_j+vd_j)m_{0j}
++(\gamma+v\beta)\E\!\left[\pos{X-\sum_j a_jm_{0j}}\right].}
+\label{eq:multiple}
+\end{equation}
+Equivalently, evaluate
+$c_j+vd_j+(\gamma+v\beta)\E[\pos{X-a_j}]$ for every package.
+
+If measures can be combined, each admissible combination can initially be
+represented as a complete package. Otherwise, a component-level formulation
+must specify compatibility, effectiveness interactions, and parallel versus
+sequential installation. Additive attenuation and additive delays should not
+be presumed for arbitrary combinations.
+
+The expanded menu gives the requirement a concrete meaning, but does not change
+the elementary mechanism. More upfront attenuation need not imply earlier
+opening if the package takes longer to install. With fixed package
+characteristics, raising $v$ favors weakly shorter expected completion time,
+but need not favor greater upfront attenuation.
+
+\section{Extension: endogenous implementation effort}
+\label{sec:effort}
+
+\subsection{One additional friction}
+
+Retain the discrete packages, mandatory study, and mandatory full correction
+before opening. The jurisdiction can specify and verify the chosen design,
+but cannot directly verify all implementation effort. Installation quality,
+integration, and testing affect whether the package delivers its intended
+performance.
+
+For package $j\geq1$, the developer chooses effort $e\in[0,1]$ at cost
+$k_je^2/2$. With probability $e$, the package delivers attenuation $a_j$;
+otherwise it delivers zero initial attenuation. A larger $k_j$ represents more
+difficult implementation. Success is independent of $X$, conditional on effort.
+Both parties know the parameters and distributions; effort is hidden. The
+developer chooses effort before the study and before learning $X$.
+
+The fixed package cost $c_j$ and time $d_j$ are incurred regardless of success.
+Here $c_j$ excludes the separately modeled effort cost. The prescribed design
+restricts the implementation opportunity: the developer varies effort within
+that design rather than secretly substituting any other package. This is an
+assumption about the contract's enforceable scope. A study reveals residual
+need, not necessarily proof of shirking; no breach penalty is introduced.
+
+Let $\pi$ denote the developer's loss per day of delayed opening. Assume
+$v\geq\pi$, with the difference representing community delay losses. Define
+only one shorthand:
+\[
+A_j=\E[\min\{X,a_j\}],
+\]
+the expected corrective need avoided if implementation succeeds. Expected
+remaining need is
+\begin{equation}
+\E[Z_1\mid j,e]
+=e\E[\pos{X-a_j}]+(1-e)\E[X]
+=\E[X]-eA_j.
+\label{eq:gap}
+\end{equation}
+In each realization, the same rule $m_1=w_1=Z_1$ closes the shortfall before opening.
+
+\subsection{Developer response and jurisdiction objective}
+
+For a prescribed package, the developer minimizes
+\begin{equation}
+\min_{0\leq e\leq1}
+\frac{k_je^2}{2}
++(\gamma+\pi\beta)(\E[X]-eA_j).
+\label{eq:agent}
+\end{equation}
+Fixed package costs and construction time do not affect this conditional effort
+choice. For $k_j>0$, strict convexity gives
+\begin{equation}
+\boxed{e_j^*=\min\left\{1,\frac{(\gamma+\pi\beta)A_j}{k_j}\right\}.}
+\label{eq:effort}
+\end{equation}
+A more effective package offers larger avoided correction costs, while a harder
+package makes effort more expensive. Lower adoption of a harder package is
+therefore a conclusion only when its implementation difficulty outweighs its
+greater private benefit.
+
+Anticipating this response, the jurisdiction chooses the package minimizing
+\begin{equation}
+\boxed{
+c_j+vd_j+\frac{k_j(e_j^*)^2}{2}
++(\gamma+v\beta)(\E[X]-e_j^*A_j).
+}
+\label{eq:principal}
+\end{equation}
+For package $0$, set effort and attenuation to zero and evaluate
+$(\gamma+v\beta)\E[X]$ directly; no $k_0$ is needed.
+Participation remains assumed feasible. There are no transfers, and effort
+cost is counted as a real resource cost.
+
+If effort were directly controlled for social welfare, its optimum would be
+$\min\{1,(\gamma+v\beta)A_j/k_j\}$. Hence private effort is weakly lower,
+and strictly lower when the community delay loss is positive, $\beta>0$,
+$A_j>0$, and private effort is below one. A guaranteed-implementation comparison within
+this extended model must include effort cost $k_j/2$; it cannot omit that cost
+while comparing against \eqref{eq:principal}.
+
+\subsection{Derived mechanism: faster correction can delay opening}
+
+Reducing $\beta$ makes each unit of correction faster. It also reduces the
+developer's benefit from successful initial implementation and can lower
+$e_j^*$. The incentive effect can outweigh the direct time saving.
+
+\begin{result}[Reversal for a fixed package]
+Suppose $X=a_j=1$ and private effort is interior. Expected corrective delay is
+\[
+\beta(1-e_j^*)
+=\beta\left(1-\frac{\gamma+\pi\beta}{k_j}\right).
+\]
+A marginal reduction in $\beta$ increases this expected delay whenever
+\begin{equation}
+\gamma+\pi\beta<k_j<\gamma+2\pi\beta.
+\label{eq:reversal-region}
+\end{equation}
+\end{result}
+The first inequality ensures interior effort; the second makes the derivative
+of expected delay with respect to $\beta$ negative. The inequalities describe
+a parameter region, not a numerical coincidence.
+
+\textbf{Illustrative package comparison.} Use normalized units with
+$X=1$, $\gamma=0.1$, $\pi=1$, $v=3$, and $d_j=0$. These are constructed
+numbers, not empirical estimates.
+
+\begin{center}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Package & Attenuation $a_j$ & Difficulty $k_j$ & Fixed cost $c_j$ \\
+\midrule
+Strong & 1.0 & 1.0 & 0.10 \\
+Moderate & 0.6 & 0.1 & 0.22 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The moderate package has higher fixed cost but requires much less implementation
+effort. Substituting in \eqref{eq:effort}--\eqref{eq:principal} gives:
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & Original speed & Faster correction \\
+ & $\beta=0.7$ & $\beta=0.5$ \\
+\midrule
+Strong: success probability & 0.80 & 0.60 \\
+Moderate: success probability & 1.00 & 1.00 \\
+Strong: expected social cost & \textbf{0.86} & 0.92 \\
+Moderate: expected social cost & 1.15 & \textbf{0.91} \\
+No upfront package: expected social cost & 2.20 & 1.60 \\
+\midrule
+Optimal package & Strong & Moderate \\
+Expected corrective delay at optimum & 0.14 & 0.20 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example, the strong package at $\beta=0.7$ has cost
+$0.10+(0.8)^2/2+(0.1+3\times0.7)(1-0.8)=0.86$.
+At $\beta=0.5$, the moderate package has cost
+$0.22+0.1/2+(0.1+3\times0.5)(1-0.6)=0.91$.
+Thus faster correction changes the optimal package, while expected delay rises
+and minimized social cost increases. Under guaranteed initial implementation,
+the strong package costs $0.10+1/2=0.60$ and is optimal at both speeds.
+The reversal also survives small uncertainty: with equally likely
+$X=0.99$ and $X=1.01$, the optimal package still changes from strong to moderate,
+expected delay rises from $0.145586$ to $0.20$, and social cost rises from
+$0.874364$ to $0.91$.
+
+\textbf{Scope of the conclusion.} Correction speed is an exogenous parameter
+and the jurisdiction chooses only the initial package. This is not a claim
+that enlarging an unrestricted policy menu lowers its optimized welfare.
+Additional enforceable incentive instruments might address the effort gap.
+The result establishes a mechanism within the stated model, not empirical
+prevalence or literature novelty. Related work on restoration and performance
+contracts makes a focused novelty comparison necessary \cite{kim2010}.
+
+\textbf{Methodology.} This is a leader--follower optimization problem solved by
+backward induction: obtain the developer's effort response, then compare
+packages. No dynamic program is needed for this extension.
+
+\section{Possible extensions to investigate separately}
+
+\subsection{Multistage requirements and persistent protection}
+
+More stages matter when current actions affect later options, information, or
+obligations. Independent repetitions of the same package--study--correction
+problem would add little. A useful next model would return to full compliance
+and isolate the following operational dynamics:
+\begin{itemize}
+\item Installed packages continue providing protection.
+\item Later packages supplement, replace, or conflict with existing equipment.
+\item Operating conditions evolve, changing the required protection.
+\item Upgrades have lead times and can delay expansion or interrupt operation.
+\end{itemize}
+
+The candidate question is: \emph{How should a CBA adapt protective requirements
+as operating demands evolve, when initial technology choices constrain the
+cost and speed of later protection?}
+
+The tradeoff is between meeting current needs cheaply and preserving the
+ability to respond to future needs. A package with no immediate performance
+advantage may be valuable because it accommodates later upgrades. Possible
+results concern when to build spare capacity, when to wait for information,
+and how upgrade thresholds depend on what is already installed. These are
+targets for analysis, not established findings for this project.
+
+\textbf{State and methodology.} Remaining need $Z_t$ alone generally loses
+essential information. Two facilities can both have zero shortfall, but one
+has spare capacity and the other barely meets the current target. A useful
+state includes installed protection, pending upgrades, operating conditions,
+and information predictive of future needs. With full compliance and an
+observed Markov state, a finite-horizon stochastic dynamic program has the form
+\[
+V_t(s)=\min_{m\in\mathcal M(s)}
+\left\{\text{current cost and community loss}
++\E[V_{t+1}(s')\mid s,m]\right\}.
+\]
+The contract can commit to a contingent requirement policy at signing. If
+conditions are partially observed, the state may need beliefs. If strategic
+implementation is added, the policy must also respect the developer's
+continuation incentives; optimizing both parties' actions inside a social
+planner's Bellman equation would not establish implementability.
+
+\subsection{Long-term employment commitments}
+
+Employment provides a different dynamic mechanism. Hiring enough residents in
+year five does not restore income opportunities missed in years one through
+four. Welfare should therefore account for employment over time, rather than
+only terminal headcount. Training can build a persistent pool of qualified
+local workers, but attrition, skill transfer, and the number of available
+positions constrain what it can accomplish.
+
+The candidate decision is how to allocate commitments between immediate
+opportunities and preparation for durable employment. A model could track local
+skills, employment, and available positions. It must distinguish construction
+from operating jobs: for example, Meta's Montgomery expansion announcement
+projects more than 1,000 workers at peak construction and more than 100
+operational jobs \cite{meta2025}. These company projections illustrate the
+distinction; they are not causal employment estimates. Mandatory later
+``correction'' cannot be assumed to erase all earlier welfare losses or create
+positions beyond the project's demand.
+
+\subsection{Data-center-specific features}
+
+The following features could distinguish the operational setting. None alone
+establishes novelty, and they should not all be added simultaneously.
+
+\textbf{Operating demands can change after physical completion.} Workload mix,
+utilization, and hardware configuration affect power and cooling requirements.
+Google describes how synchronized ML workloads generate power and thermal
+patterns different from traditional workloads \cite{google-power}. A modeling
+implication to test is that opening-stage compliance need not guarantee
+adequacy after the operating profile changes, even without a new building.
+This motivates comparing requirements tied only to construction milestones
+with requirements responsive to verified operating changes. The contract need
+not control individual computing tasks; it could use observable load bands or
+other specified performance measures.
+
+\textbf{Operational flexibility can complement physical investment.} Some
+computing tasks can be shifted or curtailed. Google reports demand-response
+agreements involving ML workloads, while emphasizing limits imposed by location
+and service reliability \cite{google-flex}. A possible mechanism is that an
+enforceable temporary operating commitment allows earlier operation while
+permanent infrastructure is developed. Flexibility should not be assumed
+universal, unlimited, or costless. This direction would introduce operational
+protection packages alongside physical ones.
+
+\textbf{Protection in one dimension can affect another.} Cooling choices can
+shift pressure between water and electricity. Microsoft describes an increase
+in power usage when replacing evaporative cooling with mechanical cooling,
+partly mitigated by its newer chip-level design \cite{microsoft-cooling}.
+This supports a technology-dependent interaction, not a universal rule that
+water-saving measures increase electricity use. A model could examine when
+separately designed requirements select a poor joint package, or when changing
+local resource conditions alter the preferred technology.
+
+\textbf{Institutional scope must remain explicit.} A local CBA, a utility
+agreement, and the developer's operating policy are different instruments.
+An electricity-related extension must identify which commitments the local
+agreement can govern and which utility or regulatory decisions remain outside
+the model. Building quickly, phased investment, uncertainty, and costly
+retrofitting also occur in other infrastructure settings; relabeling those
+features as data-center characteristics would not establish a contribution.
+
+\subsection{Suggested order of development}
+
+Keep the models in Section~\ref{sec:baseline} as transparent benchmarks and
+Section~\ref{sec:effort} as one independently developed incentive extension.
+For the next operational extension, test multistage package upgrading under
+evolving load, initially with full compliance and mandatory studies. Determine
+whether the resulting contingent requirements differ materially from a fixed
+upfront package or a policy that reacts only to current shortfall. Only then
+consider combining operational dynamics with strategic implementation or
+adding another clause family.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{draft-model}
+Project draft (October 13, 2026).
+\emph{Initial Requirement and Measure-then-Correct: a Baseline with Add-on
+Components}. Local file: \texttt{CBA\_Project\_model\_v1.pdf}.
+
+\bibitem{draft-timeline}
+Project draft (October 13, 2026).
+\emph{Players, Decisions and Timeline: My Current Reading of the Model}.
+Local file: \texttt{timeline\_and\_players\_v0.pdf}.
+
+\bibitem{lit-notes}
+Project reading notes. \emph{Literature search: categorized reading notes}.
+Local file: \texttt{lit-search/lit-search-categorized.md}.
+The identical root-level copy was also checked. The categories record possible
+positions; their contents are not a completed novelty audit for this model.
+
+\bibitem{kim2010}
+Kim, S.-H., M. A. Cohen, S. Netessine, and S. Veeraraghavan (2010).
+\emph{Contracting for Infrequent Restoration and Recovery of Mission-Critical
+Systems}. Management Science, 56(9), 1551--1567.
+\href{https://doi.org/10.1287/mnsc.1100.1193}{doi:10.1287/mnsc.1100.1193}.
+
+\bibitem{google-power}
+Gan, H., and P. Ranganathan (February 12, 2025).
+\emph{Balance of power: A full-stack approach to power and thermal fluctuations
+in ML infrastructure}. Google Cloud.
+\href{https://cloud.google.com/blog/topics/systems/mitigating-power-and-thermal-fluctuations-in-ml-infrastructure}{Engineering account}.
+
+\bibitem{google-flex}
+Terrell, M. (August 4, 2025).
+\emph{How we're making data centers more flexible to benefit power grids}.
+Google.
+\href{https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/how-were-making-data-centers-more-flexible-to-benefit-power-grids/}{Company announcement}.
+
+\bibitem{microsoft-cooling}
+Solomon, S. (December 9, 2024).
+\emph{Sustainable by design: Next-generation datacenters consume zero water for
+cooling}. Microsoft.
+\href{https://www.microsoft.com/en-us/microsoft-cloud/blog/2024/12/09/sustainable-by-design-next-generation-datacenters-consume-zero-water-for-cooling/}{Design explanation}.
+
+\bibitem{meta2025}
+Meta (September 2025). \emph{Montgomery, we're growing!}
+\href{https://datacenters.atmeta.com/2025/09/montgomery-were-growing/}{Expansion announcement}.
+\end{thebibliography}
+
+\end{document}

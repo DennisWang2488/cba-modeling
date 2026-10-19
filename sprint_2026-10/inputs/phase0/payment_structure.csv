@@ -1,0 +1,64 @@
+project_id,doc_status,stmt_id,page,payee,amount_or_formula,trigger,frequency,term,tied_to_tax_incentive,survives_termination,survival_evidence_stmt_or_page,notes
+lancaster,草稿,lancaster-092,15,Lancaster County Community Foundation,"$250,000",生效日后30天,一次性,—,否,未写明,—,计入8.1.1应付额;10.2.2使其自生效日起生效
+lancaster,草稿,lancaster-086;lancaster-088,14,Lancaster County Community Foundation,每栋$2.5M(LPE Unit1、Unit2各一笔),施工融资日(无债务融资则为开工日),一次性/每栋,—,否,未写明,lancaster-218(p18):取得全部许可并完成施工贷款前无任何义务,"由$20M信用证担保(lancaster-102,p16)"
+lancaster,草稿,lancaster-087;lancaster-089,14,Lancaster County Community Foundation,每栋$2.5M,该栋数据中心开始运营后30天内,一次性/每栋,—,否,未写明,lancaster-217(p18):运营停止则善意协商提前终止,"运营后即付清,此后无持续付款"
+lancaster,草稿,lancaster-095;lancaster-096;lancaster-097;lancaster-098,15-16,City Sustainable Development and Clean Energy Fund,每栋2×$2.5M(融资日+运营后30天),同上,一次性/每栋,—,否,未写明,同上,Article 8合计$20M(2栋×2基金×2笔)
+lancaster,草稿,lancaster-030;lancaster-032;lancaster-033,8,City Sustainable Development and Clean Energy Fund,LPE每栋$2.5M或$5M;LPW $5M或$10M(清洁能源未达标时),运营前清洁能源合同证明不足100%,或有/一次性,—,否,未写明,—,$10M信用证;9.2.2信用证为唯一追偿手段(lancaster-204)
+liberty,未签署,liberty-003;liberty-006,2,The Institute(非营利),"$1,000,000(开发商第1年)",市政府签发任何一期建筑许可之前,一次性(第1年),至2050-12-31(liberty-027),否,未写明,liberty-027(p3),Institute消失时改付经市批准的非营利或市政府(liberty-013/014)
+liberty,未签署,liberty-008,2,The Institute,"$500,000/年","第2-10年,每年7月1日前",年度,9年,否,未写明,—,"与运营或建设进度无关,按协议年度计"
+liberty,未签署,liberty-010,2,The Institute,"$250,000/年",第11-25年,年度,15年,否,未写明,—,开发商合计约$9.25M
+liberty,未签署,liberty-007;liberty-009;liberty-011,2,The Institute,租户:$2M(第1年)/$1M/年(2-10)/$0.5M/年(11-25),租户占用或有权进入之年起,年度,25年,否,未写明,liberty-021(p3):开发商不负责租户应付款,"租户份额合计约$18.5M,开发商不担保"
+cedar_google,公开版本(签署未核实),cedar_google-086;cedar_google-087,15,City Community Betterment Fund,"$400,000/年/每栋数据中心",该栋取得入住许可后的1月1日,年度,每栋15年或累计$6M(cedar_google-088),"是:为70%价值减免与电费返还的先决条件(cedar_google-063,074)","公司依10.6终止:自终止日起无效,已到期款仍可追(cedar_google-238,202);市政府终止后:未写明",p22 §10.7,总上限$36M(cedar_google-089);市未拨付返还时公司可扣留同额(cedar_google-081)
+cedar_google,公开版本(签署未核实),cedar_google-119,18,City,按新增容量比例分摊供水/污水扩容成本,新增数据中心,按事件,—,否,未写明,—,成本报销类
+cedar_qts,决议,cedar_qts-003,2,City,每期20次年度付款,每期完工,年度,20年,是,未写明,—,"决议摘要,细节见cedar_qts_full"
+cedar_qts_full,已批准,cedar_qts_full-179;cedar_qts_full-180;cedar_qts_full-181,30,City Community Betterment Fund,"$300,000/年/每期",不晚于市政府首次自该期收到增量税的财年12月1日,年度,"每期20年,每期≤$6M","是:为经济发展补助(TIF)和返还的条件(cedar_qts_full-143,167)","公司依10.6终止:自终止日起无效(cedar_qts_full-223,225);市政府终止:未写明",p35 §10.7,"总上限$18M(cedar_qts_full-182);可按8%折现预付(183);补助未拨付时可扣留(154,175)"
+hermantown,草稿,hermantown-211,22,City,"$252,120($1,100/英亩)",分区/规划(platting),一次性,—,否,未写明,—,规费类;本文件无实质社区付款
+stlouis,条款概要(未来CBA),stlouis-008,2,City管理的基金,"$30/平方英尺,约$15.75M",未写明,未写明,未写明,否:开发商承诺不申请地方减税(stlouis-001),未写明,—,"条款概要,非合同正文"
+stlouis,条款概要(未来CBA),stlouis-004,1,City,"每低于预测年度税收$100,000付$15,000",2029年未达税收预测,年度(或有),未写明,否,未写明,—,税收担保型违约金
+frederick,被否决(2026-09-14),frederick-033,12,County(Carroll Manor小学),$5M,生效日后60天;且须上诉期届满+APFO LOU获批(frederick-058),一次性,—,否,未写明;但县违约时须返还,"frederick-237(p22),frederick-260(p25)",4.5.A首笔
+frederick,被否决(2026-09-14),frederick-032,12,County(Carroll Manor小学),$25M(余额),该校所有施工图获最终批准后60天,一次性,—,否,未写明;9.4/8.2可回拨,同上,4.5.A
+frederick,被否决(2026-09-14),frederick-034;frederick-035;frederick-090,12,"County(公园,实物)/余额付Parks Dept",≤$30M实物建设;节余现金付县,"生效日后9个月提交方案,批准后90天开工",一次性(实物),协议到期前移交,否,未写明,—,"4.5.B;money_terms标为unstated,原$81M未计入"
+frederick,被否决(2026-09-14),frederick-040;frederick-041,12,Carroll Manor Youth Recreation Council(实物)或County(现金),"≤$10M实物,或$10M现金替代",生效日后6个月内签RC MOU,一次性,—,否,未写明,—,"4.5.C;040与041为替代关系,不可相加"
+frederick,被否决(2026-09-14),frederick-042,13,"County(社区太阳能,实物)",≤$5M,生效日后12个月内签Solar MOU,一次性,—,否,未写明,—,4.5.D
+frederick,被否决(2026-09-14),frederick-044,13,County(劳动力培训中心),$2M,生效日后60天,一次性,—,否,未写明;9.4/8.2可回拨,同上,4.5.E首笔
+frederick,被否决(2026-09-14),frederick-043,13,County(劳动力培训中心),$12.5M(余额),施工图获最终批准后60天,一次性,—,否,未写明;9.4/8.2可回拨,同上,4.5.E
+frederick,被否决(2026-09-14),frederick-045,13,County(Carroll Manor消防车),$1M,生效日后60天,一次性,—,否,未写明;9.4/8.2可回拨,同上,4.5.F
+frederick,被否决(2026-09-14),frederick-047,13,County(农地保护地役权),$10.5M,生效日后60天,一次性,—,否,未写明;9.4/8.2可回拨,同上,4.5.G
+frederick,被否决(2026-09-14),frederick-048,13,"County(护坡与步道,实物)",约$10M,"生效日后90天提交方案,批准后90天开工",一次性(实物),—,否,未写明,—,4.5.H
+port_washington,公开版本(签署未核实),port_washington-034,8,City(转付Town of Port Washington),"$150,000/年",2026-01-15起每年1月15日,年度(日历固定),5次,否(用于市对Town的协议义务),未写明,—,与建设或运营进度无关
+port_washington,公开版本(签署未核实),port_washington-032;port_washington-033,7-8,City,市政府第三方顾问等费用,收到发票后30天,按事件,—,是:当年增量税足以覆盖时免除,未写明,—,成本报销类
+piqua,扫描副本(签署未核实),piqua-036,8,City(一般基金),"$200,000",生效日后60天,一次性,—,否,—,—,签约费
+piqua,扫描副本(签署未核实),piqua-011;piqua-012;piqua-013;piqua-014;piqua-025,5-7,City,"每栋$735,000/年(第1-5、21+年);第6-20年取$735k/栋与$1.47M较大者(OCR部分缺失);超35万平方英尺部分+$1.80/平方英尺;CPI调整≤3%",该栋处于CRA减免的税年(PILOT Building Trigger),年度,协议40年+续期,"是:仅在CRA减免存续年份应付(piqua-019,020,021)",否:减免终止即停付,piqua-021(p6),违约时公司须自行终止CRA或不反对市撤销(piqua-034)
+piqua,扫描副本(签署未核实),piqua-133,19,City,"实际第三方成本,≤$2M",公司在首个开工通知前终止,一次性,—,否,—,—,成本报销类
+pima_blue,部分签署(县签名空白),pima_blue-016;pima_blue-020,6-7,学生/职业学校等(由Beale决定),$5M(Initial Donation),第1期取得入住证后,一次性/每期,—,否,未写明,pima_blue-017:未开发部分不付,分配由Beale自行决定(pima_blue-019);收款方不一定是县
+pima_blue,部分签署(县签名空白),pima_blue-023,7,县居民项目(由Beale决定),$10M(Subsequent Donations),后续各期(取得入住证后),按期,—,否,未写明,同上,具体金额时间待未来MOU
+pima_acquisition,签署状态未核实,pima_acquisition-067,12,Pima County(卖方),"购地价$20,875,000(p4 §1.3)+Additional Consideration",交割(Closing),一次性,—,否,—,—,"土地买卖对价,非社区付款;$100k不可退(pima_acquisition-134)"
+desoto,已批准(涂黑),desoto-214;desoto-215;desoto-216,42,City,"每平方英尺PILOT,2026年$0.405起逐年递增",该部分IRB债券交割后的下一日历年,年度,每批10年(减免期内),是:IRB减免期内的PILOT,否:随减免终止,desoto-109(p16):市可终止减免;desoto-117(p18):开发商可随时终止协议,PILOT不含学区资本支出税等不可减免部分(desoto-217)
+desoto,已批准(涂黑),desoto-097,15,EDC与Chamber,"EDC年费不低于约定额(money_terms记$10,000)",开发商持有项目期间,年度,协议期,否,未写明,—,小额
+middlesex,已批准(未签署副本;诉讼中),middlesex-003;middlesex-008;middlesex-009;middlesex-010;middlesex-011,2-3,Township,"$2,333,334×3",Campus 1/2/3开工后30天,一次性/每园区,—,否,未写明(无终止条款),middlesex-027(p5):作为衡平地役随土地转移,"诉讼未决期间付入托管,结案后释放(middlesex-019)"
+middlesex,已批准(未签署副本;诉讼中),middlesex-012;middlesex-013;middlesex-014,3,Township,"$2,333,334×3",Campus 1/2/3首栋入住后30天,一次性/每园区,—,否,未写明,同上,合计$14M
+middlesex,已批准(未签署副本;诉讼中),middlesex-016;middlesex-017,3,Township,"若镇用该款降低税率,补足税差作为PILOT",镇降低millage,或有,至最后一笔分期付款,否(与税率挂钩),—,—,"PILOT计入$14M,总额不超$14M"
+deforest,撤回(2026-01-20),deforest-044,11,Village特别收入基金(流域),"$100,000/年",未写明,年度,15年,否,未写明,deforest-018(p8):脱离部分义务终止,撤回草案
+deforest,撤回(2026-01-20),deforest-051,11,Village Affordable Housing,"$200,000/年",开工,年度,5年,否,未写明,同上,
+deforest,撤回(2026-01-20),deforest-045;deforest-047,11,Village(立交工程),$1.5M,立交完工后开票30天,一次性,—,否,未写明,同上,
+deforest,撤回(2026-01-20),deforest-043,11,Village,"$1,064,163",未写明,一次性,—,否,未写明,同上,"分摊既往成本,成本类"
+deforest,撤回(2026-01-20),deforest-021;deforest-022,9,Village,泵站运维成本;避免公用事业费率上升所需金额,开发商运营当年,年度,运营期,否,运营停止即无义务,"deforest-021,022原文:in any year that Developer operates",成本补偿类
+deforest,撤回(2026-01-20),deforest-041;deforest-042,11,Village,评估值低于$1.2B时的差额×税率,2031-2046,年度(或有),15年,否(最低评估值担保),未写明,—,
+warrenton,已批准(Ch.100计划),warrenton-013;warrenton-014,8,City,$2M+$2M,债券发行后30天;发行一周年或设备首次转让之年12月31日孰早,一次性,—,是:Ch.100债券,未写明,—,"计划文件,执行条款在债券文件(未取得)"
+warrenton,已批准(Ch.100计划),warrenton-015;warrenton-016,8,Warren County Emergency Services Board,$5M+$5M,州数据中心销售税豁免批准后12个月、24个月,一次性,—,是:州销售税豁免,未写明,—,
+warrenton,已批准(Ch.100计划),warrenton-017,8,Warren County Emergency Services Board,$20M分13年等额,24个月付款之后,年度,13年,是,未写明,—,
+warrenton,已批准(Ch.100计划),warrenton-018,8,Warren County Sheriff,$3M/年,州批准后12个月起,年度,15年,是,未写明,—,合计$45M
+warrenton,已批准(Ch.100计划),warrenton-019;warrenton-020,8,Fire District;School District,"$250,000;$100,000",债券发行后30天,一次性,—,是,未写明,—,
+warrenton,已批准(Ch.100计划),warrenton-001;warrenton-002,7,各税区(经县征收),设备个人财产税的25%(救护、消防区100%),减免期,年度,2028-2047(可延5年),是:PILOT,否:减免期PILOT,—,
+festus,已批准(居民诉讼),festus-019;festus-020;festus-025,6-7,City或共同指定机构,$3M/年(第1-5减免年);第1年款在开工后60天内预付,Abatement Year:入住证后首个完整税年及之后获个人财产税减免的税年,年度,5年,"是:无减免则不付(festus-022,p7经重新OCR核实)",未写明,festus-101(p21):不可抗力不免除、不抵扣付款,"减免由Jefferson County Port Authority授予,非市政府"
+festus,已批准(居民诉讼),festus-021,7,City或共同指定机构,$5M/年(第6-10减免年),同上,年度,5年,是,未写明,同上,金额经重新OCR原PDF第7页核实
+festus,已批准(居民诉讼),festus-028;festus-029,7,City(消防站),≤$5M,垂直施工开始前,一次性,—,否,未写明,—,
+festus,已批准(居民诉讼),festus-036;festus-107,8;2-p2,City,$100k初始押金;预备资金合计≤$500k,签约,按发票,—,否,终止后退还未用余额(festus-082),p16 §III.C,成本报销类
+beaverdam,已签署,beaverdam-007;beaverdam-010;beaverdam-012,4-5,City,"公共工程成本押金,≤$10M",收到合同清单,按期,—,是:以TIF增量税偿还的MRO返还,未写明,—,成本类;本文件无社区付款
+beaverdam,已签署,beaverdam-235;beaverdam-236,47,City,若物业免税:应缴税与实缴税之差,任一估值年物业全部或部分免税,年度(或有),TID #10初始期(beaverdam-246),是(TIF期),未写明,—,Exhibit J单独协议
+loudoun_crossmill,已批准(proffer),loudoun_crossmill-131;loudoun_crossmill-132,25,志愿消防救援机构,$0.28/平方英尺(按年调整),每份分区许可批准前,一次性/每许可,—,否,—,—,"若志愿机构不再使用志愿人员可减半或免除(133,134)"
+loudoun_crossmill,已批准(proffer),loudoun_crossmill-109,22,County,"$10,000",未写明,一次性,—,否,—,—,历史研究
+wallingford,未签署,wallingford-038;wallingford-039;wallingford-040;wallingford-041;wallingford-042;wallingford-043,5,Town of Wallingford,每栋$0.5M/$1M/$1.5M/年(按<16MW/16-32MW/≥32MW),该栋入住证后满1年,"年度,年增≥2%(CPI,上限3%)",每栋20或30年,是:替代州法下的地方税豁免,"否:终止即停付,仅付按日折算的最后一笔(wallingford-069,070)",p7-8 §3(e);终止后恢复征税(wallingford-145)并可追溯征收(wallingford-099..102),
+wallingford,未签署,wallingford-045;wallingford-047;wallingford-048,6,Town of Wallingford,批准至首张建筑许可:原评估税额;建筑许可至入住证:150%,获税收豁免批准后,年度(按日折算),至首栋入住证,是,同上,同上,
+elpaso,已执行,elpaso-345;elpaso-347,72,City,全部被减免税款,市因投资承诺或完工期限未达而终止312协议,一次性(或有),—,是,—,—,追回条款;本文件无社区付款
+elpaso,已执行,elpaso-136,22,City,已收财产税补助+4%单利,公司因非法雇佣被定罪,一次性(或有),—,是,—,—,追回条款

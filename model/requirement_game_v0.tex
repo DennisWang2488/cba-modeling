@@ -1,0 +1,1105 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx,array}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=*}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\pos}[1]{\left(#1\right)_+}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newtheorem{proposition}{Proposition}
+\newtheorem{assumption}{Assumption}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{The Requirement Game: Relaxing Full Compliance\\in the Two-Stage Noise Benchmark, and Four Extensions}
+\author{Research discussion note}
+\date{October 15, 2026 (working draft v0)}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\textbf{Purpose.} The advisor meeting fixed Sections~3--4 of the October 14
+note \cite{note1014} as the basic model. This note (i) restricts the
+requirement to $m\in\{0,1\}$, (ii) relaxes $m=w$ so that the jurisdiction
+leads and the developer follows, with two versions of the developer's choice
+(discrete installation $w\in\{0,1\}$, continuous effort $e\in[0,1]$), and
+(iii) adds four extensions one at a time: post-opening harm (a further stage),
+a community benefit term, a community fund, and private information.
+(iv) Section~\ref{sec:stages} develops the main line: how leverage should be
+allocated across plan approval, the certificate of occupancy, and operation
+when post-opening enforcement is weak. Appendices treat a partial gate and
+compensation of residents instead of correction.
+Each section states what changes relative to the section it builds on.
+
+\textbf{Status labels.} \emph{Derived} means proved here under the stated
+assumptions. \emph{Standard} means a referee would recognise the result.
+\emph{Hypothetical} means the component is not observed in the clause sample.
+Clause identifiers refer to \texttt{dataset/clauses\_v1.1.csv}; the sample is
+small and mostly drafts, so clauses motivate components and do not measure
+prevalence.
+
+\section{Common primitives and the full-compliance benchmark}
+\label{sec:base}
+
+A fixed noise standard applies at a residential receptor. $X\geq0$ is the
+exceedance (dB) with neither upfront nor corrective protection, with known
+distribution and $M:=\E[X]<\infty$. The upfront package delivers attenuation
+$a$, costs $c$, and adds $d$ construction days. Corrective attenuation costs
+$\gamma$ and takes $\beta$ days per dB. The developer loses $\pi$ per day of
+delayed opening; the community loses $b$ per day (delayed jobs, taxes, fund
+payments). Write
+\[
+v:=\pi+b,\qquad A:=\E[\min\{X,a\}],
+\]
+so $A$ is the expected corrective need avoided by a working package. Define
+the social and private net costs of the package,
+\begin{equation}
+\Delta_s:=c+vd-(\gamma+v\beta)A,\qquad
+\Delta_p:=c+\pi d-(\gamma+\pi\beta)A,\qquad
+\Delta_s-\Delta_p=b\,(d-\beta A).
+\label{eq:deltas}
+\end{equation}
+The sign of $d-\beta A$ says whether the package lengthens ($d>\beta A$) or
+shortens ($d<\beta A$) expected time to opening.
+
+\textbf{Benchmark ($m=w$).} With $m\in\{0,1\}$ and full compliance $w=m$,
+the study reveals $Z_1=\pos{X-am}$, correction $w_1=Z_1$ is mandatory before
+opening, and social cost (dropping constants) is
+$(c+vd)m+(\gamma+v\beta)\E[\pos{X-am}]$.
+
+\begin{proposition}[Benchmark; standard]\label{prop:base}
+Requiring the package is optimal iff $\Delta_s\leq0$.
+\end{proposition}
+
+\section{Relaxing $m=w$: what has to be defined}
+\label{sec:relax}
+
+Once $w$ may differ from $m$, the requirement $m$ affects the developer only
+through what happens when the developer deviates. Without some consequence,
+$w$ does not depend on $m$ and the requirement is irrelevant. The following
+must therefore be specified before the leader--follower game is well defined.
+
+\begin{tabularx}{\textwidth}{@{}p{0.27\textwidth}Y@{}}
+\toprule
+Element & Choice made in this note \\
+\midrule
+Developer's decision & Version D: install or not, $w\in\{0,1\}$.
+Version C: package design is fixed by $m$, implementation effort $e\in[0,1]$. \\
+What is verifiable, and when & D: installation is checked with probability
+$q$ (plan approval / certificate-of-occupancy inspection). C: design is
+verified, effort is not; the study verifies the realised shortfall $Z_1$. \\
+Consequence & D: penalty $F$ if a deviation from $m=1$ is detected.
+C: payment $p$ per dB of study shortfall, $0\leq p\leq\bar p$. \\
+Who bears correction & The developer pays $\gamma$ per dB and loses $\pi$ per
+day of delay; the community loses $b$ per day of delay. \\
+Welfare accounting & Penalties and payments are transfers. Until
+Section~\ref{sec:benefit} they carry equal weight for payer and recipient
+and cancel. \\
+Standard and correction & Unchanged: the standard is met before opening in
+every realisation (relaxed in Section~\ref{sec:gate}). \\
+\bottomrule
+\end{tabularx}
+
+\textbf{Timing.} (1) The jurisdiction chooses $m\in\{0,1\}$ and, where
+available, the consequence ($F$ or $p$). (2) The developer chooses $w$ or $e$.
+(3) $X$ is realised; the study measures $Z_1$; correction $w_1=Z_1$ is made.
+(4) The facility opens; consequences are paid. The jurisdiction anticipates
+the developer's best response (Stackelberg leader).
+
+\textbf{Clause motivation.} Most statements in the sample state no
+verification (3{,}208 of 3{,}572); the coded verification values are
+self-report (186), city inspection (65), third party (62), and plan approval
+(51). Gate-based enforcement of installation appears in
+\texttt{loudoun\_crossmill-051} (mitigation ``bonded prior to approval of said
+site plan, and installed prior to the first certificate of occupancy'') and
+\texttt{deforest-080} (approvals ``conditioned upon implementation'' of
+approved measures). These motivate Version D with $q$ near one at a gate.
+
+\subsection{Version D: discrete installation}
+\label{sec:discrete}
+
+Under $m=0$ the developer is free: $w=1$ iff $\Delta_p\leq0$. Under $m=1$,
+installing costs the developer $\Delta_p$ relative to not installing, and not
+installing incurs expected penalty $qF$. Hence
+\[
+w(0)=\mathbf 1\{\Delta_p\leq0\},\qquad
+w(1)=\mathbf 1\{\Delta_p\leq qF\}.
+\]
+Social cost depends on $m$ only through $w$ and equals
+$\Delta_s w$ plus a constant.
+
+\begin{proposition}[Three regions; derived, standard]\label{prop:discrete}
+\begin{enumerate}
+\item If $\Delta_p\leq0$, the developer installs without a requirement; $m$
+is redundant.
+\item If $0<\Delta_p\leq qF$, the requirement is effective: $m=1$ is optimal
+iff $\Delta_s\leq0$. The smallest deterrent penalty is $F=\Delta_p/q$.
+\item If $\Delta_p>qF$, the requirement is a paper requirement: $w=0$ for
+either $m$.
+\end{enumerate}
+By \eqref{eq:deltas}, the developer under-values the package
+($\Delta_p>\Delta_s$) exactly when the package shortens expected time to
+opening ($\beta A>d$), because the developer ignores the community's delay
+loss $b$. When $d>\beta A$ and $\Delta_p\leq0<\Delta_s$, the developer adopts
+a package the community would reject; $m\in\{0,1\}$ cannot prevent this.
+\end{proposition}
+
+This is Becker-style deterrence \cite{becker1968}. The only project-specific
+content is the sign of the wedge, $b(d-\beta A)$.
+
+\begin{remark}[The study as detection]
+If installation is not inspected, the study still provides evidence: a
+compliant developer leaves $\pos{X-a}$, a non-compliant one leaves $X$. Any
+rule based on $Z_1$ sometimes penalises compliant developers when
+$\Pr(X>a)>0$. Under risk neutrality this does not matter: a payment $p$ per
+dB of $Z_1$ raises the expected cost of not installing by $pA$, so
+$w(1)=\mathbf 1\{\Delta_p\leq qF+pA\}$. Outcome-based payment substitutes for
+inspection. This links Version D to Version C.
+\end{remark}
+
+\subsection{Version C: continuous implementation effort}
+\label{sec:continuous}
+
+This is Section~4 of \cite{note1014} with one addition: the outcome-based
+consequence $p$. Under $m=1$ the design is prescribed and verified; the
+developer chooses effort $e$ at cost $ke^2/2$, and the package works with
+probability $e$, independently of $X$. Then $\E[Z_1\mid e]=M-eA$. Under $m=0$
+no package is installed (voluntary adoption is set aside here).
+
+The developer minimises $ke^2/2+(\gamma+\pi\beta+p)(M-eA)$, and the social
+cost of the package is
+\begin{equation}
+C(e):=c+vd+\frac{ke^2}{2}+(\gamma+v\beta)(M-eA).
+\label{eq:C}
+\end{equation}
+\begin{equation}
+e(p)=\min\left\{1,\frac{(\gamma+\pi\beta+p)A}{k}\right\},\qquad
+e^{FB}=\min\left\{1,\frac{(\gamma+v\beta)A}{k}\right\}.
+\label{eq:effort}
+\end{equation}
+
+\begin{proposition}[Outcome payment; derived, standard]\label{prop:p}
+$C$ is convex with minimiser $e^{FB}$, and $e(p)\le e^{FB}$ for $p\le b\beta$.
+\begin{enumerate}
+\item If $\bar p\geq b\beta$, the payment $p^*=b\beta$ implements $e^{FB}$.
+The jurisdiction then requires the package iff $C(e^{FB})\leq(\gamma+v\beta)M$.
+\item If $\bar p<b\beta$, the optimal payment is $p=\bar p$ and effort is
+strictly below first best whenever $e(\bar p)<1$ and $A>0$.
+\end{enumerate}
+\end{proposition}
+
+With a risk-neutral developer and no liability limit, the payment makes the
+developer bear the community's delay loss per dB, $b\beta$. This is the
+``sell the firm'' logic of moral-hazard theory \cite{holmstrom1979}. The
+effort friction in Section~4 of \cite{note1014} is therefore a consequence of
+assuming $\bar p=0$, not of hidden effort alone.
+
+\begin{proposition}[What survives of the reversal; derived]\label{prop:reversal}
+\begin{enumerate}
+\item If $\bar p\geq b\beta$ and $p=b\beta$, minimised social cost is
+non-decreasing in $\beta$: faster correction never raises it. The proof is the
+envelope theorem, $\partial C/\partial\beta=v(M-eA)\geq0$ at $e=e^{FB}$,
+applied package by package and then to the minimum over $m$.
+\item Expected corrective delay can still rise when $\beta$ falls. With
+$X=a=1$ and interior first-best effort, $\beta(1-e^{FB})$ is decreasing in
+$\beta$ iff $\gamma+v\beta<k<\gamma+2v\beta$. That rise in delay is not a
+welfare loss.
+\item The welfare reversal in \cite{note1014} (minimised cost $0.86\to0.91$
+as $\beta$ falls from $0.7$ to $0.5$) requires a cap $\bar p<b\beta$. In that
+example $\bar p=0$; with $p=b\beta$, both minimised costs equal $0.60$ (strong
+package, $e=1$).
+\end{enumerate}
+\end{proposition}
+
+So the incentive-based reversal is a statement about weak consequences, not
+about correction speed. That is also where the clause data point (next
+section).
+
+\textbf{Discrete versus continuous.}
+
+\begin{tabularx}{\textwidth}{@{}p{0.18\textwidth}YY@{}}
+\toprule
+ & Version D ($w\in\{0,1\}$) & Version C ($e\in[0,1]$) \\
+\midrule
+Hidden & Whether the package is installed & How well it is implemented \\
+Works against it & Inspection at a gate ($q$) and penalty $F$; or $p$ on $Z_1$ &
+Only outcome-based $p$ on $Z_1$ \\
+Key condition & $\Delta_p\leq qF$ & $\bar p\geq b\beta$ \\
+Failure mode & Paper requirement & Under-implementation \\
+Clause analogue & \texttt{loudoun\_crossmill-051}, \texttt{deforest-080} &
+\texttt{wallingford-170}--\texttt{173}, \texttt{lancaster-072} \\
+Recognised as & Becker deterrence & Holmstr\"om moral hazard \\
+\bottomrule
+\end{tabularx}
+
+Version D is the cleaner game for $m\in\{0,1\}$; Version C carries the
+richer comparative statics. The extensions below use Version C.
+
+\section{Extension 1: harm after opening and the opening gate}
+\label{sec:gate}
+
+\textbf{Change relative to Section~\ref{sec:continuous}.} The base model
+assumes correction is completed before opening. Several clauses instead place
+the post-construction study \emph{after} the certificate of occupancy:
+\texttt{wallingford-170} (measurement within 40 days after the certificate),
+followed by \texttt{wallingford-172}--\texttt{173} (corrective
+recommendations within 14 days, corrective work within a time frame, no stated
+remedy); \texttt{loudoun\_crossmill-048} (noise study within six months after
+each certificate); \texttt{frye-015} (annual studies after operation begins).
+Upfront mitigation is gated earlier (\texttt{loudoun\_crossmill-051}). The
+remedy field is ``none stated'' for 3{,}325 of 3{,}572 statements. Inference,
+not measured: leverage is strong at plan approval and at the certificate, and
+weak once the facility operates. This matches the stage-dependent enforcement
+question in \texttt{lit/reports/13\_ppp\_stage\_enforcement\_lit.md}.
+
+\textbf{Model.} Add a binary design variable $g\in\{0,1\}$.
+\begin{itemize}
+\item $g=1$ (gate): correction precedes opening, as in
+Section~\ref{sec:continuous}.
+\item $g=0$ (no gate): the facility opens without corrective delay; the
+$\beta Z_1$ days of correction occur during operation, and the community bears
+harm $h$ per day of non-compliant operation. The developer loses no opening
+time.
+\end{itemize}
+Per dB of shortfall, the developer's cost is $\gamma+\pi\beta g+p$, and the
+social cost is $\gamma+\beta s_g$, with $s_1=v$ and $s_0=h$. Hence
+\[
+e_g=\min\left\{1,\frac{(\gamma+\pi\beta g+p)A}{k}\right\},\qquad
+C_g=c+vd+\frac{ke_g^2}{2}+(\gamma+\beta s_g)(M-e_gA).
+\]
+
+\begin{proposition}[When to gate; derived]\label{prop:gate}
+\begin{enumerate}
+\item If $\bar p\geq\max\{b\beta,h\beta\}$, the jurisdiction sets $p=b\beta$
+under the gate and $p=h\beta$ without it, attaining first-best effort in each
+regime. The gate is then optimal iff $h\geq v$: delay is the cheaper way to
+bear an unmet standard.
+\item If $\bar p=0$, $\pi\beta>0$, $A>0$, and $e_0<1$, the gate is optimal
+iff $h\geq h^*$, where
+\[
+h^*=\frac{C_1-c-vd-ke_0^2/2-\gamma(M-e_0A)}{\beta(M-e_0A)}<v .
+\]
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof of (2).} $C_0$ is increasing and linear in $h$, so a unique
+threshold exists. At $h=v$, both regimes have the same per-dB social cost,
+and $C_0(v)$ is the function \eqref{eq:C} evaluated at $e_0$. Because
+$e_0<e_1\leq e^{FB}$ and \eqref{eq:C} is decreasing on $[0,e^{FB}]$,
+$C_1<C_0(v)$. Thus $h^*<v$. $\square$
+
+\textbf{Interpretation.} With no monetary consequence, the gate makes
+non-performance cost the developer opening time. The gate is worth using even
+when a day of non-compliant noise harms the community \emph{less} than a day
+of delay. In the October 14 example ($X=a=k=1$, $\gamma=0.1$, $\pi=1$, $v=3$,
+$\beta=0.7$, $\bar p=0$): $e_1=0.8$, $e_0=0.1$, and $h^*\approx1.06$ against
+$v=3$. Under full compliance the threshold would be $h=v=3$.
+
+\textbf{What is standard and what may not be.} Using a hostage to induce
+performance is standard (deferred payment versus inspection in
+\cite{babich2012}). The closest OR/OM model of weak post-approval enforcement
+is \cite{xu2021}. The feature specific to this setting is that the hostage
+(opening) also has value to the principal's constituents, $b>0$: withholding
+it harms the community. Whether that changes the hostage literature's
+conclusions remains to be checked; this is not yet a novelty claim.
+
+\textbf{Strongest reason this could be wrong.} Post-opening leverage may come
+from outside the agreement, such as zoning enforcement of a decibel limit
+(\texttt{frederick-017} ties a 55 dBA limit to the certificate and cites the
+zoning ordinance). Then $\bar p=0$ overstates the weakness of post-opening
+consequences. The ``none stated'' remedy counts cannot rule this out.
+
+\textbf{Next step.} Section~\ref{sec:stages} lets post-opening correction be
+enforced only with probability $\lambda<1$, with residual harm persisting
+otherwise. Leverage then decays across stages, and the jurisdiction allocates
+instruments across plan approval, the certificate, and operation.
+
+\section{Extension 2: community benefit term and welfare weights}
+\label{sec:benefit}
+
+\textbf{Change relative to Section~\ref{sec:base}.} Make the community's
+interest explicit instead of folding it into $v$. Let community welfare be
+$W_C=-bT-H+\alpha\,\tau$, where $H$ is operating harm (zero under the gate) and
+$\tau$ is transfers received. Let developer surplus be
+$U=R-(\text{real costs})-\pi T-\tau$. The jurisdiction maximises
+$W_C+\kappa U$ with $\kappa\in[0,1]$ and $\alpha\geq1$. The benchmark of
+Section~\ref{sec:base} is $\kappa=\alpha=1$.
+
+\begin{proposition}[Weight on the developer; derived]\label{prop:kappa}
+Under full compliance, with no transfers and participation slack, require the
+package iff
+\[
+\kappa(c+\pi d)+bd\ \leq\ \bigl[\kappa(\gamma+\pi\beta)+b\beta\bigr]A .
+\]
+A lower $\kappa$ favours the package iff it shortens expected opening time
+($\beta A>d$).
+\end{proposition}
+
+\textbf{Community fund with binding participation.} The Cedar Rapids
+agreements include flat Community Betterment Fund payments:
+\texttt{cedar\_google-085}, \texttt{cedar\_google-086} (\$400{,}000 per year
+per building, beginning after the occupancy permit), \texttt{cedar\_google-088}
+(cap), and \texttt{cedar\_qts\_full-179}. Let the fund payment be $f\geq0$, and
+let the developer's participation constraint $U\geq\underline U$ bind.
+Substituting $f=R-\underline U-(\text{real costs})-\pi T$ into $W_C+\kappa U$
+gives $-bT+\alpha f+\kappa\underline U$.
+
+\begin{proposition}[Fund--mitigation crowding; derived, close to standard]\label{prop:fund}
+When the fund absorbs the developer's rent, the package is required iff
+\[
+c+\pi d+\tfrac{b}{\alpha}\,d\ \leq\ \Bigl(\gamma+\pi\beta+\tfrac{b}{\alpha}\,\beta\Bigr)A,
+\]
+independently of $\kappa$. If participation is slack, a flat fund payment does
+not affect the requirement.
+\end{proposition}
+
+\textbf{Interpretation.} When the fund already extracts the developer's rent,
+each dollar of mitigation cost is a dollar less in the fund. The community
+then pays for mitigation, and values its own delay loss in fund units ($b/\alpha$).
+The jurisdiction may care little about the developer ($\kappa$ small), but
+binding participation makes it act as though it fully internalises the
+developer's costs. The mechanism is ordinary rent extraction; its use is to
+show that the fund and mitigation clauses are not separable once
+participation binds. In Cedar Rapids, the fund starts after occupancy
+(\texttt{cedar\_google-086}), so delay also postpones fund receipts; this is
+part of $b$.
+
+\section{Where leverage sits: allocating instruments across stages}
+\label{sec:stages}
+
+\textbf{Change relative to Section~\ref{sec:gate}.} Post-opening leverage
+becomes a primitive instead of being implicitly zero. It is parametrised in
+two ways: by the probability $\lambda$ that post-opening correction is
+enforced (Sections~\ref{sec:lambda}--\ref{sec:bond}), and by a bound $L$ on
+what the developer can be made to pay after opening, together with its
+ex-ante rent $\rho$ (Sections~\ref{sec:L}--\ref{sec:flat}). Each subsection
+adds one element. The detailed derivations and verification scripts are in
+\texttt{model/ext\_drafts/A\_decaying\_leverage.md} and
+\texttt{model/ext\_drafts/C\_contingent\_fund.md}; every number below was
+reproduced from those scripts.
+
+\begin{tabularx}{\textwidth}{@{}p{0.15\textwidth}p{0.33\textwidth}Y@{}}
+\toprule
+Stage & Instrument & Clauses \\
+\midrule
+Plan approval & Verified design $m$; bond &
+\texttt{loudoun\_crossmill-051} (bonded before site-plan approval),
+\texttt{deforest-080} \\
+Certificate (CO) & Gate $g$: withhold the certificate until correction is done &
+\texttt{cedar\_google-152}, \texttt{cedar\_qts\_full-216} (``may withhold the
+occupancy permit''), \texttt{loudoun\_crossmill-051} (installed before first CO) \\
+Operation & Study, correction, payments; enforced with probability $\lambda$,
+bounded by $L$ & \texttt{wallingford-170}--\texttt{173},
+\texttt{loudoun\_crossmill-048}, \texttt{frye-015} (no stated remedy) \\
+\bottomrule
+\end{tabularx}
+
+\subsection{Weak post-opening enforcement}
+\label{sec:lambda}
+
+Under $g=0$, post-opening correction is enforced with probability $\lambda$,
+independently of everything else. If enforced, things are as in
+Section~\ref{sec:gate}. If not, the exceedance persists for $N$ days with harm
+$h$ per day, and the developer pays nothing. An outcome payment $p$ is either
+\emph{unsecured} (collected only if enforcement happens) or \emph{secured}
+(drawn from a bond posted at plan approval). The developer's per-dB cost is
+\[
+m_1=\gamma+\pi\beta+p,\qquad
+m_0=\lambda(\gamma+p)\ \text{(unsecured)}\quad\text{or}\quad
+m_0=\lambda\gamma+p\ \text{(secured)},
+\]
+and effort is $e_g=\min\{1,m_gA/k\}$.
+
+\begin{assumption}[P]\label{ass:P}
+$X\in\{0,1\}$ with $\mu:=\Pr(X=1)$, and $a\geq1$. Then $M=A=\mu$ and
+$\E[Z_1\mid e]=\Pr(Z_1>0\mid e)=\mu(1-e)$.
+\end{assumption}
+
+Assumption~P makes persistent harm (which scales with $\Pr(Z_1>0)$) and
+correction (which scales with $\E[Z_1]$) proportional. It is used for the
+orderings below. Under it, the social cost per dB of shortfall is
+\[
+s_1=\gamma+v\beta,\qquad s_0=\lambda(\gamma+h\beta)+(1-\lambda)hN,
+\]
+and social cost with the package is $c+vd+ke_g^2/2+s_g\mu(1-e_g)$.
+
+\begin{proposition}[Gate threshold with weak enforcement; derived]\label{prop:lambda}
+Assume P, $\bar p=0$, $\lambda<1$, $e_0<1$, and $v(N-\beta)>\gamma$.
+\begin{enumerate}
+\item The gate is optimal iff $h\geq h^*$, where
+\[
+h^*=\frac{ke_1^2/2+s_1\mu(1-e_1)-ke_0^2/2-\lambda\gamma\mu(1-e_0)}
+{\mu(1-e_0)\,[\lambda\beta+(1-\lambda)N]} .
+\]
+\item $h^*<h_s<v$, where
+$h_s:=\dfrac{(1-\lambda)\gamma+v\beta}{\lambda\beta+(1-\lambda)N}$ solves
+$s_0=s_1$.
+\item $h_s$ is increasing in $\lambda$, and $h^*$ is non-decreasing in
+$\lambda$ when $h^*(N-\beta)\geq\gamma$. Both fall as $N$ rises. Weaker or
+slower post-opening enforcement enlarges the gate region.
+\item With a large secured bond and interior first-best effort in both
+regimes, $h^*=h_s$.
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof sketch.} (1) Social cost under $g=0$ is affine and increasing in
+$h$, and $e_0$ does not depend on $h$. (2) At $h=h_s$ both regimes have the
+same per-dB social cost, and $e_0<e_1\leq e^{FB}$, so the gate is strictly
+better there, as in Proposition~\ref{prop:gate}. Algebra gives
+$h_s-v=-(1-\lambda)[v(N-\beta)-\gamma]/[\lambda\beta+(1-\lambda)N]<0$.
+(3) $\partial h_s/\partial\lambda=\beta[v(N-\beta)-\gamma]/[\lambda\beta+(1-\lambda)N]^2$.
+For $h^*$, social cost under $g=0$ falls in $\lambda$ at $h=h^*$ under the
+stated condition. (4) With first-best effort in each regime, minimised cost
+is increasing in the per-dB social cost, so the gate wins iff $s_1\leq s_0$.
+Full proofs are in draft A. $\square$
+
+\textbf{Two wedges.} The threshold sits below $v$ for two separate reasons.
+The gap $v-h_s$ is a \emph{correction-security} wedge: the gate guarantees that
+correction happens. The gap $h_s-h^*$ is an \emph{incentive} wedge: the gate
+makes the developer bear $\pi\beta$ per dB. A secured bond removes the second
+wedge but not the first.
+
+\textbf{Example.} Use the v0 example ($X=a=k=\mu=1$, $\gamma=0.1$, $\pi=1$,
+$b=2$, $\beta=0.7$) with $N=3$:
+
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$\lambda$ & 1 & 0.75 & 0.5 & 0.25 & 0 \\
+\midrule
+$h^*$ & 1.056 & 0.583 & 0.405 & 0.311 & 0.253 \\
+$h_s$ & 3.000 & 1.667 & 1.162 & 0.897 & 0.733 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+At $\lambda=1$ this reproduces Proposition~\ref{prop:gate}. Halving
+enforcement cuts the threshold from $1.06$ to $0.40$.
+
+These comparative statics are close to standard: weaker ex-post enforcement
+favouring ex-ante control is the intuition of \cite{henry2022}, and
+\cite{xu2021} treat enforceability as a parameter.
+
+\subsection{The community's stake in the hostage}
+\label{sec:stake}
+
+Withholding the certificate delays opening, which costs the community $b$
+per day. Unlike the deferred payment of \cite{babich2012}, the hostage here
+has value to the principal's own constituents. The natural conjecture is that
+this creates non-monotone comparative statics in $b$: $b$ raises the
+uninternalised wedge $b\beta$, which should favour the gate as an incentive
+device, and also raises the cost of gating. The conjecture is false for a
+binary gate.
+
+\begin{proposition}[The community's stake only raises the cost of gating; derived]\label{prop:stake}
+For general $X$, any cap $\bar p$, and either payment variant, the
+difference between minimised social cost with and without the gate is
+non-decreasing in $b$, and strictly increasing if $M-e_1A>0$. Hence the set
+of $b$ at which the gate is optimal is an interval $\{b\leq b^*\}$, and $h^*$
+is non-decreasing in $b$. Under P with $\bar p=0$,
+\[
+\frac{\partial h^*}{\partial b}=\frac{\beta(1-e_1)}{(1-e_0)[\lambda\beta+(1-\lambda)N]}>0 .
+\]
+\end{proposition}
+
+\emph{Proof.} The term $vd$ is common to both regimes. Under $g=0$ opening is
+not delayed, so $b$ enters neither the developer's problem nor social cost.
+Under $g=1$, effort $e_1(p)$ does not depend on $b$, because the developer
+values the hostage at $\pi\beta$, not $v\beta$. So
+$\partial C_1(p)/\partial b=\beta(M-e_1(p)A)\geq0$, and a minimum over
+$p\leq\bar p$ of non-decreasing functions is non-decreasing. $\square$
+
+\textbf{Interpretation.} $b$ raises \emph{first-best} effort, but not the
+effort the gate \emph{induces}. With a binary gate, the community's stake in
+opening is purely a cost of using the hostage. This closes off the most
+obvious ``hostage the community also values'' novelty claim. The stake does
+matter in two places: through the timing of transfers (next result) and
+through a partial gate (Appendix~\ref{app:partial}).
+
+\begin{proposition}[Certificate-triggered transfers blunt the gate; derived]\label{prop:tau}
+Let $\tau$ be a net daily transfer from the developer to the community that
+starts at the certificate. Then $\pi=\pi_r-\tau$ and $b=b_r+\tau$, while
+$v=\pi_r+b_r$ is unchanged. Under P with $p=0$ and interior $e_1$, the
+minimised social cost under the gate rises in $\tau$ at rate
+$\beta^2\mu^2b/k>0$, so $h^*$ rises in $\tau$.
+\end{proposition}
+
+\emph{Proof.} With $e_1=(\gamma+(\pi_r-\tau)\beta)\mu/k$ and $s_1$ fixed,
+differentiate $ke_1^2/2+s_1\mu(1-e_1)$ in $\tau$:
+$(\beta\mu/k)(s_1\mu-ke_1)=(\beta\mu/k)\cdot b\beta\mu$. $\square$
+
+A fund that starts at the occupancy permit (\texttt{cedar\_google-086},
+\texttt{-087}) moves part of the delay loss from the developer to the
+community. Total delay loss is unchanged, but the gate bites less. A rebate
+paid to the developer out of operating revenue (\texttt{cedar\_google-070},
+75\% of franchise fees) does the opposite. In the example with $v=3$,
+$\lambda=0.5$ and $N=3$, moving $0.5$ per day from $\pi$ to $b$ (from
+$\pi=1.5$ to $\pi=1$) raises $h^*$ from $0.26$ to $0.40$.
+
+\emph{Inference, not derived:} a fund whose schedule is fixed by calendar date
+rather than by the certificate would restore the developer's delay cost at no
+welfare cost, provided participation is slack. This is a one-line corollary,
+but it gives a clause-level prediction we have not seen in the literature
+report.
+
+\subsection{A bond at plan approval unbundles the requirement and the gate}
+\label{sec:bond}
+
+Under P, the value of requiring the package under regime $g$ is
+$V_g:=s_g\mu e_g-ke_g^2/2-(c+vd)$; without the package, social cost is
+$s_g\mu$.
+
+\begin{proposition}[Stage allocation; derived, (3) partly numerical]\label{prop:bond}
+\begin{enumerate}
+\item \emph{No bond.} With $\bar p=0$, $V_1$ does not depend on $\lambda$,
+while
+$V_0=s_0\lambda\gamma\mu^2/k-(\lambda\gamma\mu)^2/(2k)-(c+vd)\to-(c+vd)$ as
+$\lambda\to0$. For small $\lambda$, the requirement is worth imposing only
+together with the gate: $m$ and $g$ are complements.
+\item \emph{Secured bond.} With a large secured bond, effort is first best in
+each regime, and the gate is chosen only for correction security
+($h\geq h_s$). The requirement can then stand without the gate.
+\item With or without a bond, the gate region expands as $\lambda$ falls.
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof.} (1) Substitute $e_0=\lambda\gamma\mu/k$. (2) This is
+Proposition~\ref{prop:lambda}(4). (3) This follows from
+Proposition~\ref{prop:lambda}(3). $\square$
+
+\textbf{Map.} The table shows the optimal (requirement, gate) pair: MG =
+package and gate, M-- = package without gate, -- = neither. Parameters are
+$k=4$, $b=2$, $c=0.05$, $d=0.02$, $N=3$, with the remaining parameters as in
+the v0 example.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+$h$ & 0.2 & 0.3 & 0.4 & 0.5 & 0.6 & 0.8 & 1.0 & 1.5 & 2.0 & 3.0 \\
+\midrule
+No bond, $\lambda=1$ & -- & -- & -- & -- & -- & -- & -- & -- & -- & MG \\
+No bond, $\lambda=0.6$ & -- & -- & -- & -- & -- & -- & -- & MG & MG & MG \\
+No bond, $\lambda=0$ & -- & -- & -- & -- & -- & MG & MG & MG & MG & MG \\
+Bond, $\lambda=1$ & -- & -- & -- & -- & -- & -- & -- & M-- & M-- & MG$^\dagger$ \\
+Bond, $\lambda=0.6$ & -- & -- & -- & -- & M-- & M-- & M-- & MG & MG & MG \\
+Bond, $\lambda=0$ & -- & -- & M-- & M-- & M-- & MG & MG & MG & MG & MG \\
+\bottomrule
+\end{tabular}
+
+{\footnotesize $^\dagger$Tie: $h=v$.}
+\end{center}
+
+Without a bond, ``M--'' does not appear in this map: the requirement and the
+gate come as a bundle. Outside small $\lambda$ this is a numerical
+observation, not a theorem. A bond posted at plan approval moves the
+incentive job to the first stage, and the gate is kept for high-harm cases.
+
+That a bond substitutes for inspection or a hostage is standard
+\cite{babich2012,rui2015}. The useful output is the allocation rule.
+Caveat: security instruments are common in the sample, but they attach to
+obligations whose compliance is a dated, verifiable event: installation
+(\texttt{loudoun\_crossmill-051} bonds installation, not post-opening
+performance), public improvements, decommissioning, and clean-energy contracts
+(Section~\ref{sec:phases}). No security backs operating noise performance. If
+calling a bond is itself subject to $\lambda$, part (2) collapses to part (1).
+
+\subsection{The gate substitutes for ex-post enforceability, not for rent}
+\label{sec:L}
+
+\textbf{Change relative to Section~\ref{sec:lambda}.} Replace $\lambda$ with
+fund-based leverage. The flat fund of Proposition~\ref{prop:fund} becomes a
+schedule $f(Z_1)$, paid by the developer after opening, subject to
+\[
+0\leq f(z)\leq L\quad\forall z,\qquad
+\E_e[f]\leq\rho-K_g(e),
+\]
+where $K_g(e)=c+\pi d+ke^2/2+G_g(M-eA)$ is the developer's real cost,
+$G_g:=\gamma+\pi\beta g$, and $\rho:=R-\underline U$ is its ex-ante rent.
+$L$ is the most the developer can be held to after opening; a cheap ex-post
+exit or a withholding right such as \texttt{cedar\_google-081} makes $L<\rho$.
+\textbf{Hypothetical for noise:} no fund in the sample depends on a study
+result, and the Cedar Rapids fund is flat (Section~\ref{sec:benefit}). The
+closest observed instrument is Lancaster's contingent clean-energy letter of
+credit (\texttt{lancaster-030}, \texttt{-031}), which is released on
+compliance evidence rather than on a measured outcome.
+
+Assume $X$ has support $[0,\bar X]$, $\Pr(X=0)=0$, and a positive,
+non-increasing density on $(0,\bar X]$. Let $P_0:=\Pr(X\leq a)$. Two outcomes
+are perfect signals: $Z_1=0$ arises only if the package works, and
+$Z_1>\bar X-a$ arises only if it fails. Write
+$\Delta_f:=\E[f\mid\text{fails}]-\E[f\mid\text{works}]$. Then
+$e=\min\{1,(G_gA+\Delta_f)/k\}$, so effort $e$ requires
+$\Delta_f=\delta_g(e):=ke-G_gA$. The per-dB externality is
+$p_g^{FB}:=b\beta$ under the gate and $h\beta$ without it.
+
+\begin{proposition}[The cap is endogenous; derived, standard]\label{prop:cap}
+\begin{enumerate}
+\item If only $L$ binds, $\Delta_f\leq LP_0$, attained by the pass/fail fund
+$f=L\cdot\mathbf 1\{Z_1>0\}$. A linear fund $f_0+pZ_1$ attains at most
+$(L-f_0)A/\bar X$: a flat component uses up the ex-post capacity that
+contingent payment needs, one for one.
+\item If only the rent $\rho$ binds ($L=\infty$), any $f\geq0$ with
+$\Delta_f=\delta$ has $\E_e f\geq(1-e)\delta$. Equality holds for a penalty
+paid only when $Z_1>\bar X-a$.
+\end{enumerate}
+\end{proposition}
+
+Part (1) is the limited-liability bang-bang result \cite{innes1990}. Part (2)
+is the shifting-support argument \cite{mirrlees1999}: punish only outcomes a
+working package cannot produce.
+
+\begin{proposition}[Gate versus fund; derived, (3) numerical]\label{prop:L}
+Let $\alpha=1$, let the participation constraint be slack, and let the city
+use the best fund shape. Assume $M>A$. Let $V(L)$ be the value of gating.
+\begin{enumerate}
+\item If $h\geq v$, the gate is weakly optimal for every $L$.
+\item If $b\leq h<v$, $V$ is non-increasing in $L$ and negative once
+$LP_0\geq\max\{b,h\}\beta A$. There is $\hat L$ such that the gate is optimal
+iff $L\leq\hat L$.
+\item If $h<b$, then wherever both efforts are interior and $LP_0<h\beta A$,
+$V'(L)=(b-h)\beta AP_0/k>0$. A larger fund capacity can raise the value of the
+gate, and the gate can be optimal only at intermediate $L$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proposition}[Thin rent alone never calls for the gate; derived]\label{prop:rent}
+Let $\alpha=1$ and $L=\infty$. If $h<v$, then at every $\rho$ at which the
+gated project is feasible, not gating is strictly better. Gating also needs
+more rent: $\min_eK_1\geq\min_eK_0$.
+\end{proposition}
+
+\emph{Proofs.} Proposition~\ref{prop:L}: with incentive capacity
+$\bar\Delta=LP_0$, the city sets $\Delta_g=\min\{\bar\Delta,p_g^{FB}A\}$. At
+interior effort,
+\[
+\frac{dV}{d\bar\Delta}=\frac1k\bigl[(b\beta A-\bar\Delta)^+\mathbf 1\{e_1<1\}
+-(h\beta A-\bar\Delta)^+\mathbf 1\{e_0<1\}\bigr],
+\]
+which is $\leq0$ when $h\geq b$ and equals $(b-h)\beta A/k$ in the range of
+part (3). Proposition~\ref{prop:rent}: with the tail penalty, the rent needed
+for effort $e$ is $K_g(e)+(1-e)\delta_g(e)$, and the gated version exceeds the
+ungated one by $\pi\beta(M-A)\geq0$ for every $e$. So the ungated project can
+implement at least the gated effort, and $h<v$ makes its social cost lower
+at every effort. Full proofs are in draft C. $\square$
+
+\textbf{Interpretation.} Under the gate, the developer's incentive comes from
+delay. Delay is a hostage that the bound $L$ cannot touch, but it destroys
+value ($\pi\beta+b\beta$ per dB) instead of transferring it. When ex-post
+capacity is short, that is worth paying for. When only ex-ante rent is short,
+a fund that penalises only outcomes a working package cannot produce costs
+the developer $(1-e)$ per unit of incentive, and it is a transfer. So
+competition among jurisdictions for the site, which thins the developer's
+rent, does not by itself justify a certificate gate, and it can make the gated
+project infeasible.
+
+\textbf{Examples.} With $X\sim U[0,2]$, $a=1$, $k=2$, $\gamma=0.1$, $\pi=1$,
+$b=2$, $\beta=0.7$, $h=2.75$: the gate is optimal iff $L\leq1.772$ with the
+best fund shape, and iff $L\leq2.363$ with a linear fund. In the v0 example
+with $h=0.9<b$: the gate is optimal only for $L\in[0.127,0.360]$. A joint LP
+over $(L,\rho)$ shows the gate is used only when $L$ is small \emph{and}
+$\rho$ is large enough to pay for it.
+
+\textbf{Fragility.} Proposition~\ref{prop:cap}(2) and
+Proposition~\ref{prop:rent} rest on perfect signals, which exist only because
+the study measures $Z_1$ exactly and $X$ is bounded. With measurement error
+the cost of incentives exceeds $(1-e)\delta$, and the gate may again beat the
+fund when only rent is short. Not derived.
+
+\subsection{The gate and a flat fund are complements}
+\label{sec:flat}
+
+Now let the community value fund money ($\alpha>1$), let $L$ bind, and let
+participation be slack at the maximal fund.
+
+\begin{proposition}[Fund shape and the gate; derived]\label{prop:flat}
+\begin{enumerate}
+\item For a target effort $e$ with $0\leq\delta_g(e)\leq LP_0$, the largest
+expected fund is $L-e\,\delta_g(e)$. It is attained only by a rebate: pay $L$
+unless the study shows $Z_1=0$, and pay $L-r$ if it does, with
+$r=\delta_g(e)/P_0$. A per-dB charge is dominated.
+\item The unconstrained optimum is
+\[
+e^*=\frac{(p_g^{FB}+\alpha G_g)A}{(2\alpha-1)k},\qquad
+r^*=\frac{A[p_g^{FB}-(\alpha-1)G_g]}{(2\alpha-1)P_0},
+\]
+projected onto the feasible effort interval.
+\item A flat fund ($r=0$) is optimal iff $(\alpha-1)G_g\geq p_g^{FB}$, that is,
+\[
+(\alpha-1)(\gamma+\pi\beta)\geq b\beta\ \ (g=1),\qquad
+(\alpha-1)\gamma\geq h\beta\ \ (g=0).
+\]
+If $h\geq b$, flatness without the gate implies flatness with it: the gate
+makes a flat fund more likely to be optimal.
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof sketch.} (1) For $\ell:=L-f\geq0$,
+$\E_e\ell\geq e\int\ell\,d\Psi\geq e\Delta_f$, where $\Psi$ is the law of
+$Z_1$ when the package works. Equality requires $\ell$ to be supported on
+$\{Z_1=0\}$. (2) Welfare is $R+(\alpha-1)L-C_g(e)-(\alpha-1)e\,\delta_g(e)$,
+which is strictly concave in $e$; solve the first-order condition. (3)
+$r^*\leq0$ iff $p_g^{FB}\leq(\alpha-1)G_g$. If $h\geq b$, then
+$(\alpha-1)(\gamma+\pi\beta)>(\alpha-1)\gamma\geq h\beta\geq b\beta$. $\square$
+
+\textbf{Interpretation.} A rebate for a clean study also pays for effort the
+developer would supply anyway, $G_gA/k$, because it already bears $\gamma$
+and, under the gate, $\pi\beta$ per dB. A community that values cash will not
+give up fund revenue to buy marginal effort when the developer's own exposure
+$G_g$ is large relative to the externality it ignores. The gate raises that
+exposure. In the $U[0,2]$ example with $L=2$ and $\alpha=3$, the optimum is a
+flat fund under the gate and a rebate $r=0.52$ without it; gate plus flat
+fund wins ($W=1.605$ against $1.514$).
+
+``Gate plus flat fund'' is roughly the Cedar Rapids package (certificate
+withholding in \texttt{cedar\_google-152}, flat fund in
+\texttt{cedar\_google-086}). But Cedar's fund is fiscal money, offset against
+the city's own rebates (\texttt{cedar\_google-081}) and prepayable
+(\texttt{cedar\_qts\_full-183}). Two agreements in one city cannot
+distinguish this explanation from risk aversion (draft C, Proposition C5),
+verification cost, or the fund never having been meant as a mitigation
+instrument.
+
+\subsection{Allocation rule and assessment}
+
+Taken together, the results give one allocation rule:
+\begin{enumerate}
+\item Verifiable inputs (design, installation) go to plan approval.
+\item Money-backed outcome incentives should be collected at plan approval as
+a secured bond, because post-opening payments decay with $\lambda$ or are
+capped by $L$ (Propositions~\ref{prop:bond} and~\ref{prop:cap}).
+\item Physical correction goes behind the certificate gate iff
+$h\geq h_s(\lambda,N)$ with a bond, or $h\geq h^*$ without one
+(Proposition~\ref{prop:lambda}).
+\item The gate is an incentive device only when post-opening leverage is weak
+(small $\lambda$ or $L$), not when the developer's rent is thin
+(Propositions~\ref{prop:L} and~\ref{prop:rent}).
+\item Transfers that start at the certificate weaken the gate
+(Proposition~\ref{prop:tau}). When the community values cash, gate plus flat
+fund is a coherent pair (Proposition~\ref{prop:flat}).
+\end{enumerate}
+
+\textbf{What a referee would recognise.} Every component is standard:
+deterrence \cite{becker1968}, hostages and deferred payment
+\cite{babich2012,rui2015}, limited-liability contracts \cite{innes1990},
+shifting support \cite{mirrlees1999}, and enforceability as a parameter
+\cite{xu2021,henry2022}. The negative result (Proposition~\ref{prop:stake})
+removes the most obvious novelty claim. What may be specific is the
+combination: the cap on outcome payments is tied to a community fund and to
+the timing of opening, and the rule maps onto clause-level instruments. The
+literature report (\texttt{lit/reports/13\_ppp\_stage\_enforcement\_lit.md})
+found no OR/OM paper that allocates instruments across stages with decaying
+leverage. That search was abstract-level, so this is not yet a novelty claim.
+
+\textbf{Strongest reasons this may be wrong.}
+\begin{enumerate}
+\item $\lambda$ should probably fall with $b$: post-opening suspension also
+costs the community $b$ per day. Endogenous $\lambda(b)$ adds a channel through
+which a larger community stake favours the gate, and it could overturn
+Proposition~\ref{prop:stake}. Not derived.
+\item A data center sinks large capital before opening, so the plausible $L$
+may be large. Then Proposition~\ref{prop:L} says the gate is unnecessary,
+which conflicts with the gating clauses. Either the binding constraint is
+legal (outcome-contingent payments struck down as penalties or as exactions
+lacking a nexus), or the model is missing something.
+\item The ``none stated'' remedies may be backed by zoning enforcement outside
+the agreement (\texttt{frederick-017}), in which case $\lambda$ is close to one.
+\item Assumption~P and the perfect signals drive several orderings; both are
+artefacts of constant attenuation and exact measurement.
+\end{enumerate}
+
+\section{Extension 3: the fund as an option inside the package, with private cost}
+\label{sec:feeinlieu}
+
+\textbf{Change relative to Section~\ref{sec:discrete}.} The requirement
+becomes a menu: install the package, or pay $f$ into a community fund instead.
+The standard and mandatory correction still apply. The fee buys only the right
+to rely on later correction, not the right to exceed the standard.
+
+\textbf{Observed for clean energy, not for noise.} An earlier draft called this
+menu hypothetical; that was wrong. Lancaster's clean-energy section is a
+pay-in-lieu menu of this form. Full compliance is satisfied by a ten-year
+clean-supply contract evidenced before operations (\texttt{lancaster-025}).
+Weaker contracts (80\% or 60\%) limit the owner's liability to a fixed
+``Required Clean Energy Payment'' into a city fund (\texttt{lancaster-026},
+\texttt{-028}, \texttt{-032}: \$2.5M or \$5M). The menu is secured by a letter
+of credit (\texttt{lancaster-030}). No noise fee-in-lieu appears in the
+sample; the closest noise instrument is compensation for residual harm
+(\texttt{deforest-033}, Appendix~\ref{app:comp}).
+
+\textbf{Private information.} The developer privately knows $c$, with
+distribution $G$ and density $g$ on $[\underline c,\bar c]$. The other
+parameters are public. Installing beats paying iff $c\leq\hat c$, where
+\[
+\hat c=f+\hat c_p,\qquad \hat c_p:=(\gamma+\pi\beta)A-\pi d,\qquad
+\hat c_s:=(\gamma+v\beta)A-vd .
+\]
+Here $\hat c_s$ is the efficient cutoff (install iff $\Delta_s\leq0$). Use
+$\kappa=1$ and weight $\alpha\geq1$ on fund receipts.
+
+\begin{proposition}[Fee-in-lieu; derived, standard]\label{prop:fee}
+An interior optimal cutoff satisfies
+\[
+(\hat c-\hat c_s)+(\alpha-1)\Bigl[\hat c-\hat c_p-\frac{1-G(\hat c)}{g(\hat c)}\Bigr]=0 .
+\]
+\begin{enumerate}
+\item If $\alpha=1$, then $f^*=\hat c_s-\hat c_p=b(\beta A-d)$: the fee equals
+the community's expected delay externality, and the menu attains first best
+despite private information. (Feasibility requires $\beta A\geq d$ when
+$f\geq0$.)
+\item If $\alpha>1$, the cutoff balances the efficient cutoff against the
+revenue-maximising cutoff (the bracket). For uniform $G$ on $[0,\bar c]$,
+\[
+\hat c=\frac{\hat c_s+(\alpha-1)(\hat c_p+\bar c)}{2\alpha-1}.
+\]
+\end{enumerate}
+\end{proposition}
+
+Example (checked numerically): $X=1$, $a=0.5$ (so $A=0.5$), $\gamma=0.1$,
+$\pi=1$, $v=3$, $\beta=0.7$, $d=0.1$, and $c\sim U[0,1]$. At $\alpha=1$:
+$\hat c=0.80$ and $f=0.50$. At $\alpha=2$: $\hat c=0.70$ and $f=0.40$. A
+community that values cash lowers the fee to attract more payers and accepts
+less upfront mitigation. This is a Pigouvian fee with a Ramsey-type markup;
+a referee would see it as standard.
+
+\textbf{Private information about need instead of cost.} If the developer
+privately knows site acoustics, so that $A=A_\theta$, the same derivation
+applies with the type ordered by $A_\theta$. The developer installs iff
+$c+\pi d-(\gamma+\pi\beta)A_\theta\leq f$. High-need types self-select into the
+package, which is the right direction. Private information about $X$ creates
+a tension only if the study cannot later reveal it or correction is not
+mandatory, that is, in the setting of Section~\ref{sec:gate}.
+
+\section{Summary and suggested order}
+
+\begin{enumerate}
+\item Sections~\ref{sec:base}--\ref{sec:relax} are standard. Their value is
+that they make explicit which primitives the relaxed game needs:
+verifiability, consequence, timing, and accounting.
+\item The incentive reversal in \cite{note1014} survives only with capped
+outcome payments (Proposition~\ref{prop:reversal}). That moves the substantive
+question to \emph{where leverage sits}.
+\item The main line is Section~\ref{sec:stages}. It produces one allocation
+rule across plan approval, the certificate, and operation. Its components are
+standard; the combination and its mapping to clauses are what may be specific.
+The conjecture that the community's stake in opening changes the hostage
+logic is false for a binary gate (Proposition~\ref{prop:stake}).
+\item Extension~2 (Proposition~\ref{prop:fund}) is observed in the data and
+feeds Section~\ref{sec:flat}. Extension~3 is hypothetical and should be kept
+only if it changes a recommendation in Section~\ref{sec:stages}.
+\item The appendices are side results: a partial gate
+(Appendix~\ref{app:partial}) and compensation versus correction
+(Appendix~\ref{app:comp}). Both are applications of known mechanisms.
+\end{enumerate}
+Recommended next single change: make $\lambda$ depend on $b$, because
+suspending an operating facility also costs the community. This is the one
+untested channel that could overturn Proposition~\ref{prop:stake}. Then test
+Proposition~\ref{prop:rent} with measurement error in the study.
+
+\appendix
+
+\section{A partial gate}
+\label{app:partial}
+
+\textbf{Change relative to Section~\ref{sec:stake}.} Before correction, the
+facility may operate at load $1-\theta$, where $\theta\in[0,1]$ is the gate's
+strength. Harm is $(1-\theta)h$ per day and delay loss is $\theta v$ per day,
+of which $\theta\pi$ falls on the developer. The final certificate is still
+withheld, so correction is enforced ($\lambda=1$). Assume P and $p=0$. Then
+\[
+e(\theta)=\frac{(\gamma+\theta\pi\beta)\mu}{k},\qquad
+C(\theta)=c+vd+\frac{k}{2}e(\theta)^2
++\bigl[\gamma+\beta(\theta v+(1-\theta)h)\bigr]\mu\,(1-e(\theta)).
+\]
+Clause analogues (structure only; none concerns noise):
+\texttt{lancaster-036} (obligations between the temporary and the permanent
+certificate), \texttt{dekalb\_vector-047} (phased certificates per building),
+and \texttt{frye-005} (no temporary certificate until water-based cooling is
+removed).
+
+\begin{proposition}[Partial gate; derived]\label{prop:partial}
+\begin{enumerate}
+\item $C''(\theta)=\dfrac{\beta^2\mu^2\pi}{k}(2h-2b-\pi)$. If
+$h>b+\pi/2$, $C$ is strictly convex and $\theta^*$ can be interior; otherwise
+the optimum is $\theta^*\in\{0,1\}$.
+\item The community's exposure to the hostage,
+$\partial C/\partial b=\beta\mu\,\theta(1-e(\theta))$, is hump-shaped in
+$\theta$ with peak $\hat\theta=(k-\gamma\mu)/(2\beta\mu\pi)$: a stronger gate
+is triggered less often.
+\item At an interior optimum,
+$\dfrac{d\theta^*}{db}=\dfrac{2\beta h\mu+\gamma\mu-k}{\beta\mu(2b-2h+\pi)^2}$,
+so $\theta^*$ rises with $b$ iff $\theta^*>\hat\theta$.
+\item $C(1)-C(0)$ is affine and increasing in $b$, so $\theta^*=0$ for $b$
+large enough.
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof.} Direct differentiation, and the implicit function theorem for
+(3). Checked symbolically in draft A. $\square$
+
+\textbf{Example} ($k=1.2$, $\gamma=0.1$, $\pi=1$, $\beta=0.7$, $\mu=1$,
+$h=0.8$): $\theta^*=0.81$ at $b=0$, $0.86$ at $b=0.2$, $0.93$ at $b=0.25$;
+the full gate from $b\approx0.267$; no gate from $b\approx0.325$. A larger
+community stake first makes the jurisdiction gate \emph{harder}, then makes it
+abandon the gate. This is the only non-monotonicity in $b$ found. It is
+costly-sanction logic (a harsher sanction is imposed less often), so it is
+not novel as a mechanism.
+
+\textbf{Caveat.} With $\lambda<1$, any $\theta>0$ that keeps the final
+certificate withheld restores $\lambda=1$, which produces an artificial
+``token gate''. A credible version needs the temporary permit's own
+non-renewal to be enforced with a probability that depends on $\theta$. Not
+done.
+
+\section{Compensating residents instead of correcting}
+\label{app:comp}
+
+\textbf{Change relative to Section~\ref{sec:gate} ($g=0$, $\bar p=0$).} After
+opening, a measured shortfall may be met by compensating near residents
+instead of physical correction. An uncorrected dB causes persistent harm $D$
+to near residents. Assumption (labelled, not shown by the data): compensation
+owed to identifiable households is enforceable up to $\bar t$, while payments
+tied to the correction obligation are not. Details and checks are in
+\texttt{model/ext\_drafts/B\_compensation\_vs\_correction.md}.
+
+\textbf{Clauses.} \texttt{deforest-033}: the developer will purchase any home
+within a quarter mile ``materially adversely affected by noise''.
+\texttt{deforest-034}: claims must be made within one year after operations
+begin. \texttt{festus-056}--\texttt{058}: a voluntary buyout program for 12
+named residences, open until 36 months after the occupancy permit. No
+per-period noise compensation clause appears in the sample.
+
+\begin{tabularx}{\textwidth}{@{}p{0.12\textwidth}Yp{0.2\textwidth}p{0.14\textwidth}@{}}
+\toprule
+Regime & Rule & Developer cost per dB & Harm per dB \\
+\midrule
+Corr & Correction mandatory & $\gamma$ & $h\beta$ \\
+Opt & Compensation $t$ owed only while uncorrected; developer chooses &
+$\min\{\gamma,t\}$ & $h\beta$ or $D$ \\
+Comp & Claim $tZ_1$ crystallises at the study and survives correction &
+$t$ (before renegotiation) & $D$ (before renegotiation) \\
+\bottomrule
+\end{tabularx}
+
+Every regime reduces to a developer per-dB cost $\rho_D$ and a social per-dB
+cost $\rho_S$, with effort $e=\min\{1,\rho_DA/k\}$. The ex-post-efficient
+per-dB cost is $\rho^*:=\min\{\gamma+h\beta,D\}$, and first best within $g=0$
+sets $\rho_D=\rho_S=\rho^*$.
+
+\begin{proposition}[Compensation; derived]\label{prop:comp}
+\begin{enumerate}
+\item \emph{(Standard.)} Adding a compensation option to mandatory
+correction never raises effort, and assigning the remedy ex ante weakly
+dominates giving the developer the option. Under the gate, an option to open
+by paying $tZ_1$ dissolves the hostage unless $t\geq\gamma+\pi\beta$.
+\item \emph{(Commitment.)} Without renegotiation, Comp with $t=D$ beats Corr
+for all $D\leq D^{**}$, where $D^{**}>\gamma+h\beta$. The jurisdiction may
+commit to tolerating a correctable exceedance, paid for, because compensation
+is the only post-opening consequence that bites before opening. This is the
+analogue of $h^*<v$.
+\item \emph{(Payment base.)} With Nash bargaining between the developer and
+the near residents (developer share $\phi$), let $S:=D-\gamma-h\beta$. Under
+Comp, the price $t^\dagger=\rho^*+\phi S^+\leq D$ implements first best.
+Under Opt, $\rho_D\leq\gamma<\rho^*$ for every $t$ whenever $D>\gamma$ and
+$h\beta>0$, so effort is strictly below first best.
+\end{enumerate}
+\end{proposition}
+
+\emph{Proof of (3).} Under Comp the default is persistence. If $S>0$, the
+residents keep the claim and pay the developer $\gamma+\phi S$ to correct, so
+the developer's net cost is $t-\phi S$; setting $t=t^\dagger$ gives
+$\rho_D=\rho^*$. Under Opt the developer can always correct unilaterally at
+$\gamma$, so the interim harm $h\beta$ is never priced. $\square$
+
+\textbf{Reading.} What matters is not ``compensate versus correct'' but the
+compensation clause's payment base. A claim owed only while noise persists
+lets the developer stop paying by correcting, so residents' interim harm is
+never priced. A claim that crystallises at the study forces the developer to
+buy the residents' consent to correct, and that price includes $h\beta$. The
+early claim window in \texttt{deforest-034} resembles the second form
+(inference). In the draft's example ($X\sim U[0,2]$, $a=1$, $k=1$,
+$\gamma=0.1$, $h=1$, $\beta=0.7$), $D^{**}=1.095>\gamma+h\beta=0.8$, and at
+$D=1$ the crystallised claim reaches first best ($0.620$) while the best
+persistence-based option reaches $0.758$.
+
+\textbf{Distribution.} If participation binds and the fund absorbs rent, every
+dollar of compensation is a dollar out of the fund. The rest of the community
+then pays for near residents' compensation, and a jurisdiction that weights
+fund dollars above near-resident dollars cuts compensation, and with it
+upfront effort (draft B, Proposition B7).
+
+\textbf{Assessment.} Part (1) is a liability rule with the injurer's choice
+of abatement \cite{kaplow1996}. Part (3) is structurally
+\cite{edlin1996} with \cite{calabresi1972}; at most an application. Everything
+rests on asymmetric enforceability, which the data cannot show:
+\texttt{deforest-033} states no amount and no remedy. A buyout also relocates
+the household, so it is partly a remedy rather than a transfer; that is not
+modelled.
+
+\begin{thebibliography}{99}
+\small
+\bibitem{note1014}
+Research discussion note (October 14, 2026). \emph{Community Benefit Agreements
+for Data Centers: Motivation, Modeling Benchmarks, and Extensions},
+Sections 3--4.
+
+\bibitem{becker1968}
+Becker, G. S. (1968). Crime and Punishment: An Economic Approach.
+\emph{Journal of Political Economy}, 76(2), 169--217.
+
+\bibitem{holmstrom1979}
+Holmstr\"om, B. (1979). Moral Hazard and Observability.
+\emph{Bell Journal of Economics}, 10(1), 74--91.
+
+\bibitem{babich2012}
+Babich, V., and C. S. Tang (2012). Managing Opportunistic Supplier Product
+Adulteration: Deferred Payments, Inspection, and Combined Mechanisms.
+\emph{Manufacturing \& Service Operations Management}, 14(2), 301--314.
+
+\bibitem{xu2021}
+Xu, L., H. Zhao, and N. C. Petruzzi (2021). Inducing Compliance with
+Postmarket Studies for Drugs Under FDA's Accelerated Approval Pathway.
+\emph{Manufacturing \& Service Operations Management}, 23(1), 170--190.
+
+\bibitem{henry2022}
+Henry, E., M. Loseto, and M. Ottaviani (2022). Regulation with
+Experimentation: Ex Ante Approval, Ex Post Withdrawal, and Liability.
+\emph{Management Science}, 68(7), 5330--5347.
+
+\bibitem{rui2015}
+Rui, H., and G. Lai (2015). Sourcing with Deferred Payment and Inspection
+under Supplier Product Adulteration Risk. \emph{Production and Operations
+Management}, 24(6), 934--946.
+
+\bibitem{innes1990}
+Innes, R. D. (1990). Limited Liability and Incentive Contracting with Ex-ante
+Action Choices. \emph{Journal of Economic Theory}, 52(1), 45--67.
+
+\bibitem{mirrlees1999}
+Mirrlees, J. A. (1999). The Theory of Moral Hazard and Unobservable
+Behaviour: Part I. \emph{Review of Economic Studies}, 66(1), 3--21.
+
+\bibitem{kaplow1996}
+Kaplow, L., and S. Shavell (1996). Property Rules versus Liability Rules: An
+Economic Analysis. \emph{Harvard Law Review}, 109(4), 713--790.
+
+\bibitem{edlin1996}
+Edlin, A. S., and S. Reichelstein (1996). Holdups, Standard Breach Remedies,
+and Optimal Investment. \emph{American Economic Review}, 86(3), 478--501.
+
+\bibitem{calabresi1972}
+Calabresi, G., and A. D. Melamed (1972). Property Rules, Liability Rules, and
+Inalienability: One View of the Cathedral. \emph{Harvard Law Review}, 85(6),
+1089--1128.
+\end{thebibliography}
+
+\end{document}

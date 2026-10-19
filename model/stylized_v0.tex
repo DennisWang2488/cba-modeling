@@ -1,0 +1,128 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newtheorem{proposition}{Proposition}
+\newtheorem{corollary}{Corollary}
+\theoremstyle{remark}
+\newtheorem*{remark}{Remark}
+\newcommand{\E}{\mathbb{E}}
+
+\title{A Stylized Model of an Up-front Requirement\\ and Measure-then-Correct (v0)}
+\author{}
+\date{13 October 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} The simplest model of one commitment: the county writes an up-front requirement and a rule that measures after opening and orders correction; the developer installs mitigation; need is revealed; any gap is corrected. The aim is to state the three parties' payoffs and how they interact, with no friction yet, so that each friction added later can be measured against this benchmark.
+
+\paragraph{Motivating clause.} Loudoun Cross Mill proffer III.E (noise, 55 dB(A) at contiguous residential lot lines): mitigation on the first site plan (III.E.c.i), a post-construction study after each certificate of occupancy (III.E.b), and correction on four 60-day steps if the study fails (III.E.c.ii).
+
+\section{Players and primitives}
+
+\begin{itemize}
+\item \emph{County} (principal): writes the clause.
+\item \emph{Developer} (agent): installs mitigation.
+\item \emph{Community}: not a player; bears harm while the standard is not met.
+\end{itemize}
+
+\begin{center}
+\small
+\begin{tabular}{@{}lp{0.5\linewidth}p{0.28\linewidth}@{}}
+\toprule
+Symbol & Meaning & Clause \\
+\midrule
+$X\in[0,\bar x]$ & mitigation needed to meet the standard; random, $\bar F(x)=\Pr\{X>x\}$ & 55 dB(A) at lot line \\
+$m_0$ & up-front requirement (county) & III.E.c.i, site plan \\
+$w_0$ & mitigation installed before opening (developer); cost $c(w_0)$, increasing, convex, $c(0)=0$ & \\
+$G=(X-w_0)_+$ & gap found by the post-construction study & III.E.b \\
+$\gamma$ & cost per unit of corrective mitigation & \\
+$\tau$ & time from opening until the gap is corrected & III.E.c.ii: four 60-day steps \\
+$h$ & harm per unit of gap per unit of time & \\
+$\pi$ & developer's value from the project, before mitigation costs & \\
+\bottomrule
+\end{tabular}
+\end{center}
+Write $S(w)=\E[(X-w)_+]$, so $S'(w)=-\bar F(w)$ and $S(\bar x)=0$. Both parties know $\bar F$ and are risk neutral.
+
+\section{Timeline}
+
+\begin{enumerate}
+\item[$t=0$] \emph{Signing.} The county commits to $m_0$ and to the correction rule: any gap the study finds must be closed.
+\item[$t=1$] \emph{Design and construction.} The developer installs $w_0\ge m_0$. The constraint holds because plan approval checks it.
+\item[$t=2$] \emph{Opening.} $X$ is realised; the study reveals $G$. The community bears $G$ for time $\tau$.
+\item[$t=3$] \emph{Correction.} The developer installs $w_1=G$ at cost $\gamma G$. The facility then operates in compliance.
+\end{enumerate}
+A pre-construction study is left out: if it is free and always done, it only replaces $\bar F$ by its conditional version and changes nothing below. It returns when whether to study becomes a choice.
+
+\section{Payoffs}
+
+\paragraph{Community.} Harm in real units (e.g.\ dB(A) above the standard times years):
+\[
+U_C=-H,\qquad H=h\,\tau\,(X-w_0)_+ .
+\]
+\paragraph{Developer.}
+\[
+U_A=\pi-c(w_0)-\gamma\,(X-w_0)_+,\qquad
+\E U_A=\pi-J(w_0),\quad J(w):=c(w)+\gamma S(w).
+\]
+It signs iff $\pi-J(w_0)\ge0$.
+
+\paragraph{County.} Minimises expected harm subject to the developer signing:
+\[
+\min_{m_0\ge0}\ h\tau\,S\big(w_0(m_0)\big)\quad\text{s.t.}\quad \pi-J\big(w_0(m_0)\big)\ge0,
+\]
+where $w_0(m_0)$ is the developer's response. The county's fiscal gain from the project is a constant once the project is built, so it is dropped.
+
+\section{Equilibrium}
+
+\begin{proposition}[Developer's response]
+Without a requirement the developer installs $w^D$, which solves
+\[
+c'(w)=\gamma\,\bar F(w):
+\]
+one more unit installed now costs $c'(w)$ and saves $\gamma$ of retrofit with probability $\bar F(w)$. Since $J$ is convex, under requirement $m_0$ it installs $w_0(m_0)=\max\{m_0,w^D\}$.
+\end{proposition}
+
+\begin{proposition}[Optimal requirement]
+Suppose $\pi\ge J(w^D)$ (otherwise no clause gets the project built). Let $\bar w=\max\{w\in[w^D,\bar x]:J(w)\le\pi\}$. Then
+\[
+m_0^*=\bar w .
+\]
+\end{proposition}
+\noindent\emph{Proof.} Harm $h\tau S(w)$ is decreasing in $w$, so the county raises $w_0$ as far as the participation constraint allows, and never beyond $\bar x$, where harm is already zero. $J$ is increasing on $[w^D,\bar x]$, so the feasible set is an interval ending at $\bar w$. \qed
+
+\begin{corollary}[When correction is used]
+Since $J(\bar x)=c(\bar x)$, the correction rule is ever triggered iff $\pi<c(\bar x)$: the developer's value cannot cover mitigation for the worst case. Otherwise the county requires $m_0^*=\bar x$ and the study never finds a gap. Moreover $m_0^*$ is nondecreasing in $\pi$ and nonincreasing in $\gamma$; it does not depend on $h$ or $\tau$.
+\end{corollary}
+
+\paragraph{Example.} $X\in\{1,2\}$ with probability $\tfrac12$ each, $c(w)=w^2$, $\gamma=1$.
+\begin{itemize}
+\item $w^D=0.5$, $J(w^D)=1.25$, expected harm $h\tau\cdot1$.
+\item $\pi=2$: on $[1,2]$, $J(w)=w^2-\tfrac12w+1$, so $\bar w=(0.5+\sqrt{4.25})/2\approx1.28$. Expected harm $\approx0.36\,h\tau$; the correction rule is triggered when $X=2$.
+\item $\pi\ge4=c(2)$: $m_0^*=2$, no gap in any state.
+\end{itemize}
+
+\section{Remarks}
+
+\begin{remark}[What is standard]
+Proposition 1 is a newsvendor-type condition. Proposition 2 is the usual result that, with a verifiable action and a participation constraint, the principal pushes the agent to the constraint. Neither is a contribution. The corollary's reading (correction is the tool for projects whose value cannot cover worst-case mitigation) follows from the objective; whether it matches the agreements is a hypothesis the sample cannot test.
+\end{remark}
+
+\begin{remark}[What the objective leaves out]
+Because the county ranks only harm, $m_0^*$ ignores $h$ and $\tau$ and leaves the developer no surplus. A county that also values the developer's surplus, or that faces competition from other sites for the project, would stop short of $\bar w$. The weighted version is in \texttt{restart\_v0\_requirement\_and\_correction.tex}.
+\end{remark}
+
+\begin{remark}[Left out on purpose]
+Correction is always carried out; $w_0$ is verifiable; there is one phase. With all three, the county attains its best feasible outcome, so this is the benchmark against which each friction is measured.
+\end{remark}
+
+\section{Next step (one change)}
+
+Compare with no post-construction study: a gap lasts $\bar T>\tau$ and the developer pays no retrofit, so $J_N(w)=c(w)$ and the participation constraint is looser. The question is when the study lowers expected harm, and how that depends on $\pi$. This is the reason III.E.b exists.
+
+\end{document}

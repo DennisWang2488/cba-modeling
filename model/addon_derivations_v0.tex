@@ -1,0 +1,273 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array,longtable}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black,citecolor=blue!45!black]{hyperref}
+\usepackage{microtype}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist{itemsep=2pt,topsep=3pt,leftmargin=*}
+\newcommand{\E}{\mathbb{E}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\title{Add-ons to the Two-Stage Noise Benchmark:\\What Each One Derives, and Whether It Is New}
+\author{Research discussion note}
+\date{October 18, 2026 (working draft v0)}
+
+\begin{document}
+\maketitle
+\vspace{-1.5em}
+
+\textbf{Purpose.} At the last meeting we listed components that could be added
+to the stylized model of the October 14 note \cite{note1014}, Sections~3--4
+(upfront package, mandatory study and correction before opening; hidden
+implementation effort). This note reports what each add-on actually yields
+when derived, and gives a blunt novelty verdict for each. Part~I summarises
+add-ons already derived in \cite{rg} and its three extension drafts. Part~II
+derives the add-ons that had only been named. Part~III states what the whole
+exercise implies for the research question.
+
+\textbf{Rules used throughout.} Each add-on changes exactly one element of the
+benchmark. Each is motivated by a clause in \texttt{dataset/clauses\_v1.1.csv},
+or labelled \emph{hypothetical} if no clause exists. The sample is small and
+mostly drafts, so clauses motivate components and do not measure prevalence.
+Results carry two labels: how they are established (\emph{derived},
+\emph{numerical}, \emph{conjecture}) and how a referee would see them
+(\emph{standard}, \emph{close to standard}, \emph{possibly new}).
+
+\section*{Part I. Add-ons already derived}
+
+All results below are in \cite{rg} (Propositions cited by name) or in the
+extension drafts A--C. Notation: $v=\pi+b$, where $\pi$ and $b$ are the
+developer's and the community's loss per day of delayed opening; $h$ is harm
+per day of non-compliant operation; $\bar p$ caps any outcome payment.
+
+\begin{longtable}{@{}p{0.2\textwidth}p{0.47\textwidth}p{0.25\textwidth}@{}}
+\toprule
+Add-on (one change) & Main result & Verdict \\
+\midrule
+\endhead
+Requirement and compliance separated ($w\neq m$), discrete installation &
+Three regions: requirement redundant, effective, or a paper requirement. The
+developer under-values a package exactly when it shortens expected opening
+time, because it ignores $b$. & Derived; standard (Becker). \\
+Outcome payment per dB of study shortfall &
+$p=b\beta$ implements first-best effort. The October 14 reversal (faster
+correction raises social cost) survives only if payments are capped,
+$\bar p<b\beta$; otherwise minimised cost is monotone in $\beta$. &
+Derived; standard. Narrows the one result of the October 14 note. \\
+Harm after opening; opening gate $g$ &
+With uncapped payments the gate is optimal iff $h\geq v$. With no payments
+the threshold falls to $h^*<v$: the gate is a costly sanction kept for its
+incentive effect. & Derived; standard costly-sanction logic. \\
+Weak post-opening enforcement ($\lambda<1$) and a bond &
+The gate threshold splits into a correction-security wedge and an incentive
+wedge; a secured bond removes only the second. Requirement and gate are
+complements without a bond; a bond unbundles them (Loudoun Cross Mill III.E,
+bonded at site plan, installed before first CO). &
+Derived; close to standard; too close to Xu, Zhao and Petruzzi (2021). \\
+Community's stake in opening (the hostage the community also values) &
+For a binary gate, $b$ only raises the cost of gating; the gate region is a
+lower interval in $b$. The conjectured reversal is false. A partial gate
+yields one non-monotonicity in $b$. &
+Derived (negative result); the non-monotonicity is costly-sanction logic. \\
+Certificate-triggered transfer (community fund paid from opening) &
+A fund starting at the certificate shifts $\pi$ to $b$ one for one and blunts
+the gate as an incentive, leaving $v$ unchanged. &
+Derived; specific in reading, standard in mechanism. \\
+Welfare weight on developer; fund that absorbs rent &
+Fund crowds out mitigation through rent extraction; with slack
+participation a flat fund is irrelevant to the requirement. &
+Derived; close to standard. Advisor judged incremental (10/15). \\
+Performance-contingent fund with ex-post cap $L$ &
+A flat component uses up contingent capacity one for one; a flat fund is
+optimal iff $(\alpha-1)G_g\geq p_g^{FB}$, and the gate makes flatness more
+likely. & Derived; components standard (Innes; Holmstr\"om--Milgrom).
+No such clause in the sample. \\
+Private package cost; fee-in-lieu menu &
+With equal weights the fee equals the community's delay externality and the
+menu attains first best. & Derived; standard (Pigou). Hypothetical. \\
+Compensating residents instead of correcting &
+What matters is the payment base: a shortfall-based claim (DeForest buyout,
+claims within one year) prices interim harm and implements first best under
+bargaining; a persistence-based option cannot. &
+Derived; at most an application of Edlin--Reichelstein (1996),
+Calabresi--Melamed. \\
+\bottomrule
+\end{longtable}
+
+\textbf{Reading of Part~I.} Every add-on that changes the \emph{consequence}
+attached to the study (penalty, payment, gate, bond, fund, compensation)
+reduces to a known result about sanctions, liability or limited liability.
+The one result specific to the October 14 note, the reversal, is fragile: it
+needs capped payments.
+
+\section*{Part II. Add-ons derived in this round}
+
+Each subsection follows the same order: one change and motivating clause;
+results; example; novelty verdict; what would change the verdict.
+
+\subsection*{II.1 Multistage upgrading under evolving load}
+\textbf{One change.} Two operating periods; load may rise after opening; the initial package changes the cost and lead time of a later upgrade (Section~3 base, full compliance).
+
+\textbf{Results.}
+\begin{itemize}
+\item The right state is installed spare capacity, not current shortfall (derived, standard).
+\item The optimal contingent requirement is a base-stock rule: correct to the standard minus a newsvendor margin (derived, standard).
+\item With a fixed cost for the later upgrade, the rule is a non-monotone top-up: do extra work exactly when the study shows compliance with small headroom (derived, close to standard).
+\item A package with no immediate advantage is chosen iff its premium is at most the discounted expected saving on later upgrades. A react-to-shortfall rule (Loudoun Cross Mill III.E.b--c) never selects it; in the example it costs 39\% more than the optimum (derived; numerical).
+\item Requiring a margin and requiring an upgrade-ready package are substitutes (derived, close to standard).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Only descriptive: sampled noise clauses implement react rules, plus one unconditional replace-before-expansion mandate (Frye Road); none states a margin, top-up or upgrade-ready package.
+
+\textbf{Verdict.} Standard. Two-stage capacity expansion with irreversibility and fixed-charge recourse (Manne; Eppen, Martin and Schrage; Fine and Freund), with dB as capacity. Open: if the first study predicts future load, results 2--4 may change; this overlaps II.5. \emph{Full derivation: \texttt{model/addons/01\_upgrade.md}.}
+
+
+\subsection*{II.2 Operational flexibility as interim protection}
+\textbf{One change.} When the study finds a shortfall, the facility may open under an enforceable load cap until correction is complete, at a per-day private loss $\psi<\pi$ and community loss $b_c$.
+
+\textbf{Results.}
+\begin{itemize}
+\item Under full compliance, the gain is at least the direct effect and the jurisdiction moves to weakly smaller packages (derived, standard).
+\item Under hidden effort, curtailment lowers effort on a hard package; for interior effort the incentive effect hurts iff $b_c>(\pi-\psi)/2$ (derived).
+\item With the Section~4 numbers ($\psi=0.5$, $b_c=2$), allowing curtailment raises minimised social cost from 0.86 to 1.01 and switches the package from strong to moderate (numerical).
+\item A per-day interim fee $\tau=\pi-\psi$ paid to the community removes the loss; relief is ex post optimal, so refusing it needs commitment (derived, standard).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Load caps are contractible for data centers (\texttt{loudoun\_crossmill-072}). Whether interim operation is benign depends on how community payments are triggered: payments that start at the certificate or are floored at design capacity (\texttt{wallingford-037}, \texttt{-041}, \texttt{desoto-020}) make $b_c$ small [inference].
+
+\textbf{Verdict.} Close to standard. It is the Section~4 reversal with a second instrument (ex post relief dulls ex ante effort); closest OR/OM paper is Xu, Zhao and Petruzzi (2021), where early market access weakens completion incentives. Best kept as a remark in Section~4. \emph{Full derivation: \texttt{model/addons/02\_flexibility.md}.}
+
+
+\subsection*{II.3 Protection in one dimension affects another}
+\textbf{One change.} Two standards (noise and water); one cooling technology saves water and adds noise. Compare requirements set issue by issue with requirements set jointly.
+
+\textbf{Results.}
+\begin{itemize}
+\item Siloed drafting picks the wrong technology exactly when the ignored noise cost exceeds the water side's net gain; joint design pairs the louder technology with a stronger noise package (derived, standard: Topkis; Milgrom--Roberts).
+\item Mandatory study and correction cap the siloing loss and turn it into later opening rather than an unmet standard; in the example, cost rises 1.70 to 2.22 and expected delay 0.20 to 0.45 (derived; numerical).
+\item Under hidden effort this is not Holmstr\"om--Milgrom multitasking: both dimensions are measured and corrected, so the only distortion is the delay wedge $b$ (derived; useful negative answer).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Water-motivated cooling mandates and noise or PUE standards sit under separate headings in the same agreements (St.\ Louis, Frye). No clause states the cross-effect, so that part is hypothetical.
+
+\textbf{Verdict.} Standard. Kill as a stand-alone add-on; at most a scenario for motivation. \emph{Full derivation: \texttt{model/addons/03\_cross\_dimension.md}.}
+
+
+\subsection*{II.4 Long-term employment commitments}
+\textbf{One change.} The commitment is a flow of jobs per year with a stock that builds with hiring or training and decays with attrition; correction cannot restore missed years (Section~3 base).
+
+\textbf{Results.}
+\begin{itemize}
+\item A cumulative job-year requirement is a congruent measure and implements first best with one number (derived, standard).
+\item A terminal-headcount check recovers $\cos^2\varphi$ of the community's gap, at least $3/4$ without attrition and falling like $1/(\delta(2-\delta)T)$ with attrition (derived, close to standard).
+\item A terminal check induces back-loading iff the developer's own value of a job-year is below the cost of replacing attrition, $\theta<\kappa\delta$; the loss scales with positions open before checking starts (derived).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Commitment dates are anchored either to phase completion (\texttt{cedar\_qts\_full-063}, \texttt{warrenton-006}) or to one project-wide date (\texttt{elpaso-050}, \texttt{pima\_acquisition-157}); the model prices that choice. No sampled clause sets a quantified local-hiring or training requirement with a remedy, so the local-stock reading is hypothetical.
+
+\textbf{Verdict.} Standard: Feltham--Xie and Baker congruity plus Courty--Marschke deadline gaming, which studies job-training performance measured at a termination date. A motivating remark, not a contribution. One open conjecture: if the developer controls the completion date that starts the check, the check date is endogenous and interacts with opening delay. \emph{Full derivation: \texttt{model/addons/04\_employment.md}.}
+
+
+\subsection*{II.5 A pre-construction study as a choice}
+\textbf{One change.} Before choosing the package, the jurisdiction may require a costly, time-consuming pre-construction study that gives a noisy signal of $X$.
+
+\textbf{Results.}
+\begin{itemize}
+\item Under full compliance the study is worth requiring iff its EVSI exceeds its cost and delay; EVSI is a tent in $\gamma$ and $\beta$ (derived, standard).
+\item Because delay value $v$ enters package, correction and study costs together, the set of $v$ for which the study pays is an interval, unbounded above only if the package is ``time-ambiguous'' by more than the study's duration (derived, close to standard).
+\item Under hidden effort, a study that reveals low need lowers effort, and for a fixed package this raises social cost when effort would otherwise have been at its cap; the harm grows with $(v-\pi)\beta$ and disappears if the package is dropped after a low reading (derived, close to standard).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Studies are developer-commissioned and jurisdiction-reviewed, so the developer is informed whether or not the study is required; the relevant comparison is with an informed developer [inference]. Loudoun sizes the package to the study's prediction, while the model says the target should be a posterior quantile.
+
+\textbf{Verdict.} Standard to close to standard: EVSI in a two-stage program with recourse, and the known point that information given to an agent before effort can hurt the principal (Cr\'emer; Lewis--Sappington). A short remark at most. \emph{Full derivation: \texttt{model/addons/05\_prestudy.md}.}
+
+
+\subsection*{II.6 A developer that cares about more than cost}
+\textbf{One change.} The developer internalises a share $\alpha\in[0,1]$ of the community's delay loss (Section~4 base).
+
+\textbf{Results.}
+\begin{itemize}
+\item $\alpha$ is exactly an outcome payment $p=\alpha b\beta$ per dB; the effort gap is linear and the welfare loss quadratic in $1-\alpha$ (derived, standard).
+\item A threshold $\bar\alpha_j<1$ above which the contract adds nothing exists only when first-best effort is at the corner: $\bar\alpha_j=(k_j/A_j-\gamma-\pi\beta)/(b\beta)$. Otherwise a gap remains for every $\alpha<1$ (derived).
+\item Caring more about speed (larger $\pi$) does not close the interior gap; only internalising the community's loss does (derived, standard).
+\item In the Section~4 example the package switch disappears at $\alpha\approx0.010$, and the welfare reversal survives until $\alpha=0.4$ (numerical).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Near-identical developer-protective templates across counties and ``exploring but not obligated'' language; neither is a model result, and the clause data cannot separate high $\alpha$ from developer bargaining power.
+
+\textbf{Verdict.} Standard: partial alignment in moral hazard (Besley--Ghatak; Francois). It does answer the advisor's ``no gap'' worry in this model: the gap vanishes only at a corner, and shrinks quadratically otherwise. \emph{Full derivation: \texttt{model/addons/06\_developer\_motives.md}.}
+
+
+\subsection*{II.7 Enforcement set by the jurisdiction's fiscal stake}
+\textbf{One change.} Post-opening enforcement is chosen by the jurisdiction: the sanction is revoking the abatement, community payments are tied to the abatement, and the developer may exit at will.
+
+\textbf{Results.}
+\begin{itemize}
+\item Bite and credibility of the only post-opening fiscal sanction equal the net remaining subsidy $D=R_1-P_1$; correction happens iff $D\geq\kappa$ and $\gamma Z\leq D$ (derived, standard).
+\item ``Credible iff $A>P$'' comes out but does not bind: with exit, any agreement alive at the study already has $D\geq0$. What binds is the enforcement cost $\kappa$ and whether a noise breach is a default that triggers revocation (derived).
+\item Timing does not reverse Babich--Tang: defer what the jurisdiction pays (abatement), front-load what it is paid (community payment) (derived, standard).
+\item The exogenous $\lambda$ and cap $L$ of \cite{rg} both become functions of $D$; an annual, locally revocable abatement substitutes for the certificate gate. Moving from front-loaded to annual abatement raises the gate threshold $h^*$ from 0.253 to 1.056 in the v0 example (derived; numerical).
+\end{itemize}
+\textbf{Specific to data-center agreements.} Termination leaves the asset operating and taxable (\texttt{cedar\_google-205}), so termination is a pure fiscal event, unlike PPP models where it ends the service. Only Wallingford (unsigned) links a harm breach to the abatement default.
+
+\textbf{Verdict.} Standard mechanism (Babich--Tang; Levin; Thomas--Worrall), close to standard relative to Xu, Zhao and Petruzzi (2021), whose enforceability is exogenous. An application statement, not a stand-alone contribution. \emph{Full derivation: \texttt{model/addons/07\_fiscal\_enforcement.md}.}
+
+
+\section*{Part III. What this implies for the research question}
+
+\textbf{Summary verdict.} None of the seven add-ons in Part~II yields a
+stand-alone contribution. Each reduces to a known result once derived:
+capacity expansion (II.1), insurance versus incentives (II.2),
+complementarity and coordination (II.3), measure congruity and deadline
+gaming (II.4), value of information (II.5), partial alignment (II.6), and
+deferred-payment hostages (II.7). Together with Part~I, seventeen add-ons to
+the Sections~3--4 benchmark have now been derived, and every one is standard
+or close to standard.
+
+\textbf{Why.} [Inference.] The benchmark's question is how a jurisdiction
+should write a requirement for a developer. Any add-on keeps that question
+and changes one friction, so the answer takes the form ``under condition $Y$,
+write clause $X$,'' and the friction determines which known result $Y$
+reproduces. Adding components cannot change this, which matches the
+advisor's assessment on October~15.
+
+\textbf{What recurs, and may be worth carrying forward.} [Inference.] Three
+add-ons (II.2, II.7, and the certificate-triggered transfer in Part~I) point
+to the same observation: in the sampled agreements, how and when public money
+flows (abatements, rebates, community payments triggered by the certificate
+of occupancy) determines whether instruments aimed at harm have any force
+after opening. Harm obligations mostly sit outside the abatement default;
+only one unsigned agreement links them. This is an observation about the
+structure of the deals, not a result of the benchmark, and the sample is too
+small and too draft-heavy to measure it.
+
+\textbf{Proposed next step.} Keep Sections~3--4 as a transparent benchmark
+and use Parts~I--II as evidence that contract design on this benchmark is
+exhausted. Search for a new research question with a wider scope: the whole
+chain of local data-center deals (state incentive design, local approval and
+moratoria, multi-site applications by developers, utility interconnection),
+using the clause dataset as evidence on equilibrium outcomes rather than as
+the source of the question.
+
+\textbf{Caveats.} Most literature citations in the add-on drafts are from
+memory and must be checked before any novelty claim is made in writing; those
+checked against full text are Babich and Tang (2012) and Xu, Zhao and
+Petruzzi (2021). Numerical results were verified by scripts in each
+derivation session, not re-run for this summary.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{note1014}
+Research discussion note (October 14, 2026). \emph{Community Benefit
+Agreements for Data Centers: Motivation, Modeling Benchmarks, and
+Extensions}, Sections~3--4. Local file: \texttt{model/advisor\_model\_v0.tex}.
+
+\bibitem{rg}
+Research discussion note (October 15, 2026). \emph{The Requirement Game:
+Relaxing Full Compliance in the Two-Stage Noise Benchmark, and Four
+Extensions}. Local file: \texttt{model/requirement\_game\_v0.tex}; extension
+drafts in \texttt{model/ext\_drafts/}.
+\end{thebibliography}
+
+\end{document}

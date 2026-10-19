@@ -2,11 +2,11 @@
 
 City-side model of US data-center community benefits agreements. All paths are relative to this folder.
 
-**Main model document:** `model/timeline_and_players_v0.tex` (players, decisions, inspection and timeline; sent to the advisor for alignment). `model/restart_v0_requirement_and_correction.tex` is the two-stage baseline that follows once the skeleton is agreed.
+**Main model document:** `model/timeline_and_players_v0.tex` (players, decisions, inspection and timeline; sent to the advisor for alignment). `model/stylized_v0.tex` is the simplest stylized model (up-front requirement and measure-then-correct; county minimises community harm subject to developer participation); `model/restart_v0_requirement_and_correction.tex` is the same setting with a welfare weight on the developer's cost.
 
 | Folder | What is in it |
 |---|---|
-| `model/` | Current model documents (the two above). |
+| `model/` | Current model documents (the three above). |
 | `dataset/` | The clause dataset and the pipeline that builds it (see below). |
 | `dataset/review/` | Human-review sheets: `spot_check_control_30.xlsx` (in progress), `spot_check_30.xlsx` (not started). |
 | `dataset/cleaning_work/` | Rebuild, cleaning and analysis scripts, the patch files they read, and their QA outputs cited in `CLEANING_REPORT_v1.1.md`. |
