@@ -10,7 +10,7 @@ City-side model of US data-center community benefits agreements. All paths are r
 | `dataset/` | The clause dataset and the pipeline that builds it (see below). |
 | `dataset/review/` | Human-review sheets: `spot_check_control_30.xlsx` (in progress), `spot_check_30.xlsx` (not started). |
 | `dataset/cleaning_work/` | Rebuild, cleaning and analysis scripts, the patch files they read, and their QA outputs cited in `CLEANING_REPORT_v1.1.md`. |
-| `lit/` | Papers (PDF), `lit/lit-search/` (search results), `lit/reports/` (literature and theory reports 01-12 and the 2026-09-17 synthesis). |
+| `lit/` | Papers (PDF), `lit/lit-search/` (search results), `lit/reports/` (literature and theory reports 01-14 and the 2026-09-17 synthesis; `14_adversarial_cba_rights_review.md` is the 2026-10-21 adversarial review of the freeze / community-enforcement question). |
 | `sources/` | Source PDFs; `sources/pdftext/` holds the page-marked text the pipeline reads. |
 | `notes/` | Local only, not versioned. Current advisor email, clause tables checked against source text, and `archive_2026-10/`. See `notes/README.md`. |
 | `_archive/` | Everything not needed to work forward. `MANIFEST_2026-09-24.md` and `MANIFEST_2026-10-13.md` list every move; earlier model versions are in `_archive/model_2026-10/`. |
