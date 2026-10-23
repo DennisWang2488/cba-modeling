@@ -7,6 +7,7 @@ City-side model of US data-center community benefits agreements. All paths are r
 | Folder | What is in it |
 |---|---|
 | `model/` | Current model documents (the three above). |
+| `model/alpha_extension/` | Community-trust extension (α_j as the price of adaptive commitments), 2026-10-21 to 10-23: four GPT research notes v0.1–v0.4, the prompts, the replies, a discussion log, and a teaching HTML. See its `README.md`. |
 | `dataset/` | The clause dataset and the pipeline that builds it (see below). |
 | `dataset/review/` | Human-review sheets: `spot_check_control_30.xlsx` (in progress), `spot_check_30.xlsx` (not started). |
 | `dataset/cleaning_work/` | Rebuild, cleaning and analysis scripts, the patch files they read, and their QA outputs cited in `CLEANING_REPORT_v1.1.md`. |

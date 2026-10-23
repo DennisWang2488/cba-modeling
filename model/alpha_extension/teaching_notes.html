@@ -1,0 +1,445 @@
+<title>CBA Trust Model Notes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: single reading column (~68ch) with full-bleed interactive panels; numbered sections because the argument is a sequence (mechanism → cost → allocation → welfare → verifiability → limits). */
+:root{
+  --bg:#f7f8f6;
+  --surface:#ffffff;
+  --ink:#1c2426;
+  --muted:#5c6a6e;
+  --line:#d8dedc;
+  --accent:#0f6e73;      /* deep teal: trust / adaptive */
+  --accent-soft:#e2f0ef;
+  --warn:#9a4b12;        /* rust: verified / cost / warnings */
+  --warn-soft:#f6e9df;
+  --code:#eef1f0;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#131a1b;--surface:#1b2325;--ink:#e6ebe9;--muted:#9aa8aa;--line:#2f3b3d;
+    --accent:#5fc3c5;--accent-soft:#17383a;--warn:#e0945a;--warn-soft:#3b2a1c;--code:#222c2e;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#131a1b;--surface:#1b2325;--ink:#e6ebe9;--muted:#9aa8aa;--line:#2f3b3d;
+  --accent:#5fc3c5;--accent-soft:#17383a;--warn:#e0945a;--warn-soft:#3b2a1c;--code:#222c2e;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.6;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 80px}
+.wrap{max-width:72ch;margin:0 auto}
+header{padding-block:56px 32px;border-bottom:1px solid var(--line);margin-bottom:40px}
+.eyebrow{font-family:var(--sans);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(30px,5vw,42px);line-height:1.15;margin:10px 0 14px;text-wrap:balance;letter-spacing:-.01em}
+.lede{font-size:19px;color:var(--muted);margin:0;max-width:60ch}
+h2{font-family:var(--sans);font-weight:600;font-size:22px;margin:56px 0 14px;line-height:1.25;text-wrap:balance;display:flex;gap:14px;align-items:baseline}
+h2 .n{font-family:var(--mono);font-size:13px;color:var(--accent);font-weight:500;flex:none}
+h3{font-family:var(--sans);font-weight:600;font-size:16px;margin:30px 0 8px}
+p{margin:0 0 16px}
+ul,ol{margin:0 0 16px;padding-left:22px}
+li{margin-bottom:6px}
+em{font-style:italic}
+code,.m{font-family:var(--mono);font-size:.88em;background:var(--code);padding:1px 5px;border-radius:3px}
+.m{background:none;padding:0;font-size:.92em}
+.eq{font-family:var(--mono);font-size:15px;background:var(--code);padding:12px 16px;border-radius:6px;margin:14px 0 18px;overflow-x:auto;white-space:nowrap;line-height:1.7}
+.eq .lbl{color:var(--muted);float:right;font-size:12px;margin-left:16px}
+sub,sup{font-size:.72em;line-height:0}
+.callout{border-left:3px solid var(--accent);background:var(--accent-soft);padding:12px 16px;margin:18px 0;border-radius:0 6px 6px 0}
+.callout.warn{border-color:var(--warn);background:var(--warn-soft)}
+.callout p:last-child{margin:0}
+.callout .t{font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14.5px;margin:14px 0 22px}
+.tw{overflow-x:auto;margin:14px 0 22px}
+.tw table{margin:0;min-width:560px}
+th{text-align:left;font-weight:600;font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--ink);padding:8px 10px 8px 0}
+td{padding:9px 10px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.m,th.m{font-family:var(--mono);font-size:13.5px;white-space:nowrap}
+.tag{display:inline-block;font-family:var(--sans);font-size:11.5px;font-weight:600;padding:1px 7px;border-radius:3px;letter-spacing:.03em;white-space:nowrap}
+.tag.a{background:var(--accent-soft);color:var(--accent)}
+.tag.w{background:var(--warn-soft);color:var(--warn)}
+.tag.g{background:var(--code);color:var(--muted)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:18px 20px;margin:22px 0 26px;font-family:var(--sans)}
+.panel h4{margin:0 0 4px;font-size:15px;font-weight:600}
+.panel .sub{font-size:13px;color:var(--muted);margin:0 0 14px}
+.ctrl{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;margin-bottom:14px}
+@media (max-width:520px){.ctrl{grid-template-columns:1fr}}
+.ctrl label{font-size:13px;display:flex;justify-content:space-between;color:var(--muted)}
+.ctrl label b{color:var(--ink);font-family:var(--mono);font-weight:500}
+.ctrl input[type=range]{width:100%;accent-color:var(--accent);margin-top:4px}
+.out{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:6px}
+.out div{background:var(--code);border-radius:6px;padding:10px 12px;min-width:0}
+.out .k{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.out .v{font-family:var(--mono);font-size:19px;font-variant-numeric:tabular-nums;margin-top:2px}
+.out .v.a{color:var(--accent)}
+.out .v.w{color:var(--warn)}
+.bar{height:14px;border-radius:4px;background:var(--code);overflow:hidden;display:flex;margin:10px 0 4px}
+.bar span{height:100%;display:block}
+.bar .x{background:var(--warn)}
+.bar .b{background:var(--accent)}
+.legend{font-size:12.5px;color:var(--muted);display:flex;gap:16px;flex-wrap:wrap}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.legend .x i{background:var(--warn)}.legend .b i{background:var(--accent)}
+svg text{font-family:var(--sans);font-size:12px;fill:var(--ink)}
+svg .mu{fill:var(--muted)}
+.fig{margin:18px 0 22px;overflow-x:auto}
+.note{font-size:14px;color:var(--muted);font-family:var(--sans)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.two>div{border:1px solid var(--line);border-radius:6px;padding:12px 14px;min-width:0;font-family:var(--sans);font-size:14.5px}
+.two h5{margin:0 0 6px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.two .big{font-family:var(--mono);font-size:16px;margin:6px 0;font-variant-numeric:tabular-nums}
+.regime{font-family:var(--sans);font-size:13.5px;margin:8px 0 0;padding:8px 12px;border-radius:6px;background:var(--code)}
+footer{margin-top:64px;padding-top:18px;border-top:1px solid var(--line);font-family:var(--sans);font-size:13px;color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.out .v{transition:color .2s}}
+input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+</style>
+
+<div class="wrap">
+<header>
+  <div class="eyebrow">教学笔记 · v0.1–v0.4 合并</div>
+  <h1>社区信任如何进入 CBA 模型</h1>
+  <p class="lede">完整推导在 tex 里。这份笔记只回答三个问题：机制是什么、每条结论为什么成立、它依赖哪条假设；最后一节讲哪些能用数据检验。</p>
+</header>
+
+<p>整个 alpha extension 可以压缩成一句话：<strong>社区信任是适应性承诺的价格。</strong>其他所有结果都是这句话在不同决策者、不同成本结构、不同群体数、不同技术下的推论。读的时候可以一直问：这一步里，trust 是通过价格进来的吗？如果是，结论就跟着价格走；如果不是（比如交付付款那一支），效应就消失，但换成别的东西。</p>
+
+<h2><span class="n">01</span>动机：为什么要把社区单独建模</h2>
+<p>基础模型里县是 principal，开发商是 agent，社区的利益隐含在县的目标函数里。这样做有一个盲点：社区自己会评估承诺、会回应过程、会影响下一步能否进行。Frederick 的例子（2026 年 9 月：县先公布约 $110M 的 benefit package，两周后拒绝 DRRA 申请）说明两件事：</p>
+<ul>
+  <li>公告金额和社区实际认可的保障不是一回事。</li>
+  <li>社区对"将来还能不能管"这件事有偏好，这不是钱能直接替代的。</li>
+</ul>
+<p>于是提出一个群体指标 α<sub>j</sub>。原始想法把 engagement、sentiment、trust、welfare 混在一起；第一步就是把它们拆开。</p>
+
+<h2><span class="n">02</span>五个对象，分开记</h2>
+<div class="tw"><table>
+<tr><th>对象</th><th>含义</th><th>在模型里是什么</th></tr>
+<tr><td class="m">e<sub>j</sub></td><td>Engagement：独立审查、联合设计、投诉响应</td><td>决策</td></tr>
+<tr><td class="m">μ</td><td>物理信息：水、电、噪音的 belief</td><td>信息状态</td></tr>
+<tr><td class="m">α<sub>j</sub></td><td>Trust：群体 j 对开发商<em>自愿</em>履约的信心</td><td>关系状态</td></tr>
+<tr><td class="m">support</td><td>群体是否接受下一步</td><td>反应</td></tr>
+<tr><td class="m">U<sub>j</sub></td><td>实际福利：真正拿到的利益、承受的损害</td><td>评价标准</td></tr>
+</table></div>
+<p>为什么要拆：一个诚实的水资源研究可能<em>提高</em> trust 同时<em>降低</em> support（因为它揭示了问题）。如果 α 同时代表 trust 和 welfare，这种情形写不出来。所以 α 只是 trust，welfare 另外算。</p>
+<div class="callout warn"><div class="t">一个暂时搁置的东西</div><p>整个主线假设感知的交付概率 q 等于实际的 p。这是 benchmark 假设，不是实证结论。只有第 09 节放开它。</p></div>
+
+<h2><span class="n">03</span>核心机制：trust 变成价格</h2>
+<p>一个承诺要让群体 j 满意，有两条路：开发商自愿交付（概率 α），或者自愿交付失败后，正式的 fallback 起作用（条件概率 λ）。合起来是有效可信度：</p>
+<div class="eq"><span class="lbl">v0.1</span>q = α + (1 − α)·λ = λ + (1 − λ)·α</div>
+<p>λ 是真正有效的 verification 和 remedy，不是"合同里写了一条"。CBA 可以提供两种东西：验证过的、现在就到位的保障 x（单位成本 c<sub>0</sub>），和准备好的适应性承诺 b（单位成本 c<sub>1</sub> &lt; c<sub>0</sub>，但群体只按 q·b 计算）。参与约束：</p>
+<div class="eq">x + q·b ≥ H<span class="lbl">H = 剩余物质福利缺口</span></div>
+<p>开发商求最便宜的包。一单位可信保障，走 x 要花 c<sub>0</sub>，走 b 要花 c<sub>1</sub>/q。线性成本下答案是 corner：</p>
+<div class="eq">C(q) = H · min{ c<sub>0</sub>, c<sub>1</sub>/q }<span class="lbl">门槛 ρ = c<sub>1</sub>/c<sub>0</sub></span></div>
+<p>这个结果数学上平凡，但它定义了后面所有东西的单位：<strong>trust 不是直接加进效用，它改变 adaptive 承诺的单位价格</strong>。ρ 是一个成本比，可以向实务者解释：adaptive 比 verified 便宜多少，决定了 trust 要多高才值得用。</p>
+<p class="note">凸成本 c(b) = c₁b + ζb²/2 时（v0.4）：进入门槛仍是 c'(0)/c₀ = ρ，但"开始用 adaptive"和"全部用 adaptive"分开了，中间是混合区。线性假设造成的是锐利切换，不是门槛本身。</p>
+
+<div class="panel" id="p1">
+  <h4>试一下：q 怎么决定合同组成</h4>
+  <p class="sub">沉没成本情形。H = c<sub>0</sub> = 1。拖动 α、λ、c<sub>1</sub>，看 q、单位价格、最优包和面值。</p>
+  <div class="ctrl">
+    <label>trust α <b id="v1a">0.25</b><input type="range" id="s1a" min="0" max="1" step="0.01" value="0.25"></label>
+    <label>fallback λ <b id="v1l">0.20</b><input type="range" id="s1l" min="0" max="1" step="0.01" value="0.20"></label>
+    <label>adaptive 单位成本 c<sub>1</sub> <b id="v1c">0.60</b><input type="range" id="s1c" min="0.1" max="1" step="0.01" value="0.60"></label>
+  </div>
+  <div class="out">
+    <div><div class="k">q</div><div class="v" id="o1q">—</div></div>
+    <div><div class="k">adaptive 价格 c<sub>1</sub>/q</div><div class="v" id="o1p">—</div></div>
+    <div><div class="k">门槛 ρ</div><div class="v" id="o1r">—</div></div>
+    <div><div class="k">开发商成本</div><div class="v" id="o1C">—</div></div>
+  </div>
+  <div class="bar"><span class="x" id="b1x" style="width:100%"></span><span class="b" id="b1b" style="width:0"></span></div>
+  <div class="legend"><span class="x"><i></i>verified x</span><span class="b"><i></i>adaptive b（按 q·b 计）</span><span id="o1face"></span></div>
+</div>
+
+<h2><span class="n">04</span>第一个分岔：b 的成本是沉没的，还是交付时才付？</h2>
+<p>这是整个模型适用范围最重要的一条边界。上面的结果假设 c<sub>1</sub>b 是<em>沉没</em>的：预装的灵活设备、预留的资源，不交付也要花。如果 b 是<em>contingent cash</em>（只在交付时付），开发商期望支出是 c<sub>1</sub>·q·b = c<sub>1</sub>H，q 抵消，trust 对成本没有任何影响。</p>
+<p>按"负面结果不是终点"的规则处理。效应消失了，但换成了什么？</p>
+<div class="tw"><table>
+<tr><th>成本结构</th><th>trust 影响组成？</th><th>面值 b</th><th>trust 影响期望成本？</th><th>管理读法</th></tr>
+<tr><td>沉没 c<sub>1</sub>b</td><td><span class="tag a">是</span> 门槛 ρ</td><td class="m">H/q</td><td>adaptive 分支内下降</td><td>可靠性节省准备成本</td></tr>
+<tr><td>交付付款 c<sub>1</sub>qb</td><td><span class="tag g">否</span></td><td class="m">H/q</td><td>不变</td><td>大额公告可能只是低可靠性的补偿</td></tr>
+<tr><td>交付付款 + βb</td><td><span class="tag a">是</span> 门槛 β/(c<sub>0</sub>−c<sub>1</sub>)</td><td class="m">H/q</td><td>β &gt; 0 时下降</td><td>可靠性节省担保/核验/融资负担</td></tr>
+</table></div>
+<div class="callout"><div class="t">面值膨胀，要条件于目标</div><p>固定目标 T 时，b = T/q 随 trust 下降而上升，同时 Var(B) = H²(1−q)/q、期望短缺 H(1−q) 也上升：<strong>一个更大的公告数字可能只代表更低的可靠性</strong>。但目标由县内生选择后（第 06 节），结论分叉：沉没成本下 T* = Mq/c<sub>1</sub>、b* = M/c<sub>1</sub>，trust 提高目标、面值不变；contingent cash 下 T* = M/c<sub>1</sub>、b* = M/(c<sub>1</sub>q)，目标不变、面值下降。所以 paper 不能给出"trust 越高公告金额越低"的无条件预测，只能说"在同一目标下"。这是 v0.4 对 v0.2 的一处收紧。</p></div>
+<p>β 是按面值计费的担保/托管/验证费。它不能顺手代替县提高 λ 的公共成本 K<sub>G</sub>(λ)：一个按承诺规模计费，一个按保障制度计费，付款人也不同。</p>
+<p class="note">真实条款怎么归类（v0.4 §3.4）：基础设施和前期工程偏沉没；社区基金要看是签约即不可撤回划拨还是达标后付；escrow/bond 的可退本金不是资源成本，担保费和资金占用才是 β；clawback 是追索规则，不决定原始成本类型；分阶段支付要拆成已付不可退、待条件、每阶段验证费三部分。不能按条款名称贴标签。</p>
+
+<h2><span class="n">05</span>开发商侧的两个机制（主文里放次要位置）</h2>
+<h3>Engagement 和 fallback：先互补，后替代</h3>
+<p>让 engagement 提高 trust：α = a + e，成本 κe²/2。联合成本是 min{ c<sub>0</sub>H, min<sub>e</sub>[κe²/2 + c<sub>1</sub>H/(λ+(1−λ)(a+e))] }。λ 升高做两件事：抬高 q 的基线（engagement 边际价值下降），同时让 adaptive 形式变得可行（进入效应）。切换点 λ* 的比较静态：</p>
+<div class="eq">∂λ*/∂a &lt; 0,  ∂λ*/∂κ &gt; 0,  ∂λ*/∂ρ &gt; 0;  沿切换点 de*/da &gt; 0,  固定 λ 时 ∂e/∂a &lt; 0</div>
+<p>两个 e 的导数方向相反是因为比较的对象不同：一个允许门槛随 a 调整，一个固定保障。这个静态模型不支持"先建 enforcement 再 engagement"的时间顺序结论。</p>
+<p class="note">适用范围的事实：81 点参数网格里 60 点在 λ = 0 就已经采用 adaptive；v0.4 的 52,920 点全扫描里 adaptive 严格更优的占 45,522。进入效应只在低 a、高 ρ、高 κ 的角落存在。要么接受它是 corner result，要么论证 data center 场景下 ρ 接近 1。</p>
+
+<h3>审查风险：限制规模，不阻止进入</h3>
+<p>签约后有 trust shock z，审查期的缺口 d = [H − x − q<sub>H</sub>b]<sub>+</sub>，补救成本 γd²/2，超过 V 就停工。我们原本预期这会把进入门槛抬高到 ρ 以上。不会：</p>
+<div class="eq">C − c<sub>0</sub>H = −(c<sub>0</sub>q − c<sub>1</sub>)ε + (πγΔ²/2)ε² &lt; 0  对足够小的 ε</div>
+<p>一阶节约压过二阶损失。风险改变的是最优 adaptive 规模 b<sub>R</sub> = (c<sub>0</sub>q − c<sub>1</sub>)/(πγΔ²) 和纯合同的门槛，不是"是否开始采用"。这条依赖补救成本在 d = 0 处没有一阶项；加固定费 F 或线性项 ηd 之后门槛才上移（q<sub>η</sub>† = ρ + πη(1−λ)z/c<sub>0</sub>），而且不是全域连续的：正确判据是最低平均补救成本 inf K(d)/d，不是零点导数。</p>
+<div class="callout warn"><div class="t">风险厌恶也救不了它（v0.4）</div><p>我们以为开发商风险厌恶会把门槛抬上去。不会：ε 那个调整在<em>每一个</em>冲击状态下都降低总成本（签约节约是一阶，任何状态的补救费至多 γq²ε²/2），所以任何递增效用的开发商都偏好它。要动这个局部门槛，只能改零点的成本阶数、禁止连续混合、或换评价对象，每一条都是实质假设。</p></div>
+
+<h2><span class="n">06</span>关键转折：谁的约束 bind，谁拿到节约</h2>
+<p>到 v0.2 为止，所有最优合同都满足 x + qb = H。这意味着：trust 降低了成本，总剩余上升，<strong>但全部归开发商，社区恰好停在 reservation level</strong>。这不是"CBA 不促进 welfare"，是分配问题：模型里没有人在决定分配。</p>
+<p>原因是 principal–agent 的标准性质：开发商做最小成本优化，社区参与约束是约束而不是目标，所以必然 bind。谁的约束 bind，谁拿 reservation。</p>
+<div class="fig"><svg viewBox="0 0 640 190" width="100%" style="max-width:640px" role="img" aria-label="v0.2 与 v0.3 中约束与剩余归属的对比">
+  <rect x="10" y="20" width="295" height="150" rx="6" fill="none" stroke="var(--line)"/>
+  <text x="24" y="44" font-weight="600">v0.2 · 开发商最小化成本</text>
+  <text x="24" y="70" class="mu">bind 的约束：社区  x + qb = H</text>
+  <text x="24" y="96">社区剩余 S = 0</text>
+  <text x="24" y="120">开发商租 = M − c(q)·H</text>
+  <text x="24" y="150" fill="var(--warn)">trust 上升 → 开发商租上升</text>
+  <rect x="335" y="20" width="295" height="150" rx="6" fill="none" stroke="var(--accent)"/>
+  <text x="349" y="44" font-weight="600">v0.3 · 县选择目标 T</text>
+  <text x="349" y="70" class="mu">bind 的约束：开发商 IR  c(q)·T = M</text>
+  <text x="349" y="96">社区剩余 S* = M/c(q) − H</text>
+  <text x="349" y="120">开发商租 = Π̄（不变）</text>
+  <text x="349" y="150" fill="var(--accent)">trust 上升 → 社区剩余上升</text>
+</svg></div>
+<p>v0.3 把县放回顶层。分开两个对象：H 是物质缺口（事实），T ≥ H 是县谈判的保护目标（决策），社区剩余 S = T − H。县最大化 F − C<sub>G</sub> + w·S，约束开发商 IR：R − c(q)·T ≥ Π̄。记 M = R − Π̄。w &gt; 0 时县把 T 推到 IR bind：</p>
+<div class="eq">T* = M / c(q),  S* = M/c(q) − H,  开发商租 = Π̄</div>
+<p>沉没成本的 adaptive 分支上 c(q) = c<sub>1</sub>/q，所以 <strong>S* = Mq/c<sub>1</sub> − H，对 q 线性递增</strong>。交付付款下 c(q) = c<sub>1</sub>，S* 与 q 无关。和第 04 节完全平行。</p>
+<p>有限变化的精确恒等式：c<sub>new</sub>(T<sub>new</sub> − T<sub>old</sub>) = (c<sub>old</sub> − c<sub>new</sub>)T<sub>old</sub>。右边是维持旧目标省下的钱，左边是按新价格买到的新增保护。节约全部变成社区保护。注意它说的是预算用途，没有把"一美元节约"等同于"一单位社会福利"。</p>
+
+<div class="panel" id="p2">
+  <h4>试一下：县作为 principal 时的社区剩余</h4>
+  <p class="sub">沉没成本，H = c<sub>0</sub> = 1，c<sub>1</sub> = 0.6。拖 q 和预算 M = R − Π̄。注意 M &lt; 1 时才能看到"原本不可行，trust 之后可行"。</p>
+  <div class="ctrl">
+    <label>有效可信度 q <b id="v2q">0.75</b><input type="range" id="s2q" min="0.05" max="1" step="0.01" value="0.75"></label>
+    <label>开发商可分预算 M <b id="v2m">0.85</b><input type="range" id="s2m" min="0.4" max="2" step="0.01" value="0.85"></label>
+  </div>
+  <div class="out">
+    <div><div class="k">单位价格 c(q)</div><div class="v" id="o2c">—</div></div>
+    <div><div class="k">目标 T* = M/c</div><div class="v" id="o2T">—</div></div>
+    <div><div class="k">社区剩余 S*</div><div class="v" id="o2S">—</div></div>
+    <div><div class="k">可行？T* ≥ H</div><div class="v" id="o2f">—</div></div>
+  </div>
+  <p class="note" id="o2note" style="margin:10px 0 0"></p>
+</div>
+
+<p>这条主命题依赖五个前提：R 已知；县对社区有正权重；F 不随 T 变；没有额外的目标上限；项目获批。其中最脆弱的是 R 已知，v0.4 的审计把它定为"完全信息基准，是保护提取的上限"。R 私有时进入 information rent 问题，只点名不解。一个比预期稳的地方：县对开发商剩余有正权重 ν 也不破坏完全传递，只要 w − νc(q) &gt; 0。</p>
+<p>可行性门槛：中间预算区间 c<sub>1</sub>H ≤ M &lt; c<sub>0</sub>H 里，q<sub>feas</sub> = c<sub>1</sub>H/M，而且严格大于 ρ。意思是：adaptive 刚变得比 verified 便宜，不等于已经便宜到能满足县的物质标准。v0.4 的全扫描把这两个问题分得很清楚：ρ = 0.6、a = 0.25、κ = 2 时，m = 0.8 的组成切换在 λ ≈ 0.27，而达到物质底线要 λ ≈ 0.62。</p>
+<div class="callout warn"><div class="t">时序边界</div><p>固定 q 后县的问题里没有 κ。如果开发商先付 engagement 费、县事后没有承诺约束地提取全部剩余，开发商事前就没有投入的激励。所以现在的结果是"给定可实施目标的条件设计前沿"，不是解决了 no-commitment 问题的顺序均衡。要证明自愿 engagement，需要加目标承诺或剩余归属规则。</p></div>
+
+<h2><span class="n">07</span>两个群体：技术和底线决定谁拿到信任收益</h2>
+<p>这一节 v0.3 和 v0.4 的结论不同，要并排看。</p>
+<h3>可分技术（每组一个 b<sub>j</sub>，v0.3）</h3>
+<p>县比较 w<sub>j</sub>/C<sub>j</sub>（每单位预算买到的加权剩余）。线性目标 → 全部预算给比值最高的组 k：</p>
+<div class="eq">S<sub>k</sub>* = B<sub>0</sub>/C<sub>k</sub>,  S<sub>ℓ</sub>* = 0;  ∂S<sub>k</sub>*/∂q<sub>ℓ</sub> ≥ 0,  ∂S<sub>ℓ</sub>*/∂q<sub>ℓ</sub> = 0</div>
+<p>低信任组被压在底线；它改善自己的 trust，省下的预算流向高信任组。</p>
+
+<h3>共享技术（一个共同 b，定向 x<sub>j</sub>，v0.1 原设定，v0.4 解出）</h3>
+<p>记 t<sub>j</sub> = v<sub>j</sub>q<sub>j</sub>（组 j 从每单位共享投入拿到的可信保障）。给定 b，满足两组底线的最低费用是 K(b) = c<sub>b</sub>b + c<sub>0</sub>Σ<sub>j</sub>[H<sub>j</sub> − t<sub>j</sub>b]<sub>+</sub>，分段线性凸；剩余预算 M − K(b) 通过 x 投给权重最高的组。整个 LP 等价于一维凹最大化：</p>
+<div class="eq">max<sub>b</sub> V(b) = Σ<sub>j</sub> w<sub>j</sub>[t<sub>j</sub>b − H<sub>j</sub>]<sub>+</sub> + (w<sub>*</sub>/c<sub>0</sub>)·[M − K(b)]</div>
+<p>关键点：不能只比两个收益率 w<sub>j</sub>/c<sub>0</sub> 和 Σw<sub>j</sub>t<sub>j</sub>/c<sub>b</sub>。某组底线仍绑定时，多买一单位 b 还会<em>释放</em>原本必须花在该组 x<sub>j</sub> 上的预算，所以共享工具的有效边际价值包含节省补足费用。三种结果：</p>
+<div class="tw"><table>
+<tr><th>情形</th><th>条件</th><th>∂S<sub>ℓ</sub>/∂q<sub>ℓ</sub></th><th>∂S<sub>k</sub>/∂q<sub>ℓ</sub></th><th>读法</th></tr>
+<tr><td>A 纯共享，两组底线都松弛</td><td>共享严格胜出且 M &gt; c<sub>b</sub>·max<sub>j</sub> H<sub>j</sub>/t<sub>j</sub></td><td class="m">v<sub>ℓ</sub>M/c<sub>b</sub> &gt; 0</td><td class="m">0</td><td><span class="tag a">反转</span> 收益留在本组</td></tr>
+<tr><td>B 共享胜出，但 ℓ 组仍需 x<sub>ℓ</sub> 补底线</td><td>b* = (M − c<sub>0</sub>H<sub>ℓ</sub>)/(c<sub>b</sub> − c<sub>0</sub>t<sub>ℓ</sub>)</td><td class="m">0</td><td class="m">&gt; 0</td><td><span class="tag w">同 separable</span> ℓ 仍在底线，节约给了 k</td></tr>
+<tr><td>C 工具切换</td><td>收益率交叉点附近</td><td colspan="2">局部导数非负，但重新配置可使某组 surplus <em>跳降</em></td><td><span class="tag w">非单调</span> 例：q<sub>1</sub> 从 .499 到 .501，S<sub>1</sub> 从 1.25 降到 1.17</td></tr>
+</table></div>
+<div class="callout"><div class="t">正确的表述</div><p>"低信任组改善 trust 主要帮别人"不是普遍结论，也没有被普遍推翻。<strong>决定因素是该组的底线是否仍绑定</strong>：绑定时节约流向别人（separable，或 shared 的情形 B）；松弛时收益留在本组（shared 的情形 A）。而且总加权福利随 q<sub>ℓ</sub> 弱上升，不意味着每组的 surplus 都弱上升（情形 C）。</p></div>
+
+<div class="panel" id="p3">
+  <h4>试一下：共享技术下的两组分配</h4>
+  <p class="sub">H<sub>1</sub> = H<sub>2</sub> = 0.5，v<sub>1</sub> = v<sub>2</sub> = 0.5，w<sub>1</sub> = w<sub>2</sub>，c<sub>0</sub> = 1，c<sub>b</sub> = 0.6。右栏是 v0.3 的可分技术对照（C<sub>j</sub> = min{1, 0.6/q<sub>j</sub>}）。拖 q<sub>2</sub>（低信任组），看它自己的剩余在哪个情形下会动。</p>
+  <div class="ctrl">
+    <label>q<sub>1</sub> <b id="v3a">0.90</b><input type="range" id="s3a" min="0.3" max="1" step="0.01" value="0.90"></label>
+    <label>q<sub>2</sub> <b id="v3b">0.75</b><input type="range" id="s3b" min="0.3" max="1" step="0.01" value="0.75"></label>
+    <label>预算 M <b id="v3m">1.50</b><input type="range" id="s3m" min="0.6" max="3" step="0.01" value="1.50"></label>
+  </div>
+  <div class="two">
+    <div><h5>共享 b + 定向 x</h5><div class="big">b* = <span id="o3b">—</span></div><div class="big">S<sub>1</sub> = <span id="o3s1">—</span>, x<sub>1</sub> = <span id="o3x1">—</span></div><div class="big">S<sub>2</sub> = <span id="o3s2">—</span>, x<sub>2</sub> = <span id="o3x2">—</span></div></div>
+    <div><h5>可分技术对照</h5><div class="big">S<sub>1</sub> = <span id="o3l1">—</span></div><div class="big">S<sub>2</sub> = <span id="o3l2">—</span></div><div class="note" style="margin-top:6px">剩余全给 C<sub>j</sub> 低的组</div></div>
+  </div>
+  <p class="regime" id="o3note"></p>
+</div>
+
+<p>两个要记的边界。一，对称归一化（H<sub>j</sub> = H/2、v<sub>j</sub> = 1/2、q 相同）下共享问题精确退化为标量问题。二，<strong>p = q 下群体异质的 q<sub>j</sub> 需要解释</strong>：如果共享包的交付是同一个二元事件，准确信念要求 q<sub>1</sub> = q<sub>2</sub>；保留异质 q<sub>j</sub> 必须把它读成"对组 j 有用交付的概率"（比如不同服务区是否实际达标）。不能一边说各组对同一事件有不同主观看法，一边又说每组都 p<sub>j</sub> = q<sub>j</sub>。共同 q 加异质 v<sub>j</sub>、H<sub>j</sub>、w<sub>j</sub> 仍然足以产生分配差异。</p>
+<p class="note">哪种技术更贴近 data center CBA：共用基础设施和环境缓解偏共享；指定对象的基金、补助、招聘偏定向。实际协议两类都有，应按条款识别，不给整个 CBA 贴一个技术标签。主文建议保留共享技术，可分作为对照。</p>
+
+<h2><span class="n">08</span>风险福利：底线用 verified，增量用 adaptive</h2>
+<p>第 04 节说过，同样的期望底线下，trust 降低方差和期望短缺。如果社区的 welfare 是 U = E[B] − κ<sub>R</sub>·E[(H − B)<sub>+</sub>]，那在 b = H/q 下 U = H − κ<sub>R</sub>H(1−q)，对任何 κ<sub>R</sub> &gt; 0 严格随 q 上升。这给出一个不依赖分配规则的严格福利收益（依赖二点交付结构，不是分布无关定理）。</p>
+<p>把它放进县的问题后，结果取决于县手里的 instrument：</p>
+<ul>
+  <li><strong>县只定总量 T</strong>：开发商仍选最便宜的组成，T* 和组成都不变，只有批准价值变。</li>
+  <li><strong>县能定 x 和 b</strong>：条件 c<sub>A</sub>[1 + κ<sub>R</sub>(1−q)] &gt; c<sub>0</sub> 下，最优是 x = H 保住底线，再用 adaptive 提供增量。预算不足时只能部分保险。</li>
+</ul>
+<p>第二条比第一条更实用：现实 CBA 经常只谈金额。模型说，如果县在乎交付风险，它必须对合同组成有 contracting power。</p>
+
+<h2><span class="n">09</span>感知 ≠ 实际：说服的损害是组成切换</h2>
+<p>这是唯一放开 p = q 的地方。县按感知 q 设 T，实际交付概率 p ≤ q。实际剩余：</p>
+<div class="eq">S<sub>actual</sub> = (T − H) − (q − p)·b</div>
+<p>我们原本预期"感知 q 越高，实际越糟"。沉没分支内 b* = M/c<sub>1</sub> 与 q 无关，所以 S<sub>actual</sub>* = pM/c<sub>1</sub> − H，对感知 q 的导数是零。<strong>损害只通过跨越 ρ 的组成切换发生</strong>：例子里感知 q 从 0.3 升到 0.75，合同从 x = 1.5 切到 b = 2.5，实际剩余从 +0.5 变成 −0.25。这比斜率版本更准确，也更难反驳。</p>
+<p>有效 fallback 的作用在这里才精确：若 fallback 保证 p ≥ λ，则 S<sub>actual</sub> ≥ x + λb − H。对所有相容的 p 都守住物质底线，当且仅当：</p>
+<div class="eq">x + λ·b ≥ H</div>
+<p>注意它保证的是<em>期望</em>保护对所有 p ≥ λ 不低于 H，不是每个实现状态的物理保障。</p>
+
+<h2><span class="n">10</span>每条结论靠什么假设站着</h2>
+<p>v0.4 把三版去重成 24 条命题：6 main、13 supporting、4 boundary、1 artifact。下面是 main 六条加几条重要的 boundary。</p>
+<div class="tw"><table>
+<tr><th>结论</th><th>依赖</th><th>翻转它的假设</th><th>来源</th></tr>
+<tr><td>trust 是 adaptive 的价格，门槛 ρ</td><td>[S] 沉没，[L] 线性</td><td>contingent cash → q 抵消；凸成本 → 进入与完全采用分开</td><td class="m">P01</td></tr>
+<tr><td>面值膨胀（固定目标下）</td><td>二点交付，T 固定</td><td>T 内生 → 沉没下面值不变、contingent 下面值下降</td><td class="m">P02</td></tr>
+<tr><td>谁的约束 bind 决定节约归属</td><td>[K] R 已知，w &gt; 0，F 固定，获批</td><td>R 私有 → information rent；no-commitment → engagement 激励消失</td><td class="m">P15</td></tr>
+<tr><td>两组：技术 + 底线是否绑定决定收益归属</td><td>[SEP]/[SH]，线性聚合，q<sub>j</sub> 为组特定交付</td><td>凹聚合 → 内点；共同事件 → q<sub>1</sub> = q<sub>2</sub></td><td class="m">P18</td></tr>
+<tr><td>底线 verified、增量 adaptive</td><td>县能定组成，κ<sub>R</sub> &gt; 0，预算够</td><td>只定总量 → 组成不变</td><td class="m">P20</td></tr>
+<tr><td>说服损害 = 组成切换；x + λb ≥ H 守底线</td><td>fallback 真有效（p ≥ λ）</td><td>λ 名义存在但无效 → 无下界</td><td class="m">P22</td></tr>
+<tr><td>λ* 对 a 递减；entry 跳幅随 a 递增</td><td>存在正切换点</td><td>A(0) &lt; c<sub>0</sub>H 时无切换（多数网格点）</td><td class="m">supporting</td></tr>
+<tr><td>审查风险不动进入门槛，风险厌恶也不动</td><td>补救成本零点无一阶项，连续混合</td><td>固定费 / 线性项 / 最小合同规模</td><td class="m">boundary</td></tr>
+<tr><td>截断区的 engagement 反转</td><td>Π[0,1] 投影</td><td>任何光滑 transition</td><td class="m">artifact</td></tr>
+</table></div>
+
+<h2><span class="n">11</span>能不能验证：对象、预测、数据</h2>
+<h3>模型对象对应什么观测量</h3>
+<div class="tw"><table>
+<tr><th>对象</th><th>观测量</th><th>主要限制</th></tr>
+<tr><td class="m">α</td><td>项目、群体、时点明确的信任问卷（Moffat–Zhang 类量表）</td><td>量表分数不是交付概率；trust 和 procedural fairness 不能合并</td></tr>
+<tr><td class="m">λ</td><td>escrow、bond、第三方验证、执行权、自动补救条款及执行记录</td><td>条款强度指数不是结构性的 fallback 概率</td></tr>
+<tr><td class="m">x / b</td><td>合同里 verified 可直接兑现的部分 / 有条件承诺的面值和触发条件</td><td>"upfront" 不等于已实现；跨条款相加要统一价值和时间口径</td></tr>
+<tr><td class="m">H</td><td>水、电网、噪声影响研究的福利估值</td><td>研究估计有误差</td></tr>
+<tr><td class="m">M</td><td>项目可承担剩余和外部选择</td><td>最难识别；公司披露 ≠ 县能观察单个项目的运营剩余</td></tr>
+<tr><td class="m">face value</td><td>公告金额、正式义务、期限、支付表</td><td>公告、签约、付款三者必须分开</td></tr>
+</table></div>
+<h3>可反驳的预测</h3>
+<ul>
+  <li><strong>P1 面值与保障</strong>：固定纯 adaptive 目标、统一口径下，b/T = 1/q 随实际可靠性提高而下降。主要混淆：T 内生提高、公告口径不同。</li>
+  <li><strong>P2 合同组成</strong>：沉没或有面值费用时，更高 q 提高 adaptive 采用。混淆：混合成本类型、enforcement 内生于项目风险。</li>
+  <li><strong>P3 群体分配</strong>：separable 下 surplus 给最高 w<sub>j</sub>/C<sub>j</sub>；shared 下看底线是否绑定。限制：只看资金去向识别不了 S<sub>j</sub> = T<sub>j</sub> − H<sub>j</sub>。</li>
+  <li><strong>P4 感知与实际交付</strong>：(q − p)b 越大，实际保护缺口越大。投诉率、重谈不是模型内生变量，只能作为外部代理假说，不是定理。</li>
+</ul>
+<h3>现有数据能做什么</h3>
+<p>能支持一个"项目 × 条款 × 文件版本"的数据集：PowerSwitch Action 的 CBA 资源、Sabin Center 和 WRI 的相关数据库（覆盖领域不同，不是 data center CBA 总体）；Loudoun、Prince William、Frederick 的公开记录（申请、proffer、协议版本、批准过程）；Good Jobs First Subsidy Tracker（补贴信息，不是社区受益或 M）。Data Center Watch 的报告可定位争议案例，但有选择偏差，也没确认到可下载的底层面板。PJM 并网队列不能替代 data center 负荷申请面板。</p>
+<div class="callout warn"><div class="t">没有的东西</div><p>没有项目对应的群体信任追踪面板。所以现有文件最适合验证<strong>条款组成、面值、保障结构和版本变化</strong>（P1、P2 的条件形式）；trust 改善的因果福利效应（P3、P4）需要新增调查和履约数据。</p></div>
+<h3>Frederick 的 $110M：可以做算术，不能估 trust</h3>
+<p>只有在四个额外假设下（全部是 adaptive、x = 0、T 恰好等于 H、口径一致）才有 q = H/110。H 取 33 得 q = 0.3，取 77 得 0.7，取 99 得 0.9。县内生选 T 后只能得到不等式 q ≥ (H − x)/b。这是"特定估值假设下的可行性算术"，不是 Frederick 的信任估计，更不能用 DRRA 被拒反推 q。</p>
+
+<h2><span class="n">12</span>模型没有证明的东西</h2>
+<ul>
+  <li><strong>没有 no-CBA counterfactual。</strong>所以"CBA 提高全社会福利"这个定理不存在。最简单的反事实是"项目在普通监管下获批，社区承受 H 的未补偿损失"，那 CBA 增量 = S* + H，几乎 trivial。更有内容的 claim 是"CBA 设计如何影响分配"。这是框架级决定，要导师拍板。</li>
+  <li><strong>没有 relational contract。</strong>开发商自愿履约为什么会发生（县保留的 future discretion 作为威胁）不在模型里；α 是外生状态加 engagement 调整。文献定位上要正面处理 Baker–Gibbons–Murphy 那条线。</li>
+  <li><strong>没有 p、q 分离的机制。</strong>第 09 节只给了后果。</li>
+  <li><strong>没有解决 no-commitment。</strong>第 06 节末尾的时序边界：开发商事前 engagement 的激励需要县的目标承诺。</li>
+  <li><strong>没有时间顺序。</strong>"先建 enforcement 再做 engagement"这个静态模型不支持。</li>
+</ul>
+
+<h2><span class="n">13</span>给实务者的六句话（v0.4 §7）</h2>
+<ol>
+  <li>先判断承诺的费用何时发生，才能判断提高信任会不会真正降低履约费用。</li>
+  <li>比较 CBA 金额时，同时比较保护目标、兑现条件和时间口径。</li>
+  <li>若希望社区分享效率收益，要明确费用下降后目标如何调整。</li>
+  <li>共享项目不自动保证公平；要检查哪些组仍被固定在最低保护水平。</li>
+  <li>在预算允许且短缺后果重要时，用 verified 部分守住物质底线，再谈 adaptive 增量。</li>
+  <li>验证合同在保守交付概率下是否仍达标，比单看支持率或公告金额更接近保护问题。</li>
+</ol>
+
+<h2><span class="n">14</span>下一步</h2>
+<ol>
+  <li>向导师要两个框架决定：claim 是"CBA 设计影响分配"还是"CBA 优于无 CBA"；主文技术用共享还是可分。</li>
+  <li>写 5 页导师版 memo：六条 main 命题各一段 + 第 10 节的表 + 两个待定问题并排。</li>
+  <li>导师定了之后合 paper tex。开发商侧机制（第 05 节）放附录。</li>
+  <li>实证路线如果要走：先建"项目 × 条款 × 版本"数据集，验证 P1、P2 的条件形式。</li>
+</ol>
+
+<h2><span class="n">A</span>符号表</h2>
+<div class="tw"><table>
+<tr><th class="m">符号</th><th>含义</th></tr>
+<tr><td class="m">α<sub>j</sub></td><td>群体 j 对自愿交付的信心</td></tr>
+<tr><td class="m">λ</td><td>自愿交付失败后 fallback 有效的概率</td></tr>
+<tr><td class="m">q = λ + (1−λ)α</td><td>有效可信度（感知）；p 为实际交付概率</td></tr>
+<tr><td class="m">x, b</td><td>验证过的保障 / 适应性承诺；单位成本 c<sub>0</sub> &gt; c<sub>1</sub>（共享技术中记 c<sub>b</sub>）</td></tr>
+<tr><td class="m">v<sub>j</sub>, t<sub>j</sub> = v<sub>j</sub>q<sub>j</sub></td><td>组 j 从共享投入拿到的份额 / 可信保障</td></tr>
+<tr><td class="m">H</td><td>物质福利缺口（事实）</td></tr>
+<tr><td class="m">T ≥ H, S = T − H</td><td>县谈判的保护目标 / 社区剩余</td></tr>
+<tr><td class="m">ρ = c<sub>1</sub>/c<sub>0</sub></td><td>adaptive 进入门槛</td></tr>
+<tr><td class="m">R, Π̄, M = R − Π̄</td><td>开发商运营剩余、保留利润、可分预算</td></tr>
+<tr><td class="m">e, κ</td><td>engagement 及其二次成本系数</td></tr>
+<tr><td class="m">z, π, γ, V</td><td>trust shock、其概率、补救成本系数、继续价值</td></tr>
+<tr><td class="m">β</td><td>按面值计费的担保/核验费</td></tr>
+<tr><td class="m">κ<sub>R</sub></td><td>社区的短缺厌恶系数</td></tr>
+</table></div>
+
+<footer>推导、证明、数值表见 tex 稿 v0.1（2026-10-21）、v0.2、v0.3、v0.4（2026-10-23）。本页数值仅为示意参数；第 07 节面板用网格求解一维凹问题，精度到 10⁻³。</footer>
+</div>
+
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var f=function(x,d){d=d||3;return (Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toFixed(d)};
+  // Panel 1
+  function p1(){
+    var a=+$('s1a').value,l=+$('s1l').value,c1=+$('s1c').value,H=1,c0=1;
+    $('v1a').textContent=f(a,2);$('v1l').textContent=f(l,2);$('v1c').textContent=f(c1,2);
+    var q=l+(1-l)*a, price=q>0?c1/q:Infinity, rho=c1/c0;
+    var adaptive=price<c0;
+    var C=H*Math.min(c0,price);
+    $('o1q').textContent=f(q);
+    $('o1p').textContent=isFinite(price)?f(price):'∞';
+    $('o1p').className='v '+(adaptive?'a':'w');
+    $('o1r').textContent=f(rho);
+    $('o1C').textContent=f(C);
+    if(adaptive){$('b1x').style.width='0%';$('b1b').style.width='100%';
+      $('o1face').textContent='最优：x = 0，b = H/q = '+f(H/q)+'（面值）；成本 = c₁/q';}
+    else{$('b1x').style.width='100%';$('b1b').style.width='0%';
+      $('o1face').textContent='最优：x = H，b = 0；q 低于 ρ，adaptive 不划算';}
+  }
+  ['s1a','s1l','s1c'].forEach(function(i){$(i).addEventListener('input',p1)});p1();
+  // Panel 2
+  function p2(){
+    var q=+$('s2q').value,M=+$('s2m').value,H=1,c0=1,c1=0.6;
+    $('v2q').textContent=f(q,2);$('v2m').textContent=f(M,2);
+    var c=Math.min(c0,c1/q), T=M/c, S=T-H, feas=T>=H;
+    $('o2c').textContent=f(c);$('o2T').textContent=f(T);
+    $('o2S').textContent=f(S);$('o2S').className='v '+(feas?'a':'w');
+    $('o2f').textContent=feas?'可行':'不可行';$('o2f').className='v '+(feas?'a':'w');
+    var qf=(M>=c0*H)?0:(M>=c1*H?c1*H/M:NaN);
+    var note;
+    if(M>=c0*H) note='M ≥ c₀H：verified 已经负担得起，任何 q 都可行；trust 只决定剩余大小（adaptive 分支上 S* = Mq/c₁ − H）。';
+    else if(M>=c1*H) note='中间预算区间：q_feas = c₁H/M = '+f(qf)+'，严格高于 ρ = 0.6。trust 在这里决定项目能否被批准。';
+    else note='M < c₁H：预算连最便宜的供给都买不到 H，任何 q 都不可行。';
+    $('o2note').textContent=note;
+  }
+  ['s2q','s2m'].forEach(function(i){$(i).addEventListener('input',p2)});p2();
+  // Panel 3: shared-b LP via 1-D concave reduction (v0.4 §1)
+  function sharedSolve(q1,q2,M){
+    var H=[0.5,0.5],v=[0.5,0.5],w=[1,1],c0=1,cb=0.6,ws=1;
+    var t=[v[0]*q1,v[1]*q2];
+    function K(b){return cb*b+c0*(Math.max(H[0]-t[0]*b,0)+Math.max(H[1]-t[1]*b,0))}
+    function V(b){return w[0]*Math.max(t[0]*b-H[0],0)+w[1]*Math.max(t[1]*b-H[1],0)+(ws/c0)*(M-K(b))}
+    var bmax=M/cb+1, best=null, N=4000;
+    var cands=[0,H[0]/t[0],H[1]/t[1]];
+    for(var i=0;i<=N;i++)cands.push(bmax*i/N);
+    for(var k=0;k<cands.length;k++){var b=cands[k];if(b<0||K(b)>M+1e-9)continue;var val=V(b);if(best===null||val>best.v+1e-12)best={b:b,v:val};}
+    if(best===null)return null;
+    var b=best.b, xf=[Math.max(H[0]-t[0]*b,0),Math.max(H[1]-t[1]*b,0)];
+    var left=(M-K(b))/c0; // equal weights: split evenly (any split is optimal)
+    var x=[xf[0]+left/2,xf[1]+left/2];
+    var S=[x[0]+t[0]*b-H[0],x[1]+t[1]*b-H[1]];
+    return {b:b,x:x,S:S,bind:[xf[0]>1e-9,xf[1]>1e-9],left:left};
+  }
+  function p3(){
+    var q1=+$('s3a').value,q2=+$('s3b').value,M=+$('s3m').value,c1=0.6,H=0.5;
+    $('v3a').textContent=f(q1,2);$('v3b').textContent=f(q2,2);$('v3m').textContent=f(M,2);
+    // separable comparison
+    var C1=Math.min(1,c1/q1),C2=Math.min(1,c1/q2),B0=M-C1*H-C2*H,l1=0,l2=0;
+    if(B0>0){if(C1<C2){l1=B0/C1}else if(C2<C1){l2=B0/C2}else{l1=l2=B0/(2*C1)}}
+    $('o3l1').textContent=f(l1);$('o3l2').textContent=f(l2);
+    var r=sharedSolve(q1,q2,M);
+    if(!r){['o3b','o3s1','o3s2','o3x1','o3x2'].forEach(function(i){$(i).textContent='—'});$('o3note').textContent='预算不够满足两组底线。';return;}
+    $('o3b').textContent=f(r.b);$('o3s1').textContent=f(r.S[0]);$('o3s2').textContent=f(r.S[1]);
+    $('o3x1').textContent=f(r.x[0]);$('o3x2').textContent=f(r.x[1]);
+    var lo=q1<q2?0:1, loName=lo===0?'组 1':'组 2';
+    var note;
+    if(r.b<1e-6) note='情形：共享工具没有费用优势（c_b/c₀ ≥ t₁+t₂），b* = 0，全部走定向。等权重下剩余均分。';
+    else if(!r.bind[0]&&!r.bind[1]) note='情形 A：纯共享，两组底线都松弛。拖低信任组 '+loName+' 的 q：它自己的 S 上升，另一组不动。和可分技术相反。';
+    else if(r.bind[lo]) note='情形 B：共享胜出，但低信任组 '+loName+' 仍需 x 补底线，S = 0。拖它的 q：自己的 S 不动，另一组的上升。和可分技术相同。';
+    else note='共享胜出，高信任组仍需 x 补底线（预算偏紧）。';
+    $('o3note').textContent=note;
+  }
+  ['s3a','s3b','s3m'].forEach(function(i){$(i).addEventListener('input',p3)});p3();
+})();
+</script>
