@@ -6,7 +6,7 @@
 
 1. `teaching_notes.html`：教学版，不含证明。机制、每条结论为什么成立、依赖哪条假设、哪些能用数据检验，三个可拖动面板。
 2. `discussion_log_2026-10-23.md`：四轮之间的评估、收回的判断、待导师决定的问题。
-3. `notes/cba_alpha_extension_v04_2026-10-23.pdf` §2 的 24 条命题表，再按需回看 v0.1–v0.3。
+3. `research_notes/cba_alpha_extension_v04_2026-10-23.pdf` §2 的 24 条命题表，再按需回看 v0.1–v0.3。
 
 ## 文件
 
@@ -14,7 +14,7 @@
 |---|---|
 | `teaching_notes.html` | 教学文档（中文，含交互面板）。推导不在这里。 |
 | `discussion_log_2026-10-23.md` | 讨论与决策记录。 |
-| `notes/cba_alpha_extension_v0{1,2,3,4}_*.pdf` | 四版研究稿，含命题、证明、数值表。v0.1 12 页，v0.2 24 页，v0.3 23 页，v0.4 44 页。 |
+| `research_notes/cba_alpha_extension_v0{1,2,3,4}_*.pdf` | 四版研究稿，含命题、证明、数值表。v0.1 12 页，v0.2 24 页，v0.3 23 页，v0.4 44 页。 |
 | `prompts/v0{1,2,3,4}_prompt_*.md` | 每轮发出的 prompt。v0.1 是原始想法；v0.2 起带 (a)(b)(c) 工作规则。 |
 | `gpt_replies/v0{1,2,3,4}_reply_*.md` | 每轮 GPT 的文字回复（研究稿之外的汇报）。 |
 

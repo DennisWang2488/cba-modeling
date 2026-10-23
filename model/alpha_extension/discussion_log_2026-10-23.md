@@ -1,6 +1,6 @@
 # Alpha extension：讨论记录（2026-10-21 至 10-23）
 
-这份记录是 v0.1–v0.4 四轮之间的评估和决策，按时间顺序。每轮 GPT 的完整回复在 `gpt_replies/`，推导在 `notes/`，发出去的 prompt 在 `prompts/`。最后一节是待导师决定的问题。
+这份记录是 v0.1–v0.4 四轮之间的评估和决策，按时间顺序。每轮 GPT 的完整回复在 `gpt_replies/`，推导在 `research_notes/`，发出去的 prompt 在 `prompts/`。最后一节是待导师决定的问题。
 
 ## 0. 起点
 
