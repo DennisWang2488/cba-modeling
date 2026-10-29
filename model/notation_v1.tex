@@ -120,10 +120,11 @@ $\bar r$ & acceptance threshold: $\mathcal A_M=\mathbf 1\{r\le\bar r\}$; a repor
 Symbol & Meaning \\
 \midrule
 $H=h\,\tau\,(X-w_0)_+$ & realized community harm (base model) \\
-$W_M=-H+T^{\mathrm{del}}+P^{\mathrm{del}}$ & community welfare: harm, delivered compensation, delivered protection (new; absent from all three documents) \\
+$p_\kappa$ & actual delivery probability of a promise, $p_{\mathrm B}>p_\varnothing$; distinct from the community's credence $q$ (v0.3: $p\neq q$). Enters $W_M$ and the county's estimate of it, never $r$ \\
+$W_M=-H+T\,\mathbf 1\{\text{del}\}+b\,\mathbf 1\{\text{del}\}$, $\Pr\{\text{del}\}=p_\kappa$ & community welfare: realized harm, delivered compensation, delivered adaptive protection. Contains no $\alpha$ \\
 $\pi$ & developer's project value before mitigation and compensation (was $M$ in trust extension, $R$ on 28 Oct.) \\
 $U_D=\pi-T-c_0w_0-c_1b\,\mathbf 1\{\text{delivered}\}-c^\sigma_\sigma-c^\kappa_\kappa-\ell_D\,r$ & developer payoff on approval; $0$ on stop \\
-$U_C=\omega\,W_M+\Phi-\ell_C\,r-v_C d_\sigma$ & county payoff on approval: weight $\omega$ on community welfare, fiscal gain $\Phi$, opposition cost $\ell_C r$, waiting cost; $\nu$ weight on $U_D$ if used \\
+$U_C=\omega\,\E[W_M]+\Phi-\ell_C\,r-v_C d_\sigma$ & county payoff on approval: weight $\omega$ on expected community welfare (estimated correctly, including $p_\kappa$), fiscal gain $\Phi$, opposition cost $\ell_C r$, waiting cost; $\nu$ weight on $U_D$ if used. Replaces the face-value $B$ of the 28 Oct.\ model \\
 $\ell_C,\ \ell_D$ & cost per unit of opposition to county (hearings, litigation, elections) and to developer (delay); the ratio $\ell_D/\ell_C$ is a named parameter \\
 $\kappa_C$ & county's cost of waiting one review round \\
 \bottomrule
@@ -175,7 +176,7 @@ $\tau$ (cure period) & $\tau$ & -- & $\tau_e$ (study duration; now $d_\sigma$) \
 \item The two trust channels share one state. Channel (i): $q$ multiplies $b$ in $P^{\mathrm{cred}}$ and $\alpha_2$ multiplies $T$ in $T^{\mathrm{cred}}$. Channel (ii): both enter $r$. Setting $\beta_p=0$ recovers the 28 October model; setting $\ell_C=\ell_D=0$ recovers the trust extension.
 \item The county's instruments are all coded fields: $m_0$ (plan approval), $\underline\sigma$ (verification source), $\underline\kappa$ (security), $\tau$ (cure period). Choosing among them is choosing among observed clause types, not deriving a mechanism.
 \item $W_M$ is new. Without it the model can rank county choices by $U_C$ but cannot say whether the community is better off, which is the paper's stated purpose.
-\item The frozen-trust control is $\delta^{\mathrm S}=\delta^{\mathrm K}=0$. For the control to be fair, $\kappa=\mathrm B$ must also raise $\lambda$ (security makes the fallback effective) in both regimes; otherwise security is inert by construction in the control.
+\item The frozen-trust control is $\delta^{\mathrm S}=\delta^{\mathrm K}=0$. For the control to be fair, $\kappa=\mathrm B$ must also raise the delivery probability $p_\kappa$ in both regimes; otherwise security is inert by construction in the control. $p_\kappa$ is the same object that defines $W_M$, so one change serves both purposes.
 \end{itemize}
 
 \end{document}
