@@ -10,55 +10,55 @@
 \newcommand{\pos}[1]{\left[#1\right]_+}
 
 \title{Community Trust in Data-Center Benefits Agreements:\\
-What the Model Is, What It Says, and What We Need to Decide}
+A Stylized Model, Current Results, and Open Questions}
 \author{}
 \date{29 October 2026 --- working document for discussion}
 
 \begin{document}
 \maketitle
 
-\noindent\textbf{How to read this.} Section~1 is the whole idea in plain words. Sections~2--3 say what we did before and what the clause data show. Sections~4--7 are the model, built up one piece at a time with the reason for each piece. Sections~8--10 are the results, the weak points, and what is standard. Section~11 is what we need you to decide. Nothing requires having read the earlier notes.
+\noindent\textbf{How to read this.} Section~1 states the idea in plain words. Sections~2--3 summarize earlier rounds and what the clause data show. Sections~4--7 set out the model one piece at a time, with the reason for each piece. Sections~8--11 give the results, the limitations, and the questions we would like to discuss. Derivations and the numerical example are in the appendix. The document is meant to be readable without the earlier notes.
 
 \section{The idea in plain words}
 
 A company wants to build a data center in a county. It brings tax revenue; it also brings noise, water use and load on the grid. The county decides whether to approve it. To win approval, the company signs a community benefits agreement (CBA): it promises money, a school payment, sound walls, and that it will fix problems that appear later.
 
-Most of these promises cannot be checked. We coded 24 agreements, 3,572 statements. 3,208 of those statements name no verification mechanism at all. In 15 of the 24 agreements the text says residents are not beneficiaries and cannot sue. So residents face a list of promises and can only decide how much to believe them.
+Most of these promises cannot be checked at the time. We coded 24 agreements, 3,572 statements. 3,208 of those statements name no verification mechanism. In 15 of the 24 agreements the text says residents are not beneficiaries and cannot sue. Residents therefore face a list of promises and can mainly decide how much to believe them.
 
-How much a promise is worth therefore depends on how much it is believed. We call that belief $\alpha$, a number between 0 and 1.
+How much a promise is worth to residents then depends on how much it is believed. We call that belief $\alpha$, a number between 0 and 1.
 
 $\alpha$ is not fixed. The company can raise it at a cost: commission an independent study instead of its own, put money in escrow instead of promising it. The county can require these things.
 
-When $\alpha$ is low, two things happen. Residents discount the promises, so the same money buys less acceptance. And residents oppose the project, which costs the county: hearings, lawsuits, the next election. The county may then refuse or delay.
+When $\alpha$ is low, two things happen in the model. Residents discount the promises, so the same money buys less acceptance. And residents oppose the project, which costs the county: hearings, lawsuits, the next election. The county may then refuse or delay.
 
-So the question we ask is: \emph{given a benefits package, what process rules---who produces the studies, what form the commitments take---turn the package into real benefit for residents rather than only into an approval?}
+The question we ask is: \emph{given a benefits package, which process rules---who produces the studies, what form the commitments take---turn the package into benefit for residents rather than only into an approval?}
 
-Frederick County, Maryland, is the live example. According to the public record, a developer submitted a draft agreement on 1 September 2026 advertised at roughly \$110 million in benefits; on 14 September the county executive rejected it, citing public comment, and extended a moratorium on new applications. Money was offered; approval did not follow.
+Frederick County, Maryland, is a current example. According to the public record, a developer submitted a draft agreement on 1 September 2026 advertised at roughly \$110 million in benefits; on 14 September the county executive rejected it, citing public comment, and extended a moratorium on new applications. Money was offered; approval did not follow. We use this as motivation, not as evidence for any particular mechanism.
 
-\section{What we did before this note}
+\section{Earlier rounds}
 
-\paragraph{Rounds v0.1--v0.4 (21--23 October).} We put $\alpha$ at the \emph{signing} stage. Commitments were split into two kinds: up-front ones, installed before opening and checked at plan approval; and adaptive ones, delivered only after opening. Residents count up-front commitments at face value and adaptive ones at the probability they will actually be delivered, $q=\alpha+(1-\alpha)\lambda$: either the company delivers voluntarily (probability $\alpha$), or it does not and the fallback---cure period, remedies, security---works anyway (probability $\lambda$). The main result was ``trust is the price of adaptive commitments'': when trust is low, the county must either require more up-front (expensive) or accept adaptive promises whose face value is inflated to target$/q$, with an expected shortfall of target$\times(1-q)$. Two things were left open. The results held the protection target fixed and said nothing about whether residents were better off; and the setup looked like contract design, which we agreed not to pursue.
+\paragraph{Rounds v0.1--v0.4 (21--23 October).} These placed $\alpha$ at the \emph{signing} stage. Commitments were split into two kinds: up-front ones, installed before opening and checked at plan approval; and adaptive ones, delivered only after opening. Residents count up-front commitments at face value and adaptive ones at the probability they will be delivered, $q=\alpha+(1-\alpha)\lambda$: either the company delivers voluntarily (probability $\alpha$), or it does not and the fallback---cure period, remedies, security---works anyway (probability $\lambda$). The main result was that trust acts as the price of adaptive commitments: when trust is low, the county must either require more up-front (expensive) or accept adaptive promises whose face value is inflated to target$/q$, with an expected shortfall of target$\times(1-q)$. Two things were left open. The results held the protection target fixed and said nothing about whether residents were better off; and the setup resembled contract design, which we agreed not to pursue.
 
-\paragraph{The 28 October round.} We put $\alpha$ at the \emph{approval} stage. Residents' opposition depends on $\alpha$; opposition is a cost to the county and the company. The results were a compensation premium (the money needed for acceptance grows like $1/\alpha$) and a substitution effect (more money lets the company drop its security; the county approves, residents do not accept). The weak points: nothing in it was tied to the clause data, there was no resident-welfare measure, and the control experiment was partly rigged by construction.
+\paragraph{The 28 October round.} This placed $\alpha$ at the \emph{approval} stage. Residents' opposition depends on $\alpha$; opposition is a cost to the county and the company. The results were a compensation premium (the money needed for acceptance grows like $1/\alpha$) and a substitution effect (more money lets the company drop its security; the county approves, residents do not accept). The weak points: the components were not tied to the clause data, there was no resident-welfare measure, and the control experiment was partly an artifact of the setup.
 
-\paragraph{How they relate.} One $\alpha$, two exits. In v0.1--v0.4 it discounts promises; on 28 October it drives opposition. This note explains the structure through the opposition channel, which is simpler, and reconnects the promise-discount channel in Section~9.
+\paragraph{How they relate.} One $\alpha$, used in two places. In v0.1--v0.4 it discounts promises; on 28 October it drives opposition. This document explains the structure through the opposition channel, which is simpler, and reconnects the promise-discount channel in Section~10.
 
 \section{What the clause data show}
 
 Two patterns, both checked against the source text.
 
 \begin{enumerate}
-\item \textbf{Promises are mostly unverifiable.} Of 3,572 coded statements, 3,208 have \texttt{verification = none\_stated}. Where a mechanism is stated, it is self-report (186), city inspection (65), third party (62) or plan approval (51). Checks cluster at two gates---plan approval and the certificate of occupancy; repeated checks during operation appear in only 12 of 38 topic-by-project pairs.
+\item \textbf{Promises are mostly unverifiable.} Of 3,572 coded statements, 3,208 have \texttt{verification = none\_stated}. Where a mechanism is stated, it is self-report (186), city inspection (65), third party (62) or plan approval (51). Checks cluster at two gates---plan approval and the certificate of occupancy; repeated checks during operation appear in 12 of 38 topic-by-project pairs.
 \item \textbf{Residents cannot enforce.} 15 of 24 documents exclude third-party beneficiaries. The remedy chain is notice, cure (15--60 days), then a lawsuit, and only the county can bring it. In De Soto, the developer can compel the city by specific performance to honor a rule freeze; the city cannot compel the developer to build.
 \end{enumerate}
 
-Together these say that most CBA promises are things residents can only believe or not believe. That is why a belief parameter belongs in the model. It is not an addition we wanted; it is what the documents leave residents with.
+Together these suggest that most CBA promises are things residents can only believe or not believe. That is the reason a belief parameter appears in the model.
 
-One clause ties the two channels of the model together in a single sentence: Middlesex-019 requires incremental payments to be deposited in escrow while legal challenges are pending and released only when they are resolved. Opposition (litigation) changes the form of the commitment (escrow).
+One clause connects the two channels of the model in a single sentence: Middlesex-019 requires incremental payments to be deposited in escrow while legal challenges are pending and released only when they are resolved. Opposition (litigation) changes the form of the commitment (escrow).
 
 \section{The minimal model: thirteen symbols}
 
-Everything else has been removed and can be added back when needed.
+Other symbols have been removed and can be added back as needed.
 
 \begin{center}\small
 \begin{tabular}{@{}p{0.2\linewidth}p{0.5\linewidth}p{0.24\linewidth}@{}}
@@ -77,7 +77,7 @@ $r$ & residents' opposition & computed from $\alpha$, $s$, $T$ \\
 $B$ & the county's view of the project's net value, including $T$ and expected impact & computed from $s$, $T$ \\
 $\ell_C$, $\ell_D$ & cost of one unit of opposition to the county, and to the company & given \\
 $\pi$ & the company's project profit before compensation & given \\
-$W_M$ & residents' realized welfare & new in this note \\
+$W_M$ & residents' realized welfare & new in this document \\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -93,16 +93,16 @@ Residents make no decision. They react by a fixed rule.
 p_M=(1-\alpha)\,p_0+\alpha\,\hat p(s).
 \label{eq:pM}
 \end{equation}
-The share $\alpha$ of their belief follows the evidence; the share $1-\alpha$ stays where it was. At $\alpha=0$ they ignore the study; at $\alpha=1$ they read it like a statistician. Note what this implies for bad news: if the study says the impact is high, more trust makes residents \emph{more} worried. Trust is not support.
+The share $\alpha$ of their belief follows the evidence; the share $1-\alpha$ stays where it was. At $\alpha=0$ they ignore the study; at $\alpha=1$ they read it as a Bayesian would. One implication for bad news: if the study says the impact is high, more trust makes residents \emph{more} worried. Trust is not support.
 
 \emph{Opposition.}
 \begin{equation}
 r=\pos{\,r_0+\beta\,p_M-\gamma\,\alpha\,T\,}.
 \label{eq:r}
 \end{equation}
-Read it term by term: $r_0$ is baseline discontent unrelated to this project; $\beta p_M$ is worry about harm; $\gamma\alpha T$ is worry bought off by compensation---but only the part of $T$ residents believe, $\alpha T$. Opposition cannot be negative.
+Term by term: $r_0$ is baseline discontent unrelated to this project; $\beta p_M$ is worry about harm; $\gamma\alpha T$ is worry offset by compensation---only the part of $T$ residents believe, $\alpha T$. Opposition is bounded below by zero.
 
-\emph{Welfare.} $W_M$ is what actually happens to residents: realized harm, realized compensation. $\alpha$ does not appear in $W_M$. Trust shapes how residents react before the fact; it does not change what they receive after it. A project with low $\alpha$ whose promises are all kept can have high $W_M$. That is exactly the case where residents oppose but benefit, and it is one of the things the model is for.
+\emph{Welfare.} $W_M$ is what happens to residents after the fact: realized harm, realized compensation. $\alpha$ does not appear in $W_M$. Trust shapes how residents react before the fact; it does not change what they receive after it. A project with low $\alpha$ whose promises are kept can have high $W_M$. That is the case where residents oppose but benefit, and it is one of the cases the model is meant to separate.
 
 \subsection{The company}
 
@@ -116,7 +116,7 @@ if it stops, the company gets zero minus the costs already spent.
 
 \emph{Constraint.} $\sigma$ and $\kappa$ must meet whatever floor the county set.
 
-\emph{Reading.} The company spends on raising $\alpha$ for one reason: to lower $r$ so that the county approves. It does not much mind opposition itself ($\ell_D$ is small).
+\emph{Reading.} The company spends on raising $\alpha$ in order to lower $r$ so that the county approves. Its own sensitivity to opposition, $\ell_D$, is assumed small.
 
 \subsection{The county}
 
@@ -126,7 +126,7 @@ if it stops, the company gets zero minus the costs already spent.
 
 \emph{Objective, with resident welfare.} Approve gives $\omega\,W_M+\text{fiscal gain}-\ell_C r$, where $\omega$ is the weight the county puts on residents.
 
-\emph{Constraint.} It cannot change $T$. It can only choose among commitment types that appear in the agreements.
+\emph{Constraint.} It cannot change $T$. It chooses among commitment types that appear in the agreements.
 
 \subsection{Timeline}
 
@@ -141,17 +141,17 @@ if it stops, the company gets zero minus the costs already spent.
 
 \section{How $\alpha$ enters the model}
 
-\paragraph{Only through $r$.} $\alpha$ appears in \eqref{eq:pM} and in the term $\alpha T$ of \eqref{eq:r}. Both are used only to compute $r$. $r$ then enters the company's and the county's payoffs. $\alpha$ appears in nobody's objective on its own. The reason is discipline: a term like $+\lambda\alpha$ in the county's payoff would be a free parameter, and a referee would ask why a county cares about trust as such. A county caring about opposition has an institutional reason: hearings, litigation, referenda, elections.
+\paragraph{Through $r$ only.} $\alpha$ appears in \eqref{eq:pM} and in the term $\alpha T$ of \eqref{eq:r}. Both are used to compute $r$. $r$ then enters the company's and the county's payoffs. $\alpha$ does not appear in any objective on its own. The reason is discipline: a term like $+\lambda\alpha$ in the county's payoff would be a free parameter without an institutional reading. A county that is sensitive to opposition has one: hearings, litigation, referenda, elections.
 
-\paragraph{Only four things move $r$.} The study result $s$ (through $\hat p$), the compensation $T$, the study source $\sigma$ (through $\alpha$), and security $\kappa$ (through $\alpha$). That is the whole action space.
+\paragraph{Four things move $r$.} The study result $s$ (through $\hat p$), the compensation $T$, the study source $\sigma$ (through $\alpha$), and security $\kappa$ (through $\alpha$). This is the action space of the current version.
 
-\paragraph{The county treats $r$ as a cost: an assumption.} The alternative is a purely technocratic county that looks only at $B$. In that case $\alpha$ has no effect on the county's decision; it affects only whether residents accept. We set $\ell_C>0$ because the Frederick rejection letter cites public input.
+\paragraph{The county treats $r$ as a cost: an assumption.} The alternative is a county that looks only at $B$. In that case $\alpha$ has no effect on the county's decision; it affects only whether residents accept. We set $\ell_C>0$ because the Frederick rejection letter cites public input.
 
-\paragraph{What is not modeled.} Veto, pause, litigation, referendum. These are specific forms the consequence of opposition can take. At present they are all folded into the single coefficient $\ell_C$. The lightest way to add one is a step: opposition above a threshold triggers a fixed cost (a lawsuit). The heaviest is a veto. Neither is done. The Frederick moratorium should not be used as an example of ``waiting for information'': the public record does not establish its motive.
+\paragraph{What is not modeled.} Veto, pause, litigation, referendum. These are specific forms the consequence of opposition can take. At present they are folded into the single coefficient $\ell_C$. The lightest way to add one is a step: opposition above a threshold triggers a fixed cost (a lawsuit). The heaviest is a veto. Neither is done. The Frederick moratorium should not be used as an example of waiting for information: the public record does not establish its motive.
 
-\paragraph{What adding $W_M$ changes.} $W_M$ does not depend on $\alpha$, so adding it opens no second route for trust; the structure stays. It changes two things. The county's objective now weights actual harm. And we can compute $W_M$ under every process rule and place it next to the county's own objective, to find the region where the county's self-interested choice differs from the choice best for residents. That region is where the paper's policy advice lands. Without $W_M$, the model can only say what is good for the county.
+\paragraph{What adding $W_M$ changes.} $W_M$ does not depend on $\alpha$, so adding it opens no second route for trust. It changes two things. The county's objective now weights actual harm. And $W_M$ can be computed under each process rule and placed next to the county's own objective, to locate the region where the county's self-interested choice differs from the choice best for residents. Without $W_M$, the model can only say what is good for the county.
 
-\section{The two thresholds that organize everything}
+\section{Approval and acceptance thresholds}
 
 Because \eqref{eq:r} is linear in $\alpha$, write $r=A-\Lambda_s(T)\,\alpha$ with
 \[
@@ -164,9 +164,9 @@ The county approves when $B-\ell_C r\ge0$, which is a trust threshold:
 \alpha\ \ge\ \alpha^{\mathrm{appr}}(s,T)=\frac{A-B/\ell_C}{\Lambda_s(T)} .
 \label{eq:thr}
 \end{equation}
-Residents accept when $r\le\bar r$, which is another threshold at $\alpha\ge(A-\bar r)/\Lambda_s$. The company's whole problem is whether buying enough $\alpha$ (with $g$, $h$) to cross \eqref{eq:thr} is worth $c_\sigma+c_\kappa$. Everything after that is enumeration over a few discrete choices.
+Residents accept when $r\le\bar r$, which gives a second threshold, $\alpha\ge(A-\bar r)/\Lambda_s$. The company's problem reduces to whether raising $\alpha$ by $g$ and $h$ to cross \eqref{eq:thr} is worth $c_\sigma+c_\kappa$. With discrete choices, the rest is enumeration (Appendix~A).
 
-\section{Results, in words}
+\section{Results}
 
 \subsection{The exchange rate between money and trust}
 
@@ -175,28 +175,99 @@ Holding the study result fixed, the compensation needed for residents to accept 
 T_{\min}(\alpha)=\frac{A-\bar r}{\gamma\,\alpha}+\frac{\beta}{\gamma}\big(\hat p(s)-p_0\big).
 \label{eq:Tmin}
 \end{equation}
-The numerator is the opposition that has to be bought off; the denominator is how much of each dollar is believed. Halve $\alpha$ and the money needed doubles. At $\alpha\to0$ no finite sum works. This is the common-sense observation ``money alone does not buy acceptance'' in a form that gives its magnitude: when $\alpha$ is low, raising $\alpha$ is cheaper than raising $T$.
+The numerator is the opposition that has to be offset; the denominator is how much of each dollar is believed. Halving $\alpha$ doubles the money needed; as $\alpha\to0$ no finite sum suffices. This is the observation that money alone does not buy acceptance, in a form that gives its magnitude: when $\alpha$ is low, raising $\alpha$ is cheaper than raising $T$.
 
-\subsection{More money makes the company drop its security}
+\subsection{More compensation can lead the company to drop its security}
 
 Two steps.
 
-\emph{Step one, proved.} Holding the company's actions fixed, raising $T$ never raises opposition ($\partial r/\partial T=-\gamma\alpha\le0$). So the claim ``under low trust, more money angers residents'' is false for fixed actions.
+\emph{Step one, for fixed actions.} Holding the company's actions fixed, raising $T$ does not raise opposition ($\partial r/\partial T=-\gamma\alpha\le0$). The claim that more money angers residents under low trust does not hold for fixed actions in this model.
 
-\emph{Step two, numerical.} The company re-optimizes. A larger $T$ raises the county's $B$, so the county will now approve even under unsecured commitments. The company then drops the security to save $c_\kappa$. $\alpha$ falls, and the compensation residents credit, $\alpha T$, can fall even though $T$ rose. Outcome: the county approves; residents do not accept. In the worked example, raising $T$ from $1.5$ to $1.7$ on the interval $\alpha_0\in[3/17,5/17)$ does exactly this.
+\emph{Step two, with re-optimization.} The company re-optimizes. A larger $T$ raises the county's $B$, so the county will approve under unsecured commitments. The company then drops the security to save $c_\kappa$. $\alpha$ falls, and the compensation residents credit, $\alpha T$, can fall even though $T$ rose. The county approves; residents do not accept. In the numerical example, raising $T$ from $1.5$ to $1.7$ does this for $\alpha_0\in[3/17,5/17)$ (Appendix~B).
 
-The mechanism in one sentence: \emph{the county reads $T$ at face value; residents read $\alpha T$.} The two come apart.
+The mechanism in one sentence: the county reads $T$ at face value; residents read $\alpha T$.
 
-This result depends on the company caring much less about opposition than the county does ($\ell_D\ll\ell_C$; a factor of 20 in the example). That is plausible---litigation and elections fall on the county---but it is the parameter doing the work and must get its own sensitivity analysis.
+This result depends on the company being much less sensitive to opposition than the county ($\ell_D\ll\ell_C$; a factor of 20 in the example). That is plausible---litigation and elections fall on the county---but it is the parameter doing the work and needs its own sensitivity analysis.
 
-\subsection{The frozen-trust control}
+\subsection{The frozen-trust comparison}
 
-Set $g=h=0$: actions cannot raise $\alpha$. Everything else unchanged. In the low-trust region the frozen model has no project at all; the live model reaches approval. So ``$\alpha$ can be moved by actions'' is worth something. But see the next section.
+Set $g=h=0$: actions cannot raise $\alpha$. Everything else unchanged. In the low-trust region the frozen model has no project; the live model reaches approval. So the ability to move $\alpha$ by actions has value in the model. The comparison has a flaw, discussed in Section~9.
 
-\subsection{A worked example (all numbers synthetic)}
+\section{A limitation of the frozen-trust comparison}
 
-$p_0=\tfrac12$, $T=\tfrac32$, $\pi=\tfrac52$, $r_0=\tfrac12$, $\beta=\gamma=1$, $\bar r=\tfrac12$, $g=\tfrac{3}{10}$ (independent) or $\tfrac1{10}$ (own), $h=\tfrac15$, $c_\kappa=\tfrac15$, $\ell_D=\tfrac1{20}$, $\ell_C=1$, $B=\tfrac35-\tfrac15\hat p$. Studies reveal $X$ exactly. The county's required $\alpha$ is $\tfrac13$ with no study, $\tfrac15$ after good news, $\tfrac35$ after bad news. The company's policy as $\alpha_0$ falls:
+The principle of a control: compare the model with feature $X$ to the model without it, and attribute the difference to $X$. If removing $X$ also removes something else, the difference is contaminated.
 
+Here $X$ is the ability of actions to raise $\alpha$. We remove it by setting $g=h=0$. But in the model, security's \emph{only} effect is $+h$ to $\alpha$. After freezing, security is pure cost and is never chosen. The frozen model has one fewer useful action than the live model. Part of the measured difference is the value of trust-building; part is that the control was stripped of a tool. The second part is a consequence of our setup, not of trust.
+
+The analogy: to test a drug, the control group should be ``no drug, everything else the same,'' not ``no drug and no food.''
+
+The fix: give security an effect that survives freezing---security makes the fallback more effective, i.e.\ raises the probability that a promise is delivered. Keep that effect in both models and compare again. If trust's increment survives, the comparison stands. If it does not, what we measured was the value of enforcement, not of trust, and the paper would be an information-and-enforcement model rather than a trust model. That is a possible outcome and should be anticipated now.
+
+\section{Two channels for trust}
+
+\begin{itemize}
+\item \textbf{Promise discounting} (v0.1--v0.4). $\alpha$ discounts adaptive commitments. Residents credit protection $w_0+q\,b$ with $q=\alpha+(1-\alpha)\lambda$. Anchored in the clause data: the verification field, the enforcement rungs, escrow/bond/letter-of-credit clauses.
+\item \textbf{Opposition} (28 October). $\alpha$ drives $r$; $r$ is the county's cost. Anchored in the public record: the Frederick rejection and moratorium, litigation over the Prince William rezoning.
+\end{itemize}
+
+They fit one model: in \eqref{eq:r} replace $\gamma\alpha T$ by $\gamma\,(\alpha T+w_0+q\,b)$. Setting the protection term to zero recovers the 28 October model; setting $\ell_C=\ell_D=0$ recovers v0.4.
+
+Our current view: the opposition channel is the simpler one for explaining the structure, which is why this document uses it; the promise-discount channel is the better candidate for the paper's main line, because its predictions about commitment composition can be compared with the dataset, while opposition cannot be. This is one of the questions in Section~11.
+
+\section{Standard results, limitations, and questions for discussion}
+
+\paragraph{Standard results.} The company's first-order condition is a newsvendor condition. The county pushing the company to its participation constraint is textbook. Waiting being dominated when it brings no information is textbook. The case analysis of when security is chosen is bookkeeping. The composition switch in v0.1 is a linear-program corner. None of these is a contribution.
+
+\paragraph{Limitations.}
+\begin{enumerate}[nosep]
+\item The frozen-trust comparison is partly an artifact of the setup (Section~9). Not yet fixed.
+\item Every reversal rests on $\ell_D\ll\ell_C$. This should be a named parameter with a sensitivity analysis.
+\item No resident welfare yet (Section~6).
+\item One modeled option---a developer-funded, county-commissioned independent study---does not appear in either public record. What appears is the county mandating applicant-funded studies by ordinance (Frederick Bill 25-05). The menu should follow the record.
+\item The clause data record promises, not outcomes. The model can be compared with commitment composition and face values, not with $\alpha$ or welfare.
+\item Case facts (Frederick timeline, Prince William court outcome) were verified by an assistant, not by us line by line. They need spot-checking before any manuscript.
+\end{enumerate}
+
+\paragraph{What may be new.} The clause-level dataset. Treating process quality as one state that discounts both information and promises. The mechanism by which approval and acceptance separate, and its policy reading: regulate the process, not the amount.
+
+\paragraph{Questions for discussion.}
+\begin{enumerate}
+\item \textbf{Which paper.} A policy-modeling paper on county process rules, in which $\alpha$ is an instrument; or a trust-theory paper, in which $\alpha$ becomes a belief about the developer's type and the model becomes a signaling game. The subsequent derivations differ. Our recommendation is the first.
+\item \textbf{Resident welfare in or out.} Our recommendation: in, as $W_M$, with the county/resident divergence table as a central exhibit.
+\item \textbf{Which channel leads.} Promise discounting ($q$, comparable with the dataset) or opposition ($r$, comparable only with the public record). Our recommendation: $q$ leads, $r$ enters as the county's cost term.
+\end{enumerate}
+
+\appendix
+
+\section{Developer and county decision rules}
+
+\paragraph{Stage 2 (signal observed).} With $I_\kappa:=\mathbf 1\{B\ge\ell_C r_\kappa\}$ the indicator that the county approves under security choice $\kappa$, security is weakly preferred iff
+\[
+I_{\text{sec}}\,(\pi-T-\ell_D r_{\text{sec}})-c_\kappa\ \ge\ I_{\text{none}}\,(\pi-T-\ell_D r_{\text{none}}).
+\]
+Under $\Lambda_s(T)>0$ this splits into three cases: both stop, choose none; none stops and secured proceeds, choose secured iff $\pi-T-\ell_D r_{\text{sec}}>c_\kappa$; both proceed, choose secured iff $\ell_D(r_{\text{none}}-r_{\text{sec}})>c_\kappa$. ``None proceeds, secured stops'' cannot occur when $\Lambda_s(T)>0$.
+
+\paragraph{Stage 1.} With $\pi_\sigma(s)=\Pr(s\mid\sigma)$,
+\[
+J_D(\sigma)=-c_\sigma+\sum_s\pi_\sigma(s)\max_\kappa\Big\{-c_\kappa+I_\kappa\,(\pi-T-\ell_D r_{\sigma\kappa})\Big\},
+\]
+and the company chooses $\sigma$ above the county's floor to maximize $J_D$, exiting if the maximum is negative.
+
+\paragraph{County's floor.} The county anticipates the company's response and chooses the floor on $\sigma$ (and $\kappa$, if it sets one) to maximize its expected payoff. With finite signals and linear primitives the solution is a finite set of intervals in $\alpha_0$; the value function can jump at boundaries because approval is discrete.
+
+\paragraph{Local comparative statics.} On any region where $r>0$, $\alpha<1$ and actions are fixed,
+\[
+\frac{\partial r}{\partial\alpha_0}=-\Lambda_s(T),\qquad \frac{\partial r}{\partial T}=-\gamma\alpha\le0 .
+\]
+The first says that under good news or no news more trust lowers opposition, and under bad news it does so only if $\gamma T>\beta(\hat p(s)-p_0)$. The second is the fixed-action statement in Section~8.2.
+
+\paragraph{Waiting.} If a wait brings no information and costs $\kappa_C>0$, it is dominated by deciding now. If the review process reveals $X$ after the wait, with $x_L=B_L-\ell_C r$ and $x_H=B_H-\ell_C r$, waiting is optimal iff $x_L>0>x_H$ and $\kappa_C\le\min\{(1-p_C)x_L,\,-p_Cx_H\}$. The numerical example does not use this version.
+
+\section{Numerical example}
+
+All numbers are synthetic. $p_0=\tfrac12$, $T=\tfrac32$, $\pi=\tfrac52$, $r_0=\tfrac12$, $\beta=\gamma=1$, $\bar r=\tfrac12$, $g=\tfrac{3}{10}$ (independent) or $\tfrac1{10}$ (own), $h=\tfrac15$, $c_\kappa=\tfrac15$, $\ell_D=\tfrac1{20}$, $\ell_C=1$, $B=\tfrac35-\tfrac15\hat p$. Studies reveal $X$ exactly, so $s\in\{L,H\}$ with probability $\tfrac12$ each. Then $r=\pos{1-\alpha(2-\hat p)}$ and the county's required $\alpha$ is $\tfrac13$ with no study, $\tfrac15$ after $L$, $\tfrac35$ after $H$.
+
+\paragraph{Company policy as $\alpha_0$ falls (no county floor).}
 \begin{center}\small
 \begin{tabular}{@{}llll@{}}
 \toprule
@@ -204,59 +275,30 @@ $\alpha_0$ & study & security & accepted and approved \\
 \midrule
 $[\tfrac13,1]$ & none & no & always \\
 $[\tfrac2{15},\tfrac13)$ & none & yes & always \\
-$[\tfrac1{10},\tfrac2{15})$ & independent & yes after bad news & always \\
-$[0,\tfrac1{10})$ & own & yes after good news; stop after bad & half the time \\
+$[\tfrac1{10},\tfrac2{15})$ & independent & yes after $H$ & always \\
+$[0,\tfrac1{10})$ & own & yes after $L$; stop after $H$ & half the time \\
 \bottomrule
 \end{tabular}
 \end{center}
+At high trust nothing is needed. A moderate gap is closed by security alone. A larger gap needs an independent study plus security in the bad state. Below $\alpha_0=\tfrac1{10}$ even both together cannot reach the $\tfrac35$ needed after $H$, so the company switches to the cheaper own study and aims only at the good state.
 
-At high trust nothing is needed. A moderate gap is closed by security alone. A larger gap needs an independent study plus security in the bad state. Below $\alpha_0=\tfrac1{10}$ even both together cannot reach the $\tfrac35$ needed after bad news, so the company switches to the cheaper own study and aims only at the good state. All of this was computed exactly on a grid of 3,001 trust values and reproduces from a short script.
+\paragraph{Substitution example.} With no county floor, raising $T$ from $1.5$ to $1.7$ changes the company's choice from ``no study, secured'' to ``no study, unsecured'' for all $\alpha_0\in[\tfrac3{17},\tfrac5{17})$. Opposition goes from $r(1.5)=0.7-1.5\alpha_0$ to $r(1.7)=1-1.7\alpha_0$, an increase of $0.3-0.2\alpha_0>0$. The county approves in both cases; residents accept at $T=1.5$ and not at $T=1.7$. The lower end of the interval is where unsecured commitments first clear county approval at the higher $T$; the upper end is where residents would accept regardless.
 
-\section{Where the control experiment is partly by construction}
+\paragraph{Frozen-trust comparison (no county floor).}
+\begin{center}\small
+\begin{tabular}{@{}llcc@{}}
+\toprule
+$\alpha_0$ & study, security & approval prob. & acceptance prob. \\
+\midrule
+$[0,\tfrac15)$ & none, no & 0 & 0 \\
+$[\tfrac15,\tfrac14)$ & own, no & $\tfrac12$ & 0 \\
+$[\tfrac14,\tfrac13)$ & own, no & $\tfrac12$ & $\tfrac12$ \\
+$[\tfrac13,1]$ & none, no & 1 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Compared with the live model: on $[0,\tfrac15)$ the frozen model has no project; on $[\tfrac15,\tfrac13)$ it proceeds only in the good state and part of that interval is approved but not accepted; on $[\tfrac13,1]$ the two coincide because no update is used.
 
-The principle of a control: compare the model with feature $X$ to the model without it, and the difference should come from $X$ alone. If removing $X$ also removes something else, the difference is contaminated.
-
-Here $X$ is ``actions can raise $\alpha$.'' We remove it by setting $g=h=0$. But in the model, security's \emph{only} effect is $+h$ to $\alpha$. So after freezing, security is pure cost and is never chosen. The frozen model has one fewer useful action than the live model. Part of the measured difference is the value of trust-building; part is that the control was stripped of a tool. The second part is not trust's doing; it is our setup's.
-
-The analogy: to test a drug, the control group should be ``no drug, everything else the same,'' not ``no drug and no food.''
-
-The fix: give security an effect that survives freezing---security makes the fallback more effective, i.e.\ raises the probability that a promise is actually delivered. Keep that effect in both models and compare again. If trust's increment survives, the result stands. If it vanishes, then what we measured was the value of enforcement, not of trust, and the paper becomes an information-and-enforcement model with ``trust'' out of the title. That is a result, not a failure, but it should be anticipated now.
-
-\section{One $\alpha$, two exits}
-
-\begin{itemize}
-\item \textbf{The promise-discount exit} (v0.1--v0.4). $\alpha$ discounts adaptive commitments. Residents credit protection $w_0+q\,b$ with $q=\alpha+(1-\alpha)\lambda$. Anchored in the clause data: the verification field, the enforcement rungs, escrow/bond/letter-of-credit clauses.
-\item \textbf{The opposition exit} (28 October). $\alpha$ drives $r$; $r$ is the county's cost. Anchored in the public record: the Frederick rejection and moratorium, litigation over the Prince William rezoning.
-\end{itemize}
-
-They fit one model: in \eqref{eq:r} replace $\gamma\alpha T$ by $\gamma\,(\alpha T+w_0+q\,b)$. Setting the protection term to zero recovers the 28 October model; setting $\ell_C=\ell_D=0$ recovers v0.4.
-
-Our current view: the opposition exit is the better one to \emph{explain} the structure, which is why this note uses it; the promise-discount exit is the better one to \emph{headline} the paper, because its predictions about commitment composition can be checked against the dataset, while opposition cannot be. This is one of the decisions below.
-
-\section{What a referee would call standard, and what is weak}
-
-\paragraph{Standard.} The company's first-order condition is a newsvendor condition. The county pushing the company to its participation constraint is textbook. Waiting being dominated when it brings no information is textbook. The three-case analysis of when security is chosen is bookkeeping. The composition switch in v0.1 is a linear-program corner. None of these can be a contribution.
-
-\paragraph{Weak.}
-\begin{enumerate}[nosep]
-\item The control is partly by construction (Section~8). Not yet fixed.
-\item Every reversal rests on $\ell_D\ll\ell_C$. Needs to be a named parameter with sensitivity.
-\item No resident welfare yet (Section~6). Must be added.
-\item One modeled option---a developer-funded, county-commissioned independent study---does not appear in either public record. What appears is the county mandating applicant-funded studies by ordinance (Frederick Bill 25-05). The menu should follow the record.
-\item The clause data record promises, not outcomes. The model can be checked against commitment composition and face values, not against $\alpha$ or welfare.
-\item Case facts (Frederick timeline, Prince William court outcome) were verified by an assistant, not by us line by line. They must be spot-checked before any manuscript.
-\end{enumerate}
-
-\paragraph{What is not standard.} The clause-level dataset. Treating process quality as one state that discounts both information and promises. The mechanism by which approval and acceptance separate, and its policy reading: regulate the process, not the amount.
-
-\section{What we need to decide}
-
-\begin{enumerate}
-\item \textbf{Which paper.} A policy-modeling paper on county process rules, in which $\alpha$ is an instrument; or a trust-theory paper, in which $\alpha$ becomes a belief about the developer's type and the model becomes a signaling game. The next derivations differ completely. Our recommendation is the first.
-\item \textbf{Resident welfare in or out.} Our recommendation: in, as $W_M$, with the county/resident divergence table as the paper's central exhibit.
-\item \textbf{Which exit headlines.} Promise-discount ($q$, checkable against the dataset) or opposition ($r$, checkable against the public record). Our recommendation: $q$ headlines, $r$ enters as the county's cost term.
-\end{enumerate}
-
-\paragraph{Next two weeks, if decision 1 is the first option.} Add $W_M$ and the divergence table. Give security a delivery-probability effect in both regimes and re-run the control. Make $\ell_D/\ell_C$ explicit. Recut the study menu to match the record. No new players, no change to $T$.
+\paragraph{Reproduction.} All policies were computed by exact rational backward induction on 3,001 grid points of $\alpha_0$ and checked against closed-form interval expressions; the script reproduces the reported tables.
 
 \end{document}
