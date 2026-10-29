@@ -1,0 +1,181 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.9in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\pos}[1]{\left[#1\right]_+}
+
+\title{Unified Notation for the CBA Model with Community Trust (v1)}
+\author{}
+\date{29 October 2026 (working draft)}
+
+\begin{document}
+\maketitle
+
+\noindent\textbf{Purpose.} One symbol table for the three documents now in use: the base model (\texttt{stylized\_v0}, \texttt{timeline\_and\_players\_v0}), the trust extension on commitment composition (\texttt{alpha\_extension} v0.1--v0.4), and the 28 October process/opposition model. The three use overlapping symbols for different things ($H$, $\gamma$, $T$, $\lambda$, $K$). This note fixes one meaning per symbol, gives the clause or project that motivates each object, and maps old symbols to new ones. Nothing here changes a result; it changes names.
+
+\section{Design rules}
+
+\begin{enumerate}
+\item Every object that the county or the developer chooses must correspond to a coded field in \texttt{clauses\_v1.1.csv} or to a documented action in the public record. The table names it.
+\item $\alpha$ is the community's credence in what the developer says and promises. It is a state: an initial value plus action-dependent increments. It never enters a payoff directly.
+\item $\alpha$ reaches payoffs through exactly two channels, both from the advisor's original list: (i) at drafting, it sets how much an unverified (adaptive) commitment is credited; (ii) before and during review, it sets community opposition, which is a cost to the county and the developer.
+\item Harm is $H$ (base model). The protection target of the trust extension is renamed $\bar P$. Compensation is $T$. The county's weighting of the developer's surplus is $\nu$ (restart model).
+\end{enumerate}
+
+\section{Indices and timing}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.14\linewidth}p{0.36\linewidth}p{0.44\linewidth}@{}}
+\toprule
+Symbol & Meaning & Anchor \\
+\midrule
+$t\in\{0,1,2,3\}$ & stage: $0$ review and engagement (pre-agreement), $1$ agreement, $2$ design gate to opening gate, $3$ operation & \texttt{timeline\_and\_players\_v0} stages 0--7 compressed \\
+$k=1,\dots,K$ & building phase; each phase repeats $t=2,3$ & Loudoun study after each CO; Cedar Rapids jobs per phase \\
+$j$ & community group (optional) & advisor's $\alpha_j$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Uncertainty and information}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.2\linewidth}p{0.36\linewidth}p{0.38\linewidth}@{}}
+\toprule
+Symbol & Meaning & Anchor / note \\
+\midrule
+$X\in[0,\bar x]$ & mitigation needed to meet the standard (the ``need''); prior $F$, $\bar F=1-F$ & base model; binary case $X\in\{x_L,x_H\}$, $p_0=\Pr\{X=x_H\}$ \\
+$s$ & public signal from a pre-agreement study; posterior $F(\cdot\mid s)$, $\hat p(s)$ in the binary case & baseline studies: Lancaster, Wallingford (168 h), Frye \\
+$\sigma\in\{\varnothing,\mathrm{S},\mathrm{T},\mathrm{C}\}$ & who produces the study: none, developer self-report, third party paid by developer, county inspection & \texttt{verification} field: \texttt{none\_stated} 3208, \texttt{self\_report} 186, \texttt{third\_party} 62, \texttt{city\_inspection} 65, \texttt{plan\_approval} 51 \\
+$c^\sigma_\sigma,\ d_\sigma$ & cost and duration of study $\sigma$ & developer usually pays (Loudoun); county inspection is a right, not a duty (Frye, DeForest) \\
+$G=(X-w_0)_+$ & gap found at the opening gate & Loudoun III.E.b \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Trust state}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.2\linewidth}p{0.36\linewidth}p{0.38\linewidth}@{}}
+\toprule
+Symbol & Meaning & Anchor / note \\
+\midrule
+$\alpha_0\in[0,1]$ & initial credence in the developer's claims and promises & exogenous; history of the jurisdiction \\
+$\delta^{\mathrm S}_\sigma$ & credence gain from study source $\sigma$; $0=\delta^{\mathrm S}_\varnothing<\delta^{\mathrm S}_{\mathrm S}<\delta^{\mathrm S}_{\mathrm T}\le\delta^{\mathrm S}_{\mathrm C}$ & residents' demand for an independent cost-benefit study (Frederick comment packet, Dec.~2025) \\
+$\delta^{\mathrm K}_\kappa$ & credence gain from security form $\kappa$ (below) & \\
+$\alpha_1=\min\{1,\alpha_0+\delta^{\mathrm S}_\sigma\}$, $\alpha_2=\min\{1,\alpha_1+\delta^{\mathrm K}_\kappa\}$ & trust after the study, after the agreement & \\
+$\alpha_3=U(\alpha_2,X,z)$ & trust after operation, $z\in\{\text{delivered},\text{not}\}$; feeds the next phase & phases: Loudoun, Wallingford, Cedar Rapids \\
+$\lambda\in[0,1]$ & probability the fallback (cure, remedy, security) delivers the promise if the developer does not & enforcement rungs F3; cure periods 15--60 days; 15/24 documents exclude third-party beneficiaries \\
+$q=\alpha+(1-\alpha)\lambda$ & credence that an adaptive promise is delivered & trust extension v0.1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Decisions}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.14\linewidth}p{0.1\linewidth}p{0.7\linewidth}@{}}
+\toprule
+Symbol & Who & Meaning and anchor \\
+\midrule
+$m_0$ & county & up-front requirement checked at plan approval (Loudoun III.E.c.i) \\
+$\underline\sigma$ & county & study floor: minimum study source required before approval (Frederick Bill 25-05 noise study; \texttt{plan\_approval}) \\
+$\underline\kappa$ & county & security floor: minimum security form required (Loudoun bond before site plan; Lancaster letter of credit) \\
+$\tau$ & county & cure period (DeKalb 15 d; Festus, Hermantown 30 d; Frederick, Wallingford, DeSoto 60 d) \\
+$a_C\in\{P,W,S\}$ & county & proceed, wait, stop at the approval decision (Frederick moratorium 2026-07, rejection 2026-09-14) \\
+$w_0\ge m_0$ & developer & verified up-front mitigation, unit cost $c_0$ \\
+$b\ge0$ & developer & adaptive (contingent) commitment: correction, payment or in-kind promised for after opening; unit cost $c_1$ if delivered. F8 contingent rows; Frederick 4.5.A school payment; Lancaster clean-energy fund \\
+$\sigma$ & developer & study source (Section 3) \\
+$\kappa\in\{\varnothing,\mathrm{B}\}$ & developer & security form: none, or bond / letter of credit / escrow; cost $c^\kappa_\kappa$. DeForest decommissioning bond; Hermantown LOC; Middlesex-019 escrow during legal challenges \\
+$\rho=c_1/c_0$ & -- & cost ratio adaptive/up-front (trust extension threshold) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Community reaction (not a player)}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.42\linewidth}p{0.54\linewidth}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$\bar P$ & protection target the county sets for the community (trust extension: was $H$, $T$) \\
+$P^{\mathrm{cred}}=w_0+q\,b$ & protection the community credits: verified part at face value, adaptive part at $q$ \\
+$p_M=(1-\alpha)p_0+\alpha\hat p(s)$ & community belief about the need (binary case) \\
+$T$ & compensation package (cash and in-kind) in the agreement; $T^{\mathrm{cred}}=\alpha_2T$ credited \\
+$r=\pos{r_0+\beta_h\E_M[\text{harm}]-\beta_mT^{\mathrm{cred}}-\beta_pP^{\mathrm{cred}}}$ & opposition; $r_0$ baseline, $\beta_h$ harm sensitivity, $\beta_m$ compensation sensitivity, $\beta_p$ protection sensitivity (set $\beta_p=0$ to recover the 28 Oct.\ model) \\
+$\bar r$ & acceptance threshold: $\mathcal A_M=\mathbf 1\{r\le\bar r\}$; a reporting label unless a collective action is attached \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Payoffs}
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.42\linewidth}p{0.54\linewidth}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$H=h\,\tau\,(X-w_0)_+$ & realized community harm (base model) \\
+$W_M=-H+T^{\mathrm{del}}+P^{\mathrm{del}}$ & community welfare: harm, delivered compensation, delivered protection (new; absent from all three documents) \\
+$\pi$ & developer's project value before mitigation and compensation (was $M$ in trust extension, $R$ on 28 Oct.) \\
+$U_D=\pi-T-c_0w_0-c_1b\,\mathbf 1\{\text{delivered}\}-c^\sigma_\sigma-c^\kappa_\kappa-\ell_D\,r$ & developer payoff on approval; $0$ on stop \\
+$U_C=\omega\,W_M+\Phi-\ell_C\,r-v_C d_\sigma$ & county payoff on approval: weight $\omega$ on community welfare, fiscal gain $\Phi$, opposition cost $\ell_C r$, waiting cost; $\nu$ weight on $U_D$ if used \\
+$\ell_C,\ \ell_D$ & cost per unit of opposition to county (hearings, litigation, elections) and to developer (delay); the ratio $\ell_D/\ell_C$ is a named parameter \\
+$\kappa_C$ & county's cost of waiting one review round \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Derived quantities (28 October model, renamed)}
+
+\begin{align*}
+A &:= r_0+\beta_h p_0 && \text{opposition at zero trust (was } A\text{)}\\
+\Lambda_s(T) &:= \beta_m T-\beta_h\big(\hat p(s)-p_0\big) && \text{opposition removed per unit of trust under } s \text{ (was } K_s\text{)}\\
+r &= \pos{A-\Lambda_s(T)\,\alpha_2}\\
+\alpha^{\mathrm{appr}}(s,T) &:= \frac{A-B/\ell_C}{\Lambda_s(T)} && \text{trust needed for county approval (was } \alpha_C\text{)}\\
+T_{\min}(\alpha,s) &= \frac{A-\bar r}{\beta_m\alpha}+\frac{\beta_h}{\beta_m}\big(\hat p(s)-p_0\big) && \text{compensation needed for acceptance}
+\end{align*}
+
+\section{Old-to-new map}
+
+\begin{center}\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+New & \texttt{stylized\_v0} & trust ext.\ v0.1--0.4 & 28 Oct.\ report \\
+\midrule
+$H$ (harm) & $H$ & -- & -- \\
+$\bar P$ (protection target) & -- & $H$, later $T$ & -- \\
+$T$ (compensation) & -- & -- & $T$ \\
+$\pi$ & $\pi$ & $M$ & $R$ \\
+$c_0,c_1$ & $c(\cdot)$, $\gamma$ & $c_0,c_1$ & -- \\
+$w_0$ & $w_0$ & $x$ & -- \\
+$b$ & $w_1=G$ (forced) & $b$ & -- \\
+$\lambda$ & -- & $\lambda$ & -- \\
+$q$ & -- & $q$ & -- \\
+$\sigma$ & -- & $e$ (engagement) & $e\in\{0,1,2\}$ \\
+$\kappa$ & -- & -- & $c\in\{\text{soft},\text{hard}\}$ \\
+$\delta^{\mathrm S},\delta^{\mathrm K}$ & -- & -- & $g_e,h_c$ \\
+$\beta_h,\beta_m$ & -- & -- & $\beta,\gamma$ \\
+$\Lambda_s$ & -- & -- & $K_s$ \\
+$\ell_C,\ell_D$ & -- & -- & $\ell_C,\ell_D$ \\
+$W_M$ & $U_C=-H$ & $S$ & -- \\
+$\underline\sigma$ & -- & -- & $m$ \\
+$\tau$ (cure period) & $\tau$ & -- & $\tau_e$ (study duration; now $d_\sigma$) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{What this notation makes visible}
+
+\begin{itemize}
+\item The two trust channels share one state. Channel (i): $q$ multiplies $b$ in $P^{\mathrm{cred}}$ and $\alpha_2$ multiplies $T$ in $T^{\mathrm{cred}}$. Channel (ii): both enter $r$. Setting $\beta_p=0$ recovers the 28 October model; setting $\ell_C=\ell_D=0$ recovers the trust extension.
+\item The county's instruments are all coded fields: $m_0$ (plan approval), $\underline\sigma$ (verification source), $\underline\kappa$ (security), $\tau$ (cure period). Choosing among them is choosing among observed clause types, not deriving a mechanism.
+\item $W_M$ is new. Without it the model can rank county choices by $U_C$ but cannot say whether the community is better off, which is the paper's stated purpose.
+\item The frozen-trust control is $\delta^{\mathrm S}=\delta^{\mathrm K}=0$. For the control to be fair, $\kappa=\mathrm B$ must also raise $\lambda$ (security makes the fallback effective) in both regimes; otherwise security is inert by construction in the control.
+\end{itemize}
+
+\end{document}
