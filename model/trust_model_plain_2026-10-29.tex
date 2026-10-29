@@ -39,7 +39,7 @@ Frederick County, Maryland, is a current example. According to the public record
 
 \paragraph{Rounds v0.1--v0.4 (21--23 October).} These placed $\alpha$ at the \emph{signing} stage. Commitments were split into two kinds: up-front ones, installed before opening and checked at plan approval; and adaptive ones, delivered only after opening. Residents count up-front commitments at face value and adaptive ones at the probability they will be delivered, $q=\alpha+(1-\alpha)\lambda$: either the company delivers voluntarily (probability $\alpha$), or it does not and the fallback---cure period, remedies, security---works anyway (probability $\lambda$). The main result was that trust acts as the price of adaptive commitments: when trust is low, the county must either require more up-front (expensive) or accept adaptive promises whose face value is inflated to target$/q$, with an expected shortfall of target$\times(1-q)$. Two things were left open. The results held the protection target fixed and said nothing about whether residents were better off; and the setup resembled contract design, which we agreed not to pursue.
 
-\paragraph{The 28 October round.} This placed $\alpha$ at the \emph{approval} stage. Residents' opposition depends on $\alpha$; opposition is a cost to the county and the company. The results were a compensation premium (the money needed for acceptance grows like $1/\alpha$) and a substitution effect (more money lets the company drop its security; the county approves, residents do not accept). The weak points: the components were not tied to the clause data, there was no resident-welfare measure, and the control experiment was partly an artifact of the setup. This document adds the welfare measure and specifies the repair; the numerical results reported here are still from that round.
+\paragraph{The 28 October round.} This placed $\alpha$ at the \emph{approval} stage. Residents' opposition depends on $\alpha$; opposition is a cost to the county and the company. The results were a compensation premium (the money needed for acceptance grows like $1/\alpha$) and a substitution effect (more money lets the company drop its security; the county approves, residents do not accept). The weak points: the components were not tied to the clause data, there was no resident-welfare measure, and the control experiment was partly an artifact of the setup. This document adds the welfare measure and the repair, and re-runs the enumeration with both.
 
 \paragraph{How they relate.} One $\alpha$, used in two places. In v0.1--v0.4 it discounts promises; on 28 October it drives opposition. This document explains the structure through the opposition channel, which is simpler, and reconnects the promise-discount channel in Section~10.
 
@@ -181,9 +181,19 @@ Residents accept when $r\le\bar r$, which gives a second threshold, $\alpha\ge(A
 
 \section{Results}
 
-\subsection{The first exhibit: where county and residents disagree}
+\subsection{Where the county and residents disagree}
 
-For each $\alpha_0$, the county's choice of floors under $U_C$ is compared with the choice that maximizes $\E[W_M]$. The intervals where they differ, and the welfare gap in those intervals, make up the central table of the paper. This table has not been computed yet; the 28 October enumeration has to be re-run with \eqref{eq:WM} in place of the face-value $B$. If the intervals are empty for all reasonable parameters, the county's self-interest and resident welfare coincide, and the paper has no distributional result.
+For each $\alpha_0$, the county's choice of floors under $U_C$ is compared with the choice of floors that maximizes $\E[W_M]$, holding the county's approval behavior fixed. The enumeration was re-run with \eqref{eq:WM} in place of the face-value $B$, for delivery probabilities $(p_{\text{none}},p_{\text{secured}})\in\{(1,1),(0.7,1),(0.5,0.9)\}$ and $\omega=1$, $\Phi=0$ (Appendix~B.3).
+
+Three things come out.
+
+\emph{Floors rarely cost residents anything.} In most intervals where the county's floors differ from the resident-optimal floors, $\E[W_M]$ is the same under both. The reason is structural: in this version, the study source changes what the county knows and how residents react, but not what residents receive; realized welfare depends on process rules only through approval and through $p_\kappa$. So a county that requires an independent study to lower opposition does not thereby hurt residents.
+
+\emph{Where a gap appears, it is because information plus political cost leads the county to stop a project residents would want.} With $(p_{\text{none}},p_{\text{secured}})=(0.5,0.9)$, on $\alpha_0\in[0.233,0.248)$ the county requires a study; the study reveals the high-impact state half the time; in that state opposition is high enough that $U_C<0$ and the county stops, although $\E[W_M\mid H]=0.25>0$ under secured commitments. Without the study, the county would approve the pooled project with $\E[W_M]=0.35$. Residents' expected welfare is $0.225$ under the county's rule and $0.35$ under theirs, a gap of $0.125$. The resident-optimal floor here is \emph{less} information, because the county's response to bad news is distorted by the cost of opposition. This is narrow in the example, but it is the kind of result the welfare objective was added to find.
+
+\emph{With full delivery, the county stops good projects at very low trust.} At $(1,1)$ and $\alpha_0<0.1$, the county stops the high-impact project with probability one half although $\E[W_M\mid H]=0.4>0$; the welfare lost is $0.2$. With $p_{\text{none}}<1$ this disappears in the example, because unsecured high-impact projects are then not worth approving on welfare grounds either.
+
+Whether these intervals are wide or narrow depends on $\ell_C$, $\omega$ and $\Phi$; with $\omega=\tfrac12$, $\Phi=\tfrac12$ the gaps close in all three settings. That sensitivity is the next thing to map.
 
 \subsection{The exchange rate between money and trust}
 
@@ -208,7 +218,7 @@ This result depends on the company being much less sensitive to opposition than 
 
 \subsection{The frozen-trust comparison}
 
-Set $g=h=0$: actions cannot raise $\alpha$. Everything else unchanged. In the low-trust region the frozen model has no project; the live model reaches approval. So the ability to move $\alpha$ by actions has value in the model. The comparison has a flaw, discussed in Section~9.
+Set $g=h=0$: actions cannot raise $\alpha$. Everything else unchanged, including $p_\kappa$, so security keeps its delivery effect in both regimes. With $(p_{\text{none}},p_{\text{secured}})=(0.7,1)$, resident welfare under the county's rule is higher in the live model than in the frozen one for $\alpha_0<0.52$ and equal above; the county's own payoff is higher for $\alpha_0<0.667$. In the frozen model security is still chosen where its delivery effect pays (for instance $\alpha_0\ge0.6$), so the comparison no longer removes a tool from the control. The increment of trust-building survives the repair in this example (Appendix~B.3). The earlier flaw and its repair are described in Section~9.
 
 \section{A limitation of the frozen-trust comparison}
 
@@ -218,7 +228,7 @@ Here $X$ is the ability of actions to raise $\alpha$. We remove it by setting $g
 
 The analogy: to test a drug, the control group should be ``no drug, everything else the same,'' not ``no drug and no food.''
 
-The fix, adopted in this document: security raises the delivery probability $p_\kappa$ in \eqref{eq:WM}, an effect that does not run through $\alpha$ and so survives freezing. Keep that effect in both models and compare again. If trust's increment survives, the comparison stands. If it does not, what we measured was the value of enforcement, not of trust, and the paper would be an information-and-enforcement model rather than a trust model. That is a possible outcome and should be anticipated now. The re-run has not been done.
+The fix, adopted in this document: security raises the delivery probability $p_\kappa$ in \eqref{eq:WM}, an effect that does not run through $\alpha$ and so survives freezing. Keep that effect in both models and compare again. If trust's increment survives, the comparison stands. If it does not, what we measured was the value of enforcement, not of trust, and the paper would be an information-and-enforcement model rather than a trust model. In the re-run with $p_\kappa$ in both regimes, the increment survives in the low-trust region (Section~8.4, Appendix~B.3); the comparison now attributes it to trust-building rather than to a missing tool.
 
 \section{Two channels for trust}
 
@@ -237,9 +247,9 @@ Our current view: the opposition channel is the simpler one for explaining the s
 
 \paragraph{Limitations.}
 \begin{enumerate}[nosep]
-\item The frozen-trust comparison in the 28 October numbers is partly an artifact of the setup (Section~9). The fix is specified; the re-run is pending.
+\item The frozen-trust comparison in the 28 October numbers was partly an artifact of the setup (Section~9). The repaired comparison has been run for three delivery settings; it has not been run across $\ell_C$, $\omega$, $\Phi$.
 \item Every reversal rests on $\ell_D\ll\ell_C$. This should be a named parameter with a sensitivity analysis.
-\item Resident welfare is now defined \eqref{eq:WM} but no result has been computed with it; the county/resident divergence table is pending.
+\item Realized welfare in this version depends on process rules only through approval and $p_\kappa$; the study source does not change what residents receive. A version in which information changes mitigation (the base model's $w_0$) would let floors matter for welfare directly. The divergence results in Section~8.1 are narrow in the example and sensitive to $\ell_C$, $\omega$, $\Phi$.
 \item One modeled option---a developer-funded, county-commissioned independent study---does not appear in either public record. What appears is the county mandating applicant-funded studies by ordinance (Frederick Bill 25-05). The menu should follow the record.
 \item The clause data record promises, not outcomes. The model can be compared with commitment composition and face values, not with $\alpha$ or welfare.
 \item Case facts (Frederick timeline, Prince William court outcome) were verified by an assistant, not by us line by line. They need spot-checking before any manuscript.
@@ -316,6 +326,47 @@ $[\tfrac13,1]$ & none, no & 1 & 1 \\
 \end{center}
 Compared with the live model: on $[0,\tfrac15)$ the frozen model has no project; on $[\tfrac15,\tfrac13)$ it proceeds only in the good state and part of that interval is approved but not accepted; on $[\tfrac13,1]$ the two coincide because no update is used.
 
-\paragraph{Reproduction.} All policies were computed by exact rational backward induction on 3,001 grid points of $\alpha_0$ and checked against closed-form interval expressions; the script reproduces the reported tables.
+\paragraph{Reproduction (28 October tables).} Exact rational backward induction on 3,001 grid points of $\alpha_0$, checked against closed-form interval expressions.
+
+\subsection*{B.3 Re-run with resident welfare and delivery probability}
+
+Same parameters, with $\E[W_M\mid s]=p_\kappa T-\tfrac9{10}-\tfrac15\hat p(s)$, county objective $U_C=\E[W_M]+\,0-\ell_C r$ ($\omega=1$, $\Phi=0$), developer paying $p_\kappa T$ in expectation, and the county choosing both a study floor and a security floor. Grid of 601 points. Script: \texttt{model/scripts/welfare\_model.py}.
+
+\emph{County floors, $(p_{\text{none}},p_{\text{secured}})=(0.7,1)$, live trust.}
+\begin{center}\small
+\begin{tabular}{@{}llllcc@{}}
+\toprule
+$\alpha_0$ & study floor & security floor & realized study & accept & approve \\
+\midrule
+$[0,0.100)$ & indep & none & indep & $\tfrac12$ & $\tfrac12$ \\
+$[0.100,0.125)$ & none & none & indep & 1 & 1 \\
+$[0.125,0.133)$ & none & secured & indep & 1 & 1 \\
+$[0.133,0.300)$ & own & secured & indep & 1 & 1 \\
+$[0.300,0.410)$ & indep & secured & indep & 1 & 1 \\
+$[0.410,1]$ & none & secured & none & 1 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Resident-optimal floors differ on $[0,0.1)$, $[0.133,0.3)$ and $[0.3,0.41)$, with zero welfare gap in each.
+
+\emph{Welfare gap, $(0.5,0.9)$.} On $\alpha_0\in[\tfrac7{30},\tfrac{149}{600})$: county floors (own study, no security) give $\E[W_M]=\tfrac9{40}$; resident-optimal floors (none, none) give $\tfrac7{20}$. In the high-impact branch under the county's rule, secured commitments would give $\E[W_M\mid H]=0.25$ but $r=0.367$ and $U_C=0.25-0.367<0$, so the county stops.
+
+\emph{Live versus frozen, $(0.7,1)$, county rule.}
+\begin{center}\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+$\alpha_0$ & $\E[W_M]$ live $>$ frozen & $U_C$ live $>$ frozen & approval prob.\ difference \\
+\midrule
+$[0,0.100)$ & yes & yes & $+\tfrac12$ \\
+$[0.100,0.220)$ & yes & yes & $+1$ \\
+$[0.220,0.520)$ & yes & yes & $+\tfrac12$ \\
+$[0.520,0.667)$ & equal & yes & 0 \\
+$[0.667,1]$ & equal & equal & 0 \\
+\bottomrule
+\end{tabular}
+\end{center}
+Frozen-trust county floors in the same setting: no project for $\alpha_0<0.22$ (on $[0.2,0.22)$ the county sets floors the developer will not meet, which is its way of stopping a project with $U_C<0$); own study with half approval on $[0.22,0.52)$, security required from $0.425$; no study, security required, full approval from $0.6$.
+
+\emph{Recovery check.} With $(1,1)$ the branch payoffs coincide with the 28 October model; the county-floor table differs from the earlier one only because the county now also sets a security floor.
 
 \end{document}

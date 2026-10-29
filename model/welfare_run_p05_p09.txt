@@ -1,0 +1,28 @@
+p_none=1/2, p_sec=9/10, omega=1, Phi=0
+
+== County-chosen floors (study floor, security floor) and realized study, dynamic trust ==
+  alpha0 in [0.000,0.180): floors=(2, 0) study=2 accept=0.500 approve=0.500
+  alpha0 in [0.180,0.233): floors=(0, 0) study=1 accept=0.500 approve=0.500
+  alpha0 in [0.233,0.250): floors=(1, 0) study=1 accept=0.500 approve=0.500
+  alpha0 in [0.250,0.410): floors=(1, 0) study=2 accept=1.000 approve=1.000
+  alpha0 in [0.410,1.000): floors=(0, 0) study=0 accept=1.000 approve=1.000
+
+== Divergence: county floors vs resident-optimal floors (dynamic) ==
+  alpha0 in [0.000,0.180): county=(2, 0) residents=(0, 0)  welfare gap in [0.000,0.000]
+  alpha0 in [0.233,0.410): county=(1, 0) residents=(0, 0)  welfare gap in [0.000,0.125]
+
+== Approval divergence, dynamic: county stops a project residents would want / approves one they would not ==
+
+== Dynamic vs frozen trust (county rule): E[W_M] and U_C ==
+  alpha0 in [0.000,0.250): W_M higher=True U_C higher=True approval diff=0.500
+  alpha0 in [0.250,0.275): W_M higher=True U_C higher=True approval diff=1.000
+  alpha0 in [0.275,0.570): W_M higher=True U_C higher=True approval diff=0.500
+  alpha0 in [0.570,0.667): W_M higher=False U_C higher=True approval diff=0.000
+  alpha0 in [0.667,1.000): W_M higher=False U_C higher=False approval diff=0.000
+
+== Frozen-trust county floors ==
+  alpha0 in [0.000,0.275): floors=(0, 0) study=0 accept=0.000 approve=0.000
+  alpha0 in [0.275,0.433): floors=(0, 0) study=1 accept=0.500 approve=0.500
+  alpha0 in [0.433,0.500): floors=(1, 0) study=1 accept=0.500 approve=0.500
+  alpha0 in [0.500,0.570): floors=(1, 0) study=1 accept=1.000 approve=0.500
+  alpha0 in [0.570,1.000): floors=(0, 0) study=0 accept=1.000 approve=1.000
