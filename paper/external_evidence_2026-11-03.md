@@ -14,7 +14,7 @@
 
 **补偿只给东道地（案例）**
 
-- Hazle Township, PA（NorthPoint / Amazon）。2026 年 6 月给全镇约 4,500 户每户 $10,000（约 $45M），另有 15 年 $120M 付款。按构造只给东道镇居民。居民称"bribe"，理由是一次性现金不对应噪音、房价、水、电费这些担忧。镇政府 11 月以 zoning 否决，开发商起诉，镇颁布临时 moratorium。来源：Propmodo、WSJ（转引）、Tom's Hardware。
+- Hazle Township, PA（NorthPoint / Amazon，Project Hazelnut）。**顺序要改正**：镇监事会 2025-11-14 全票否决 land development plan（200 多居民到场）；2026 年 6 月宣布 zoning 无效、暂停约 180 天；**然后** 6 月开发商才提出 $165M 的 benefits package，含每户 $10,000（约 4,500 户），9 月寄信；居民仍然说不，称"bribe"。Commonwealth Court 上诉待决，镇的新规 2026-12-07 前通过。来源：nearbydatacenters.org 时间线、Propmodo、Times Leader。**这个顺序对缺口二更有利：现金是在信任已经没了之后出的，q 已经低了，面值多大都不够。**
 - Harrington, DE（Maguire Hayden）。$1M 草案 CBA 给市政府，24 MW。市议会 2026-08-18 全票否决，现场约 100 人全部反对，报道点名电费担忧。
 - Spotlight PA（2026-09）：Lancaster $20M 给市和社区基金；文中指出非正式捐赠不可执行，反贿赂法让"以利益换批准"难以成立。
 
@@ -47,6 +47,6 @@ Fitzwater 22,933 vs Holtzinger 12,635（首批非正式结果，约 64.5%）。�
 
 ## 待核
 
-- Hazle 的 11 月 zoning 否决日期和投票数（Propmodo 说 11 月，但文章时间需要确认是 2025 年 11 月还是 2026 年）。
+- Hazle 否决日期已核：2025-11-14，全票。
 - Harrington 的草案 CBA 文本是否可取得（Spotlight Delaware 提到 summary）。
 - Wang 论文后 9,323 字符未读，模型部分不完整。

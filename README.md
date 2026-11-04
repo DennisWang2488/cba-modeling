@@ -19,7 +19,7 @@ City-side model of US data-center community benefits agreements. All paths are r
 ## Dataset: current files
 
 - `clauses_v1.1.csv`: 3,572 coded statements from 24 documents (codebook v1.4), including El Paso (513 rows: Ch.380 agreement, Ch.312 tax abatement and road development agreement, coded as one project) and the 2026-10-11 additions (`pima_acquisition`, `cedar_qts_full`, `wallingford`; script `dataset/cleaning_work/add_pima_cedar_wallingford_20261011.py`).
-- `projects_registry_v1.csv`: 43 rows (search results plus documents added later, such as the 2017 St. Louis ordinance and El Paso's 2023 agreement; the 2024–2026 range bounds the search, it does not exclude older documents we find). Column `fas_indexed` maps rows to the 10 agreements in FAS, *Before Breaking Ground* (Sept 2026).
+- `projects_registry_v1.csv`: 49 rows (43 plus six 2026-10/11 rejection cases added from news on 2026-11-03, tier C, not coded) (search results plus documents added later, such as the 2017 St. Louis ordinance and El Paso's 2023 agreement; the 2024–2026 range bounds the search, it does not exclude older documents we find). Column `fas_indexed` maps rows to the 10 agreements in FAS, *Before Breaking Ground* (Sept 2026).
 - `codebook_v1.4.json` (current; adds verification value `plan_approval`), `codebook_v1.3.json`, `label_overrides_v1.csv` (reviewed row labels), `changelog_v1.1.csv` (every field change), `decision_variables_v1.csv`, `money_terms.csv`, `money_secondary_amounts.csv`, `obligor_map.csv`.
 - `analysis_v1.1.md` and `analysis_tables/` (F1–F9), `CLEANING_REPORT_v1.1.md` (with addenda), `lancaster_menu_reconciliation_2026-09-23.md`.
 - `extract/` (raw extraction) and `extract_v1.1/` (cleaned extraction, the pipeline input).
