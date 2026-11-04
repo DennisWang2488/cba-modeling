@@ -1,0 +1,24 @@
+% Section 4 fragment: the jurisdiction constraint. Builds on the two-group county-as-principal model (alpha extension v0.4, Task 1). Draft v0, 2026-11-04.
+\section{Why the gaps are visible in the text: a stylized model}
+
+\paragraph{Setting.} A county (the principal) negotiates a package with a developer (the agent). Two groups bear the project's costs: group~1, residents of the county, with material welfare gap $H_1>0$; and group~2, electricity customers in the same market region but outside the county, with gap $H_2>0$ arising from regional capacity and transmission costs. The package has two instruments: verified, up-front protection $x_j\ge 0$ at unit cost $c_0$, and an adaptive commitment $b\ge 0$ at unit cost $c_b<c_0$, credited by group $j$ at $v_j q_j b$, where $v_j$ is the group's share of the commitment's benefit and $q_j=\lambda_j+(1-\lambda_j)\alpha_j$ combines the probability $\lambda_j$ that a formal remedy works for group $j$ if voluntary delivery fails with the group's trust $\alpha_j$ in voluntary delivery. The developer accepts any package whose cost does not exceed its budget $M$. The county values group surplus $S_j=x_j+v_jq_jb-H_j$ with weights $w_j>0$.
+
+\paragraph{The jurisdiction constraint.} The county can set terms only for parties and beneficiaries within its authority. We represent this as $x_2=0$ and $v_2=0$: the county cannot write verified protection for non-residents and cannot direct an adaptive commitment to them. This is a description of what the agreements do (Table~1, column~6), not an assumption about preferences.
+
+\begin{proposition}[Who is in the set]
+Under the jurisdiction constraint, the county's problem is
+\[
+\max_{x_1,b\ge 0}\; w_1\,(x_1+v_1q_1b-H_1)\quad\text{s.t.}\quad c_0x_1+c_bb\le M,
+\]
+and $S_2=-H_2$ at every solution. No choice of $(x_1,b)$, of weights $(w_1,w_2)$, or of trust or enforcement parameters $(\alpha_j,\lambda_j)$ changes $S_2$. In particular, raising $w_2$ has no effect, because $w_2$ multiplies a constant.
+\end{proposition}
+
+\begin{proof}
+With $x_2=v_2=0$, $S_2=-H_2$ is independent of every decision variable; the objective reduces to $w_1S_1$ plus a constant, and the stated program follows. \qed
+\end{proof}
+
+\paragraph{Reading.} The spatial gap is not a distribution problem inside the county's problem. It is a question of which groups enter it. A county that weighs non-residents' welfare heavily, that negotiates well, and that faces a developer with a large budget still leaves $S_2=-H_2$. The only variables that move $S_2$ sit outside the county: a regional cost-allocation rule (who pays for capacity and transmission), or a higher-level authority that can write $x_2>0$ or $v_2>0$. This is consistent with where the 2026 policy responses appeared: state-level pauses and state rules requiring large loads to fund their own grid upgrades, not county-level agreements.
+
+\paragraph{Contrast with the credibility gap.} For group~1 the county's instruments do work, but only through $q_1$. If residents cannot enforce (Table~1, column~5), $\lambda_1\approx 0$ for them and $q_1=\alpha_1$: the credited value of the adaptive commitment is $v_1\alpha_1 b$. The developer's least-cost way to meet a floor $H_1$ through adaptive commitment alone is $b=H_1/(v_1\alpha_1)$, so the headline figure rises as trust falls while credited protection is unchanged. Two agreements with headline figures that differ by an order of magnitude can deliver the same credited protection; and once trust has fallen, as in Hazle Township after the 2025 rejection, no headline figure restores it within the same instrument. The county can address this gap, unlike the first, by writing $x_1$ (verified, up-front protection) or by raising $\lambda_1$ (third-party-beneficiary status, escrow, an enforceable remedy); the bound $x_1+\lambda_1 b\ge H_1/v_1$ is the condition under which the package meets the floor at any delivery probability consistent with its remedies.
+
+\paragraph{What the model does not say.} It does not explain why counties sign agreements with $\lambda_1\approx 0$; the agreements are the developer's drafts in most of our sample, and the county's choice of $\lambda_1$ is not modeled. It does not model the moratorium decision; retained discretion enters only as the alternative to signing. And it says nothing about $H_2$'s size; the regional cost studies in Section~2 do that.
